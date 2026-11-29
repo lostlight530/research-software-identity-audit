@@ -296,5 +296,34 @@
     "Two GitHub exact Actions locator rejections; two Zenodo extractor 500s. GitHub workflow definition returned without blob identity. SWH extracts only examples; no visit verification.",
     "WorkflowHub and DataCite extracts date Nov22; OpenAIRE/OpenAlex Nov25; ORCID Nov27; DOI resolver landing extracts Nov29 UTC day, B includes historical generation description, redirect chain and exact version mapping unverified. No provider-origin census.",
     "Conservative relationship classification limited to returned fields; compare retrieval counts with prior cycle, not relationship-count delta as provider transition."
-  ]
+  ],
+  "supplementary_evidence": [
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-28-pst-02/evidence/supplementary-execution.jsonl",
+      "git_blob_sha": "8de2717711f7ec0571c76b303c1d337e2768cffd",
+      "rows": 2
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-28-pst-02/evidence/supplementary-run-jobs-artifacts.jsonl",
+      "git_blob_sha": "5f3744d33a78234139b1bcb9c7359724878d4b0b",
+      "rows": 2
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-28-pst-02/evidence/authority-review.jsonl",
+      "git_blob_sha": "082e71a52028aedff5e646cb7eb65f965291de11",
+      "rows": 5
+    }
+  ],
+  "supplementary_execution": {
+    "run_ids": [
+      46104260675,
+      46103709507
+    ],
+    "successful_jobs": 4,
+    "artifact_metadata_records": 2,
+    "artifact_bytes_verified": false,
+    "executed_workflow_blobs_equal_current_main": true,
+    "executed_workflow_blobs_equal_registered_history": false,
+    "primary_outcomes_unchanged": true
+  }
 }
