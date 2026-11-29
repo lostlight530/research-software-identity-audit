@@ -5,3 +5,7 @@
 ## Independent review 02 (task-day unassigned)
 
 [Second periodic review on the November 28 Pacific reporting date](monitoring/2026-11-28/02-independent-periodic-recheck/README.md), with actual November 29 UTC and Asia/Shanghai clocks; no prospective promotion. Original Day 5 acquisition remains unchanged.
+
+## Independent review — 2026-11-29 Pacific (task-day unassigned)
+
+[New independent diagnostic review](monitoring/2026-11-29/01-independent-periodic-recheck/README.md), with actual UTC/Asia-Shanghai clocks. This is navigation in the existing workspace, not an owner-assigned Day 6, and not a scheduled prospective observation.

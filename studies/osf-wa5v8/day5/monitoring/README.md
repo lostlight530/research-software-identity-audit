@@ -3,3 +3,5 @@
 - [Periodic diagnostic](2026-11-28/01-periodic-identity-infrastructure-recheck/README.md) — zero prospective cells.
 
 - [Independent periodic review 02](2026-11-28/02-independent-periodic-recheck/README.md) — separate review on the same Pacific reporting date; no new task-day label or prospective cells.
+
+- [2026-11-29 independent review 01 (task-day unassigned)](2026-11-29/01-independent-periodic-recheck/README.md) — PARTIAL; zero prospective cells; separate custody-gap record.

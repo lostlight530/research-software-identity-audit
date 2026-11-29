@@ -68,3 +68,7 @@ The `BLOCKED_ORIGINAL_RECORDS_NOT_AVAILABLE` disposition remains for the Day 1 r
 ## Independent review 02 — 2026-11-28 Pacific (task-day unassigned)
 
 [Cycle 02](cycle-2026-11-28-pst-02/README.md): separate owner-requested review; 22/22 attempts, 2 complete, 16 partial, 4 errors. Acquisition November 29 UTC / Asia-Shanghai. Three verified batch checkpoints, no earlier cycle reused or repaired. No calendar-based cycle trigger.
+
+## Independent review 01 — 2026-11-29 Pacific (task-day unassigned)
+
+[Cycle](cycle-2026-11-29-pst-01/README.md): owner-requested full-scope review, manifest v1, 22/22 primary attempts, 2 complete, 16 partial, 4 errors; verified 6+8+8 checkpoints. New supplementary scheduled and push execution evidence retained independently. No prior cycle backfill or calendar trigger.
