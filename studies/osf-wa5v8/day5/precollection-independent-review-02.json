@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "task_day": "UNASSIGNED_INDEPENDENT_REVIEW",
+  "workspace_note": "Second review within owner-defined Day 5 Pacific reporting date; no new task-day label inferred.",
+  "record_class": "bounded_diagnostic_intent",
+  "declared_at_utc": "2026-11-29T02:31:56.805Z",
+  "reporting_day": "2026-11-28",
+  "reporting_timezone": "America/Los_Angeles",
+  "base_main": "b9f41fcf26af8c1254f57b618ce6633e6f8488e5",
+  "reason": "Owner requested independent full-scope review; retain new results and compare against Day 5 prior review 01.",
+  "fixed_corpus": "RS01–RS10",
+  "control_is_rs11": false,
+  "prospective_authorized": false,
+  "plan": "Fresh bounded source batches with commit/readback before next; same 34 surfaces and version cohort, 11 repos; separate VSHWK intent; no backfill. Record extractor freshness and errors."
+}

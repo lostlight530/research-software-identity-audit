@@ -1,0 +1,1895 @@
+{
+  "cohort": 70,
+  "unique_record_ids": 70,
+  "exact_id_doi_counters": 65,
+  "comparison_counts": {
+    "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA": 57,
+    "NEWER_DATED_EXTRACT_PRIOR_CLOCK_UNKNOWN": 8,
+    "INCOMPLETE_FIELDS": 5
+  },
+  "recent_dated_exact": 8,
+  "recent_same_numeric": 8,
+  "prior_full_cohort_views": 4842,
+  "prior_full_cohort_downloads": 66,
+  "current_full_cohort_views": null,
+  "current_full_cohort_downloads": null,
+  "comparable_growth_delta": null,
+  "interpretation": "Do not sum stale and differently dated extracts as contemporaneous cohort; prior Exa counter acquisition timestamp unknown; provider-origin bytes not held.",
+  "rows": [
+    {
+      "object_id": "RS01",
+      "record_id": "24112453",
+      "doi": "10.5281/zenodo.24112453",
+      "prior_views": 14,
+      "prior_downloads": 1,
+      "version_views": 7,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-16T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "ee503525f82dac49f1c475ef258a498091d85c47"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "101d481e6ee10e293d2a238d26526bfac1e07d3a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS01",
+      "record_id": "23811380",
+      "doi": "10.5281/zenodo.23811380",
+      "prior_views": 29,
+      "prior_downloads": 1,
+      "version_views": 22,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-10T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "ee503525f82dac49f1c475ef258a498091d85c47"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "101d481e6ee10e293d2a238d26526bfac1e07d3a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS01",
+      "record_id": "23365504",
+      "doi": "10.5281/zenodo.23365504",
+      "prior_views": 25,
+      "prior_downloads": 1,
+      "version_views": 18,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-10-30T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "ee503525f82dac49f1c475ef258a498091d85c47"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "101d481e6ee10e293d2a238d26526bfac1e07d3a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS01",
+      "record_id": "23137203",
+      "doi": "10.5281/zenodo.23137203",
+      "prior_views": 43,
+      "prior_downloads": 2,
+      "version_views": 3,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-06T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "ee503525f82dac49f1c475ef258a498091d85c47"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "101d481e6ee10e293d2a238d26526bfac1e07d3a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS01",
+      "record_id": "23068145",
+      "doi": "10.5281/zenodo.23068145",
+      "prior_views": 38,
+      "prior_downloads": 3,
+      "version_views": 14,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-03T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "ee503525f82dac49f1c475ef258a498091d85c47"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "101d481e6ee10e293d2a238d26526bfac1e07d3a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS01",
+      "record_id": "22790908",
+      "doi": "10.5281/zenodo.22790908",
+      "prior_views": 370,
+      "prior_downloads": 5,
+      "version_views": 32,
+      "version_downloads": 2,
+      "extractor_acquired_day": "2026-10-03T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "ee503525f82dac49f1c475ef258a498091d85c47"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "101d481e6ee10e293d2a238d26526bfac1e07d3a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS02",
+      "record_id": "24112455",
+      "doi": "10.5281/zenodo.24112455",
+      "prior_views": 19,
+      "prior_downloads": 3,
+      "version_views": 19,
+      "version_downloads": 3,
+      "extractor_acquired_day": "2026-11-29T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "ee503525f82dac49f1c475ef258a498091d85c47"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "101d481e6ee10e293d2a238d26526bfac1e07d3a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "NEWER_DATED_EXTRACT_PRIOR_CLOCK_UNKNOWN",
+      "returned_numeric_relation": {
+        "views": 0,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS02",
+      "record_id": "23811394",
+      "doi": "10.5281/zenodo.23811394",
+      "prior_views": 21,
+      "prior_downloads": 1,
+      "version_views": 4,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-31T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "ee503525f82dac49f1c475ef258a498091d85c47"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "101d481e6ee10e293d2a238d26526bfac1e07d3a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS02",
+      "record_id": "23365551",
+      "doi": "10.5281/zenodo.23365551",
+      "prior_views": 25,
+      "prior_downloads": 1,
+      "version_views": 11,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-10-27T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "ee503525f82dac49f1c475ef258a498091d85c47"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "101d481e6ee10e293d2a238d26526bfac1e07d3a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS02",
+      "record_id": "23137204",
+      "doi": "10.5281/zenodo.23137204",
+      "prior_views": 26,
+      "prior_downloads": 0,
+      "version_views": null,
+      "version_downloads": null,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "ee503525f82dac49f1c475ef258a498091d85c47"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-01-10.jsonl",
+        "blob": "101d481e6ee10e293d2a238d26526bfac1e07d3a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "INCOMPLETE_FIELDS",
+      "returned_numeric_relation": null
+    },
+    {
+      "object_id": "RS02",
+      "record_id": "23068144",
+      "doi": "10.5281/zenodo.23068144",
+      "prior_views": 33,
+      "prior_downloads": 0,
+      "version_views": 24,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "f2fb09762d9920c6f61e61b9797254f70e2a29a1"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "1d2b2a17b61666631f3ff1c033c600157fcbdb3b"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS02",
+      "record_id": "22791082",
+      "doi": "10.5281/zenodo.22791082",
+      "prior_views": 347,
+      "prior_downloads": 1,
+      "version_views": 12,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-03T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "f2fb09762d9920c6f61e61b9797254f70e2a29a1"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "1d2b2a17b61666631f3ff1c033c600157fcbdb3b"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS03",
+      "record_id": "24112463",
+      "doi": "10.5281/zenodo.24112463",
+      "prior_views": 20,
+      "prior_downloads": 1,
+      "version_views": 17,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-20T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "f2fb09762d9920c6f61e61b9797254f70e2a29a1"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "1d2b2a17b61666631f3ff1c033c600157fcbdb3b"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS03",
+      "record_id": "23811393",
+      "doi": "10.5281/zenodo.23811393",
+      "prior_views": 20,
+      "prior_downloads": 1,
+      "version_views": 0,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-31T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "f2fb09762d9920c6f61e61b9797254f70e2a29a1"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "1d2b2a17b61666631f3ff1c033c600157fcbdb3b"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS03",
+      "record_id": "23365534",
+      "doi": "10.5281/zenodo.23365534",
+      "prior_views": 24,
+      "prior_downloads": 1,
+      "version_views": 2,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-10-16T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "f2fb09762d9920c6f61e61b9797254f70e2a29a1"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "1d2b2a17b61666631f3ff1c033c600157fcbdb3b"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS03",
+      "record_id": "23137205",
+      "doi": "10.5281/zenodo.23137205",
+      "prior_views": 19,
+      "prior_downloads": 0,
+      "version_views": 15,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "f2fb09762d9920c6f61e61b9797254f70e2a29a1"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "1d2b2a17b61666631f3ff1c033c600157fcbdb3b"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS03",
+      "record_id": "23068261",
+      "doi": "10.5281/zenodo.23068261",
+      "prior_views": 46,
+      "prior_downloads": 1,
+      "version_views": 7,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-03T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "f2fb09762d9920c6f61e61b9797254f70e2a29a1"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "1d2b2a17b61666631f3ff1c033c600157fcbdb3b"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS03",
+      "record_id": "22791104",
+      "doi": "10.5281/zenodo.22791104",
+      "prior_views": 408,
+      "prior_downloads": 0,
+      "version_views": 18,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-03T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "f2fb09762d9920c6f61e61b9797254f70e2a29a1"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "1d2b2a17b61666631f3ff1c033c600157fcbdb3b"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS04",
+      "record_id": "24112458",
+      "doi": "10.5281/zenodo.24112458",
+      "prior_views": 13,
+      "prior_downloads": 2,
+      "version_views": 13,
+      "version_downloads": 2,
+      "extractor_acquired_day": "2026-11-29T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "f2fb09762d9920c6f61e61b9797254f70e2a29a1"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "1d2b2a17b61666631f3ff1c033c600157fcbdb3b"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "NEWER_DATED_EXTRACT_PRIOR_CLOCK_UNKNOWN",
+      "returned_numeric_relation": {
+        "views": 0,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS04",
+      "record_id": "23811392",
+      "doi": "10.5281/zenodo.23811392",
+      "prior_views": 13,
+      "prior_downloads": 2,
+      "version_views": 1,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-31T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "f2fb09762d9920c6f61e61b9797254f70e2a29a1"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "1d2b2a17b61666631f3ff1c033c600157fcbdb3b"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS04",
+      "record_id": "23365567",
+      "doi": "10.5281/zenodo.23365567",
+      "prior_views": 19,
+      "prior_downloads": 1,
+      "version_views": 5,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "f2fb09762d9920c6f61e61b9797254f70e2a29a1"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "1d2b2a17b61666631f3ff1c033c600157fcbdb3b"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS04",
+      "record_id": "23137206",
+      "doi": "10.5281/zenodo.23137206",
+      "prior_views": 22,
+      "prior_downloads": 0,
+      "version_views": 13,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "f2fb09762d9920c6f61e61b9797254f70e2a29a1"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "1d2b2a17b61666631f3ff1c033c600157fcbdb3b"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS04",
+      "record_id": "23068260",
+      "doi": "10.5281/zenodo.23068260",
+      "prior_views": 21,
+      "prior_downloads": 0,
+      "version_views": 5,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-03T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "f2fb09762d9920c6f61e61b9797254f70e2a29a1"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "1d2b2a17b61666631f3ff1c033c600157fcbdb3b"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS04",
+      "record_id": "22791142",
+      "doi": "10.5281/zenodo.22791142",
+      "prior_views": 334,
+      "prior_downloads": 0,
+      "version_views": null,
+      "version_downloads": null,
+      "extractor_acquired_day": "2026-10-03T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "f2fb09762d9920c6f61e61b9797254f70e2a29a1"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "1d2b2a17b61666631f3ff1c033c600157fcbdb3b"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "INCOMPLETE_FIELDS",
+      "returned_numeric_relation": null
+    },
+    {
+      "object_id": "RS05",
+      "record_id": "24112465",
+      "doi": "10.5281/zenodo.24112465",
+      "prior_views": 23,
+      "prior_downloads": 1,
+      "version_views": 23,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-29T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "f2fb09762d9920c6f61e61b9797254f70e2a29a1"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-11-25.jsonl",
+        "blob": "1d2b2a17b61666631f3ff1c033c600157fcbdb3b"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "NEWER_DATED_EXTRACT_PRIOR_CLOCK_UNKNOWN",
+      "returned_numeric_relation": {
+        "views": 0,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS05",
+      "record_id": "23811389",
+      "doi": "10.5281/zenodo.23811389",
+      "prior_views": 24,
+      "prior_downloads": 1,
+      "version_views": 2,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-31T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "901e89e6095e07c447ff27575e7ebbb95bf2664b"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "0850312338acb13708c0a39c952d7ac46f95de1c"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS05",
+      "record_id": "23365540",
+      "doi": "10.5281/zenodo.23365540",
+      "prior_views": 24,
+      "prior_downloads": 1,
+      "version_views": 4,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "901e89e6095e07c447ff27575e7ebbb95bf2664b"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "0850312338acb13708c0a39c952d7ac46f95de1c"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS05",
+      "record_id": "23137207",
+      "doi": "10.5281/zenodo.23137207",
+      "prior_views": 20,
+      "prior_downloads": 0,
+      "version_views": 10,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "901e89e6095e07c447ff27575e7ebbb95bf2664b"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "0850312338acb13708c0a39c952d7ac46f95de1c"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS05",
+      "record_id": "23068262",
+      "doi": "10.5281/zenodo.23068262",
+      "prior_views": 58,
+      "prior_downloads": 1,
+      "version_views": 46,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "901e89e6095e07c447ff27575e7ebbb95bf2664b"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "0850312338acb13708c0a39c952d7ac46f95de1c"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS05",
+      "record_id": "22791170",
+      "doi": "10.5281/zenodo.22791170",
+      "prior_views": 346,
+      "prior_downloads": 0,
+      "version_views": 192,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "901e89e6095e07c447ff27575e7ebbb95bf2664b"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "0850312338acb13708c0a39c952d7ac46f95de1c"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS06",
+      "record_id": "24112471",
+      "doi": "10.5281/zenodo.24112471",
+      "prior_views": 8,
+      "prior_downloads": 1,
+      "version_views": 8,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-29T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "901e89e6095e07c447ff27575e7ebbb95bf2664b"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "0850312338acb13708c0a39c952d7ac46f95de1c"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "NEWER_DATED_EXTRACT_PRIOR_CLOCK_UNKNOWN",
+      "returned_numeric_relation": {
+        "views": 0,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS06",
+      "record_id": "23811383",
+      "doi": "10.5281/zenodo.23811383",
+      "prior_views": 14,
+      "prior_downloads": 2,
+      "version_views": 0,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-31T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "901e89e6095e07c447ff27575e7ebbb95bf2664b"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "0850312338acb13708c0a39c952d7ac46f95de1c"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS06",
+      "record_id": "23365510",
+      "doi": "10.5281/zenodo.23365510",
+      "prior_views": 25,
+      "prior_downloads": 0,
+      "version_views": 9,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "901e89e6095e07c447ff27575e7ebbb95bf2664b"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "0850312338acb13708c0a39c952d7ac46f95de1c"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS06",
+      "record_id": "23137215",
+      "doi": "10.5281/zenodo.23137215",
+      "prior_views": 35,
+      "prior_downloads": 0,
+      "version_views": 26,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "901e89e6095e07c447ff27575e7ebbb95bf2664b"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "0850312338acb13708c0a39c952d7ac46f95de1c"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS06",
+      "record_id": "23068471",
+      "doi": "10.5281/zenodo.23068471",
+      "prior_views": 31,
+      "prior_downloads": 0,
+      "version_views": 21,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "901e89e6095e07c447ff27575e7ebbb95bf2664b"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "0850312338acb13708c0a39c952d7ac46f95de1c"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS06",
+      "record_id": "22791405",
+      "doi": "10.5281/zenodo.22791405",
+      "prior_views": 324,
+      "prior_downloads": 0,
+      "version_views": 184,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "901e89e6095e07c447ff27575e7ebbb95bf2664b"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "0850312338acb13708c0a39c952d7ac46f95de1c"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS07",
+      "record_id": "24112474",
+      "doi": "10.5281/zenodo.24112474",
+      "prior_views": 12,
+      "prior_downloads": 1,
+      "version_views": 12,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-29T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "901e89e6095e07c447ff27575e7ebbb95bf2664b"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "0850312338acb13708c0a39c952d7ac46f95de1c"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "NEWER_DATED_EXTRACT_PRIOR_CLOCK_UNKNOWN",
+      "returned_numeric_relation": {
+        "views": 0,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS07",
+      "record_id": "23811384",
+      "doi": "10.5281/zenodo.23811384",
+      "prior_views": 19,
+      "prior_downloads": 2,
+      "version_views": 1,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-31T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "901e89e6095e07c447ff27575e7ebbb95bf2664b"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "0850312338acb13708c0a39c952d7ac46f95de1c"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS07",
+      "record_id": "23365517",
+      "doi": "10.5281/zenodo.23365517",
+      "prior_views": 29,
+      "prior_downloads": 2,
+      "version_views": 6,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "901e89e6095e07c447ff27575e7ebbb95bf2664b"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "0850312338acb13708c0a39c952d7ac46f95de1c"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS07",
+      "record_id": "23137216",
+      "doi": "10.5281/zenodo.23137216",
+      "prior_views": 25,
+      "prior_downloads": 1,
+      "version_views": null,
+      "version_downloads": null,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "901e89e6095e07c447ff27575e7ebbb95bf2664b"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-26-40.jsonl",
+        "blob": "0850312338acb13708c0a39c952d7ac46f95de1c"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "INCOMPLETE_FIELDS",
+      "returned_numeric_relation": null
+    },
+    {
+      "object_id": "RS07",
+      "record_id": "23068494",
+      "doi": "10.5281/zenodo.23068494",
+      "prior_views": 46,
+      "prior_downloads": 1,
+      "version_views": 35,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "6ae76d50bd1195edca77da4df66d062ae87e54c9"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "00203d38b62e99f58756abb28cd3747809ff739a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS07",
+      "record_id": "22791464",
+      "doi": "10.5281/zenodo.22791464",
+      "prior_views": 338,
+      "prior_downloads": 1,
+      "version_views": 194,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "6ae76d50bd1195edca77da4df66d062ae87e54c9"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "00203d38b62e99f58756abb28cd3747809ff739a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS08",
+      "record_id": "24112475",
+      "doi": "10.5281/zenodo.24112475",
+      "prior_views": 5,
+      "prior_downloads": 1,
+      "version_views": 5,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-29T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "6ae76d50bd1195edca77da4df66d062ae87e54c9"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "00203d38b62e99f58756abb28cd3747809ff739a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "NEWER_DATED_EXTRACT_PRIOR_CLOCK_UNKNOWN",
+      "returned_numeric_relation": {
+        "views": 0,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS08",
+      "record_id": "23811397",
+      "doi": "10.5281/zenodo.23811397",
+      "prior_views": 12,
+      "prior_downloads": 1,
+      "version_views": 0,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-31T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "6ae76d50bd1195edca77da4df66d062ae87e54c9"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "00203d38b62e99f58756abb28cd3747809ff739a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS08",
+      "record_id": "23365525",
+      "doi": "10.5281/zenodo.23365525",
+      "prior_views": 25,
+      "prior_downloads": 1,
+      "version_views": 1,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-10-16T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "6ae76d50bd1195edca77da4df66d062ae87e54c9"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "00203d38b62e99f58756abb28cd3747809ff739a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS08",
+      "record_id": "23137219",
+      "doi": "10.5281/zenodo.23137219",
+      "prior_views": 18,
+      "prior_downloads": 0,
+      "version_views": 12,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "6ae76d50bd1195edca77da4df66d062ae87e54c9"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "00203d38b62e99f58756abb28cd3747809ff739a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS08",
+      "record_id": "23068472",
+      "doi": "10.5281/zenodo.23068472",
+      "prior_views": 31,
+      "prior_downloads": 1,
+      "version_views": 21,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "6ae76d50bd1195edca77da4df66d062ae87e54c9"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "00203d38b62e99f58756abb28cd3747809ff739a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS08",
+      "record_id": "22791376",
+      "doi": "10.5281/zenodo.22791376",
+      "prior_views": 340,
+      "prior_downloads": 0,
+      "version_views": 196,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "6ae76d50bd1195edca77da4df66d062ae87e54c9"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "00203d38b62e99f58756abb28cd3747809ff739a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS09",
+      "record_id": "24112469",
+      "doi": "10.5281/zenodo.24112469",
+      "prior_views": 12,
+      "prior_downloads": 1,
+      "version_views": 12,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-29T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "6ae76d50bd1195edca77da4df66d062ae87e54c9"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "00203d38b62e99f58756abb28cd3747809ff739a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "NEWER_DATED_EXTRACT_PRIOR_CLOCK_UNKNOWN",
+      "returned_numeric_relation": {
+        "views": 0,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS09",
+      "record_id": "23811388",
+      "doi": "10.5281/zenodo.23811388",
+      "prior_views": 20,
+      "prior_downloads": 1,
+      "version_views": 0,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-31T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "6ae76d50bd1195edca77da4df66d062ae87e54c9"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "00203d38b62e99f58756abb28cd3747809ff739a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS09",
+      "record_id": "23365548",
+      "doi": "10.5281/zenodo.23365548",
+      "prior_views": 32,
+      "prior_downloads": 1,
+      "version_views": 1,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-10-16T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "6ae76d50bd1195edca77da4df66d062ae87e54c9"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "00203d38b62e99f58756abb28cd3747809ff739a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS09",
+      "record_id": "23137211",
+      "doi": "10.5281/zenodo.23137211",
+      "prior_views": 35,
+      "prior_downloads": 0,
+      "version_views": 27,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "6ae76d50bd1195edca77da4df66d062ae87e54c9"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "00203d38b62e99f58756abb28cd3747809ff739a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS09",
+      "record_id": "23068347",
+      "doi": "10.5281/zenodo.23068347",
+      "prior_views": 42,
+      "prior_downloads": 0,
+      "version_views": 33,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "6ae76d50bd1195edca77da4df66d062ae87e54c9"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "00203d38b62e99f58756abb28cd3747809ff739a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS09",
+      "record_id": "22791310",
+      "doi": "10.5281/zenodo.22791310",
+      "prior_views": 339,
+      "prior_downloads": 0,
+      "version_views": null,
+      "version_downloads": null,
+      "extractor_acquired_day": "2026-10-03T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "6ae76d50bd1195edca77da4df66d062ae87e54c9"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "00203d38b62e99f58756abb28cd3747809ff739a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "INCOMPLETE_FIELDS",
+      "returned_numeric_relation": null
+    },
+    {
+      "object_id": "RS10",
+      "record_id": "24112468",
+      "doi": "10.5281/zenodo.24112468",
+      "prior_views": 8,
+      "prior_downloads": 1,
+      "version_views": 8,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-29T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "6ae76d50bd1195edca77da4df66d062ae87e54c9"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-41-55.jsonl",
+        "blob": "00203d38b62e99f58756abb28cd3747809ff739a"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "NEWER_DATED_EXTRACT_PRIOR_CLOCK_UNKNOWN",
+      "returned_numeric_relation": {
+        "views": 0,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS10",
+      "record_id": "23811387",
+      "doi": "10.5281/zenodo.23811387",
+      "prior_views": 18,
+      "prior_downloads": 1,
+      "version_views": 3,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-31T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "46401d7eb50510cef74b7886c622a1c37055be84"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "9e6d00b56f7c68762eae276648d6443439af74ee"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": -1
+      }
+    },
+    {
+      "object_id": "RS10",
+      "record_id": "23365543",
+      "doi": "10.5281/zenodo.23365543",
+      "prior_views": 26,
+      "prior_downloads": 1,
+      "version_views": 3,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-10-16T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "46401d7eb50510cef74b7886c622a1c37055be84"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "9e6d00b56f7c68762eae276648d6443439af74ee"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS10",
+      "record_id": "23137214",
+      "doi": "10.5281/zenodo.23137214",
+      "prior_views": 32,
+      "prior_downloads": 0,
+      "version_views": 26,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "46401d7eb50510cef74b7886c622a1c37055be84"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "9e6d00b56f7c68762eae276648d6443439af74ee"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS10",
+      "record_id": "23068352",
+      "doi": "10.5281/zenodo.23068352",
+      "prior_views": 47,
+      "prior_downloads": 1,
+      "version_views": 37,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-10-21T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "46401d7eb50510cef74b7886c622a1c37055be84"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "9e6d00b56f7c68762eae276648d6443439af74ee"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS10",
+      "record_id": "22791335",
+      "doi": "10.5281/zenodo.22791335",
+      "prior_views": 347,
+      "prior_downloads": 0,
+      "version_views": 12,
+      "version_downloads": 0,
+      "extractor_acquired_day": "2026-10-03T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "46401d7eb50510cef74b7886c622a1c37055be84"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "9e6d00b56f7c68762eae276648d6443439af74ee"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS01",
+      "record_id": "24387218",
+      "doi": "10.5281/zenodo.24387218",
+      "prior_views": 12,
+      "prior_downloads": 1,
+      "version_views": 4,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-26T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "46401d7eb50510cef74b7886c622a1c37055be84"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "9e6d00b56f7c68762eae276648d6443439af74ee"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS02",
+      "record_id": "24387215",
+      "doi": "10.5281/zenodo.24387215",
+      "prior_views": 12,
+      "prior_downloads": 1,
+      "version_views": 6,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-26T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "46401d7eb50510cef74b7886c622a1c37055be84"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "9e6d00b56f7c68762eae276648d6443439af74ee"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS03",
+      "record_id": "24387213",
+      "doi": "10.5281/zenodo.24387213",
+      "prior_views": 9,
+      "prior_downloads": 1,
+      "version_views": 4,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-26T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "46401d7eb50510cef74b7886c622a1c37055be84"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "9e6d00b56f7c68762eae276648d6443439af74ee"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS04",
+      "record_id": "24387214",
+      "doi": "10.5281/zenodo.24387214",
+      "prior_views": 13,
+      "prior_downloads": 1,
+      "version_views": 7,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-26T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "46401d7eb50510cef74b7886c622a1c37055be84"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "9e6d00b56f7c68762eae276648d6443439af74ee"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS05",
+      "record_id": "24387219",
+      "doi": "10.5281/zenodo.24387219",
+      "prior_views": 11,
+      "prior_downloads": 1,
+      "version_views": 5,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-26T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "46401d7eb50510cef74b7886c622a1c37055be84"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "9e6d00b56f7c68762eae276648d6443439af74ee"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS06",
+      "record_id": "24387210",
+      "doi": "10.5281/zenodo.24387210",
+      "prior_views": 10,
+      "prior_downloads": 3,
+      "version_views": 5,
+      "version_downloads": 3,
+      "extractor_acquired_day": "2026-11-26T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "46401d7eb50510cef74b7886c622a1c37055be84"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "9e6d00b56f7c68762eae276648d6443439af74ee"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS07",
+      "record_id": "24387208",
+      "doi": "10.5281/zenodo.24387208",
+      "prior_views": 6,
+      "prior_downloads": 1,
+      "version_views": 1,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-26T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "46401d7eb50510cef74b7886c622a1c37055be84"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "9e6d00b56f7c68762eae276648d6443439af74ee"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS08",
+      "record_id": "24387209",
+      "doi": "10.5281/zenodo.24387209",
+      "prior_views": 8,
+      "prior_downloads": 1,
+      "version_views": 3,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-26T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "46401d7eb50510cef74b7886c622a1c37055be84"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "9e6d00b56f7c68762eae276648d6443439af74ee"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS09",
+      "record_id": "24387207",
+      "doi": "10.5281/zenodo.24387207",
+      "prior_views": 9,
+      "prior_downloads": 1,
+      "version_views": 3,
+      "version_downloads": 1,
+      "extractor_acquired_day": "2026-11-26T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "46401d7eb50510cef74b7886c622a1c37055be84"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "9e6d00b56f7c68762eae276648d6443439af74ee"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "OLDER_DATED_EXTRACT_NOT_CURRENT_DELTA",
+      "returned_numeric_relation": {
+        "views": -1,
+        "downloads": 0
+      }
+    },
+    {
+      "object_id": "RS10",
+      "record_id": "24387220",
+      "doi": "10.5281/zenodo.24387220",
+      "prior_views": 13,
+      "prior_downloads": 1,
+      "version_views": null,
+      "version_downloads": null,
+      "extractor_acquired_day": "2026-11-26T00:00:00Z",
+      "source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "46401d7eb50510cef74b7886c622a1c37055be84"
+      },
+      "prior_source": {
+        "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/01-periodic-identity-infrastructure-recheck/zenodo-same-version-56-70.jsonl",
+        "blob": "9e6d00b56f7c68762eae276648d6443439af74ee"
+      },
+      "prior_collector": "Exa",
+      "prior_provider_acquired_at": null,
+      "current_collector": "Parallel",
+      "scope": "same record ID/DOI; collector and temporal comparability not established",
+      "comparison": "INCOMPLETE_FIELDS",
+      "returned_numeric_relation": null
+    }
+  ]
+}
