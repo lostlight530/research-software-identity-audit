@@ -1,0 +1,39 @@
+{
+  "scope": "Fixed 70 version-record keys, version-specific counters, not family rollup or unique people",
+  "requests": 70,
+  "distinct_keys": 70,
+  "exact_id_doi_counters": 66,
+  "incomplete": 4,
+  "older_dated_exact": 58,
+  "current_day_dated_exact": 8,
+  "current_day_dated_same_as_prior": 8,
+  "all_exact_same_as_prior": 63,
+  "prior_archived_full_cohort_views": 4842,
+  "prior_archived_full_cohort_downloads": 66,
+  "current_full_cohort_views": null,
+  "current_full_cohort_downloads": null,
+  "comparable_delta": null,
+  "source_ledgers": [
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-29/01-independent-periodic-recheck/zenodo-same-version-01-10.jsonl",
+      "blob": "ab3777600555ad407dfbbf08fac6cd8bd2a8c516"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-29/01-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+      "blob": "8804e31b22c7da38d8b2cb10ff18e4beff8e176b"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-29/01-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+      "blob": "4e7d9aa5bebbc46093d676011a2e32bfa88755db"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-29/01-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+      "blob": "0b5f6f80419c7a3832651974022d8b6e22045dad"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-29/01-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+      "blob": "f4a0273c7b46996d1cf51c9055c82e19fb3b068d"
+    }
+  ],
+  "limitations": "Heterogeneous dated extractor excerpts, incomplete fields, no common contemporaneous provider clock; no new cohort total, no traffic adoption inference"
+}
