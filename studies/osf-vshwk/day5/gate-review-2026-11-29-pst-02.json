@@ -1,0 +1,147 @@
+{
+  "record_class": "bounded_continuation_gate_review_not_prospective_observation",
+  "owner_task_day": null,
+  "reporting_date": "2026-11-29",
+  "reporting_timezone": "America/Los_Angeles",
+  "actual_shanghai_date": "2026-11-30",
+  "base_commit": "568a1c23a6f1c2897537551f7e9f770107eeca03",
+  "recorded_at_utc": "2026-11-29T23:50:56.968Z",
+  "scope_decision": "Continuation requested after prior review was merged and verified. Scoped gate and custody check, not a new explicitly documented full-scope review or calendar-triggered observation.",
+  "provider_origin_http_bytes_retained": false,
+  "external_writes": false,
+  "source_repository_writes": false,
+  "study": {
+    "project": "AUHJF",
+    "registration": "VSHWK",
+    "authority": "6afdcc7108de91a0f0cefd6c",
+    "case_project_id": 490,
+    "lineages": [
+      2332,
+      2334
+    ]
+  },
+  "authority_recheck": {
+    "extract_id": "extract_b0130018244aeb6b33eaefd26e15a834",
+    "collector_return_observed_utc": "2026-11-29T23:49:56.854Z",
+    "collector_invocation_start_utc": null,
+    "list": {
+      "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+      "acquired_at": "2026-11-26T00:00:00Z",
+      "selected_response_ids_visible": [
+        "6afdcc7108de91a0f0cefd6c",
+        "6af56f49221ba1b47e9f7490"
+      ],
+      "approved_literal_visible": true
+    },
+    "detail": {
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+      "acquired_at": "2026-11-22T00:00:00Z",
+      "approved_literal_visible": true
+    },
+    "live_revision_census_verified": false,
+    "representation": "selected dated extractor fields only; not full response or exact provider-origin clock"
+  },
+  "manifest": {
+    "path": "studies/osf-vshwk/contract/endpoints-v1.json",
+    "blob": "d34e53993100b54da870c4808e4cd441bd90c10f",
+    "version": 1
+  },
+  "prior_source": {
+    "path": "studies/osf-vshwk/cycles/cycle-2026-11-29-pst-01/evidence/supplementary-execution.jsonl",
+    "blob": "a5ea0ac6e09fb7168e118ec01e08282dceb009a8"
+  },
+  "prior_cycle": "cycle-2026-11-29-pst-01",
+  "source_window_utc": [
+    "2026-11-29T23:49:16.233Z",
+    "2026-11-29T23:49:17.609Z"
+  ],
+  "rows": [
+    {
+      "lineage": "A",
+      "repo": "lostlight530/welcome-to-github",
+      "head_url": "https://api.github.com/repos/lostlight530/welcome-to-github/commits/main",
+      "runs_url": "https://api.github.com/repos/lostlight530/welcome-to-github/actions/runs?per_page=30",
+      "start_utc": "2026-11-29T23:49:16.233Z",
+      "end_utc": "2026-11-29T23:49:17.605Z",
+      "head": "d76fcac392f5ee781245126f886d454f5c833d23",
+      "committer_date": "2026-11-29T05:39:14Z",
+      "head_matches_previous": true,
+      "focal_runs": [
+        {
+          "id": 46217996448,
+          "event": "push",
+          "head_sha": "b4b410bc6be0f87ac53519ab986f4b7a2ad97819",
+          "path": ".github/workflows/nexus-life-cycle.yml",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-11-29T02:55:26Z",
+          "updated_at": "2026-11-29T02:55:49Z"
+        },
+        {
+          "id": 46217690103,
+          "event": "schedule",
+          "head_sha": "79c76eff1f16a0636f61371efb491a868452a6b6",
+          "path": ".github/workflows/nexus-life-cycle.yml",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-11-29T02:51:11Z",
+          "updated_at": "2026-11-29T02:52:31Z"
+        }
+      ],
+      "new_run_ids": [],
+      "error": null
+    },
+    {
+      "lineage": "B",
+      "repo": "lostlight530/zero-entropy-lab",
+      "head_url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/commits/main",
+      "runs_url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/actions/runs?per_page=30",
+      "start_utc": "2026-11-29T23:49:16.233Z",
+      "end_utc": "2026-11-29T23:49:17.609Z",
+      "head": "288228feb13953dc8e1ea38f883dae3dee8391cc",
+      "committer_date": "2026-11-29T04:40:55Z",
+      "head_matches_previous": true,
+      "focal_runs": [
+        {
+          "id": 46217480842,
+          "event": "push",
+          "head_sha": "e7810d1a81dcfc8e85db25e249c79fa004a2f1ec",
+          "path": ".github/workflows/nexus-life-cycle.yml",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-11-29T02:48:23Z",
+          "updated_at": "2026-11-29T02:48:51Z"
+        },
+        {
+          "id": 46217063978,
+          "event": "schedule",
+          "head_sha": "25dd1bd05b8a78650473df7387f0e730b154abbe",
+          "path": ".github/workflows/nexus-life-cycle.yml",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-11-29T02:42:42Z",
+          "updated_at": "2026-11-29T02:44:16Z"
+        },
+        {
+          "id": 46103709507,
+          "event": "schedule",
+          "head_sha": "e5e91139fdab74fc2963eaa729a829fa1c50b68b",
+          "path": ".github/workflows/nexus-life-cycle.yml",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-11-28T03:36:58Z",
+          "updated_at": "2026-11-28T03:38:18Z"
+        }
+      ],
+      "new_run_ids": [],
+      "error": null
+    }
+  ],
+  "disposition": "NO_CYCLE_INITIATED",
+  "cycle_initiated": false,
+  "primary_endpoint_attempts": 0,
+  "project_layer_bundles_added": 0,
+  "nested_lineage_layer_bundles_added": 0,
+  "reason": "No new relevant source HEAD or focal run in bounded trigger query; continuation scoped to gate check, not a new full-scope review. Other external triggers not exhaustively assessed; no global absence claim.",
+  "limits": "Trigger surveillance is not a 22-endpoint cycle; no retrospective promotion, no fallback substitution, no original HTTP bytes."
+}

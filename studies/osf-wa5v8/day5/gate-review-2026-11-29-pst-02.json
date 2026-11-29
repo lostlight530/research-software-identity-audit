@@ -1,0 +1,248 @@
+{
+  "record_class": "bounded_continuation_gate_review_not_prospective_observation",
+  "owner_task_day": null,
+  "reporting_date": "2026-11-29",
+  "reporting_timezone": "America/Los_Angeles",
+  "actual_shanghai_date": "2026-11-30",
+  "base_commit": "568a1c23a6f1c2897537551f7e9f770107eeca03",
+  "recorded_at_utc": "2026-11-29T23:50:56.968Z",
+  "scope_decision": "Continuation requested after prior review was merged and verified. Scoped gate and custody check, not a new explicitly documented full-scope review or calendar-triggered observation.",
+  "provider_origin_http_bytes_retained": false,
+  "external_writes": false,
+  "source_repository_writes": false,
+  "study": {
+    "project": "wa5v8",
+    "registration": "5b329",
+    "authority": "6afdcc3a7fb0a89b0e3dd7e4"
+  },
+  "authority_recheck": {
+    "extract_id": "extract_b0130018244aeb6b33eaefd26e15a834",
+    "collector_return_observed_utc": "2026-11-29T23:49:56.854Z",
+    "collector_invocation_start_utc": null,
+    "list": {
+      "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+      "acquired_at": "2026-11-26T00:00:00Z",
+      "selected_response_ids_visible": [
+        "6afdcc3a7fb0a89b0e3dd7e4",
+        "6af57c509950cc35b3fe0538"
+      ],
+      "approved_literal_visible": true
+    },
+    "detail": {
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/",
+      "acquired_at": "2026-11-22T00:00:00Z",
+      "approved_literal_visible": true
+    },
+    "live_revision_census_verified": false,
+    "representation": "selected dated extractor fields only; not full response or exact provider-origin clock"
+  },
+  "schedule": {
+    "path": "schedule/README.md",
+    "blob": "1b03a46c019bc5160770c2a657c7c7844599917f",
+    "concrete_offsets_declared": false
+  },
+  "source_window_utc": [
+    "2026-11-29T23:49:06.617Z",
+    "2026-11-29T23:49:07.872Z"
+  ],
+  "prior_source": {
+    "path": "studies/osf-wa5v8/day5/evidence/2026-11-29/01-independent-periodic-recheck/github-comparison-derived.jsonl",
+    "blob": "a07fda07a6296bf2c4e14249024d7848617adf93"
+  },
+  "fixed_corpus": "RS01–RS10",
+  "control_is_rs11": false,
+  "rows": [
+    {
+      "object_id": "RS01",
+      "repo": "lostlight530/welcome-to-github",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/releases?per_page=30&page=1",
+      "start_utc": "2026-11-29T23:49:06.617Z",
+      "end_utc": "2026-11-29T23:49:07.870Z",
+      "returned_rows": 7,
+      "post_registration_date_candidates": 4,
+      "selected_release_list_matches_prior_exactly": true,
+      "latest": {
+        "id": 452284344,
+        "tag": "v2026.11-twenty-day-evidence-checkpoint",
+        "published_at": "2026-11-20T04:55:43Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main"
+      }
+    },
+    {
+      "object_id": "RS02",
+      "repo": "lostlight530/zero-entropy-lab",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/releases?per_page=30&page=1",
+      "start_utc": "2026-11-29T23:49:06.617Z",
+      "end_utc": "2026-11-29T23:49:07.870Z",
+      "returned_rows": 7,
+      "post_registration_date_candidates": 4,
+      "selected_release_list_matches_prior_exactly": true,
+      "latest": {
+        "id": 452284304,
+        "tag": "v2026.11-twenty-day-evidence-checkpoint",
+        "published_at": "2026-11-20T04:55:40Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main"
+      }
+    },
+    {
+      "object_id": "RS03",
+      "repo": "lostlight530/Axiom-0",
+      "url": "https://api.github.com/repos/lostlight530/Axiom-0/releases?per_page=30&page=1",
+      "start_utc": "2026-11-29T23:49:06.617Z",
+      "end_utc": "2026-11-29T23:49:07.871Z",
+      "returned_rows": 7,
+      "post_registration_date_candidates": 4,
+      "selected_release_list_matches_prior_exactly": true,
+      "latest": {
+        "id": 452284242,
+        "tag": "v2026.11-twenty-day-evidence-checkpoint",
+        "published_at": "2026-11-20T04:55:33Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main"
+      }
+    },
+    {
+      "object_id": "RS04",
+      "repo": "lostlight530/reflective-continuum",
+      "url": "https://api.github.com/repos/lostlight530/reflective-continuum/releases?per_page=30&page=1",
+      "start_utc": "2026-11-29T23:49:06.617Z",
+      "end_utc": "2026-11-29T23:49:07.870Z",
+      "returned_rows": 7,
+      "post_registration_date_candidates": 4,
+      "selected_release_list_matches_prior_exactly": true,
+      "latest": {
+        "id": 452284266,
+        "tag": "v2026.11-twenty-day-evidence-checkpoint",
+        "published_at": "2026-11-20T04:55:36Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main"
+      }
+    },
+    {
+      "object_id": "RS05",
+      "repo": "lostlight530/agent-foundations",
+      "url": "https://api.github.com/repos/lostlight530/agent-foundations/releases?per_page=30&page=1",
+      "start_utc": "2026-11-29T23:49:06.617Z",
+      "end_utc": "2026-11-29T23:49:07.871Z",
+      "returned_rows": 7,
+      "post_registration_date_candidates": 4,
+      "selected_release_list_matches_prior_exactly": true,
+      "latest": {
+        "id": 452284386,
+        "tag": "v2026.11-twenty-day-evidence-checkpoint",
+        "published_at": "2026-11-20T04:55:47Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main"
+      }
+    },
+    {
+      "object_id": "RS06",
+      "repo": "lostlight530/auto-doc-engine",
+      "url": "https://api.github.com/repos/lostlight530/auto-doc-engine/releases?per_page=30&page=1",
+      "start_utc": "2026-11-29T23:49:06.617Z",
+      "end_utc": "2026-11-29T23:49:07.872Z",
+      "returned_rows": 7,
+      "post_registration_date_candidates": 4,
+      "selected_release_list_matches_prior_exactly": true,
+      "latest": {
+        "id": 452284206,
+        "tag": "v2026.11-twenty-day-evidence-checkpoint",
+        "published_at": "2026-11-20T04:55:29Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main"
+      }
+    },
+    {
+      "object_id": "RS07",
+      "repo": "lostlight530/epistemic-pipeline",
+      "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/releases?per_page=30&page=1",
+      "start_utc": "2026-11-29T23:49:06.617Z",
+      "end_utc": "2026-11-29T23:49:07.871Z",
+      "returned_rows": 7,
+      "post_registration_date_candidates": 4,
+      "selected_release_list_matches_prior_exactly": true,
+      "latest": {
+        "id": 452284140,
+        "tag": "v2026.11-twenty-day-evidence-checkpoint",
+        "published_at": "2026-11-20T04:55:22Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main"
+      }
+    },
+    {
+      "object_id": "RS08",
+      "repo": "lostlight530/sci-render-kit",
+      "url": "https://api.github.com/repos/lostlight530/sci-render-kit/releases?per_page=30&page=1",
+      "start_utc": "2026-11-29T23:49:06.617Z",
+      "end_utc": "2026-11-29T23:49:07.872Z",
+      "returned_rows": 7,
+      "post_registration_date_candidates": 4,
+      "selected_release_list_matches_prior_exactly": true,
+      "latest": {
+        "id": 452284169,
+        "tag": "v2026.11-twenty-day-evidence-checkpoint",
+        "published_at": "2026-11-20T04:55:25Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main"
+      }
+    },
+    {
+      "object_id": "RS09",
+      "repo": "lostlight530/china-agentic-observatory",
+      "url": "https://api.github.com/repos/lostlight530/china-agentic-observatory/releases?per_page=30&page=1",
+      "start_utc": "2026-11-29T23:49:06.617Z",
+      "end_utc": "2026-11-29T23:49:07.872Z",
+      "returned_rows": 7,
+      "post_registration_date_candidates": 4,
+      "selected_release_list_matches_prior_exactly": true,
+      "latest": {
+        "id": 452284114,
+        "tag": "v2026.11-twenty-day-evidence-checkpoint",
+        "published_at": "2026-11-20T04:55:19Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main"
+      }
+    },
+    {
+      "object_id": "RS10",
+      "repo": "lostlight530/agentic-frontier-observatory",
+      "url": "https://api.github.com/repos/lostlight530/agentic-frontier-observatory/releases?per_page=30&page=1",
+      "start_utc": "2026-11-29T23:49:06.617Z",
+      "end_utc": "2026-11-29T23:49:07.872Z",
+      "returned_rows": 7,
+      "post_registration_date_candidates": 4,
+      "selected_release_list_matches_prior_exactly": true,
+      "latest": {
+        "id": 452284405,
+        "tag": "v2026.11-twenty-day-evidence-checkpoint",
+        "published_at": "2026-11-20T04:55:50Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main"
+      }
+    }
+  ],
+  "returned_rows": 70,
+  "post_registration_date_candidates": 40,
+  "earliest_prior_candidate": {
+    "object_id": "RS01",
+    "id": 412628982,
+    "published_at": "2026-10-14T11:14:44Z",
+    "tag": "v2026.10-fourteen-day-evidence-checkpoint"
+  },
+  "first_eligible_release_adjudicated": false,
+  "prospective_cells_added": 0,
+  "disposition": "POST_REGISTRATION_RELEASE_CANDIDATES_ELIGIBILITY_NOT_ADJUDICATED",
+  "limits": "Fresh first-page selected-field equality, not full historical release census. No new schedule, no new prospective observation. Full broad recheck not performed in continuation. Local source path remains inaccessible: device status offline in connector; no inference of local record absence."
+}

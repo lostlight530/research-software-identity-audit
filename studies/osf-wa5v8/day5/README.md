@@ -9,3 +9,7 @@
 ## Independent review — 2026-11-29 Pacific (task-day unassigned)
 
 [New independent diagnostic review](monitoring/2026-11-29/01-independent-periodic-recheck/README.md), with actual UTC/Asia-Shanghai clocks. This is navigation in the existing workspace, not an owner-assigned Day 6, and not a scheduled prospective observation.
+
+## Continuation gate — November 30 Asia/Shanghai (November 29 Pacific)
+
+[Bounded gate recheck](gate-review-2026-11-29-pst-02.json); no newly assigned task day, no new full-scope review, and no new prospective observations.
