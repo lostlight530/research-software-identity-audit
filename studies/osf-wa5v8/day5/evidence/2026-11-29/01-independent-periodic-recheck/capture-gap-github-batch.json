@@ -1,0 +1,15 @@
+{
+  "record_class": "CAPTURE_CUSTODY_GAP",
+  "recorded_at_utc": "2026-11-29T11:39:57.704Z",
+  "failure": "Code Mode exceeded maximum number of tool calls after first GitHub batch committed/readback; subsequent batch attempt count and outcomes not retained",
+  "verified_retained_repositories": 3,
+  "unretained_attempt_count": null,
+  "not_attempted_count": null,
+  "disposition": "BLOCKED_CAPTURE_ORCHESTRATION_LIMIT for interrupted batch only",
+  "first_batch": {
+    "path": "studies/osf-wa5v8/day5/evidence/2026-11-29/01-independent-periodic-recheck/github-01-03.jsonl",
+    "commit": "bdc3c89474166ebfee24fb97a5239fa56366c1ef",
+    "blob": "044810fdee49e673c5c4e72330e55224267d2bda"
+  },
+  "recovery": "Any subsequent acquisition is explicitly new, not reconstruction; preserve actual clocks and separate results."
+}
