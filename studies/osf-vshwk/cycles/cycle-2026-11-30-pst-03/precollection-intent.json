@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "task_day": "UNASSIGNED_INDEPENDENT_REVIEW",
+  "study": "OSF_VSHWK",
+  "cycle_id": "cycle-2026-11-30-pst-03",
+  "status": "INITIATED_PENDING_COLLECTION",
+  "reporting_day": {
+    "date": "2026-11-30",
+    "timezone": "America/Los_Angeles",
+    "utc_offset_at_event": "-08:00"
+  },
+  "protocol_clock_zones": [
+    "UTC",
+    "Asia/Shanghai"
+  ],
+  "manifest_ref": "studies/osf-vshwk/contract/endpoints-v1.json",
+  "manifest_version": 1,
+  "manifest_blob": "d34e53993100b54da870c4808e4cd441bd90c10f",
+  "latest_approved_schema_response": "6afdcc7108de91a0f0cefd6c",
+  "authority_freshness": "Fresh extractor invocations returned list Nov26, approved detail Nov22 and original detail Nov27. Not live revision census.",
+  "authority_receipt_blob": "d214bb1b280802100a524139163eb28fc500b1d8",
+  "reason_before_collection": "Explicit owner-requested final full-scope independent review after merged PR #171. No automatic calendar trigger; no new release asserted.",
+  "case_project_id": 490,
+  "lineages": [
+    2332,
+    2334
+  ],
+  "predeclared_endpoint_count": 22,
+  "expected_project_layer_bundles": 8,
+  "expected_nested_lineage_layer_bundles": 16,
+  "collection_started": false,
+  "observation_records_at_intent_time": 0,
+  "precollection_repo_base_commit": "826f2e4b84196e501db3dc38f009f2817b377e08",
+  "capture_policy": "6 GitHub + 8 external + 8 external primary batches; commit and readback before further batches. Accept connector YAML text for workflow requests and distinguish from provider JSON; supplementary exact runs separately. No fallback replaces primary.",
+  "source_repositories_read_only": true,
+  "all_external_platforms_read_only": true,
+  "prior_data_reused": false,
+  "declared_at_utc": "2026-11-30T14:47:32.579Z"
+}
