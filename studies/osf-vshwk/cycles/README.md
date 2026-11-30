@@ -72,3 +72,7 @@ The `BLOCKED_ORIGINAL_RECORDS_NOT_AVAILABLE` disposition remains for the Day 1 r
 ## Independent review 01 — 2026-11-29 Pacific (task-day unassigned)
 
 [Cycle](cycle-2026-11-29-pst-01/README.md): owner-requested full-scope review, manifest v1, 22/22 primary attempts, 2 complete, 16 partial, 4 errors; verified 6+8+8 checkpoints. New supplementary scheduled and push execution evidence retained independently. No prior cycle backfill or calendar trigger.
+
+## Independent review 01 — 2026-11-30 Pacific (task-day unassigned)
+
+[Cycle](cycle-2026-11-30-pst-01/README.md): owner-requested full-scope review; manifest v1, 22/22 primary attempts, 2 complete, 16 partial, 4 errors; verified 6+8+8 receipt checkpoints. Four new supplementary lifecycle runs, independently retained; primary errors remain. No calendar trigger or backfill.

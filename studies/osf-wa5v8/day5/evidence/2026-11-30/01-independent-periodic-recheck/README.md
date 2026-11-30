@@ -1,0 +1,3 @@
+# Evidence — independent review 2026-11-30 Pacific
+
+24 pinned source/derived files in [machine record](../../../monitoring/2026-11-30/01-independent-periodic-recheck/record.json). Bounded batches committed and read back; interrupted GitHub batch retained in [capture gap](capture-gap-github-batch.json). [Release and counter comparison](release-and-counter-comparison-derived.json) is derived, not provider-origin HTTP bytes. [New release candidate batch](supplementary-new-release-archive-candidates.jsonl) was rate limited by connector, not evidence of missing provider records. No provider-origin response bytes retained; selected excerpts and fields, not live origin state. No global absence or retrospective reconstruction.

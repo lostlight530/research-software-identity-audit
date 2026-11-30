@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "task_day": "UNASSIGNED_INDEPENDENT_REVIEW",
+  "authority_extract": "extract_a3f499591aa2ac9a6fb77d4182c0de25",
+  "authority_freshness": "New invocation UTC 13:07:54.552–13:07:56.182 Nov30; lists Nov26, approved details Nov22, historical details Nov1/27. Not live revision census.",
+  "source_repositories_read_only": true,
+  "all_external_platforms_read_only": true,
+  "prior_data_reused": false,
+  "record_class": "diagnostic_monitoring_only",
+  "reporting_day": "2026-11-30",
+  "reporting_timezone": "America/Los_Angeles",
+  "base": "14a33b917ae5274a3ae4cf0948391ab317ddbbb2",
+  "owner_request": "New explicit full-scope independent review after CONTROL maintenance #168–169. No explicit owner task-day number.",
+  "authority": "6afdcc3a7fb0a89b0e3dd7e4",
+  "corpus": "RS01–RS10",
+  "control_not_sample": true,
+  "prospective": false,
+  "planned": "11 repos, 70 core locators, 70 version counters, 34 supplemental surfaces, interactions. Bounded verified receipts.",
+  "declared_at_utc": "2026-11-30T13:08:12.074Z"
+}

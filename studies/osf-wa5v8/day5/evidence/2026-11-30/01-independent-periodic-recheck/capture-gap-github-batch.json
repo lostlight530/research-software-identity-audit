@@ -1,0 +1,14 @@
+{
+  "record_class": "capture_custody_gap",
+  "recorded_at_utc": "2026-11-30T13:09:43.186Z",
+  "error": "Code Mode exceeded the maximum number of tool calls",
+  "last_verified_checkpoint": {
+    "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/01-independent-periodic-recheck/github-01-03.jsonl",
+    "commit": "5072dae23974402c97ce00373b060880d1a2293b",
+    "blob": "2b1f785abef5b668c58892a5d0b6899c2e40939a"
+  },
+  "remaining_batch_unretained_attempt_count": null,
+  "reason": "Orchestration interrupted after first persisted batch; no returned second batch receipt; later fresh reads are distinct, not recovery.",
+  "provider_origin_http_status": null,
+  "absence_inferred": false
+}

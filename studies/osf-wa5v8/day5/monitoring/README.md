@@ -5,3 +5,5 @@
 - [Independent periodic review 02](2026-11-28/02-independent-periodic-recheck/README.md) — separate review on the same Pacific reporting date; no new task-day label or prospective cells.
 
 - [2026-11-29 independent review 01 (task-day unassigned)](2026-11-29/01-independent-periodic-recheck/README.md) — PARTIAL; zero prospective cells; separate custody-gap record.
+
+- [2026-11-30 independent review 01 (task-day unassigned)](2026-11-30/01-independent-periodic-recheck/README.md) — PARTIAL; ten new public release events, no adjudicated first eligible release or schedule; zero prospective cells.
