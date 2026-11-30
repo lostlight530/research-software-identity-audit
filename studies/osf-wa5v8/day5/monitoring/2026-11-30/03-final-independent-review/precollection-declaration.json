@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "record_class": "diagnostic_monitoring_only",
+  "task_day": "UNASSIGNED_INDEPENDENT_REVIEW",
+  "reporting_day": "2026-11-30",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-11-30T14:45:17.149Z",
+  "base": "826f2e4b84196e501db3dc38f009f2817b377e08",
+  "owner_request": "Explicit final full-scope independent review after PR #171; compare with its same-day acquisition; no calendar trigger or assigned task day.",
+  "authority": "6afdcc3a7fb0a89b0e3dd7e4",
+  "authority_freshness": "Repository mapping read; new exact authority checks pending; prior extracts are not live census.",
+  "corpus": "RS01–RS10",
+  "control_not_sample": true,
+  "prospective": false,
+  "source_repositories_read_only": true,
+  "all_external_platforms_read_only": true,
+  "planned": "11 repository head/PR/release lists, source identity blobs, authority history, seven core platform diagnostics using previous locators, same 70 old-version and 10 new-version records, 34 supplementary surfaces, four institution comparators; bounded verified receipts. Study 2 separately declared."
+}

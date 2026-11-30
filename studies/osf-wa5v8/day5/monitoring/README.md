@@ -9,3 +9,5 @@
 - [2026-11-30 independent review 01 (task-day unassigned)](2026-11-30/01-independent-periodic-recheck/README.md) — PARTIAL; ten new public release events, no adjudicated first eligible release or schedule; zero prospective cells.
 
 - [2026-11-30 independent release-propagation review 02 (task-day unassigned)](2026-11-30/02-release-propagation-review/README.md) — PARTIAL; ten new archive/DOI identities directly evidenced, unresolved propagation, zero prospective cells.
+
+- [2026-11-30 final independent review 03 (task-day unassigned)](2026-11-30/03-final-independent-review/README.md) — PARTIAL; no new release identities, stronger evidence coverage, zero prospective cells.
