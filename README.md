@@ -15,6 +15,8 @@ The studies share this CONTROL repository only as a governance and evidence-cust
 
 ## Start here — documentation and repository navigation
 
+For shared infrastructure maintenance, start with the [CONTROL asset maintenance index](docs/control-asset-maintenance.md). It identifies root governance files, directory ownership, change classes and preservation boundaries independently of either study's daily records.
+
 This is the architecture entrypoint for the shared CONTROL repository. The [documentation map](docs/README.md) owns directory responsibilities, evidence classes, and docs-only maintenance rules; each approved OSF registration and revision remains the authority for its respective scientific protocol.
 
 | Scope | Current operational entrypoints | Ownership boundary |
