@@ -1,0 +1,27 @@
+# Evidence — independent release-propagation review 02
+
+Connector receipt projections only: actual invocation UTC clocks and extractor acquisition day recorded, no provider-origin HTTP bytes or origin status where unavailable. Exact version identity literals, extraction omissions, errors and older representations remain distinct. Each acquisition batch committed and exact text read back before further acquisition. Blob identities in the machine record. No original response reconstruction, no historical backfill, no prospective observations.
+
+- [authority-review.jsonl](authority-review.jsonl)
+- [concept-archive-pid.jsonl](concept-archive-pid.jsonl)
+- [concept-discovery.jsonl](concept-discovery.jsonl)
+- [datacite-new-versions.jsonl](datacite-new-versions.jsonl)
+- [discovery-new-versions.jsonl](discovery-new-versions.jsonl)
+- [github-01-03.jsonl](github-01-03.jsonl)
+- [github-04-06.jsonl](github-04-06.jsonl)
+- [github-07-09.jsonl](github-07-09.jsonl)
+- [github-10-control.jsonl](github-10-control.jsonl)
+- [institutional-interactions.jsonl](institutional-interactions.jsonl)
+- [source-identity-01-03.jsonl](source-identity-01-03.jsonl)
+- [source-identity-04-07.jsonl](source-identity-04-07.jsonl)
+- [source-identity-08-control.jsonl](source-identity-08-control.jsonl)
+- [supplementary-1-17.jsonl](supplementary-1-17.jsonl)
+- [supplementary-18-34.jsonl](supplementary-18-34.jsonl)
+- [swh-orcid-control.jsonl](swh-orcid-control.jsonl)
+- [zenodo-direct-new-versions.jsonl](zenodo-direct-new-versions.jsonl)
+- [zenodo-new-release-candidates.jsonl](zenodo-new-release-candidates.jsonl)
+- [zenodo-same-version-01-10.jsonl](zenodo-same-version-01-10.jsonl)
+- [zenodo-same-version-11-25.jsonl](zenodo-same-version-11-25.jsonl)
+- [zenodo-same-version-26-40.jsonl](zenodo-same-version-26-40.jsonl)
+- [zenodo-same-version-41-55.jsonl](zenodo-same-version-41-55.jsonl)
+- [zenodo-same-version-56-70.jsonl](zenodo-same-version-56-70.jsonl)

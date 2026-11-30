@@ -1,0 +1,399 @@
+{
+  "schema_version": "1.0",
+  "record_class": "bounded_independent_diagnostic_not_scheduled_prospective",
+  "task_day": "UNASSIGNED_INDEPENDENT_REVIEW",
+  "reporting_day": "2026-11-30",
+  "reporting_timezone": "America/Los_Angeles",
+  "recorded_at_utc": "2026-11-30T14:39:32.646Z",
+  "initial_main": "16ac017e82e12a18d57611f2d9415ea57bccf9ee",
+  "prior_record": {
+    "path": "studies/osf-wa5v8/day5/monitoring/2026-11-30/01-independent-periodic-recheck/record.json",
+    "blob": "ff966728c90407914cbfd8e4b11e1f3ee2bb8bc2"
+  },
+  "precollection_declaration": {
+    "path": "studies/osf-wa5v8/day5/monitoring/2026-11-30/02-release-propagation-review/precollection-declaration.json",
+    "commit": "3b5d93ac4bec43ef687133a88cda00a8c1e31f70",
+    "blob": "5ffb7faa8114ab4244deda0968395bdf16d8b3c7"
+  },
+  "study": {
+    "project": "wa5v8",
+    "registration": "5b329",
+    "last_documented_approved_response": "6afdcc3a7fb0a89b0e3dd7e4",
+    "authority_list_extractor_day": "2026-11-26",
+    "approved_detail_extractor_day": "2026-11-22",
+    "known_history_detail_requests": 4,
+    "full_live_revision_census_verified": false,
+    "preliminary_exact_web_authority_access_failed": true
+  },
+  "fixed_corpus": "RS01–RS10",
+  "control_is_rs11": false,
+  "preregistered_layers": 6,
+  "operational_platforms": 7,
+  "analytical_units_per_eligible_scheduled_timepoint": 60,
+  "possible_platform_checks_not_analytical_units": 70,
+  "gate": {
+    "registration_timestamp_utc": "2026-10-05T14:04:13.783851Z",
+    "release_list_scope": "First page per_page=30 page=1; deleted/private historic releases not verified",
+    "returned_fixed_ten_release_ids": 80,
+    "post_registration_date_candidates": 50,
+    "earliest_returned_candidate": {
+      "id": 412628982,
+      "tag": "v2026.10-fourteen-day-evidence-checkpoint",
+      "published_at": "2026-10-14T11:14:44Z",
+      "draft": false,
+      "prerelease": false,
+      "target_commitish": "main",
+      "object_id": "RS01"
+    },
+    "first_eligible_release_adjudicated": false,
+    "complete_historical_release_census": false,
+    "schedule_declared": false,
+    "schedule_blob": "1b03a46c019bc5160770c2a657c7c7844599917f",
+    "prospective_batch_initiated": false,
+    "disposition": "POST_REGISTRATION_RELEASE_CANDIDATES_ELIGIBILITY_NOT_ADJUDICATED"
+  },
+  "prospective_dataset_member": false,
+  "prospective_cells_added": 0,
+  "github": {
+    "repos_checked": 11,
+    "repo_head_pr_release_requests": 33,
+    "head_changes_vs_prior_same_day": 0,
+    "open_prs_first_page": 0,
+    "fixed_ten_release_rows": 80,
+    "post_registration_date_candidates": 50,
+    "release_rows_change_vs_nov29": 10,
+    "release_rows_change_vs_latest_comparable_nov30": 0,
+    "control_release_rows": 6,
+    "source_cff_blobs_unchanged": 11,
+    "source_research_template_blobs_unchanged": 10,
+    "traffic_local_source_rechecked": false
+  },
+  "zenodo": {
+    "tag_candidate_queries": 10,
+    "tag_candidate_records_visible": 10,
+    "direct_new_version_queries": 10,
+    "exact_new_id_doi_concept_tag_literals": 10,
+    "version_identity_rows": [
+      {
+        "object_id": "RS01",
+        "record_id": "24683532",
+        "concept_id": "22790907",
+        "doi": "10.5281/zenodo.24683532",
+        "tag_visible": true,
+        "acquired_at": "2026-11-30T00:00:00Z",
+        "views_literal": 541,
+        "downloads_literal": 16,
+        "version_views": 0,
+        "version_downloads": 0
+      },
+      {
+        "object_id": "RS02",
+        "record_id": "24683528",
+        "concept_id": "22791081",
+        "doi": "10.5281/zenodo.24683528",
+        "tag_visible": true,
+        "acquired_at": "2026-11-30T00:00:00Z",
+        "views_literal": 491,
+        "downloads_literal": 7,
+        "version_views": 0,
+        "version_downloads": 0
+      },
+      {
+        "object_id": "RS03",
+        "record_id": "24683524",
+        "concept_id": "22791103",
+        "doi": "10.5281/zenodo.24683524",
+        "tag_visible": true,
+        "acquired_at": "2026-11-30T00:00:00Z",
+        "views_literal": 559,
+        "downloads_literal": 5,
+        "version_views": 0,
+        "version_downloads": 0
+      },
+      {
+        "object_id": "RS04",
+        "record_id": "24683521",
+        "concept_id": "22791141",
+        "doi": "10.5281/zenodo.24683521",
+        "tag_visible": true,
+        "acquired_at": "2026-11-30T00:00:00Z",
+        "views_literal": 443,
+        "downloads_literal": 6,
+        "version_views": 0,
+        "version_downloads": 0
+      },
+      {
+        "object_id": "RS05",
+        "record_id": "24683516",
+        "concept_id": "22791169",
+        "doi": "10.5281/zenodo.24683516",
+        "tag_visible": true,
+        "acquired_at": "2026-11-30T00:00:00Z",
+        "views_literal": 516,
+        "downloads_literal": 6,
+        "version_views": 0,
+        "version_downloads": 1
+      },
+      {
+        "object_id": "RS06",
+        "record_id": "24683509",
+        "concept_id": "22791404",
+        "doi": "10.5281/zenodo.24683509",
+        "tag_visible": true,
+        "acquired_at": "2026-11-30T00:00:00Z",
+        "views_literal": 457,
+        "downloads_literal": 6,
+        "version_views": 0,
+        "version_downloads": 0
+      },
+      {
+        "object_id": "RS07",
+        "record_id": "24683508",
+        "concept_id": "22791463",
+        "doi": "10.5281/zenodo.24683508",
+        "tag_visible": true,
+        "acquired_at": "2026-11-30T00:00:00Z",
+        "views_literal": 486,
+        "downloads_literal": 10,
+        "version_views": 0,
+        "version_downloads": 0
+      },
+      {
+        "object_id": "RS08",
+        "record_id": "24683502",
+        "concept_id": "22791375",
+        "doi": "10.5281/zenodo.24683502",
+        "tag_visible": true,
+        "acquired_at": "2026-11-30T00:00:00Z",
+        "views_literal": 449,
+        "downloads_literal": 5,
+        "version_views": 0,
+        "version_downloads": 0
+      },
+      {
+        "object_id": "RS09",
+        "record_id": "24683504",
+        "concept_id": "22791309",
+        "doi": "10.5281/zenodo.24683504",
+        "tag_visible": true,
+        "acquired_at": "2026-11-30T00:00:00Z",
+        "views_literal": 499,
+        "downloads_literal": 4,
+        "version_views": 0,
+        "version_downloads": 0
+      },
+      {
+        "object_id": "RS10",
+        "record_id": "24683503",
+        "concept_id": "22791334",
+        "doi": "10.5281/zenodo.24683503",
+        "tag_visible": true,
+        "acquired_at": "2026-11-30T00:00:00Z",
+        "views_literal": 501,
+        "downloads_literal": 5,
+        "version_views": 0,
+        "version_downloads": 0
+      }
+    ],
+    "new_version_selected_counter_sum": {
+      "version_views": 0,
+      "version_downloads": 1,
+      "views_literal_sum": 4942,
+      "downloads_literal_sum": 70,
+      "scope": "Selected literal fields from ten exact newly published records. views/downloads field totals not mixed with version counters; no person counts or synchronized origin claims."
+    },
+    "concept_latest_queries": 10,
+    "concept_latest_new_tag_visible": 0,
+    "concept_latest_extractor_date": "2026-11-26",
+    "same_prior_70_version_cohort": {
+      "requests": 70,
+      "distinct_keys": 70,
+      "exact_id_doi_counters": 63,
+      "incomplete": 7,
+      "exact_on_reporting_date": 0,
+      "comparable_to_latest_prior_exact_fields": 50,
+      "same_numeric_projection": 50,
+      "changed_rows": [],
+      "exact_prior_unavailable": 13,
+      "current_full_cohort_views": null,
+      "current_full_cohort_downloads": null,
+      "comparable_delta": null,
+      "prior_archived_full_cohort_views": 4842,
+      "prior_archived_full_cohort_downloads": 66
+    },
+    "current_80_version_complete_rollup": null
+  },
+  "datacite": {
+    "exact_new_version_queries": 10,
+    "findable_software_version_tag_and_orcid_literals_visible": 10,
+    "source_tag_url_literal_visible": 10,
+    "is_version_of_relation_type_literal_visible": 10,
+    "exact_parent_edge_not_fully_verified": true,
+    "concept_queries": 10,
+    "concept_new_version_literal_visible": 0,
+    "concept_extractor_date": "2026-11-25"
+  },
+  "openaire": {
+    "new_version_queries": 10,
+    "exact_doi_literal_visible": 10,
+    "scoped_hit_counts_verified": false,
+    "concept_queries": 10,
+    "concept_doi_literal_visible": 8,
+    "concept_new_version_literal_visible": 0
+  },
+  "openalex": {
+    "new_version_queries": 10,
+    "new_version_query_errors": 10,
+    "canonical_new_version_work_verified": 0,
+    "concept_queries": 10,
+    "concept_doi_literal_visible": 10,
+    "concept_new_version_literal_visible": 0
+  },
+  "software_heritage": {
+    "queries": 10,
+    "content_returned": 10,
+    "selected_full_snapshot_visit_literals": 6,
+    "current_new_release_preservation_verified": 0,
+    "limits": "Old dated extracts, not live latest. Study 2 separate invocations return newer focal visit representation; not overwrite."
+  },
+  "orcid": {
+    "shared_queries": 1,
+    "content_returned": 1,
+    "extractor_date": "2026-11-27",
+    "new_doi_literals_visible": 0,
+    "groups_verified": false
+  },
+  "control_archive": {
+    "concept_doi": "10.5281/zenodo.23166490",
+    "version_doi": "10.5281/zenodo.24249720",
+    "extractor_day": "2026-11-26",
+    "new_deposit_verified": false
+  },
+  "supplementary": {
+    "attempted": 34,
+    "content_returned": 29,
+    "unresolved": 5,
+    "access_outcome_changes": 0,
+    "unresolved_names": [
+      "ScreenIT ASWG",
+      "dkNET",
+      "InterLex",
+      "Identifiers.org",
+      "N2T.net"
+    ]
+  },
+  "institutional_interaction_comparators": {
+    "checked": 4,
+    "changed": 0
+  },
+  "collection_accounting": {
+    "core_concept_and_new_version_locators": 70,
+    "additional_tag_candidate_queries": 10,
+    "additional_direct_version_queries_already_separate": 10,
+    "software_heritage_queries": 10,
+    "shared_orcid_queries": 1,
+    "control_archive_queries": 1,
+    "prior_version_counter_queries": 70,
+    "note": "70 = 10 Zenodo concept-latest + 20 DataCite + 20 OpenAIRE + 20 OpenAlex, not prospective analytical units. Direct new Zenodo 10 and tag searches 10 separate. No sum of analytical denominators."
+  },
+  "provider_origin_http_bytes_retained": false,
+  "disposition": "PARTIAL",
+  "material_change": "Ten new version archive identities directly confirmed in same-day excerpts; ten new version DataCite findable/Software/tag/ORCID literals. Last comparable #170 could not retrieve candidate batch. GitHub release list unchanged since #170; no exact OpenAlex work or full propagation proof.",
+  "correction_required": false,
+  "source_repos_mutated": false,
+  "external_platforms_mutated": false,
+  "evidence_refs": [
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/authority-review.jsonl",
+      "git_blob_sha": "1313f159cb89fb7c772af533855fba7fee2f76d4"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/concept-archive-pid.jsonl",
+      "git_blob_sha": "066c2ca66c72a1d5618b0f724b330a42c69144e7"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/concept-discovery.jsonl",
+      "git_blob_sha": "8d0e06db02857e0612c77e673a84468d5236bdc8"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/datacite-new-versions.jsonl",
+      "git_blob_sha": "923ee8c8900c87e40269116adb8893e0ccea134a"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/discovery-new-versions.jsonl",
+      "git_blob_sha": "769d21ca7cf643407fb8350693ef5ab542afb6a1"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/github-01-03.jsonl",
+      "git_blob_sha": "581049e63e937036e7e6329132f7e2e5fba7e4b5"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/github-04-06.jsonl",
+      "git_blob_sha": "e57bc1036ab8f19638a264e8003bd1f8fbe6315c"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/github-07-09.jsonl",
+      "git_blob_sha": "d3594ac681425ec98f82bf23976e58261762ae22"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/github-10-control.jsonl",
+      "git_blob_sha": "c374f8559415b640f2c76e439de67c1bdf2bac5c"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/institutional-interactions.jsonl",
+      "git_blob_sha": "5190f85e7064f296d5612d4bb6530a50ec4d02eb"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/source-identity-01-03.jsonl",
+      "git_blob_sha": "f54d88d08ccb6a9d7af32a47d9f03e16a08d73b1"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/source-identity-04-07.jsonl",
+      "git_blob_sha": "75412ac3073ba6abbc299b4228493859434f45cc"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/source-identity-08-control.jsonl",
+      "git_blob_sha": "7ace5bec5a22dd14a985c5a509e50a79568e7b01"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/supplementary-1-17.jsonl",
+      "git_blob_sha": "beac0cb1b4820db5ea13c343430d3f4f678d58ac"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/supplementary-18-34.jsonl",
+      "git_blob_sha": "dd8c8a871ab233d23b3bdab86342ea606e540588"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/swh-orcid-control.jsonl",
+      "git_blob_sha": "dc5230faccb2e8439ac129effb45348aa30fbfae"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/zenodo-direct-new-versions.jsonl",
+      "git_blob_sha": "0361e29b48692b1c7d12c533d16e0ba5c640b202"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/zenodo-new-release-candidates.jsonl",
+      "git_blob_sha": "209d640f7b0b20611c0f7550f1ed90f3dc69a021"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/zenodo-same-version-01-10.jsonl",
+      "git_blob_sha": "98a72c414e61d0c26cf921bc2d7e7a97dd5ca1b0"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/zenodo-same-version-11-25.jsonl",
+      "git_blob_sha": "c66ab2ef612763f8f221ac38a01b34714cc5b4ad"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/zenodo-same-version-26-40.jsonl",
+      "git_blob_sha": "918547ae1ebab935ee706eda87613feb3e55e54f"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/zenodo-same-version-41-55.jsonl",
+      "git_blob_sha": "6f1016f6cf1656847e9cb297520e698cff3bc28a"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/zenodo-same-version-56-70.jsonl",
+      "git_blob_sha": "709ac9c9f23f5ee4fcedbc0151ae4ede8bfd050b"
+    }
+  ]
+}

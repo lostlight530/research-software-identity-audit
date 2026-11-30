@@ -17,3 +17,7 @@
 ## Independent review — 2026-11-30 Pacific (task-day unassigned)
 
 [New independent diagnostic](monitoring/2026-11-30/01-independent-periodic-recheck/README.md), after shared CONTROL maintenance; no new owner-assigned task day or prospective observations. Ten new public releases; archive/DOI propagation unresolved.
+
+## Independent release-propagation review 02 — 2026-11-30 Pacific (task-day unassigned)
+
+[Latest diagnostic](monitoring/2026-11-30/02-release-propagation-review/README.md) — ten new Zenodo and DataCite version identities, no new prospective observations; separate Study 2 cycle 02.
