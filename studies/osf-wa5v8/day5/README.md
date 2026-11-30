@@ -13,3 +13,7 @@
 ## Continuation gate — November 30 Asia/Shanghai (November 29 Pacific)
 
 [Bounded gate recheck](gate-review-2026-11-29-pst-02.json); no newly assigned task day, no new full-scope review, and no new prospective observations.
+
+## Independent review — 2026-11-30 Pacific (task-day unassigned)
+
+[New independent diagnostic](monitoring/2026-11-30/01-independent-periodic-recheck/README.md), after shared CONTROL maintenance; no new owner-assigned task day or prospective observations. Ten new public releases; archive/DOI propagation unresolved.
