@@ -21,3 +21,7 @@
 ## Independent release-propagation review 02 — 2026-11-30 Pacific (task-day unassigned)
 
 [Latest diagnostic](monitoring/2026-11-30/02-release-propagation-review/README.md) — ten new Zenodo and DataCite version identities, no new prospective observations; separate Study 2 cycle 02.
+
+## Final independent review 03 — 2026-11-30 Pacific (task-day unassigned)
+
+[Latest diagnostic](monitoring/2026-11-30/03-final-independent-review/README.md) — stable release identities, bounded evidence improvements, zero prospective cells; separate Study 2 cycle 03.
