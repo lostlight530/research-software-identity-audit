@@ -2,9 +2,9 @@
 
 ## Scope
 
-This study audits public research-software and scholarly-infrastructure records.
+This repository supports two independently governed studies of public research-software identity and open research workflow identity. This shared policy governs evidence handling, not their scientific scope.
 
-The planned evidence concerns public objects and public metadata such as:
+Relevant public evidence may include, within the respective study's declared scope:
 
 - public GitHub repositories, tags, releases, and timestamps;
 - public Zenodo records and DOI metadata;
@@ -13,9 +13,10 @@ The planned evidence concerns public objects and public metadata such as:
 - public Software Heritage origins, visits, snapshots, and identifiers;
 - public OpenAIRE records;
 - public OpenAlex records;
-- public OSF registration metadata and public archival copies.
+- public OSF registration metadata and public archival copies;
+- public workflow registry metadata and bounded workflow-execution records where required by the owning protocol.
 
-The research does not require participant recruitment, private user telemetry, private communications, or behavioral tracking of visitors.
+The current studies do not require participant recruitment, private user telemetry, private communications, or behavioral tracking of visitors.
 
 ## De-identification policy
 
