@@ -5,18 +5,20 @@ Scope: new bounded research, reconciliation, special analysis, or exploratory re
 
 Operational observation batches should use the machine-oriented templates under
 `templates/`. This file is for human-readable research records and does not
-retrofit historical records.
+retrofit historical records. The relevant study's approved protocol and specific operational template always take precedence. This shared human-facing aid is not a universal scheduled-observation or cycle template.
 
 ## Record identity / 记录身份
 
 - Research record ID:
+- Owning study or CONTROL-only scope:
+- Applicable authority / contract revision:
 - Record type: scheduled observation / reconciliation / analysis / special / exploratory
 - Research status: preregistered / amendment-governed / exploratory / post hoc
 - Logical date or period:
 - Actual execution date:
 - Retrieval/execution window:
 - Base Git revision:
-- Related schedule ID:
+- Related schedule or cycle ID (where applicable):
 - Related amendment/deviation IDs:
 - Prior related record:
 
@@ -30,10 +32,10 @@ State one bounded question that can be contradicted by evidence.
 ## Contract basis / 合同基础
 
 - Frozen preregistration clause or repository contract:
-- Fixed corpus scope:
+- Declared object/case scope (fixed corpus where applicable):
 - Infrastructure layer(s):
 - Operational platform(s):
-- Prospective or baseline:
+- Record class (prospective, baseline, diagnostic, or other declared class):
 - Known limitations:
 
 ## Falsifiable hypothesis or bounded judgment / 可证伪假设
@@ -46,8 +48,8 @@ If the record is purely descriptive and no hypothesis is appropriate, say so.
 
 ### Stage and publication linkage / 阶段与出版关联
 
-- 中文：填写 RS 对象／infrastructure layer、观测适格性、源修订与取得时间、原始／派生口径、缺失状态、OSF 预注册或软件 version DOI 的身份；不允许由 concept DOI 推断原始观察或实验执行
-- English: Record RS object/infrastructure layer, eligibility, source revision and retrieval time, raw/derived denominator, missing state, and whether an identifier names the OSF preregistration or a software version DOI. A concept DOI cannot establish original observation or execution
+- 中文：填写所属研究对象／case 与 infrastructure layer（适用时填写 RS 对象）、观测适格性、源修订与取得时间、原始／派生口径、缺失状态、OSF 预注册或软件 version DOI 的身份；不允许由 concept DOI 推断原始观察或实验执行
+- English: Record the owning study's object/case and layer (RS object where applicable), eligibility, source revision and retrieval time, raw/derived denominator, missing state, and whether an identifier names the OSF preregistration or a software version DOI. A concept DOI cannot establish original observation or execution
 
 ## Evidence/source basis / 证据基础
 

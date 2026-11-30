@@ -1,7 +1,9 @@
 # Open Research / 开放科研
 
 Status: durable open-research production guide  
-Scope: preregistered research execution, evidence, provenance, correction, release, and scholarly-metadata boundaries
+Scope: shared research-production guidance for both independently governed studies, evidence, provenance, correction, release, and scholarly-metadata boundaries
+
+This guide does not merge the two scientific contracts. The fixed corpus, layer counts, baseline cutoff and scheduled-point rules below belong to Study 1; Study 2 follows its [independent approved contract](studies/osf-vshwk/contract/README.md). Shared engineering ownership is described in the [CONTROL asset maintenance index](docs/control-asset-maintenance.md).
 
 ## Language policy / 语言政策
 
@@ -14,7 +16,7 @@ OSF registration remain authoritative over prose summaries.
 
 ## Authority
 
-This repository does not replace the preregistration.
+This repository does not replace either approved preregistration. Each study's approved authority governs its own scientific scope and execution.
 
 ```text
 OSF registration
@@ -39,7 +41,7 @@ rewriting the contract.
 
 ## Research object boundary
 
-The fixed research corpus is exactly `RS01`–`RS10`.
+For Study 1, the fixed research corpus is exactly `RS01`–`RS10`.
 
 `research-software-identity-audit` is research-control infrastructure. It is
 not `RS11`.
@@ -83,7 +85,7 @@ Do not manufacture a complete state matrix merely for presentation quality.
 
 ## Baseline and prospective separation
 
-The initial baseline cutoff is:
+For Study 1, the initial baseline cutoff is:
 
 `2026-10-05T23:59:59+08:00` (`Asia/Shanghai`).
 
@@ -96,8 +98,7 @@ baseline != prospective dataset
 later success != earlier success
 ```
 
-The prospective dataset begins only under the eligibility conditions defined by
-the frozen research contract and the operational schedule.
+Study 1 prospective collection begins only under its frozen contract and operational schedule. Study 2 uses its own event/review-initiated cycle contract. Neither shared guidance nor a daily folder creates an eligible observation.
 
 ## Evidence discipline
 
@@ -122,7 +123,7 @@ supports that inference.
 
 ## Public data and privacy
 
-The study primarily uses public research-software and public scholarly metadata.
+Both studies primarily use public research-software, workflow and scholarly metadata.
 
 Canonical public identifiers needed for reproducibility may be retained.
 
@@ -133,7 +134,7 @@ messages, and incidental personal information.
 
 ## Analysis
 
-The planned analysis is descriptive.
+The planned Study 1 analysis is descriptive; the methods below describe that registered scope, not a new method prescription for Study 2.
 
 Appropriate operations include:
 
@@ -223,7 +224,7 @@ current state != historical state
 
 ## 中文摘要
 
-本仓是冻结 OSF 研究合同的执行、证据、provenance 与分析运行层，不是第 11 个样本；
-研究固定十个对象、六个分析层；七个平台只是采集粒度；历史 baseline 与 prospective
+本仓是两项独立 OSF 研究共享的执行、证据、provenance 与分析运行层，不是第 11 个样本；
+Study 1 固定十个对象、六个分析层；七个平台只是采集粒度；Study 2 按独立获批合同运行；历史 baseline 与 prospective
 dataset 必须分离，失败、未知、429、部分验证与无结论均为合法研究结果；任何公开结论
 都应尽可能追溯到原始证据与时间戳；

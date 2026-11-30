@@ -1,0 +1,88 @@
+# CONTROL asset maintenance / 控制仓公共资产维护
+
+**Purpose:** current repository-level ownership and maintenance index, before any possible extraction or reuse. This is documentation of the existing CONTROL, not an independent study, a new framework, a migration plan, or a scientific contract.
+
+**Scope:** both studies retain independent authority, runtime records and denominators. This guide identifies shared engineering and governance surfaces without moving study-specific files, copying evidence or changing the registered design. For scientific ownership use the [documentation map](README.md); for names and historical paths use [record path conventions](record-path-conventions.md).
+
+## 1. Root governance and configuration
+
+Each root file has a distinct responsibility. Links below are to the current owning files; the descriptions do not replace their rules.
+
+| File | Responsibility | Maintenance boundary |
+| --- | --- | --- |
+| [README.md](../README.md) | Public orientation and two-study entry | Link to owners; do not promote monitoring or summaries into scientific authority |
+| [OPEN_RESEARCH.md](../OPEN_RESEARCH.md) | Research-production and integrity guidance | Shared method guidance; study-specific rules remain with the respective authority |
+| [RESEARCH_TEMPLATE.md](../RESEARCH_TEMPLATE.md) | Human-facing research record structure | Blank template, not an executed record or protocol |
+| [CONTRIBUTING.md](../CONTRIBUTING.md) | Contribution classification, PR and validation process | A change to one surface does not authorize another |
+| [CODE_OF_CONDUCT.md](../CODE_OF_CONDUCT.md) | Collaboration conduct and research integrity | Preserve observed, inferred and unknown distinctions; owner retains moderation authority |
+| [SECURITY.md](../SECURITY.md) | Private vulnerability reporting and security boundaries | Do not expose credentials or unpatched vulnerabilities in public records |
+| [DATA_HANDLING.md](../DATA_HANDLING.md) | Public-data minimization and privacy | Necessary canonical identifiers are not secrets; third-party material is not unrestricted |
+| [AMENDMENTS.md](../AMENDMENTS.md) | Append-oriented substantive-change ledger | Actual entries require their own scope, authority and effective time; template text is not an amendment |
+| [DEVIATIONS.md](../DEVIATIONS.md) | Append-oriented procedure-departure ledger | Preserve prior event and remediation; later success does not erase it |
+| [RELEASE_POLICY.md](../RELEASE_POLICY.md) | Reviewed release and archival identity | Preserve tags, prior publication identities and dated addenda |
+| [AUTHORS](../AUTHORS) | Authorship and maintainer attribution | Participation is not institutional endorsement or co-ownership |
+| [LICENSE](../LICENSE) | Repository-owned material license | Does not relicense third-party evidence |
+| [LICENSING.md](../LICENSING.md) | License scope and external material boundaries | Keep repository, external source and OSF object rights distinct |
+| [CITATION.cff](../CITATION.cff) | Software citation metadata | Version pointers must reference established archive identity |
+| [codemeta.json](../codemeta.json) | Software discovery metadata | Distinguish software family, version and current main |
+| [.zenodo.json](../.zenodo.json) | Future archive metadata input | Review separately from docs-only changes; changing input does not update an existing deposit |
+| [.editorconfig](../.editorconfig) | Editable text conventions | Do not normalize sealed source bytes |
+| [.gitattributes](../.gitattributes) | Git checkout and retained-byte rules | Existing seals and intentional CRLF/LF handling must survive |
+| [.gitignore](../.gitignore) | Local tooling byproducts | Do not hide research records or evidence |
+
+## 2. Directory ownership
+
+A shared directory name is not evidence that every file beneath it is generic. In particular, root-level Study 1 paths are not a shared scientific contract for Study 2.
+
+| Directory | Actual owner or role | Maintenance disposition |
+| --- | --- | --- |
+| [`.github/`](../.github/) | Shared engineering: CI, issue and PR intake | Preserve independent study guards and report advisory outcomes separately |
+| [`analysis/`](../analysis/README.md) | Study-bound descriptive/exploratory methods and scripts | Preserve method and cohort scope; do not generalize statistical rules |
+| [`baseline/`](../baseline/README.md) | Study 1 canonical historical baseline | Frozen cutoff and retained original records; no cosmetic moves |
+| [`contract/`](../contract/preregistration.md) | Study 1 root contract mapping | Protected; approved OSF response governs |
+| [`corpus/`](../corpus/object-manifest.csv) | Study 1 fixed object manifest | Protected membership; CONTROL is not a sample |
+| [`docs/`](README.md) | Shared current navigation and maintenance | Maintain role links; no new measurements in durable guidance |
+| [`history/`](../history/README.md) | Historical diagnostics, evidence, documents and inventories | Preserve source bytes and attribution; no new acquisition here |
+| [`observations/`](../observations/raw/README.md) | Study 1 reserved raw and derived prospective surfaces | Eligibility-gated; not a general record destination |
+| [`provenance/`](../provenance/README.md) | Shared lineage policy plus retained dated path map | Policy may be clarified; historical CSV remains a source artifact |
+| [`schedule/`](../schedule/README.md) | Study 1 operational timing representation | No invented timepoints or retrospective schedule declarations |
+| [`schema/`](../schema/counting-rules.md) | Study 1 machine-readable scientific constraints | Do not replace with generic rules or reuse as Study 2 schema |
+| [`scholarly/`](../scholarly/README.md) | CONTROL publication and identifier governance plus dated reviews | Distinguish current navigation from dated source assertions |
+| [`studies/`](../studies/README.md) | Independent study workspaces | Protected from shared-asset cleanup; no new day or cycle by directory changes |
+| [`templates/`](../templates/README.md) | Mixed record aids, including Study 1-specific envelopes | Reuse only within declared scope; no template is a result |
+| [`tests/`](../tests/) | Shared engineering location for generic and study-specific regression tests | Test implementation behavior, not external scientific truth |
+| [`tools/`](../tools/README.md) | Shared engineering location for generic helpers, study validators and dated verifiers | Use narrowest existing entrypoint; retain sealed historical verifier identities |
+
+## 3. Maintain by change class
+
+| Class | Typical owning surfaces | Review rule |
+| --- | --- | --- |
+| Navigation and prose | README, docs, shared guidance | Docs-only; follow [existing maintenance workflow](README.md#4-docs-only-maintenance-workflow) |
+| Scientific scope or execution contract | Relevant study, contract, schema, schedule | Independent authority review; do not change through shared documentation |
+| Evidence and correction | Owning dated record, provenance, correction ledger | Preserve original attribution, clocks and bytes; add a traceable correction |
+| Engineering logic | tools, tests, CI, checkout/ignore configuration | Separate review of changed behavior, regression tests and actual validation |
+| Publication metadata | CFF, CodeMeta, Zenodo input, scholarly identifiers | Separate metadata/release review; keep concept/version/archive identities distinct |
+| Licenses or attribution | LICENSE, LICENSING, AUTHORS | Explicit rights/ownership review; no third-party relicensing by implication |
+
+A review may involve several classes, but must state them explicitly. Do not classify a mixed metadata, executable or data change as docs-only. Existing [PR template](../.github/PULL_REQUEST_TEMPLATE.md) and [contribution policy](../CONTRIBUTING.md) remain the intake procedure.
+
+## 4. Shared engineering and evidence boundaries
+
+- Use the [tool lifecycle map](../tools/README.md) for the actual checker entrypoint; a shared location does not make a hard-coded study validator generic.
+- Read the actual [CI workflow](../.github/workflows/validate.yml) and individual advisory outcomes. A successful workflow is not a scientific conclusion, new observation or proof that every possible check ran.
+- Distinguish planned scope, attempted requests, retained results, source fidelity, derived calculations and interpretations. A repeated request is a new attempt, not recovery of missing original bytes.
+- Record actual retrieval time independently of reporting date, source event time, derived execution time, Git commit time and archive time.
+- Retain Git blob identities and artifact digests at their actual granularity. An archived source, selected public-field projection and live provider response are not interchangeable.
+- Keep human-facing guidance, blank machine templates, executed records and historical evidence separate. No new unified runtime, generic schema or shared scientific denominator is defined here.
+
+## 5. Current maintenance decisions
+
+- **Retain all existing top-level paths.** The archive consolidation already has a [migration ledger](../history/migrations/path-migration-2026-11-26.csv); a cleaner-looking tree is not grounds to move retained files.
+- **Clarify scope of shared prose.** Root-level references to fixed objects, numerical denominators, baseline cutoff and registered schedule refer to Study 1; Study 2 follows its own approved contract and cycle rules. Neither is changed by this guide.
+- **Separate publication metadata review.** At the inspected revision, CFF and CodeMeta describe two studies, while Zenodo input describes Study 1. This is an observed repository-text scope difference, not a fresh external deposit check. Resolve future input scope through a separately classified metadata change; do not modify earlier release tags, archived bytes or provider records.
+- **Preserve known tool coupling.** Study-specific path guards, historical replay checkers and provider adapters require independent review before any later extraction. No tool movement or generalization is part of this documentation work.
+- **Do not equate documentation completeness with runtime coverage.** Existing checks cover their declared surfaces; this index is not a new checker and does not imply every possible record type is covered.
+
+## 6. Inspection basis and limits
+
+The pre-maintenance inspection is pinned to [main b1ca1b5](https://github.com/lostlight530/research-software-identity-audit/tree/b1ca1b5f89ab84177ad01811ddb8170b9b512c48), Git tree `91544e5b96872ce364d06da8bbcd5b77dec22ba1`: 16 top-level directories, 19 top-level files and 1,358 tracked blob paths in the returned non-truncated recursive tree. This is a dated inventory of Git paths, not a count of independent records, studies, observations, or unique source bytes. It excludes this maintenance change. Root policies and directory entrypoints were inspected; not every historical file body or external source was revalidated. No study day, cycle, release or prospective observation is created.
