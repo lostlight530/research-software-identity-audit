@@ -47,6 +47,8 @@ For future GitHub-to-Zenodo releases:
 These files should agree on core repository metadata before a release is
 published.
 
+The current main-branch `.zenodo.json` is a future archival metadata input, not an assertion about metadata already deposited for a prior version. Its scope covers the two distinct OSF Project–Registration pairs in the [dated identity crosswalk](studies/osf-object-pairing-crosswalk-2026-11-26.md). Supplement relationships retain the two registration DOI and associated Project URL pairs separately. Changing the input does not mint a DOI, publish a release, modify a deposit, or retrospectively correct archived metadata. At the next actual release, independently verify the deposited metadata and archive identity.
+
 ## Later formal runtime archive — 2026-10-06
 
 The initial beta listing above is a historical snapshot, not a claim that the beta is the only published version.
