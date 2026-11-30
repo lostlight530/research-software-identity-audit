@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "record_class": "diagnostic_monitoring_only",
+  "task_day": "UNASSIGNED_INDEPENDENT_REVIEW",
+  "reporting_day": "2026-11-30",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-11-30T14:26:25.768Z",
+  "base": "16ac017e82e12a18d57611f2d9415ea57bccf9ee",
+  "owner_request": "Owner requests latest independent review after increased repository releases; compare against merged PR #170, no calendar trigger.",
+  "authority": "6afdcc3a7fb0a89b0e3dd7e4",
+  "authority_freshness": "Exact OSF list/detail web access failed in preliminary authority check; last documented approved response, not verified live census.",
+  "corpus": "RS01–RS10",
+  "control_not_sample": true,
+  "prospective": false,
+  "source_repositories_read_only": true,
+  "all_external_platforms_read_only": true,
+  "planned": "11 repositories main/open PR/release lists, tag-qualified Zenodo and other core provider checks where transport permits, supplementary surface and institution review; bounded receipts; no prospective timepoint. Study 2 independently gated."
+}
