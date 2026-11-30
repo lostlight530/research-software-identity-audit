@@ -1,5 +1,7 @@
 # Documentation map and maintenance guide
 
+For repository-level maintenance independent of study execution, see the [CONTROL asset maintenance index](control-asset-maintenance.md). This is the consolidated root-file and directory role index; the present guide retains scientific ownership, existing maintenance procedures and dated review links.
+
 ## Current OSF authority and 2 × 2 object mapping — 2026-11-26
 
 This repository supports **two independent formal OSF prospective observational studies**. Each study has one public OSF Project and one separate Study Registration (**two Project records paired with two Registration records**). Their current approved schema responses, not a shared GitHub document or a project-level Description, govern each study's protocol. The four-object mapping and DataCite Commons source limitations are recorded in the [2026-11-26 OSF pair crosswalk](../studies/osf-object-pairing-crosswalk-2026-11-26.md).
