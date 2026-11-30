@@ -1,7 +1,7 @@
 {
   "title": "Research Software Identity Audit",
   "upload_type": "software",
-  "description": "Operational, evidence, provenance, and reproducibility infrastructure for the OSF-preregistered longitudinal audit of research software identity propagation across open scholarly infrastructures. This repository supports the study and is not an eleventh research-software object in the fixed ten-object corpus.",
+  "description": "Operational, evidence, provenance, and reproducibility infrastructure for two independent OSF-registered longitudinal observational studies: research software identity propagation and open research workflow identity. Their Project and Study Registration objects remain distinct. This repository is not an eleventh object in the fixed ten-object Study 1 corpus.",
   "creators": [
     {
       "name": "lightlost",
@@ -24,7 +24,15 @@
     {
       "identifier": "https://osf.io/wa5v8",
       "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "10.17605/OSF.IO/VSHWK",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://osf.io/auhjf",
+      "relation": "isSupplementTo"
     }
   ],
-  "notes": "The OSF registration is the frozen research contract. GitHub and Zenodo provide the live implementation and archival/citation surfaces for this research infrastructure."
+  "notes": "Each study has a separate OSF Study Registration as its research contract and an associated OSF Project. GitHub and Zenodo provide the shared live implementation and archival/citation surfaces without merging the studies, their objects, or denominators."
 }
