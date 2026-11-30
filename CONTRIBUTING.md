@@ -6,7 +6,9 @@ without changing the frozen research contract by implication.
 
 ## Start from the owning surface
 
-Before proposing a change, identify what owns it:
+Before proposing a change, identify what owns it using the [CONTROL asset maintenance index](docs/control-asset-maintenance.md). The root scientific paths below belong to Study 1; Study 2 has its own contract, cycles and evidence under `studies/`.
+
+- `studies/` — independent study workspaces; shared governance changes do not authorize study-record edits.
 
 - `contract/` — local mapping and documentation of the frozen preregistration;
 - `corpus/` — fixed RS01–RS10 sample manifest;
@@ -18,10 +20,10 @@ Before proposing a change, identify what owns it:
 - `analysis/` — bounded descriptive analysis;
 - `scholarly/` — citation, archive, and identifier metadata;
 - `templates/` — prospective record templates;
-- `tools/` and `.github/` — deterministic validation and repository automation.
+- `tools/`, `tests/` and `.github/` — deterministic validation, regression tests and repository automation.
 - `docs/` and `README.md` — human navigation and documentation-maintenance guidance (see [documentation map](docs/README.md)).
 
-A change in one surface does not automatically authorize changes in another.
+A change in one surface does not automatically authorize changes in another. Changes to citation/archival metadata, executable behavior, Git checkout rules or rights/attribution are separately classified from docs-only maintenance.
 
 ### 根目录文档和科研数据的分界 / Root documentation versus research data
 
