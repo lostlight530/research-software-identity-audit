@@ -15,7 +15,7 @@ The studies share this CONTROL repository only as a governance and evidence-cust
 
 ## Start here — documentation and repository navigation
 
-The [shared operational calendar](studies/README.md#shared-daily-workspace-calendar) derives Day N from the declared America/Los_Angeles reporting date, with Day 0 = 2026-11-23. Day numbering is navigation only; it neither authorizes Study 1 prospective observations nor triggers Study 2 cycles.
+The [shared operational calendar](studies/README.md#shared-daily-workspace-calendar) derives Day N from the declared America/Los_Angeles reporting date, with Day 0 = 2026-11-23. Day numbering is navigation only; it neither authorizes Study 1 prospective observations nor triggers Study 2 cycles. A completed daily research workspace contains a substantive report, machine-readable summary and traceable evidence, not just a folder or link list. See [daily workspace records](studies/README.md#daily-workspace-index--both-studies-separate-records) and [record path conventions](docs/record-path-conventions.md).
 
 For shared infrastructure maintenance, start with the [CONTROL asset maintenance index](docs/control-asset-maintenance.md). It identifies root governance files, directory ownership, change classes and preservation boundaries independently of either study's daily records.
 

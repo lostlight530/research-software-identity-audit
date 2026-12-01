@@ -55,8 +55,8 @@ Actual source clocks are retained in UTC and Asia/Shanghai. America/Los_Angeles 
 This Study 2 namespace is inside the existing CONTROL repository. It is not a twelfth repository, RS11, or a third workflow lineage.
 
 - Study 1 [5b329](https://osf.io/5b329/) retains its canonical root-level `contract/`, `corpus/`, `schema/`, and `schedule/`, plus established baseline, monitoring, evidence and conditional observation paths
-- Study 2 VSHWK owns the separate `studies/osf-vshwk/` namespace: its `contract/`, `cycles/`, and calendar-derived Day navigation indexes
-- VSHWK day indexes point to canonical cycle/custody records; they do not copy evidence or turn a custody gap into a completed cycle
+- Study 2 VSHWK owns the separate `studies/osf-vshwk/` namespace: its `contract/`, `cycles/`, and calendar-derived daily reports and machine summaries
+- VSHWK daily reports and derived summaries contain per-cycle outcome counts, prior-cycle comparisons, source references and supplementary evidence indexes; they do not copy canonical cycle evidence or turn a custody gap into a completed cycle
 - [Capture-gap procedure and index](capture-gaps/README.md): preserve blocked execution/custody separately from validated cycles, without reclassifying the historical November 24 gap
 - RS01–RS10, both focal source repositories, WorkflowHub and all external scholarly services are read-only research targets
 - Only the existing CONTROL repository receives study-control documentation and retained evidence
@@ -67,7 +67,7 @@ This Study 2 namespace is inside the existing CONTROL repository. It is not a tw
 - [Day 1 — 2026-11-24 Pacific](day1/README.md) → historical Cycle 02 custody gap; original acquisition records remain unavailable
 - [Day 2 — 2026-11-25 Pacific](day2/README.md) → newly initiated, independent full-scope cycle
 
-Derive Day N from the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-calendar); no new daily owner assignment is required. These Day pages are navigation indexes only. The canonical protocol remains in `contract/`; canonical acquisition, endpoint and evidence records remain under `cycles/`. The Day 1 index does not create a validated cycle, and Day 2 does not replace its missing historical records.
+Derive Day N from the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-calendar); no new daily owner assignment is required. The calendar label itself is navigation only. Completed day packages include substantive reports, derived summaries and evidence indexes. The canonical protocol remains in `contract/`; canonical acquisition, endpoint and evidence records remain under `cycles/`. The Day 1 index does not create a validated cycle, and Day 2 does not replace its missing historical records.
 
 ## Operational entrypoints
 
@@ -91,4 +91,4 @@ Derive Day N from the [shared Pacific reporting calendar](../README.md#shared-da
 - [Day 7 — 2026-11-30 Pacific](day7/README.md) — three independent cycles.
 - [Day 8 — 2026-12-01 Pacific](day8/README.md) — independent cycle 01.
 
-The [dated operational reconciliation](../operational-day-reconciliation-2026-12-01.json) preserves original cycle identities and acquisition records.
+The [dated operational reconciliation](../operational-day-reconciliation-2026-12-01.json) preserves original cycle identities and acquisition records. The [path migration](../day-package-path-migration-2026-12-01.json) relocates the November 29 scoped gate to Day 6; canonical cycle paths remain unchanged. Day 5–8 summaries distinguish repeat receipts from distinct executions.
