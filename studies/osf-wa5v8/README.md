@@ -4,36 +4,32 @@
 
 This is **Pair 1** in the [2026-11-26 OSF Project–Registration crosswalk](../osf-object-pairing-crosswalk-2026-11-26.md). The Project DOI and Registration DOI identify distinct OSF/DataCite records; the registration is the frozen protocol object. **Daily research template:** [daily-research-template.md](daily-research-template.md), which separates release-event eligibility monitoring from a formally eligible 60-unit scheduled observation.
 
-Daily operational material belongs here. Calendar: America/Los_Angeles, Day 0 = 2026-11-23, Day 1 = 2026-11-24, Day 2 = 2026-11-25. At the earlier pre-acquisition review the owner confirmed no new Day 2 acquisition **yet**; subsequent independent Day 2 source reads now exist at [Day 2](day2/README.md), with their own timestamps and evidence. This is a later operational addition, not an alteration of the earlier review. [Day 0](day0/README.md), [Day 1](day1/README.md), and [Day 2](day2/README.md) are workspace folders, not registrations or scientific timepoints. Derive later Day N labels from the [shared operational calendar](../README.md#shared-daily-workspace-calendar) without daily owner reassignment. Captures use the matching scoped monitoring/evidence layout. The [dated path migration](../day-package-path-migration-2026-12-01.json) physically relocates November 29–December 1 source packages and the November 29 gate to Day 6–8, byte-identical; original embedded paths remain source assertions and are resolved by that ledger. The Day 1 contract alignment is archived in its day folder. Existing live contract entrypoints, fixed corpus, baseline, earlier historical governance and conditional prospective data retain their established root paths.
+## Scientific and operational entrypoints
 
-- [Original registration mapping](../../contract/preregistration.md)
-- [Historical monitoring index](../../history/diagnostics/README.md)
-- [Historical evidence index](../../history/evidence/README.md)
-- [Original-to-current path and Git blob mapping](path-migration-2026-11-25.json)
+- [Approved November 18 authority crosswalk](day1/contract/osf-approved-revision-2026-11-18.md), [original registration mapping](../../contract/preregistration.md), [fixed corpus](../../corpus/object-manifest.csv), [schedule boundary](../../schedule/README.md) and [frozen baseline](../../baseline/README.md).
+- [Shared operational calendar](../README.md#shared-daily-workspace-calendar) and [daily package format](../../docs/record-path-conventions.md#daily-package-presentation-format-day-0-onward).
+- [Historical monitoring](../../history/diagnostics/README.md) and [evidence](../../history/evidence/README.md); [Day 0 source-era relocation map](path-migration-2026-11-25.json) and [later path migration](../day-package-path-migration-2026-12-01.json) preserve original paths and blobs.
 
-The historical diagnostic classification is unchanged by navigation maintenance; see the dated records below for actual acquisitions.
+## Daily workspace index
 
-## Independent Day 2 material
+| Day | Pacific reporting date | Report / machine summary | Recorded scope |
+| --- | --- | --- | --- |
+| 0 | 2026-11-23 | [Report](day0/README.md) · [Summary](day0/summary.json) | One diagnostic and separate failure-custody follow-up; original Asia/Shanghai folder dates preserved |
+| 1 | 2026-11-24 | [Report](day1/README.md) · [Summary](day1/summary.json) | Authority governance; no separate acquisition |
+| 2 | 2026-11-25 | [Report](day2/README.md) · [Summary](day2/summary.json) | Independent diagnostic; 81 retained source-check rows |
+| 3 | 2026-11-26 | [Report](day3/README.md) · [Summary](day3/summary.json) | Diagnostic, separate gate and follow-up |
+| 4 | 2026-11-27 | [Report](day4/README.md) · [Summary](day4/summary.json) | Bounded diagnostic |
+| 5 | 2026-11-28 | [Report](day5/README.md) · [Summary](day5/summary.json) | Two independent diagnostics |
+| 6 | 2026-11-29 | [Report](day6/README.md) · [Summary](day6/summary.json) | Diagnostic and separate continuation gate |
+| 7 | 2026-11-30 | [Report](day7/README.md) · [Summary](day7/summary.json) | Three independent diagnostics |
+| 8 | 2026-12-01 | [Report](day8/README.md) · [Summary](day8/summary.json) | Independent diagnostic |
 
-[2026-11-25 fresh source-check results, machine summary, and provenance](day2/README.md) belong to Day 2 only. Day 1 governance is not republished as Day 2 evidence.
+All recorded Day 0–8 diagnostic work adds zero eligible scheduled prospective cells. Ten fixed objects, six layers, seven operational platforms and 60 analytical units per eligible scheduled point remain distinct. CONTROL is not RS11. No day label or navigation change establishes a new observation.
 
-## Day 3 independent material
+<a id="independent-day-2-material"></a>
+<a id="day-3-independent-material"></a>
+<a id="day-4-independent-material"></a>
+<a id="day-5-independent-material"></a>
+<a id="day-68-independent-material"></a>
 
-[2026-11-26 Day 3 diagnostic and release gate](day3/README.md) — matched-cohort recheck with zero scheduled prospective cells.
-
-## Day 4 independent material
-
-[2026-11-27 bounded diagnostic and authority-history reconciliation](day4/README.md): zero prospective cells, fixed sample and schedule boundary preserved.
-
-## Day 5 independent material
-
-[2026-11-28 bounded diagnostic](day5/README.md), zero scheduled prospective cells.
-
-
-## Day 6–8 independent material
-
-- [Day 6 — 2026-11-29 Pacific](day6/README.md): diagnostic and continuation gate.
-- [Day 7 — 2026-11-30 Pacific](day7/README.md): three distinct diagnostic reviews.
-- [Day 8 — 2026-12-01 Pacific](day8/README.md): retained diagnostic review.
-
-All remain monitoring only; zero scheduled prospective cells. Day 5–8 reports contain substantive per-review comparisons, derived machine summaries and retained local evidence; the content reconciliation does not constitute new acquisition.
+[Prior expanded navigation](https://github.com/lostlight530/research-software-identity-audit/blob/ac62fa87d74a8021ddef770a959e84473d5fdd07/studies/osf-wa5v8/README.md) remains available at its source revision.
