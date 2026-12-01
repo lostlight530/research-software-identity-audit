@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0",
+  "record_class": "append_only_operational_navigation_reconciliation",
+  "recorded_at_utc": "2026-12-01T13:28:20.210Z",
+  "base_main": "56a1ff648f3f2e8bda2d9568b65558170bf43acf",
+  "authority": "Owner requested alignment of all daily workspace records and guidance; existing owner-confirmed Pacific calendar in studies/README.md.",
+  "calendar": {
+    "timezone": "America/Los_Angeles",
+    "day_0": "2026-11-23",
+    "rule": "N = calendar-date difference between the declared Pacific reporting date and 2026-11-23; not elapsed 24-hour intervals, Git/UTC/Shanghai dates, or a scientific trigger."
+  },
+  "reason": "Existing navigation remained at Day 5 because later independent reviews were recorded as task-day unassigned. Resolve reporting-day attribution without changing any original acquisition record.",
+  "historical_owner_label_correction": {
+    "path": "studies/osf-vshwk/cycles/corrections/task-day-label-correction-2026-11-25.json",
+    "git_blob_sha": "562b13c5c99e92b5523b5911a7b8ef832adf074c"
+  },
+  "existing_calendar": {
+    "path": "studies/README.md",
+    "git_blob_sha": "706004a080e9ff0b5b93f558f0a8638b9f11564d"
+  },
+  "earlier_same_date_context": {
+    "operational_day": 3,
+    "reporting_date": "2026-11-26",
+    "startup_gate": {
+      "path": "studies/startup-gate-review-2026-11-26.json",
+      "git_blob_sha": "dae4d3395ec63e63b8b7e7cdb2e29fc44c3a03b4"
+    },
+    "study2_capture_gap": {
+      "path": "studies/osf-vshwk/capture-gaps/2026-11-26-pst-01/README.md",
+      "git_blob_sha": "d3be881877968878a383eb41345eaf3a11245143"
+    },
+    "study2_cycle_02_intent": {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/precollection-intent.json",
+      "git_blob_sha": "533ea2ff8f5ab6010e68d8bf015fdefd41463379"
+    },
+    "note": "Navigation only; no alteration of historical owner labels, blocked capture or earlier cycle."
+  },
+  "mapping": [
+    {
+      "operational_day": 5,
+      "reporting_date": "2026-11-28",
+      "study1": [
+        {
+          "kind": "diagnostic",
+          "original_task_day": "UNASSIGNED_INDEPENDENT_REVIEW",
+          "record": {
+            "path": "studies/osf-wa5v8/day5/monitoring/2026-11-28/02-independent-periodic-recheck/record.json",
+            "git_blob_sha": "e02664ce2442df436582dd6b6fd138a90611e930"
+          },
+          "report": {
+            "path": "studies/osf-wa5v8/day5/monitoring/2026-11-28/02-independent-periodic-recheck/README.md",
+            "git_blob_sha": "ad6b26810e86979ac20049f142cf0a16cc0ebcfe"
+          },
+          "evidence_index": {
+            "path": "studies/osf-wa5v8/day5/evidence/2026-11-28/02-independent-periodic-recheck/README.md",
+            "git_blob_sha": "f0766556b15cc55b930c5c3eb5f4705024377648"
+          }
+        }
+      ],
+      "study2": [
+        {
+          "kind": "cycle",
+          "cycle_id": "cycle-2026-11-28-pst-02",
+          "intent": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-11-28-pst-02/precollection-intent.json",
+            "git_blob_sha": "bf773e4dc9fb926bedaaea0a8ef2c9c8632c0367"
+          },
+          "summary": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-11-28-pst-02/cycle-summary.json",
+            "git_blob_sha": "19ce62e2e469e72da6c1139bb0600add211ea694"
+          },
+          "report": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-11-28-pst-02/README.md",
+            "git_blob_sha": "222070d6800a3e209041c03f4988f423b521d662"
+          }
+        }
+      ]
+    },
+    {
+      "operational_day": 6,
+      "reporting_date": "2026-11-29",
+      "study1": [
+        {
+          "kind": "diagnostic",
+          "original_task_day": "UNASSIGNED_INDEPENDENT_REVIEW",
+          "record": {
+            "path": "studies/osf-wa5v8/day5/monitoring/2026-11-29/01-independent-periodic-recheck/record.json",
+            "git_blob_sha": "338e5344ec2315b252da4aea7411a090279d224f"
+          },
+          "report": {
+            "path": "studies/osf-wa5v8/day5/monitoring/2026-11-29/01-independent-periodic-recheck/README.md",
+            "git_blob_sha": "f0721268e8e06a7eb02d3112c9e0d5b872d0a357"
+          },
+          "evidence_index": {
+            "path": "studies/osf-wa5v8/day5/evidence/2026-11-29/01-independent-periodic-recheck/README.md",
+            "git_blob_sha": "fe96e686cb6d7966e666570274334ad54d38819c"
+          }
+        },
+        {
+          "kind": "continuation_gate",
+          "original_owner_task_day": null,
+          "record": {
+            "path": "studies/osf-wa5v8/day5/gate-review-2026-11-29-pst-02.json",
+            "git_blob_sha": "c19f9ab3458052b0a0ab2501f40aaebd663650f5"
+          }
+        }
+      ],
+      "study2": [
+        {
+          "kind": "cycle",
+          "cycle_id": "cycle-2026-11-29-pst-01",
+          "intent": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-11-29-pst-01/precollection-intent.json",
+            "git_blob_sha": "02d7b87c78869af1de54734e6a84b1018af2a1e0"
+          },
+          "summary": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-11-29-pst-01/cycle-summary.json",
+            "git_blob_sha": "9fc0ca21ba3e34514f5b87787558524e717f8e40"
+          },
+          "report": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-11-29-pst-01/README.md",
+            "git_blob_sha": "455a8d789277ebded7fd8728b235011f5062d3fd"
+          }
+        },
+        {
+          "kind": "continuation_gate_not_new_cycle",
+          "original_owner_task_day": null,
+          "record": {
+            "path": "studies/osf-vshwk/day5/gate-review-2026-11-29-pst-02.json",
+            "git_blob_sha": "4f14cde47fe47554036a9c7fe4ac432c28191a1b"
+          }
+        }
+      ]
+    },
+    {
+      "operational_day": 7,
+      "reporting_date": "2026-11-30",
+      "study1": [
+        {
+          "kind": "diagnostic",
+          "original_task_day": "UNASSIGNED_INDEPENDENT_REVIEW",
+          "record": {
+            "path": "studies/osf-wa5v8/day5/monitoring/2026-11-30/01-independent-periodic-recheck/record.json",
+            "git_blob_sha": "ff966728c90407914cbfd8e4b11e1f3ee2bb8bc2"
+          },
+          "report": {
+            "path": "studies/osf-wa5v8/day5/monitoring/2026-11-30/01-independent-periodic-recheck/README.md",
+            "git_blob_sha": "0fd485a9ac7a381eef5f0861270feb39e7c40274"
+          },
+          "evidence_index": {
+            "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/01-independent-periodic-recheck/README.md",
+            "git_blob_sha": "4084a02597378c153f8d376c038ea33bfc823319"
+          }
+        },
+        {
+          "kind": "diagnostic",
+          "original_task_day": "UNASSIGNED_INDEPENDENT_REVIEW",
+          "record": {
+            "path": "studies/osf-wa5v8/day5/monitoring/2026-11-30/02-release-propagation-review/record.json",
+            "git_blob_sha": "1a325616ef0cfec3e0e6f75f301f525beb09a5a7"
+          },
+          "report": {
+            "path": "studies/osf-wa5v8/day5/monitoring/2026-11-30/02-release-propagation-review/README.md",
+            "git_blob_sha": "16ce796f47a4731a3390ec0d1a1d35b5e912e683"
+          },
+          "evidence_index": {
+            "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/02-release-propagation-review/README.md",
+            "git_blob_sha": "1d0ba84de4050731ac38687324466f91435d9e5a"
+          }
+        },
+        {
+          "kind": "diagnostic",
+          "original_task_day": "UNASSIGNED_INDEPENDENT_REVIEW",
+          "record": {
+            "path": "studies/osf-wa5v8/day5/monitoring/2026-11-30/03-final-independent-review/record.json",
+            "git_blob_sha": "ccb7c920604be58ac17fa2b781cf8efd1fcb82b6"
+          },
+          "report": {
+            "path": "studies/osf-wa5v8/day5/monitoring/2026-11-30/03-final-independent-review/README.md",
+            "git_blob_sha": "091db23183b3548dd449968dfd04e95d6d7b7005"
+          },
+          "evidence_index": {
+            "path": "studies/osf-wa5v8/day5/evidence/2026-11-30/03-final-independent-review/README.md",
+            "git_blob_sha": "0622a692540b39929d2e98c59daff3866280e3d3"
+          }
+        }
+      ],
+      "study2": [
+        {
+          "kind": "cycle",
+          "cycle_id": "cycle-2026-11-30-pst-01",
+          "intent": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-01/precollection-intent.json",
+            "git_blob_sha": "dcd6107fc9dfe393e642812f3f170d52298a3ddc"
+          },
+          "summary": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-01/cycle-summary.json",
+            "git_blob_sha": "e8c10f7c5ed9b61ab6123798954320b94466204c"
+          },
+          "report": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-01/README.md",
+            "git_blob_sha": "3bb1c99dad386e3d5f3f899a2b967ce75d47f4be"
+          }
+        },
+        {
+          "kind": "cycle",
+          "cycle_id": "cycle-2026-11-30-pst-02",
+          "intent": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-02/precollection-intent.json",
+            "git_blob_sha": "d1bf7ea1aa5e0715c3f84de592fc119b04324d2a"
+          },
+          "summary": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-02/cycle-summary.json",
+            "git_blob_sha": "0e89975b8c09276d121ae1f02e46725007af09e9"
+          },
+          "report": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-02/README.md",
+            "git_blob_sha": "752126570121f8017af052838cfcf8ca25e5176b"
+          }
+        },
+        {
+          "kind": "cycle",
+          "cycle_id": "cycle-2026-11-30-pst-03",
+          "intent": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-03/precollection-intent.json",
+            "git_blob_sha": "ff8a63ba2d5edde66a2b43ed04df72220ffe993d"
+          },
+          "summary": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-03/cycle-summary.json",
+            "git_blob_sha": "6f922d2fdb3aff51692694207e32381f2f7d1253"
+          },
+          "report": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-03/README.md",
+            "git_blob_sha": "1aea08f4f7c78e31eeb994320d0d41ee107e1da1"
+          }
+        }
+      ]
+    },
+    {
+      "operational_day": 8,
+      "reporting_date": "2026-12-01",
+      "study1": [
+        {
+          "kind": "diagnostic",
+          "original_task_day": "UNASSIGNED_INDEPENDENT_REVIEW",
+          "record": {
+            "path": "studies/osf-wa5v8/day5/monitoring/2026-12-01/01-independent-periodic-recheck/record.json",
+            "git_blob_sha": "035b3cf4f6df8ba1ce060fdd07d721305255c4da"
+          },
+          "report": {
+            "path": "studies/osf-wa5v8/day5/monitoring/2026-12-01/01-independent-periodic-recheck/README.md",
+            "git_blob_sha": "0939917a3beb03681ad57b50e29e736b7672d666"
+          },
+          "evidence_index": {
+            "path": "studies/osf-wa5v8/day5/evidence/2026-12-01/01-independent-periodic-recheck/README.md",
+            "git_blob_sha": "a5697837d2facd2b78777bcef96cb709c2324113"
+          }
+        }
+      ],
+      "study2": [
+        {
+          "kind": "cycle",
+          "cycle_id": "cycle-2026-12-01-pst-01",
+          "intent": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/precollection-intent.json",
+            "git_blob_sha": "19d4f2981d802878c451fcfabaa068572ad1ed61"
+          },
+          "summary": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/cycle-summary.json",
+            "git_blob_sha": "33c5edd1f05799efd39db91f819975fe6da38d43"
+          },
+          "report": {
+            "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/README.md",
+            "git_blob_sha": "348623cdebc225b3943be43cf16d983f16a00cf0"
+          }
+        }
+      ]
+    }
+  ],
+  "original_paths_and_bytes_preserved": true,
+  "new_acquisition": false,
+  "scientific_reclassification": false,
+  "prospective_cells_added": 0,
+  "new_cycles_initiated": 0,
+  "external_writes": false,
+  "source_repository_writes": false
+}
