@@ -6,6 +6,391 @@
   "task_day": "DAY_7",
   "reporting_day": "2026-11-30",
   "reporting_timezone": "America/Los_Angeles",
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "DIAGNOSTIC_RETAINED_PARTIAL",
+    "work_scope": "bounded_diagnostic_monitoring",
+    "results": "3 retained independent diagnostic reviews; zero scheduled prospective cells. Three separate reviews, not three independent scientific samples. Review 01 found ten new public source releases and 80 returned fixed-corpus release IDs (50 date candidates); new archive candidates could not be retrieved in its rate-limited batch. Review 02 directly identified ten new archive/DOI/tag literals and ten DataCite findable version records. Review 03 rechecked those identities with no new release; old 70-version exact counter coverage improved 55 → 63 → 66, but no complete 80-version rollup was available. The ten new-version literal totals 4,942 views and 70 downloads are separate from version counters (0 and 1), not a synchronized usage total. OpenAIRE/OpenAlex and SWH evidence remained bounded; earlier failures are retained.",
+    "comparison": {
+      "interpretation": "Use the immediate prior comparator recorded for each individual review, with matched identity and field scope only; do not aggregate repeat reviews, compare incompatible cohorts, or infer provider-state transitions from extractor visibility.",
+      "source_records": [
+        {
+          "path": "studies/osf-wa5v8/day6/monitoring/2026-11-29/01-independent-periodic-recheck/record.json",
+          "git_blob_sha": "338e5344ec2315b252da4aea7411a090279d224f"
+        },
+        {
+          "path": "studies/osf-wa5v8/day7/monitoring/2026-11-30/01-independent-periodic-recheck/record.json",
+          "git_blob_sha": "ff966728c90407914cbfd8e4b11e1f3ee2bb8bc2"
+        },
+        {
+          "path": "studies/osf-wa5v8/day7/monitoring/2026-11-30/02-release-propagation-review/record.json",
+          "git_blob_sha": "1a325616ef0cfec3e0e6f75f301f525beb09a5a7"
+        }
+      ]
+    },
+    "limitations": "Original acquisition records and actual invocation clocks are authoritative. This is a retrospective derived daily summary of retained source records, not a replay or new observation. Reported platform counts retain their original scopes and extractor freshness. No unknown total imputed; no sum across repeat reviews. Source paths inside original records remain verbatim and resolve via the migration map.",
+    "acquisition": {
+      "new_acquisition_by_alignment": false,
+      "original_review_count": 3,
+      "original_acquisition_window_utc": null,
+      "window_note": "Exact per-source clocks remain in original receipts; compilation time is not an acquisition window."
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day7/monitoring/2026-11-30/01-independent-periodic-recheck/record.json",
+        "git_blob_sha": "ff966728c90407914cbfd8e4b11e1f3ee2bb8bc2"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/monitoring/2026-11-30/02-release-propagation-review/record.json",
+        "git_blob_sha": "1a325616ef0cfec3e0e6f75f301f525beb09a5a7"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/monitoring/2026-11-30/03-final-independent-review/record.json",
+        "git_blob_sha": "ccb7c920604be58ac17fa2b781cf8efd1fcb82b6"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/README.md",
+        "git_blob_sha": "4084a02597378c153f8d376c038ea33bfc823319"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/authority-review.jsonl",
+        "git_blob_sha": "c7e0c12a156d34d354509808f15705ee57675c49"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/capture-gap-github-batch.json",
+        "git_blob_sha": "ede3341faa7ce5fe79baf1ac46da4cbfd5bc903e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/core-01-20.jsonl",
+        "git_blob_sha": "c5702960284a8bf4f351f5d2ce05be14d3fe4073"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/core-21-40.jsonl",
+        "git_blob_sha": "00d711c6c155a6a44d2801a9f37b9c938c443638"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/core-41-60.jsonl",
+        "git_blob_sha": "2014c2e5a36b3eb3ffaa104881e095693ad87550"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/core-61-70.jsonl",
+        "git_blob_sha": "bd60d7ac503a37aec82830bd7cbe42713a256f52"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/github-01-03.jsonl",
+        "git_blob_sha": "2b1f785abef5b668c58892a5d0b6899c2e40939a"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/github-04-06.jsonl",
+        "git_blob_sha": "913c19be08c29b477822b4b3066550d7837f602c"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/github-07-09.jsonl",
+        "git_blob_sha": "0199acd22f20ea6aaa4a6a32c6eebb0471fc30d3"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/github-10-control.jsonl",
+        "git_blob_sha": "64ed37cac1645f0780ff17cf29197f267540ce6f"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/institutional-interactions.jsonl",
+        "git_blob_sha": "c0bfed59db1c0c18f57de9fbdb483bce8b2c30cb"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/release-and-counter-comparison-derived.json",
+        "git_blob_sha": "e6cc118c918a054bab7f9ea6a753f841da96949a"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/source-identity-01-03.jsonl",
+        "git_blob_sha": "1357fa634aeba119de97d5793a6e574bf2dde40c"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/source-identity-04-07.jsonl",
+        "git_blob_sha": "fd4e307ca7a62c0b7ee0de423755900cda2e42c4"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/source-identity-08-control.jsonl",
+        "git_blob_sha": "6f3d361e3639cc57e8231d843697693c9a4409b1"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/supplementary-1-17.jsonl",
+        "git_blob_sha": "5a88a846eac01738977c2e17cddce09232c97b8d"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/supplementary-18-34.jsonl",
+        "git_blob_sha": "f651a6cfcfc689715435d6cdfdb0632b5d5a98a5"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/supplementary-new-release-archive-candidates.jsonl",
+        "git_blob_sha": "441a6bf7bfb63c8123677a4a1f173c2bd0cee7c7"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/swh-orcid-control.jsonl",
+        "git_blob_sha": "b3714a6d3011dd8394d56ff848da3177dcc18c98"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/zenodo-same-version-01-10.jsonl",
+        "git_blob_sha": "777a7da4c052348f06a64e8c2b79e53f795b0c68"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+        "git_blob_sha": "bcbbe61a2d58659fba3b6e69470bc496e579aa93"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+        "git_blob_sha": "770151269c96f659554860585d0d139f847f3ba5"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+        "git_blob_sha": "0d1ca3ddbaa24be310a1b252a6f2a2974821de72"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/01-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+        "git_blob_sha": "2476f6fda69dddb3f5d6b3ff2271192bffd48705"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/README.md",
+        "git_blob_sha": "1d0ba84de4050731ac38687324466f91435d9e5a"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/authority-review.jsonl",
+        "git_blob_sha": "1313f159cb89fb7c772af533855fba7fee2f76d4"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/concept-archive-pid.jsonl",
+        "git_blob_sha": "066c2ca66c72a1d5618b0f724b330a42c69144e7"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/concept-discovery.jsonl",
+        "git_blob_sha": "8d0e06db02857e0612c77e673a84468d5236bdc8"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/datacite-new-versions.jsonl",
+        "git_blob_sha": "923ee8c8900c87e40269116adb8893e0ccea134a"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/discovery-new-versions.jsonl",
+        "git_blob_sha": "769d21ca7cf643407fb8350693ef5ab542afb6a1"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/github-01-03.jsonl",
+        "git_blob_sha": "581049e63e937036e7e6329132f7e2e5fba7e4b5"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/github-04-06.jsonl",
+        "git_blob_sha": "e57bc1036ab8f19638a264e8003bd1f8fbe6315c"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/github-07-09.jsonl",
+        "git_blob_sha": "d3594ac681425ec98f82bf23976e58261762ae22"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/github-10-control.jsonl",
+        "git_blob_sha": "c374f8559415b640f2c76e439de67c1bdf2bac5c"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/institutional-interactions.jsonl",
+        "git_blob_sha": "5190f85e7064f296d5612d4bb6530a50ec4d02eb"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/source-identity-01-03.jsonl",
+        "git_blob_sha": "f54d88d08ccb6a9d7af32a47d9f03e16a08d73b1"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/source-identity-04-07.jsonl",
+        "git_blob_sha": "75412ac3073ba6abbc299b4228493859434f45cc"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/source-identity-08-control.jsonl",
+        "git_blob_sha": "7ace5bec5a22dd14a985c5a509e50a79568e7b01"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/supplementary-1-17.jsonl",
+        "git_blob_sha": "beac0cb1b4820db5ea13c343430d3f4f678d58ac"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/supplementary-18-34.jsonl",
+        "git_blob_sha": "dd8c8a871ab233d23b3bdab86342ea606e540588"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/swh-orcid-control.jsonl",
+        "git_blob_sha": "dc5230faccb2e8439ac129effb45348aa30fbfae"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/zenodo-direct-new-versions.jsonl",
+        "git_blob_sha": "0361e29b48692b1c7d12c533d16e0ba5c640b202"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/zenodo-new-release-candidates.jsonl",
+        "git_blob_sha": "209d640f7b0b20611c0f7550f1ed90f3dc69a021"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/zenodo-same-version-01-10.jsonl",
+        "git_blob_sha": "98a72c414e61d0c26cf921bc2d7e7a97dd5ca1b0"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/zenodo-same-version-11-25.jsonl",
+        "git_blob_sha": "c66ab2ef612763f8f221ac38a01b34714cc5b4ad"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/zenodo-same-version-26-40.jsonl",
+        "git_blob_sha": "918547ae1ebab935ee706eda87613feb3e55e54f"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/zenodo-same-version-41-55.jsonl",
+        "git_blob_sha": "6f1016f6cf1656847e9cb297520e698cff3bc28a"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/02-release-propagation-review/zenodo-same-version-56-70.jsonl",
+        "git_blob_sha": "709ac9c9f23f5ee4fcedbc0151ae4ede8bfd050b"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/README.md",
+        "git_blob_sha": "0622a692540b39929d2e98c59daff3866280e3d3"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/authority-review.jsonl",
+        "git_blob_sha": "2b05797e43fbbaf8f0b1dd37d434f14e6f24cef0"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/capture-gap.json",
+        "git_blob_sha": "e5097564457a8e549a4cbd99b9f7e9152db40bd9"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/concept-archive-pid.jsonl",
+        "git_blob_sha": "03b9c5afa687b59aaa62754dc15bd6d596c12b4d"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/concept-discovery.jsonl",
+        "git_blob_sha": "982616fad11e410dbd40db1ade1025b387f8eb27"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/datacite-new-versions.jsonl",
+        "git_blob_sha": "d74f514640aac9da6bb2b6c14eef8ffd1af30c81"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/discovery-new-versions.jsonl",
+        "git_blob_sha": "a88f0447027037454bfc281abde8632e63589f34"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/github-1-3.jsonl",
+        "git_blob_sha": "568445788dcdcdb449b413c5e4c75af3837fd499"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/github-10-control.jsonl",
+        "git_blob_sha": "c1c23e960989f18c4337c79a6297592bfe68027a"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/github-4-6.jsonl",
+        "git_blob_sha": "4535a6057d6e1ab71b91ab0c4cc268d0f5e80518"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/github-7-9.jsonl",
+        "git_blob_sha": "ce82f5537ce04703d97309420a6070fd4dbdfac1"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/institutional-interactions.jsonl",
+        "git_blob_sha": "72adfd5ae05928fd4b5b0453c9338778e2891e09"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/supplementary-1-17.jsonl",
+        "git_blob_sha": "e058316852614b979021a3c13438ec91aec3ac68"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/supplementary-18-34.jsonl",
+        "git_blob_sha": "fd4d7836dc734b2f3d0216e9b031cf6896febab0"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/swh-orcid-control.jsonl",
+        "git_blob_sha": "dd2b0b8904c48a29debe3498f402abae7153a40d"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/zenodo-direct-new-versions.jsonl",
+        "git_blob_sha": "01a5297b2a04f741aa5456fa7345caff8e3dd173"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/zenodo-same-version-01-10.jsonl",
+        "git_blob_sha": "32a49f04b1cb9d787b000d1b9ed29d475a6ba89b"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/zenodo-same-version-11-25.jsonl",
+        "git_blob_sha": "a908dbf07db44b7648786acb6e0475f012278e89"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/zenodo-same-version-26-40.jsonl",
+        "git_blob_sha": "c86b77be5ed5a823430ccbd3e69550a824b4da6b"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/zenodo-same-version-41-55.jsonl",
+        "git_blob_sha": "1382f2235b2723ea32d120d9e12edba77085455a"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/2026-11-30/03-final-independent-review/zenodo-same-version-56-70.jsonl",
+        "git_blob_sha": "8b712c46d3471d9f047e28abd31ad1f6f44d20e1"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/monitoring/2026-11-30/01-independent-periodic-recheck/README.md",
+        "git_blob_sha": "0fd485a9ac7a381eef5f0861270feb39e7c40274"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/monitoring/2026-11-30/01-independent-periodic-recheck/precollection-declaration.json",
+        "git_blob_sha": "bb094dec2f8db9b9f77eb83d338c6c58976d468a"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/monitoring/2026-11-30/01-independent-periodic-recheck/record.json",
+        "git_blob_sha": "ff966728c90407914cbfd8e4b11e1f3ee2bb8bc2"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/monitoring/2026-11-30/02-release-propagation-review/README.md",
+        "git_blob_sha": "16ce796f47a4731a3390ec0d1a1d35b5e912e683"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/monitoring/2026-11-30/02-release-propagation-review/precollection-declaration.json",
+        "git_blob_sha": "5ffb7faa8114ab4244deda0968395bdf16d8b3c7"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/monitoring/2026-11-30/02-release-propagation-review/record.json",
+        "git_blob_sha": "1a325616ef0cfec3e0e6f75f301f525beb09a5a7"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/monitoring/2026-11-30/03-final-independent-review/README.md",
+        "git_blob_sha": "091db23183b3548dd449968dfd04e95d6d7b7005"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/monitoring/2026-11-30/03-final-independent-review/precollection-declaration.json",
+        "git_blob_sha": "01c996db75ac6ea18e8d1bc60bcd4cb68f837baf"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/monitoring/2026-11-30/03-final-independent-review/record.json",
+        "git_blob_sha": "ccb7c920604be58ac17fa2b781cf8efd1fcb82b6"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/monitoring/README.md",
+        "git_blob_sha": "046a31c2d7b6824a1d63fbe6726b644ea6130028"
+      }
+    ],
+    "original_presentation": [
+      {
+        "path": "studies/osf-wa5v8/day7/README.md",
+        "git_blob_sha": "85f8adcc9fc8a473376a37c99f8fcdef75d1158f",
+        "commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/summary.json",
+        "git_blob_sha": "97fa3209879c7f985e49cad166f23e36d58922c8",
+        "commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+      },
+      {
+        "path": "studies/osf-wa5v8/day7/evidence/README.md",
+        "git_blob_sha": "3196522e6bdd948c08f847b8c6d32a9b37133420",
+        "commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+      }
+    ],
+    "aligned_at_utc": "2026-12-01T13:49:07.830Z",
+    "source_commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+  },
   "compiled_at_utc": "2026-12-01T13:38:23.622Z",
   "source_tree": "d19982f86bd84f1f84a03b146f67770487d2dba0",
   "source_main_before_path_migration": "7c3bb951020b9cbd4c8a9ba4e0cc7b472082fd90",
