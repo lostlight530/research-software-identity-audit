@@ -14,7 +14,7 @@
 
 ## 2. Daily gate — a day is not a cycle
 
-Derive operational Day N from the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-calendar) (Day 0 = 2026-11-23); no daily owner reassignment is required. Maintain that day's navigation index for the actual gate and any independent cycles, without duplicating evidence. A reporting day alone proves no work and cannot trigger a cycle.
+Derive operational Day N from the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-calendar) (Day 0 = 2026-11-23); no daily owner reassignment is required. Maintain that day's substantive README, derived summary.json and evidence/README.md for the actual gate and any independent cycles, without duplicating canonical cycle evidence. Include actual acquisition windows, per-cycle endpoint/relationship and layer accounting, prior-cycle comparison, supplementary run identity deduplication and source references. A navigation-only README is not a completed daily research package. A reporting day alone proves no work and cannot trigger a cycle.
 
 The approved VSHWK protocol allows a cycle to be initiated by either:
 

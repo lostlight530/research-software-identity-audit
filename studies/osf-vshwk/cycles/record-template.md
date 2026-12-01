@@ -6,7 +6,7 @@
 
 ## Stable path and identity
 
-Recommended future directory pattern: `cycle-YYYY-MM-DD-pacific-NN/`. The date is the America/Los_Angeles reporting-day label only. Keep actual acquisition timestamps in UTC and Asia/Shanghai. Existing historical cycle IDs are not renamed. Link new cycle or custody records from the calendar-derived [operational Day N](../../README.md#shared-daily-workspace-calendar) index; the navigation date does not authorize acquisition.
+Recommended future directory pattern: `cycle-YYYY-MM-DD-pacific-NN/`. The date is the America/Los_Angeles reporting-day label only. Keep actual acquisition timestamps in UTC and Asia/Shanghai. Existing historical cycle IDs are not renamed. Link new cycle or custody records from the calendar-derived [operational Day N](../../README.md#shared-daily-workspace-calendar) workspace, with a substantive day report, derived machine summary and evidence index; the calendar date does not authorize acquisition. Preserve the canonical cycle receipt paths.
 
 ## Required package
 

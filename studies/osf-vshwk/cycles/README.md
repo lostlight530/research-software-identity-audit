@@ -11,7 +11,7 @@
 
 The approved protocol does **not** prescribe a fixed daily schedule, calendar interval, predetermined wave count, or fixed end date. Each cycle is initiated by a relevant public-infrastructure event or a documented full-scope research review. Its reason and manifest version must be recorded before acquisition begins.
 
-A reporting-day label is not an acquisition timestamp. The [shared operational calendar](../../README.md#shared-daily-workspace-calendar) derives Day N automatically from the declared Pacific reporting date, without daily owner reassignment. It is navigation only; the [2026-12-01 reconciliation](../../operational-day-reconciliation-2026-12-01.json) maps original unassigned records to their reporting-day indexes without rewriting cycle evidence. Retain actual source clocks in UTC and Asia/Shanghai; use America/Los_Angeles only as a reporting-day label. Never backdate a cycle or inherit a previous run's source state.
+A reporting-day label is not an acquisition timestamp. The [shared operational calendar](../../README.md#shared-daily-workspace-calendar) derives Day N automatically from the declared Pacific reporting date, without daily owner reassignment. The date label is navigation only; the daily workspaces contain substantive derived comparisons and evidence references. The [2026-12-01 reconciliation](../../operational-day-reconciliation-2026-12-01.json) maps original unassigned records to their reporting-day indexes without rewriting cycle evidence. Retain actual source clocks in UTC and Asia/Shanghai; use America/Los_Angeles only as a reporting-day label. Never backdate a cycle or inherit a previous run's source state.
 
 ## Cycle accounting
 
@@ -92,4 +92,4 @@ The `BLOCKED_ORIGINAL_RECORDS_NOT_AVAILABLE` disposition remains for the Day 1 r
 [Cycle 01](cycle-2026-12-01-pst-01/README.md): owner-requested full-scope review, 22/22 attempts, 2 complete, 16 partial, 4 errors. Four primary checkpoints and supplementary two new scheduled executions; no calendar trigger or historical backfill.
 
 
-Reporting-day indexes: [Day 5](../day5/README.md), [Day 6](../day6/README.md), [Day 7](../day7/README.md), [Day 8](../day8/README.md). These indexes add no cycles.
+Reporting-day research reports and machine summaries: [Day 5](../day5/README.md), [Day 6](../day6/README.md), [Day 7](../day7/README.md), [Day 8](../day8/README.md). These reports add no cycles; the November 29 scoped gate is retained under [Day 6](../day6/gate-review-2026-11-29-pst-02.json) with the [byte-preserving path migration](../../day-package-path-migration-2026-12-01.json).
