@@ -25,3 +25,7 @@
 ## Final independent review 03 — 2026-11-30 Pacific (task-day unassigned)
 
 [Latest diagnostic](monitoring/2026-11-30/03-final-independent-review/README.md) — stable release identities, bounded evidence improvements, zero prospective cells; separate Study 2 cycle 03.
+
+## Independent review — 2026-12-01 Pacific (task-day unassigned)
+
+[Diagnostic](monitoring/2026-12-01/01-independent-periodic-recheck/README.md) — ten source main changes, no release ID change, zero prospective cells. Separate Study 2 review.
