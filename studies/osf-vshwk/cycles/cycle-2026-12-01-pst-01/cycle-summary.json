@@ -309,5 +309,48 @@
     "Minimized literal projections, no full origin HTTP bytes, external extraction dates vary Nov22–Dec1; authority detail Nov22 and list Nov26, no live revision census.",
     "Actions URLs rejected by connector; Zenodo searches extractor 500. No fallback replacement, no researcher retry.",
     "Workflow definition excerpt lacks pinned blob; no new execution verification in primary endpoints. OpenAlex projections include incidental related-work identifiers; no relationship claim about them. ORCID groups and redirect chains unresolved."
-  ]
+  ],
+  "supplementary_execution": {
+    "primary_attempts_unchanged": true,
+    "pinned_workflow_blobs_unchanged": true,
+    "new_scheduled_runs": [
+      {
+        "lineage": "A",
+        "run_id": 46626421705,
+        "head_sha": "92adc361e2fb2648237da77377463527b8e8a85a",
+        "event": "schedule",
+        "conclusion": "success",
+        "successful_jobs": 2,
+        "artifact_id": 15475871647,
+        "digest_recomputed": false
+      },
+      {
+        "lineage": "B",
+        "run_id": 46624782929,
+        "head_sha": "032f1f7043c0aa4dd93c85fa0bf8709c38ed7f4b",
+        "event": "schedule",
+        "conclusion": "success",
+        "successful_jobs": 2,
+        "artifact_id": 15475116559,
+        "digest_recomputed": false
+      }
+    ],
+    "ledgers": [
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/evidence/supplementary-execution.jsonl",
+        "git_blob_sha": "c2c912f25fc254b9a24ba9400332a060b6792d23",
+        "checkpoint_commit": "0ce508e34f2b0cec4106e35dcc775a6341f9643e"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/evidence/supplementary-run-jobs-artifacts.jsonl",
+        "git_blob_sha": "107bfbca9609eef3434e94b7b90a19eef1348203",
+        "checkpoint_commit": "8eb906877b9ff161a5e864cb7bc40f6dc76c7a98"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/evidence/authority-review.jsonl",
+        "git_blob_sha": "efbccfe055f0c5f86095e79b1b7d4818ddfc1ec8",
+        "checkpoint_commit": "635f237f861b090d6371815652e9313c73986f11"
+      }
+    ]
+  }
 }
