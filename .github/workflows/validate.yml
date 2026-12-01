@@ -107,6 +107,11 @@ jobs:
         continue-on-error: true
         run: python -B tools/check_record_paths.py
 
+      - name: Check daily package format and custody (advisory)
+        id: daily_packages
+        continue-on-error: true
+        run: python -B tools/check_daily_packages.py
+
       # Explicitly distinguish a green advisory workflow from all checks passing.
       # Do not turn unstable schemas into a CI gate during baseline convergence.
       - name: Publish every advisory outcome (not an all-pass claim)
@@ -127,6 +132,7 @@ jobs:
           RECORD_PATHS: ${{ steps.record_paths.outcome }}
           HISTORY_INVENTORY: ${{ steps.history_inventory.outcome }}
           TRANSPORT_TESTS: ${{ steps.transport_tests.outcome }}
+          DAILY_PACKAGES: ${{ steps.daily_packages.outcome }}
         run: |
           echo '### Advisory validation outcomes' >> "$GITHUB_STEP_SUMMARY"
           echo 'Workflow success does not imply every advisory step passed.' >> "$GITHUB_STEP_SUMMARY"
@@ -163,6 +169,8 @@ jobs:
           if [ "$RECORD_PATHS" != "success" ]; then degraded=$((degraded + 1)); fi
           echo '| transport_tests | '${TRANSPORT_TESTS}' |' >> "$GITHUB_STEP_SUMMARY"
           if [ "$TRANSPORT_TESTS" != "success" ]; then degraded=$((degraded + 1)); fi
+          echo '| daily_packages | '${DAILY_PACKAGES}' |' >> "$GITHUB_STEP_SUMMARY"
+          if [ "$DAILY_PACKAGES" != "success" ]; then degraded=$((degraded + 1)); fi
           if [ "$degraded" -gt 0 ]; then
             echo "**DEGRADED:** $degraded advisory steps were not successful; inspect individual logs." >> "$GITHUB_STEP_SUMMARY"
             echo "::warning title=ADVISORY_DEGRADED::$degraded advisory checks did not succeed; do not report all tests passing"
