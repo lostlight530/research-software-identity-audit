@@ -77,7 +77,7 @@ A review may involve several classes, but must state them explicitly. Do not cla
 
 ## 5. Current maintenance decisions
 
-- **Protect by responsibility, not by freezing the whole repository.** Frozen contract authority, fixed corpus, baseline cutoff and historical source bytes remain protected; current navigation, metadata pointers, tools, templates and CI remain maintainable. Schedule and prospective observation changes require their own declared gate. See the [daily presentation format](record-path-conventions.md#daily-package-presentation-format-day-1-onward) and [tool lifecycle map](../tools/README.md).
+- **Protect by responsibility, not by freezing the whole repository.** Frozen contract authority, fixed corpus, baseline cutoff and historical source bytes remain protected; current navigation, metadata pointers, tools, templates and CI remain maintainable. Schedule and prospective observation changes require their own declared gate. See the [daily presentation format](record-path-conventions.md#daily-package-presentation-format-day-0-onward) and [tool lifecycle map](../tools/README.md).
 
 - **Retain all existing top-level paths.** The archive consolidation already has a [migration ledger](../history/migrations/path-migration-2026-11-26.csv); a cleaner-looking tree is not grounds to move retained files.
 - **Clarify scope of shared prose.** Root-level references to fixed objects, numerical denominators, baseline cutoff and registered schedule refer to Study 1; Study 2 follows its own approved contract and cycle rules. Neither is changed by this guide.
@@ -88,3 +88,8 @@ A review may involve several classes, but must state them explicitly. Do not cla
 ## 6. Inspection basis and limits
 
 The pre-maintenance inspection is pinned to [main b1ca1b5](https://github.com/lostlight530/research-software-identity-audit/tree/b1ca1b5f89ab84177ad01811ddb8170b9b512c48), Git tree `91544e5b96872ce364d06da8bbcd5b77dec22ba1`: 16 top-level directories, 19 top-level files and 1,358 tracked blob paths in the returned non-truncated recursive tree. This is a dated inventory of Git paths, not a count of independent records, studies, observations, or unique source bytes. It excludes this maintenance change. Root policies and directory entrypoints were inspected; not every historical file body or external source was revalidated. No study day, cycle, release or prospective observation is created.
+
+
+### Current navigation consolidation — 2026-12-01
+
+The current README, documentation map, two study indexes and cycle ledger are consolidated around their owning evidence/contract links. Superseded transition prose is retained at the [pre-cleanup main revision](https://github.com/lostlight530/research-software-identity-audit/tree/ac62fa87d74a8021ddef770a959e84473d5fdd07), not copied into new intermediate Markdown files. Preserve historical reconciliation ledgers, source artifacts, deviations and failed captures; delete a tracked file only when its lack of current or evidentiary role and its dependency/locator disposition are established. No historical evidence or scientific state is changed by this presentation cleanup.

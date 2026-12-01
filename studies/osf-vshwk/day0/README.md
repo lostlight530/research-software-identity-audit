@@ -1,23 +1,19 @@
-# Day 0 — OSF VSHWK — 2026-11-23 America/Los_Angeles
+# Day 0 — OSF AUHJF / VSHWK — 2026-11-23 Pacific
 
-**This page is a daily navigation index.** The canonical research record is [Cycle 01](../cycles/cycle-2026-11-23-pst-01/README.md); no source evidence is copied into this directory.
+## Research status and scope
 
-## Cycle 01 — bounded result
+**CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS** — One independent attempt-closed cycle under manifest v1: 22/22 attempts, 4 complete, 9 partial and 9 endpoint errors; 8 direct, 3 found-link-unverified and 11 not assessed relationship classifications. Five independent error follow-ups and registered/current workflow source crosschecks remain supplementary. Registered v9 and later source blobs differ; this measures version evolution, not a defect.
 
-- **Reporting day:** 2026-11-23 America/Los_Angeles
-- **Precollection intent:** 2026-11-24T07:05:22.196Z UTC
-- **Actual source acquisition:** 2026-11-24T07:07:37.297Z–2026-11-24T07:09:58.002Z UTC (2026-11-24 Asia/Shanghai)
-- **Endpoint accounting:** 22/22 attempted — 4 `RESPONSE_COMPLETE`, 9 `RESPONSE_PARTIAL`, 9 `ENDPOINT_ERROR`
-- **Disposition:** `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS`
+## Results and comparison
 
-The Pacific Day 0 label and the UTC / Asia-Shanghai acquisition date describe different clocks. Keep the original source timestamps; this index does not replace them.
+First retained validated post-amendment cycle; no earlier equivalent Project 490 cycle is used as a quantitative comparator. Registered v9 revisions are historical anchors, not prior-cycle observations.
 
-## Canonical records
+Precollection intent 2026-11-24T07:05:22.196Z; collector window 2026-11-24T07:07:37.297Z – 2026-11-24T07:09:58.002Z UTC (November 24 UTC / Asia-Shanghai). One Project 490 case; eight project-layer and sixteen nested lineage-layer bundles are not independent samples.
 
-- [Cycle 01 report and bounded conclusion](../cycles/cycle-2026-11-23-pst-01/README.md)
-- [Immutable precollection intent](../cycles/cycle-2026-11-23-pst-01/precollection-intent.json)
-- [22-row endpoint outcome index](../cycles/cycle-2026-11-23-pst-01/endpoint-outcome-index.jsonl)
-- [Machine-readable cycle summary](../cycles/cycle-2026-11-23-pst-01/cycle-summary.json)
-- [Retained evidence index](../cycles/cycle-2026-11-23-pst-01/evidence/README.md)
+## Evidence and provenance
 
-Cycle 01 is one Project 490 case with eight project-layer bundles and sixteen nested lineage-layer evidence bundles; the nested bundles are not independent samples. Endpoint-attempt completion does not mean all providers or relationships were verified.
+[Machine summary](summary.json) · [Complete evidence index](evidence/README.md) · [Canonical Cycle 01](../cycles/cycle-2026-11-23-pst-01/README.md) · [Study 1 Day 0](../../osf-wa5v8/day0/README.md).
+
+## Limitations and disposition
+
+Provider-origin HTTP bodies and statuses not retained. Manifest v1 does not independently cover every possible institutional surface. No verified lifecycle execution, workflow archive link, structured live SWH visit or OpenAIRE/OpenAlex workflow link. The source-era nested bundle and conclusion keys differ from later cycles and are projected without reclassification. This later derived day report does not initiate another cycle.

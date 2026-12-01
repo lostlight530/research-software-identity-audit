@@ -16,9 +16,9 @@ release tags as immutable point-in-time snapshots.
 
 ## Publication identities and longitudinal evidence / 出版身份与长期研究证据
 
-**中文**：该软件自身的 concept DOI `10.5281/zenodo.23166490` 与 `v2026.10-control-lifecycle-reconciliation` 的 version DOI `10.5281/zenodo.23839900` 不等同；冻结 OSF 预注册 DOI `10.17605/OSF.IO/5B329` 是另一个独立研究对象；GitHub Release、`CITATION.cff`、`codemeta.json`、归档字节、研究 observation 和 `main` 当前状态必须分别核对；源研究文件和任何阶段展示应保留样本 ID、时间、层级、修订和失败状态，出版不自动证明观察或科学效度
+**中文**：CONTROL 软件系列的 concept DOI `10.5281/zenodo.23166490` 与已有具体版本的 version DOI 不等同；截至 2026-12-01 的有界发行列表核对，最新 GitHub 发行版为 `v2026.11-nov15-identity-reconciliation`，其已有归档身份为 `10.5281/zenodo.24249720`（11 月 26 日保留的证据）。两项 OSF Study Registration DOI（`10.17605/OSF.IO/5B329`、`10.17605/OSF.IO/VSHWK`）及各自 Project DOI 是独立科研对象。GitHub Release、归档字节、机器元数据、实时 main 和研究 observation 必须分别核对，出版不自动证明观察或科学效度。
 
-**English**: Concept DOI `10.5281/zenodo.23166490` identifies the control-software version family; version DOI `10.5281/zenodo.23839900` identifies the archived control-lifecycle release. The OSF preregistration DOI `10.17605/OSF.IO/5B329` is a separate frozen research object. Releases, CFF, CodeMeta, archive bytes, observations and current `main` require separate identity checks. Neither a DOI nor a stage dashboard proves an eligible observation or scientific validity
+**English**: The CONTROL software family concept DOI `10.5281/zenodo.23166490` is distinct from exact version DOIs. The December 1 bounded GitHub release-list review identifies `v2026.11-nov15-identity-reconciliation`; its documented archive DOI `10.5281/zenodo.24249720` comes from retained November 26 registry representations, not a new origin census or byte verification. The October 31 version retains its own DOI `10.5281/zenodo.23839900`. Cite each of the two separate OSF Study Registrations and associated Projects by its own identity; see [citation guidance](scholarly/CITATION.md). A tag, archive, CFF/CodeMeta pointer, observation and live main are distinct. Preserve sample/case, layer, version, clocks and failures under the applicable independent contract.
 
 ## Existing archive
 

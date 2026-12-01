@@ -10,7 +10,7 @@ This is **Pair 2** in the [2026-11-26 OSF Project–Registration crosswalk](../o
 - The owner-confirmed AUHJF Project Description is mirrored **verbatim** in [public-project-description.md](public-project-description.md)
 - That preserved OSF Project Description snapshot retains its stated historical focal case (WorkflowHub 2347 v2) and three-wave wording. It is project-level text, **not** the current VSHWK protocol authority. The supplied DataCite Commons Work listing separately presents an AUHJF Project DOI description naming Project 490 and lineages 2332 v9 / 2334 v9 while retaining the three-wave phrase. The two descriptions are distinct source representations; their field-level relationship and synchronization time are unknown. Preserve the original OSF text and see the [dated pair/metadata crosswalk](../osf-object-pairing-crosswalk-2026-11-26.md).
 - **Current protocol authority:** VSHWK approved amendment [Schema Response 6afdcc7108de91a0f0cefd6c](https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/), submitted 2026-11-18T18:58:20.050020Z, `reviews_state=approved`
-- **Latest registration-page metadata update:** OSF API `date_modified=2026-11-24T12:00:17.626133Z` (2026-11-24 20:00:17.626 Asia/Shanghai); this descriptive metadata update does not replace or amend the approved Schema Response
+- **Retained November 24 registration-page metadata update:** OSF API `date_modified=2026-11-24T12:00:17.626133Z` (2026-11-24 20:00:17.626 Asia/Shanghai); this descriptive metadata update does not replace or amend the approved Schema Response
 - Original VSHWK response `6af56f49221ba1b47e9f7490` and its 2347 v2 framing remain registration history; the approved amendment governs current prospective collection
 - The supplied DataCite Commons VSHWK Work description also retains the earlier three-wave phrase. DataCite Work descriptions and OSF registration-page descriptions are descriptive metadata, not Schema Responses; the approved response above controls the current protocol.
 
@@ -63,32 +63,24 @@ This Study 2 namespace is inside the existing CONTROL repository. It is not a tw
 
 ## Daily workspace index
 
-- [Day 0 — 2026-11-23 Pacific](day0/README.md) → Cycle 01
-- [Day 1 — 2026-11-24 Pacific](day1/README.md) → historical Cycle 02 custody gap; original acquisition records remain unavailable
-- [Day 2 — 2026-11-25 Pacific](day2/README.md) → newly initiated, independent full-scope cycle
+Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-calendar) and [common presentation format](../../docs/record-path-conventions.md#daily-package-presentation-format-day-0-onward); Day labels are operational navigation, not cycle triggers. Canonical acquisition/evidence stays under `cycles/`.
 
-Derive Day N from the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-calendar); no new daily owner assignment is required. The calendar label itself is navigation only. Completed day packages include substantive reports, derived summaries and evidence indexes. The canonical protocol remains in `contract/`; canonical acquisition, endpoint and evidence records remain under `cycles/`. The Day 1 index does not create a validated cycle, and Day 2 does not replace its missing historical records.
+| Day | Pacific reporting date | Report / machine summary | Recorded scope |
+| --- | --- | --- | --- |
+| 0 | 2026-11-23 | [Report](day0/README.md) · [Summary](day0/summary.json) | Cycle 01 (4 complete / 9 partial / 9 errors) |
+| 1 | 2026-11-24 | [Report](day1/README.md) · [Summary](day1/summary.json) | Historical custody gap; attempts unknown; no validated cycle |
+| 2 | 2026-11-25 | [Report](day2/README.md) · [Summary](day2/summary.json) | Independent cycle 01 |
+| 3 | 2026-11-26 | [Report](day3/README.md) · [Summary](day3/summary.json) | Blocked capture attempt 01; separate cycles 02 and 03 |
+| 4 | 2026-11-27 | [Report](day4/README.md) · [Summary](day4/summary.json) | Independent cycle 01 and supplementary evidence |
+| 5 | 2026-11-28 | [Report](day5/README.md) · [Summary](day5/summary.json) | Two independent cycles 01 and 02 |
+| 6 | 2026-11-29 | [Report](day6/README.md) · [Summary](day6/summary.json) | Cycle 01 and separate continuation gate |
+| 7 | 2026-11-30 | [Report](day7/README.md) · [Summary](day7/summary.json) | Three independent cycles 01–03 |
+| 8 | 2026-12-01 | [Report](day8/README.md) · [Summary](day8/summary.json) | Independent cycle 01 |
 
 ## Operational entrypoints
 
-1. [Contract authority and state rules](contract/README.md)
-2. [Eight-layer / 22-endpoint scope crosswalk](contract/endpoint-scope-crosswalk.md)
-3. [Immutable endpoint manifest v1](contract/endpoints-v1.json)
-4. [Prospective cycle ledger and SOP](cycles/README.md)
-5. [Reusable cycle record template](cycles/record-template.md)
-6. [Day 0 index and Cycle 01 report](day0/README.md)
-7. [Day 1 index and historical custody-gap record](day1/README.md)
-8. [Day 2 index and independent Cycle 2026-11-25 report](day2/README.md)
+- [Contract and authority](contract/README.md), [eight-layer scope](contract/endpoint-scope-crosswalk.md), [immutable endpoint manifest v1](contract/endpoints-v1.json).
+- [Canonical cycle ledger](cycles/README.md), [cycle template](cycles/record-template.md), [daily research template](daily-research-template.md), [capture-gap procedure](capture-gaps/README.md).
+- [Historical calendar reconciliation](../operational-day-reconciliation-2026-12-01.json) and [path migration](../day-package-path-migration-2026-12-01.json) preserve original labels and canonical cycle identities. Day 1 remains a custody gap; Day 2 does not replace it. Supplementary attempts are not primary outcomes.
 
-- [Day 3 — 2026-11-26 Pacific](day3/README.md) — independent cycle 03, separate from earlier same-date cycles.
-
-- [Day 4 — 2026-11-27 Pacific](day4/README.md) — independent documented full-scope cycle; separate execution follow-ups.
-
-- [Day 5 — 2026-11-28 Pacific](day5/README.md) — independent full-scope cycle and supplementary execution checks.
-
-
-- [Day 6 — 2026-11-29 Pacific](day6/README.md) — independent cycle 01 and separate gate.
-- [Day 7 — 2026-11-30 Pacific](day7/README.md) — three independent cycles.
-- [Day 8 — 2026-12-01 Pacific](day8/README.md) — independent cycle 01.
-
-The [dated operational reconciliation](../operational-day-reconciliation-2026-12-01.json) preserves original cycle identities and acquisition records. The [path migration](../day-package-path-migration-2026-12-01.json) relocates the November 29 scoped gate to Day 6; canonical cycle paths remain unchanged. Day 5–8 summaries distinguish repeat receipts from distinct executions.
+[Prior expanded navigation](https://github.com/lostlight530/research-software-identity-audit/blob/ac62fa87d74a8021ddef770a959e84473d5fdd07/studies/osf-vshwk/README.md) remains available at its source revision.

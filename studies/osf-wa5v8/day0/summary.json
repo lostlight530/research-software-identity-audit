@@ -1,0 +1,236 @@
+{
+  "schema_version": "1.0",
+  "record_class": "DERIVED_DAILY_RESEARCH_SUMMARY_NOT_NEW_ACQUISITION",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_0",
+  "reporting_day": "2026-11-23",
+  "reporting_timezone": "America/Los_Angeles",
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "DIAGNOSTIC_RETAINED_PARTIAL",
+    "work_scope": "bounded_diagnostic_monitoring_with_separate_followup",
+    "results": "One bounded diagnostic and a separate additive seven-attempt failure-custody follow-up. Eleven repository HEADs changed versus November 22; no new published release, no open PR. Matched 70-version views-field literals 4,409 → 4,464 (+55), downloads-field 62 → 62. Ten exact DataCite DOI representations findable. Initial supplementary cohort 26 content returns / 8 connector errors; seven additional follow-up attempts all connector errors, without reconstructing original missing reasons. Zero prospective cells.",
+    "comparison": {
+      "interpretation": "Compare the exact same 70 version IDs with the November 22 retained comparator; views-field +55, downloads-field unchanged. The initial 34-surface cohort and seven later follow-up attempts are different accounting scopes. Do not infer unique visitors, provider-state transition or adoption.",
+      "source_records": [
+        {
+          "path": "history/diagnostics/2026-11-22/01-periodic-identity-infrastructure-recheck/summary.json",
+          "git_blob_sha": "7777d0f51f762cd85023d0b56fb15dd53603daac"
+        }
+      ]
+    },
+    "limitations": "Retained connector/extractor representations, not provider-origin HTTP bodies or exact server receipt clocks. OpenAIRE/OpenAlex unknown, ORCID structured counts unknown, SWH live visit unverified. November 24 Asia/Shanghai source folder is an original label, not a Pacific Day 1 record. Follow-up is not an independent daily diagnostic.",
+    "acquisition": {
+      "new_acquisition_by_alignment": false,
+      "original_review_count": 1,
+      "original_acquisition_window_utc": {
+        "start": "2026-11-23T16:13:17.652Z",
+        "end": "2026-11-23T16:24:26.422Z",
+        "precision": "collector invocation envelope"
+      },
+      "window_note": "Separate follow-up UTC window is retained in its source record; no merged continuous window."
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day0/monitoring/2026-11-24/01-periodic-identity-infrastructure-recheck/summary.json",
+        "git_blob_sha": "0db4b9103e777e8524c8ad4fb4a1c15792f1a8b4"
+      },
+      {
+        "path": "studies/osf-wa5v8/day0/monitoring/2026-11-24/02-supplementary-failure-custody-reconciliation/record.json",
+        "git_blob_sha": "c974e724a340df07c9268d3aaf0824c2c9dc9955"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/osf-wa5v8/day0/evidence/2026-11-24/01-periodic-identity-infrastructure-recheck/README.md",
+        "git_blob_sha": "f0e08b8d33f58fbeadb63d5d531105a525ab28ac"
+      },
+      {
+        "path": "studies/osf-wa5v8/day0/evidence/2026-11-24/01-periodic-identity-infrastructure-recheck/datacite-ten-doi.jsonl",
+        "git_blob_sha": "1592c4a81c28fce0039bcf32c737bdc06780c583"
+      },
+      {
+        "path": "studies/osf-wa5v8/day0/evidence/2026-11-24/01-periodic-identity-infrastructure-recheck/github-11-main-pr-release.jsonl",
+        "git_blob_sha": "12da0ebe6d6526bf784e5880ade853c3292ee70d"
+      },
+      {
+        "path": "studies/osf-wa5v8/day0/evidence/2026-11-24/01-periodic-identity-infrastructure-recheck/partial-platforms-and-public-interactions.jsonl",
+        "git_blob_sha": "ce69839a0ac0b5163d67fef93c4e28ec07592046"
+      },
+      {
+        "path": "studies/osf-wa5v8/day0/evidence/2026-11-24/01-periodic-identity-infrastructure-recheck/supplementary-34-source-attempts.jsonl",
+        "git_blob_sha": "e396920089f09586cc9ce1615b1a2fe1ddae5259"
+      },
+      {
+        "path": "studies/osf-wa5v8/day0/evidence/2026-11-24/01-periodic-identity-infrastructure-recheck/zenodo-70-version-rows.jsonl",
+        "git_blob_sha": "6d5970ec8fd0247891ca8adcf8924ed210a0a96e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day0/evidence/2026-11-24/02-supplementary-failure-custody-reconciliation/README.md",
+        "git_blob_sha": "b5a796abde24e82646282fd49fb81e5652eceb3f"
+      },
+      {
+        "path": "studies/osf-wa5v8/day0/evidence/2026-11-24/02-supplementary-failure-custody-reconciliation/source-attempts.jsonl",
+        "git_blob_sha": "945558da357387f7f4f8c068e7fda4c022b1d86a"
+      },
+      {
+        "path": "studies/osf-wa5v8/day0/monitoring/2026-11-24/01-periodic-identity-infrastructure-recheck/README.md",
+        "git_blob_sha": "55fcc636f300483d04de6aa2495e4ede52da0b65"
+      },
+      {
+        "path": "studies/osf-wa5v8/day0/monitoring/2026-11-24/01-periodic-identity-infrastructure-recheck/record.json",
+        "git_blob_sha": "78456769f962c219cc1d3a8c4b5e39e0c0ce96ab"
+      },
+      {
+        "path": "studies/osf-wa5v8/day0/monitoring/2026-11-24/01-periodic-identity-infrastructure-recheck/summary.json",
+        "git_blob_sha": "0db4b9103e777e8524c8ad4fb4a1c15792f1a8b4"
+      },
+      {
+        "path": "studies/osf-wa5v8/day0/monitoring/2026-11-24/02-supplementary-failure-custody-reconciliation/README.md",
+        "git_blob_sha": "094739707e15105c61745d86f0a23709c3b6f6fb"
+      },
+      {
+        "path": "studies/osf-wa5v8/day0/monitoring/2026-11-24/02-supplementary-failure-custody-reconciliation/record.json",
+        "git_blob_sha": "c974e724a340df07c9268d3aaf0824c2c9dc9955"
+      },
+      {
+        "path": "studies/osf-wa5v8/day0/monitoring/README.md",
+        "git_blob_sha": "0c00b28791ef603ae80c3d984caa367f2b086e00"
+      }
+    ],
+    "original_presentation": [
+      {
+        "path": "studies/osf-wa5v8/day0/README.md",
+        "git_blob_sha": "78bbf5dfc683050c0451fc3e6458a1855518c286",
+        "commit": "ac62fa87d74a8021ddef770a959e84473d5fdd07"
+      },
+      {
+        "path": "studies/osf-wa5v8/day0/evidence/README.md",
+        "git_blob_sha": "d1145c37ef15710849551ef9e01bf11966c64242",
+        "commit": "ac62fa87d74a8021ddef770a959e84473d5fdd07"
+      }
+    ],
+    "aligned_at_utc": "2026-12-01T14:50:01.983Z",
+    "source_commit": "ac62fa87d74a8021ddef770a959e84473d5fdd07"
+  },
+  "prospective_cells_added": 0,
+  "diagnostic_reviews": [
+    {
+      "source_record": {
+        "path": "studies/osf-wa5v8/day0/monitoring/2026-11-24/01-periodic-identity-infrastructure-recheck/summary.json",
+        "git_blob_sha": "0db4b9103e777e8524c8ad4fb4a1c15792f1a8b4"
+      },
+      "original_source_date_asia_shanghai": "2026-11-24",
+      "source_capture_window_utc": [
+        "2026-11-23T16:13:17.652Z",
+        "2026-11-23T16:24:26.422Z"
+      ],
+      "reported_metrics": {
+        "github": {
+          "main_heads_checked": 11,
+          "changed_heads_from_nov22": 11,
+          "open_prs_checked": 11,
+          "open_pr_total": 0,
+          "new_published_releases_since_nov22": 0,
+          "latest_fixed_corpus_tag": "v2026.11-twenty-day-evidence-checkpoint",
+          "control_latest_tag": "v2026.11-nov15-identity-reconciliation"
+        },
+        "zenodo": {
+          "scope": "the exact same 70 version-record IDs observed 2026-11-22, not preregistered cells",
+          "exact_id_and_doi_matches": 70,
+          "previous_version_views_sum": 4409,
+          "current_version_views_sum": 4464,
+          "delta_version_views": 55,
+          "previous_version_downloads_sum": 62,
+          "current_version_downloads_sum": 62,
+          "delta_version_downloads": 0,
+          "old_60_prior_views": 4397,
+          "old_60_current_views": 4447,
+          "new_10_prior_views": 12,
+          "new_10_current_views": 17,
+          "unique_visitors_not_calculated": true
+        },
+        "datacite": {
+          "same_new_nov20_doi_keys": 10,
+          "exact_doi_matched": 10,
+          "findable": 10,
+          "observed_new_doi_this_run": 0
+        },
+        "openaire": {
+          "same_new_nov20_doi_query_attempts": 10,
+          "current": "UNKNOWN_CONNECTOR_TIMEOUT",
+          "prior_2026_11_22": "QUERY_POSITIVE_10",
+          "absence_inferred": false
+        },
+        "openalex": {
+          "new_version_exact_doi_probe": "UNKNOWN_SOURCE_NOT_AVAILABLE",
+          "author_surface": "CONNECTOR_ERROR",
+          "no_absence_inference": true
+        },
+        "orcid": {
+          "public_works_content_returned": true,
+          "current_structured_work_groups": null,
+          "current_structured_summary_count": null,
+          "state": "PARTIAL"
+        },
+        "software_heritage": {
+          "origin_attempts": 10,
+          "documentation_or_example_extractions": 3,
+          "connector_errors": 7,
+          "live_structured_visits_verified": 0,
+          "state": "PARTIAL_UNKNOWN"
+        },
+        "supplementary_34": {
+          "source_locator_attempts": 34,
+          "connector_content_returned": 26,
+          "connector_errors": 8,
+          "transport_state_changed_surfaces": [
+            "OSF Registries",
+            "OpenAIRE"
+          ],
+          "provider_http_statuses_verified": 0,
+          "software_adoption_inferred": false
+        },
+        "openebench": {
+          "previous_api_timestamp": "2026-11-21T23:09:15.895324023Z",
+          "current_api_timestamp": "2026-11-22T23:08:32.784636089Z",
+          "description_changed": false,
+          "credits_length": 0,
+          "publications_length": 0,
+          "repositories_length": 0,
+          "synchronization_execution_proven": false
+        },
+        "external_interactions": {
+          "rsd_1870": "closed_unchanged",
+          "rsd_1871": "closed_unchanged",
+          "rse_498": "open_unmerged_unchanged",
+          "rs07_261": "merged_unchanged"
+        },
+        "provenance_limitations": [
+          "Public provider data passed through connector/extractor; provider origin HTTP body bytes and independent HTTP status receipts are not retained",
+          "Connector batch timestamps are not the provider's first publication, indexing, or ingestion time",
+          "OpenAIRE and OpenAlex connector errors do not establish discovery absence",
+          "SWH documentation examples are not real structured visit receipts",
+          "Platform/surface attempt rows overlap and are not unique scientific objects or research cells",
+          "Version views are not unique people or evidence of adoption"
+        ]
+      },
+      "disposition": "RECORD_REAL_GITHUB_AND_ZENODO_COUNTER_CHANGE_KEEP_PARTIAL_AND_UNKNOWN_NO_CODE_CORRECTION_NO_PROSPECTIVE_DATASET_START"
+    }
+  ],
+  "separate_followup": {
+    "source_record": {
+      "path": "studies/osf-wa5v8/day0/monitoring/2026-11-24/02-supplementary-failure-custody-reconciliation/record.json",
+      "git_blob_sha": "c974e724a340df07c9268d3aaf0824c2c9dc9955"
+    },
+    "capture_window_utc": [
+      "2026-11-23T16:39:19.236Z",
+      "2026-11-23T16:39:21.308Z"
+    ],
+    "source_attempts": 7,
+    "connector_errors": 7,
+    "original_error_reasons_reconstructed": false
+  },
+  "new_acquisition": false
+}

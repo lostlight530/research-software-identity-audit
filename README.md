@@ -958,34 +958,22 @@ For avoidance of doubt:
 
 That boundary is intentional and should remain explicit throughout the project lifecycle.
 
-## October 10 research-state reconciliation (diagnostic, not prospective)
+## Historical research and evidence
 
-This repository's current supplementary records are deliberately separated by **evidence role**, and do not add a new fixed software object or new preregistered infrastructure layer:
+<a id="october-10-research-state-reconciliation-diagnostic-not-prospective"></a>
+<a id="october-10-final-documentary-and-institutional-closeout"></a>
+<a id="october-14-diagnostic-records"></a>
+<a id="october-14-evening-new-release-propagation"></a>
+<a id="october-15-morning-diagnostic-recheck"></a>
 
-- [Zenodo October 10 source diagnostic](history/diagnostics/2026-10-10/01-zenodo-surge-recheck/README.md) — original 11-concept source capture retained with source identity.
-- [Zenodo independent 32-version recheck](history/diagnostics/2026-10-10/02-reconciliation/README.md) — separate reviewer, full version enumeration, version-summed **1,813 fixed-ten views / 7 downloads**, separately reported **51 control views**, and unresolved RS07 attached-family aggregate conflict (`186` vs version sum `85`).
-- [October 10 institutional public-status ledger](scholarly/infrastructure-review-2026-10-10.md) — RSD, SciCrunch RRID, rseng, DataCite/Zenodo, OSF, ORCID, OpenAlex and bounded SWH/OpenAIRE outcomes. **RRID SCR_029105 is now publicly searchable**; earlier pending status remains historically recorded.
-- [Supplementary Zenodo counting discipline](schema/counting-rules.md#supplementary-zenodo-version-family-reconciliation-2026-10-10) — no cross-version unique-person summation, no aggregate double-counting, no inferred version-level interval without comparable earlier version rows.
+Historical diagnostic counts, source representations, failure states and dated closeouts are maintained in their owning records rather than repeated as current README status:
 
-All October 10 records are **diagnostic/exploratory**, not eligible new-release timepoints. The OSF Registration remains frozen; the prospective window has **not** been evidenced as started. Public registry/DOI appearance does **not** prove institutional endorsement, scientific adoption, or a particular visitor/referrer/aggregation mechanism. Historical source and independent reviewer records have distinct authorship and provenance.
+- [Historical diagnostics](history/diagnostics/README.md) and [retained evidence](history/evidence/README.md) — October 10, October 14–15 and subsequent pre-eligibility reviews, with their original source and comparator boundaries.
+- [Scholarly identity and archive reviews](scholarly/README.md) — exact release/DOI reconciliations and bounded public institutional interactions, not endorsement or adoption claims.
+- [Historical documentation](history/documentation/README.md) and [repository inventories](history/repository-inventory/README.md) — pinned source-tree and governance history, not present-tense research observations.
+- [Current independent study workspaces](studies/README.md) — Day 0 onward, distinct scientific contracts and evidence.
 
-## October 10 final documentary and institutional closeout
-
-The dated [October 10 final closeout](scholarly/closeout-review-2026-10-10.md) records a bounded repository contract/document audit, renewed institution-facing public status, external-source ownership, all ten **read-only** research template checks, and unresolved evidence limits. Supporting ledgers: [public scholarly-infrastructure review](scholarly/infrastructure-review-2026-10-10.md), [Zenodo 32-version reconciliation](history/diagnostics/2026-10-10/02-reconciliation/README.md), and [release identity policy](RELEASE_POLICY.md).
-
-The external rseng PR #498 is **not** a merged upstream record; local GitHub documentation merges cannot substitute for that maintainer's decision. The research-control repository remains outside the fixed ten-object corpus. No new eligible release, operational schedule, prospective observation, scientific-impact claim or new registration is created by this documentation closeout.
-
-## October 14 diagnostic records
-
-[Midnight](history/diagnostics/2026-10-14/03-midnight-facility-recheck/README.md), [morning](history/diagnostics/2026-10-14/04-morning-facility-recheck/README.md), and [noon user pages](history/diagnostics/2026-10-14/05-noon-user-pages/README.md) retain separate source and time semantics. Forty fixed-family DOI routes resolve to ten OpenAlex Works in the morning capture. These records add no eligible prospective timepoint or fixed-corpus object
-
-## October 14 evening new-release propagation
-
-[Evening diagnostics and new-version evidence](history/diagnostics/2026-10-14/06-evening-facility-recheck/README.md) preserve ten new public releases, 72 findable DOIs, 15 ORCID groups / 85 sources and 43 enumerated versions; user pages and independent captures remain separate
-
-## October 15 morning diagnostic recheck
-
-[Full morning record](history/diagnostics/2026-10-15/01-morning-facility-recheck/README.md) retains 27 author-query Works, 84 ORCID source summaries, 72 DOI records and source-specific counter reconciliation; earlier captures remain dated
+The [superseded expanded historical navigation](https://github.com/lostlight530/research-software-identity-audit/blob/ac62fa87d74a8021ddef770a959e84473d5fdd07/README.md) remains available at its exact Git revision. No dated evidence was deleted or reclassified.
 
 ## Second independently preregistered workflow study (separate contract)
 

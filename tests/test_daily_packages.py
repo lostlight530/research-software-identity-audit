@@ -5,7 +5,7 @@ import subprocess
 import tempfile
 import unittest
 
-from tools.check_daily_packages import git_blob, verify_source_ref, presentation_errors, cycle_projection_errors
+from tools.check_daily_packages import git_blob, verify_source_ref, presentation_errors, cycle_projection_errors, structured_source_refs
 
 
 class DailyPackageTests(unittest.TestCase):
@@ -67,6 +67,32 @@ class DailyPackageTests(unittest.TestCase):
         d = self.presentation()
         d["aligned_at_utc"] = "2026-12-01T00:00:00Z"
         self.assertTrue(presentation_errors(d))
+
+    def test_recursive_reference_discovery(self):
+        a = {"path": "first.json", "git_blob_sha": "a"*40}
+        b = {"path": "nested.json", "git_blob_sha": "b"*40, "commit": "c"*40}
+        summary = {"daily_package": {"source_records": [a]},
+                   "projection": [{"source": b}, {"repeated": a}, {"path": "not-a-blob-ref"}]}
+        self.assertEqual(list(structured_source_refs(summary)), [a, b, a])
+
+    def test_day0_legacy_projection_preserves_source_fields(self):
+        day = "2026-11-23"
+        cid = "cycle-" + day + "-pst-01"
+        folder = "studies/osf-vshwk/cycles/" + cid
+        source = {"cycle_id": cid, "logical_day": {"date": day},
+                  "expected_endpoints": 22, "primary_endpoint_attempts": 22,
+                  "unattempted_endpoint_ids": [],
+                  "primary_retrieval_statuses": {"RESPONSE_COMPLETE": 4, "RESPONSE_PARTIAL": 9, "ENDPOINT_ERROR": 9},
+                  "relationship_verification_statuses": {"VERIFIED_DIRECT_LINK": 8, "RECORD_FOUND_LINK_UNVERIFIED": 3, "NOT_ASSESSED": 11},
+                  "capture_window_utc": ["a", "b"], "per_layer_classification": [],
+                  "nested_lineage_level_bundles": [{"lineage": "A", "state": "ATTEMPTED_PARTIAL"}],
+                  "study_units": {}, "conclusion": "CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS"}
+        ref = self.write(folder + "/cycle-summary.json", json.dumps(source))
+        projection = dict(source, summary=ref, not_queried_endpoints=0,
+                          nested_lineage_layer_classification=source["nested_lineage_level_bundles"],
+                          disposition=source["conclusion"])
+        self.assertEqual(cycle_projection_errors(self.root, projection, day, {ref["path"]}), [])
+        self.assertTrue(cycle_projection_errors(self.root, dict(projection, nested_lineage_layer_classification=[]), day, {ref["path"]}))
 
     def test_cycle_projection_and_inventory(self):
         day = "2026-12-02"

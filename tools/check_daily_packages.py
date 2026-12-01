@@ -48,6 +48,18 @@ def verify_source_ref(root, ref):
     return "VERIFIED_CURRENT", p
 
 
+def structured_source_refs(value):
+    """Enumerate explicit repository path/blob references, including nested projections."""
+    if isinstance(value, dict):
+        if "path" in value and "git_blob_sha" in value:
+            yield value
+        for child in value.values():
+            yield from structured_source_refs(child)
+    elif isinstance(value, list):
+        for child in value:
+            yield from structured_source_refs(child)
+
+
 def presentation_errors(d):
     """Fresh closure and later reconciliation share a format, not a clock."""
     errors = []
@@ -90,6 +102,12 @@ def cycle_projection_errors(root, cycle, reporting_day, inventory):
     errors = []
     if actual.get("cycle_id") != cid or actual.get("logical_day", {}).get("date") != reporting_day:
         errors.append(f"{cid}: canonical identity/date mismatch")
+    # The original Day 0 cycle predates the later summary envelope. Read its
+    # original fields without rewriting the canonical record or reclassifying it.
+    if cid == "cycle-2026-11-23-pst-01":
+        actual = dict(actual, not_queried_endpoints=len(actual["unattempted_endpoint_ids"]),
+                      nested_lineage_layer_classification=actual["nested_lineage_level_bundles"],
+                      disposition=actual["conclusion"])
     for key in ("expected_endpoints", "primary_endpoint_attempts", "not_queried_endpoints",
                 "primary_retrieval_statuses", "relationship_verification_statuses",
                 "capture_window_utc", "per_layer_classification",
@@ -121,8 +139,8 @@ def main():
 
     for study, (sid, project) in STUDIES.items():
         study_root = ROOT / "studies" / study
-        days = {int(p.name[3:]): p for p in study_root.iterdir() if p.is_dir() and re.fullmatch(r"day[1-9][0-9]*", p.name)}
-        require(set(range(1, 9)) <= set(days), f"{study}: missing reconciled Day 1–8")
+        days = {int(p.name[3:]): p for p in study_root.iterdir() if p.is_dir() and re.fullmatch(r"day(?:0|[1-9][0-9]*)", p.name)}
+        require(set(range(9)) <= set(days), f"{study}: missing reconciled Day 0–8")
         for n, day in sorted(days.items()):
             context = f"{study}/day{n}"
             local = {p.relative_to(day).as_posix() for p in day.rglob("*") if p.is_file()}
@@ -156,7 +174,12 @@ def main():
                 for p in inventory:
                     relative = Path(os.path.relpath(ROOT / p, day / "evidence")).as_posix()
                     require(f"]({relative})" in evidence, f"{context}: evidence link missing {p}")
+                # Keep explicit envelope validation even when a malformed row
+                # lacks one of the two keys required by recursive discovery.
                 for ref in d["source_records"] + d["source_inventory"] + d["comparison"]["source_records"] + d["original_presentation"]:
+                    if not isinstance(ref, dict) or not {"path", "git_blob_sha"} <= set(ref):
+                        ref_check(ref, context)
+                for ref in structured_source_refs(summary):
                     ref_check(ref, context)
                 if study == "osf-wa5v8":
                     require(summary.get("prospective_cells_added") == 0 if n <= 8 else True, f"{context}: historical prospective-cell drift")
