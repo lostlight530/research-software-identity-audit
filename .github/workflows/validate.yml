@@ -17,8 +17,9 @@ jobs:
         uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
-          # PR merge ref plus its base parent, for offline comparison of new paths.
-          fetch-depth: 2
+          # Daily provenance pins may be older than the PR base parent.
+          # Full reachable history enables offline verification of exact commit:path blobs.
+          fetch-depth: 0
       - name: Set up Python
         uses: actions/setup-python@v7.1.0
         with:
@@ -110,7 +111,9 @@ jobs:
       - name: Check daily package format and custody (advisory)
         id: daily_packages
         continue-on-error: true
-        run: python -B tools/check_daily_packages.py
+        run: |
+          python -B -m unittest discover -s tests -p "test_daily_packages.py" -v
+          python -B tools/check_daily_packages.py
 
       # Explicitly distinguish a green advisory workflow from all checks passing.
       # Do not turn unstable schemas into a CI gate during baseline convergence.
