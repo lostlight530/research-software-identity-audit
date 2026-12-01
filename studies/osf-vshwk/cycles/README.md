@@ -84,3 +84,7 @@ The `BLOCKED_ORIGINAL_RECORDS_NOT_AVAILABLE` disposition remains for the Day 1 r
 ## Independent review 03 — 2026-11-30 Pacific (task-day unassigned)
 
 [Cycle](cycle-2026-11-30-pst-03/README.md): owner-requested final review after #171; 22/22 attempted, {"RESPONSE_COMPLETE":2,"RESPONSE_PARTIAL":16,"ENDPOINT_ERROR":4}; three verified checkpoints. YAML-aware connector interpretation prevents two prior parser failures without overwriting them. No calendar trigger or backfill.
+
+## Independent review — 2026-12-01 Pacific (task-day unassigned)
+
+[Cycle 01](cycle-2026-12-01-pst-01/README.md): owner-requested full-scope review, 22/22 attempts, 2 complete, 16 partial, 4 errors. Four primary checkpoints and supplementary two new scheduled executions; no calendar trigger or historical backfill.
