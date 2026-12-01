@@ -77,7 +77,7 @@ A review may involve several classes, but must state them explicitly. Do not cla
 
 ## 5. Current maintenance decisions
 
-- **Protect by responsibility, not by freezing the whole repository.** Frozen contract authority, fixed corpus, baseline cutoff and historical source bytes remain protected; current navigation, metadata pointers, tools, templates and CI remain maintainable. Schedule and prospective observation changes require their own declared gate. See the [daily presentation format](record-path-conventions.md#daily-package-presentation-format-day-1-onward) and [tool lifecycle map](../tools/README.md).
+- **Protect by responsibility, not by freezing the whole repository.** Frozen contract authority, fixed corpus, baseline cutoff and historical source bytes remain protected; current navigation, metadata pointers, tools, templates and CI remain maintainable. Schedule and prospective observation changes require their own declared gate. See the [daily presentation format](record-path-conventions.md#daily-package-presentation-format-day-0-onward) and [tool lifecycle map](../tools/README.md).
 
 - **Retain all existing top-level paths.** The archive consolidation already has a [migration ledger](../history/migrations/path-migration-2026-11-26.csv); a cleaner-looking tree is not grounds to move retained files.
 - **Clarify scope of shared prose.** Root-level references to fixed objects, numerical denominators, baseline cutoff and registered schedule refer to Study 1; Study 2 follows its own approved contract and cycle rules. Neither is changed by this guide.
