@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "record_class": "diagnostic_monitoring_only",
+  "task_day": "UNASSIGNED_INDEPENDENT_REVIEW",
+  "reporting_day": "2026-12-01",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-12-01T12:37:36.746Z",
+  "base": "e564d1ecbcaede4c682705256c53706a873d36f7",
+  "owner_request": "Owner requested full periodic review and separate study gates; no assigned task day or calendar trigger.",
+  "authority": "6afdcc3a7fb0a89b0e3dd7e4",
+  "authority_freshness": "Re-requested exact response returned extractor Nov22; list Nov26, not current origin census; web access failed.",
+  "corpus": "RS01–RS10",
+  "control_not_sample": true,
+  "prospective": false,
+  "source_repositories_read_only": true,
+  "all_external_platforms_read_only": true,
+  "planned": "Bounded repository head, PR, release, identity checks; external diagnostic core and supplementary surfaces compared to Nov30 review 03 as available; explicit unattempted and custody limitations."
+}
