@@ -4,6 +4,8 @@ This document governs current repository presentation paths. It does **not** ame
 
 ## Current execution and evidence surfaces
 
+Use the [shared operational calendar](../studies/README.md#shared-daily-workspace-calendar): Day N is the local calendar-date difference between the declared America/Los_Angeles reporting date and 2026-11-23 (Day 0). Derive the navigation day without a new owner assignment; index actual work, gates or explicit non-execution separately. Never infer acquisition from a folder. Future Study 1 captures use the matching dayN workspace. Existing November 29–December 1 records physically retained under Day 5 are linked from Day 6–8 under the [append-only reconciliation](../studies/operational-day-reconciliation-2026-12-01.json); original paths and bytes remain unchanged. Study 2 day indexes link to canonical cycle/gate records rather than duplicate them.
+
 | Surface | Current path | Ownership |
 |---|---|---|
 | Study 1 daily diagnostic work | `studies/osf-wa5v8/dayN/monitoring/YYYY-MM-DD/NN-event/` | Day-scoped operational diagnostics; each day has its own index |
@@ -28,7 +30,7 @@ These locations are frozen archive surfaces. Do not create a new daily capture u
 
 ## Event naming and file roles
 
-- `YYYY-MM-DD` is the declared source observation/capture date, **not** ingestion, review, PR merge or CI time
+- `YYYY-MM-DD` is the declared source observation/capture reporting date (Pacific for current daily study workspaces), **not** ingestion, PR merge or CI time; preserve original historical date labels and actual UTC / Asia-Shanghai source clocks
 - `NN` orders event packages within the owning day; it is **not** a prospective wave or analytical unit
 - A retained `history/evidence/YYYY-MM-DD/NN-slug/` package reuses the matching `history/diagnostics/` event identity when the two surfaces are paired. The evidence archive may contain only a subset, so ordinal gaps and first entries above `01` are expected; never renumber evidence packages independently
 - Use lowercase kebab-case for event slugs and research record filenames

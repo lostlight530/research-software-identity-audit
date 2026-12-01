@@ -11,7 +11,7 @@
 
 The approved protocol does **not** prescribe a fixed daily schedule, calendar interval, predetermined wave count, or fixed end date. Each cycle is initiated by a relevant public-infrastructure event or a documented full-scope research review. Its reason and manifest version must be recorded before acquisition begins.
 
-A reporting-day label is not an acquisition timestamp. Retain actual source clocks in UTC and Asia/Shanghai; use America/Los_Angeles only as a reporting-day label. Never backdate a cycle or inherit a previous run's source state.
+A reporting-day label is not an acquisition timestamp. The [shared operational calendar](../../README.md#shared-daily-workspace-calendar) derives Day N automatically from the declared Pacific reporting date, without daily owner reassignment. It is navigation only; the [2026-12-01 reconciliation](../../operational-day-reconciliation-2026-12-01.json) maps original unassigned records to their reporting-day indexes without rewriting cycle evidence. Retain actual source clocks in UTC and Asia/Shanghai; use America/Los_Angeles only as a reporting-day label. Never backdate a cycle or inherit a previous run's source state.
 
 ## Cycle accounting
 
@@ -43,7 +43,9 @@ The separate [Cycle 02 custody index](cycle-2026-11-24-pst-01/evidence/README.md
 
 See the [machine-readable custody-gap record](cycle-2026-11-24-pst-01/custody-gap.json). Disposition: `BLOCKED_ORIGINAL_RECORDS_NOT_AVAILABLE`. This is **not a validated cycle**, not a new observation, and not an endpoint failure count. The original index is retained unchanged. Restore the exact original records with provenance if they become available; no later read may be substituted or backdated. A separately initiated future review uses its own actual clocks and manifest.
 
-## Task-day label correction — 2026-11-25
+## Historical task-day label correction — 2026-11-25
+
+This section preserves the earlier owner clarification and its original wording. It is not the current calendar-navigation rule: the later shared calendar supersedes the owner-label requirement for folder attribution only. The historical Day 1 recovery task remains Day 1 as originally clarified.
 
 The owner clarified that the Cycle 02 custody review and [PR #148](https://github.com/lostlight530/research-software-identity-audit/pull/148) merge at 2026-11-25 01:35–01:36 America/Los_Angeles were still part of operational **Day 1**. The current task day is now **Day 2**. The earlier assistant incorrectly inferred Day 2 from the Pacific calendar date alone. Operational task-day labels are owner-supplied workflow labels; they are distinct from cycle IDs, reporting-day dates, and acquisition timestamps, and one task day may span calendar dates. See the append-only [machine-readable task-day correction](corrections/task-day-label-correction-2026-11-25.json).
 
@@ -51,7 +53,7 @@ The `BLOCKED_ORIGINAL_RECORDS_NOT_AVAILABLE` disposition remains for the Day 1 r
 
 ## 2026-11-26 precollection gate and capture custody gap
 
-[Startup gate review](../../startup-gate-review-2026-11-26.json) records the fixed-ten public release candidate checks and two lineage source changes without adding Study 1 prospective cells. [Capture attempt 01](../capture-gaps/2026-11-26-pst-01/README.md) preserves an orchestration-limit custody gap; it is not a validated cycle and its attempted endpoint count is unknown. [Independent cycle 02](cycle-2026-11-26-pst-02/README.md) has its own intent and newly recorded attempts (UTC 08:10:03.138–08:10:59.971), with dated extractor representations explicitly distinguished from contemporaneous live origin evidence. It does not replace attempt 01. No owner task-day number is assigned.
+[Startup gate review](../../startup-gate-review-2026-11-26.json) records the fixed-ten public release candidate checks and two lineage source changes without adding Study 1 prospective cells. [Capture attempt 01](../capture-gaps/2026-11-26-pst-01/README.md) preserves an orchestration-limit custody gap; it is not a validated cycle and its attempted endpoint count is unknown. [Independent cycle 02](cycle-2026-11-26-pst-02/README.md) has its own intent and newly recorded attempts (UTC 08:10:03.138–08:10:59.971), with dated extractor representations explicitly distinguished from contemporaneous live origin evidence. It does not replace attempt 01. No owner task-day number was originally assigned; [Day 3](../day3/README.md) is the calendar navigation.
 
 ## Owner-declared Day 3 independent review
 
@@ -65,26 +67,29 @@ The `BLOCKED_ORIGINAL_RECORDS_NOT_AVAILABLE` disposition remains for the Day 1 r
 
 [2026-11-28 Pacific cycle 01](cycle-2026-11-28-pst-01/README.md): 22/22 primary attempts, {"RESPONSE_COMPLETE":2,"RESPONSE_PARTIAL":16,"ENDPOINT_ERROR":4}. Separate full-scope review.
 
-## Independent review 02 — 2026-11-28 Pacific (task-day unassigned)
+## Day 5 — independent review 02, 2026-11-28 Pacific (original task-day unassigned)
 
 [Cycle 02](cycle-2026-11-28-pst-02/README.md): separate owner-requested review; 22/22 attempts, 2 complete, 16 partial, 4 errors. Acquisition November 29 UTC / Asia-Shanghai. Three verified batch checkpoints, no earlier cycle reused or repaired. No calendar-based cycle trigger.
 
-## Independent review 01 — 2026-11-29 Pacific (task-day unassigned)
+## Day 6 — independent review 01, 2026-11-29 Pacific (original task-day unassigned)
 
 [Cycle](cycle-2026-11-29-pst-01/README.md): owner-requested full-scope review, manifest v1, 22/22 primary attempts, 2 complete, 16 partial, 4 errors; verified 6+8+8 checkpoints. New supplementary scheduled and push execution evidence retained independently. No prior cycle backfill or calendar trigger.
 
-## Independent review 01 — 2026-11-30 Pacific (task-day unassigned)
+## Day 7 — independent review 01, 2026-11-30 Pacific (original task-day unassigned)
 
 [Cycle](cycle-2026-11-30-pst-01/README.md): owner-requested full-scope review; manifest v1, 22/22 primary attempts, 2 complete, 16 partial, 4 errors; verified 6+8+8 receipt checkpoints. Four new supplementary lifecycle runs, independently retained; primary errors remain. No calendar trigger or backfill.
 
-## Independent review 02 — 2026-11-30 Pacific (task-day unassigned)
+## Day 7 — independent review 02, 2026-11-30 Pacific (original task-day unassigned)
 
 [Cycle](cycle-2026-11-30-pst-02/README.md): owner-requested review after release checkpoint; 22/22 attempted, {"RESPONSE_COMPLETE":2,"ENDPOINT_ERROR":6,"RESPONSE_PARTIAL":14}; three verified checkpoints. Supplementary workflow/run metadata retained independently; no prior cycle backfill.
 
-## Independent review 03 — 2026-11-30 Pacific (task-day unassigned)
+## Day 7 — independent review 03, 2026-11-30 Pacific (original task-day unassigned)
 
 [Cycle](cycle-2026-11-30-pst-03/README.md): owner-requested final review after #171; 22/22 attempted, {"RESPONSE_COMPLETE":2,"RESPONSE_PARTIAL":16,"ENDPOINT_ERROR":4}; three verified checkpoints. YAML-aware connector interpretation prevents two prior parser failures without overwriting them. No calendar trigger or backfill.
 
-## Independent review — 2026-12-01 Pacific (task-day unassigned)
+## Day 8 — independent review, 2026-12-01 Pacific (original task-day unassigned)
 
 [Cycle 01](cycle-2026-12-01-pst-01/README.md): owner-requested full-scope review, 22/22 attempts, 2 complete, 16 partial, 4 errors. Four primary checkpoints and supplementary two new scheduled executions; no calendar trigger or historical backfill.
+
+
+Reporting-day indexes: [Day 5](../day5/README.md), [Day 6](../day6/README.md), [Day 7](../day7/README.md), [Day 8](../day8/README.md). These indexes add no cycles.

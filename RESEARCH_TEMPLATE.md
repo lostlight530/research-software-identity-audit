@@ -15,6 +15,7 @@ retrofit historical records. The relevant study's approved protocol and specific
 - Record type: scheduled observation / reconciliation / analysis / special / exploratory
 - Research status: preregistered / amendment-governed / exploratory / post hoc
 - Logical date or period:
+- Operational Day N (if in a daily study workspace; derive from the declared Pacific reporting date using the [shared calendar](studies/README.md#shared-daily-workspace-calendar), not scientific eligibility):
 - Actual execution date:
 - Retrieval/execution window:
 - Base Git revision:

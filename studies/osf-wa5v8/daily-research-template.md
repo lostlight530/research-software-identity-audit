@@ -15,6 +15,8 @@
 
 ## 2. Daily gate — monitoring is not a prospective timepoint
 
+Derive operational Day N from the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-calendar) (Day 0 = 2026-11-23); use that day workspace for new diagnostic packages and update its index. No daily owner reassignment is required. A day with no acquisition may contain an explicitly scoped gate or non-execution note; a date alone proves no work. Never reuse or backdate source state.
+
 The daily eligibility check is a **trigger gate**, not a 60-unit prospective observation. Do not collect or label a prospective timepoint merely because a day folder exists.
 
 1. Read fresh main, open PRs, the frozen contract, the current approved Schema Response, the operational schedule declaration (if any), the fixed corpus, schemas, and latest relevant records.
@@ -41,8 +43,9 @@ Use the existing [observation batch template](../../templates/observation-batch.
 
 ### Run identity
 
+- Operational Day N (calendar-derived):
 - Reporting date:
-- Reporting timezone:
+- Reporting timezone (America/Los_Angeles):
 - Reviewer / collector:
 - Precollection declaration commit (if acquisition is eligible):
 - Actual source acquisition window (UTC):
