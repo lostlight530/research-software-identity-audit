@@ -30,7 +30,7 @@ Formal preregistration status, operational execution details, monitoring diagnos
 | [Amendment ledger](../AMENDMENTS.md) | 仅真实、单独审批的正式研究修订才能形成 amendment 条目 | An explanatory translation is not a new formal amendment |
 | [Deviation ledger](../DEVIATIONS.md) | 保留 2026-11-06 的真实仓库维护偏差与修正链 | The recorded direct-main process deviation remains historically visible |
 
-**当前发行身份 / Release identity:** The November 15 GitHub Release is distinct from the October 31 exact-version Zenodo DOI, whose last independently documented value is `10.5281/zenodo.23839900`, and the November 15 new version DOI is not verified by this document / 新的 GitHub Release 不能继承旧 Zenodo 版本 DOI
+**当前发行身份 / Release identity:** [v2026.11-nov15-identity-reconciliation](https://github.com/lostlight530/research-software-identity-audit/releases/tag/v2026.11-nov15-identity-reconciliation) — [10.5281/zenodo.24249720](https://doi.org/10.5281/zenodo.24249720). November 26 retained registry evidence resolves the November 17 unknown; see [release policy](../RELEASE_POLICY.md#2026-11-26--sixth-control-release-identity-reconciliation-day-3) and [scholarly citation guidance](../scholarly/CITATION.md). October 31 version DOI `10.5281/zenodo.23839900` remains its own historical identity. The December 1 repository release-list review and retained archive evidence are separate sources; no fresh origin-HTTP verification or archive rehash is asserted / 新发行版与旧版本身份、历史未知和后续修正分别保留。
 
 **门禁 / Review gate:** Under the existing [documentation-only acceptance boundary](#4-docs-only-maintenance-workflow), this page may clarify contract owners but may not edit their files or silently create research findings / 本文仅承担中英导航，受保护合同的任何内容变更需独立合同审查
 
@@ -145,7 +145,7 @@ The dated catalogs, snapshots, closeouts, and review notes below are point-in-ti
 
 [All 11 pinned source Git trees: 9,675 file paths and 11 exact Nov 6→Nov 20 per-repo delta ledgers](../history/repository-inventory/2026-11-20/cross-repositories/README.md), with original and current path membership, exact Git blobs, byte sizes and strictly separated CONTROL role. This is a non-atomic multi-repo path-level survey and does **not** claim full body/semantic verification
 
-## Latest: 2026-11-20 complete first-day-to-current CONTROL source tree
+## 2026-11-20 pinned first-day-to-then-current CONTROL source tree
 
 [Exact pinned 903-file Git blob catalog, 158 reachable-main commit chronology and 83 dated monitoring event classification](../history/repository-inventory/2026-11-20/README.md) · [November 19 source branch custody correction](../history/repository-inventory/2026-11-20/source-branch-custody-reconciliation.md) · [November 20 bounded platform diagnostic](../history/diagnostics/2026-11-20/01-firstday-to-current-infrastructure-diagnostic/README.md)
 

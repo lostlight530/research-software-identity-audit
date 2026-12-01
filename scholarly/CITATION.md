@@ -29,9 +29,14 @@ The repository Zenodo badge intentionally points to this concept DOI. It does no
 
 | GitHub release tag | Published (UTC) | Zenodo version DOI |
 | --- | --- | --- |
-| `beta` | 2026-10-05 | [`10.5281/zenodo.23166491`](https://doi.org/10.5281/zenodo.23166491) |
+| `beta` | 2026-10-05T15:45:45Z | [`10.5281/zenodo.23166491`](https://doi.org/10.5281/zenodo.23166491) |
 | `v2026.10-initial-research-runtime` | 2026-10-06T02:48:16Z | [`10.5281/zenodo.23176748`](https://doi.org/10.5281/zenodo.23176748) |
-| **`v2026.10-evidence-reconciliation`** | **2026-10-10T15:45:40Z** | **[`10.5281/zenodo.23284570`](https://doi.org/10.5281/zenodo.23284570)** |
+| `v2026.10-evidence-reconciliation` | 2026-10-10T15:45:40Z | [`10.5281/zenodo.23284570`](https://doi.org/10.5281/zenodo.23284570) |
+| `v2026.10-evidence-integrity` | 2026-10-18T04:38:57Z | [`10.5281/zenodo.23446162`](https://doi.org/10.5281/zenodo.23446162) |
+| `v2026.10-control-lifecycle-reconciliation` | 2026-10-31T15:55:06Z | [`10.5281/zenodo.23839900`](https://doi.org/10.5281/zenodo.23839900) |
+| [`v2026.11-nov15-identity-reconciliation`](https://github.com/lostlight530/research-software-identity-audit/releases/tag/v2026.11-nov15-identity-reconciliation) | 2026-11-15T15:55:57Z | [`10.5281/zenodo.24249720`](https://doi.org/10.5281/zenodo.24249720) |
+
+This table indexes the six release identities in the December 1 GitHub release list and the existing dated archive reconciliations below. It does not claim a fresh Zenodo census or archive-byte verification. The last row is supported by the November 26 registry evidence; the older November 17 unknown remains preserved below as history.
 
 The October 10 version DOI was registered at DataCite on `2026-10-10T15:45:48Z`; the October 6 initial-runtime DOI was registered `2026-10-06T02:48:21Z`. Use the **version DOI** when citing the exact archived snapshot actually used. Do not substitute the concept DOI or preregistration DOI for that snapshot.
 
@@ -75,6 +80,8 @@ The OSF preregistration DOI still refers to the frozen study design; no RS11, qu
 
 ## November 17, 2026 GitHub-versus-Zenodo reconciliation / 2026-11-17 GitHub 与 Zenodo 版本身份校准
 
+**Historical as-of state:** the unknown below was resolved by the November 26 reconciliation later in this file; it is not current citation guidance.
+
 - **GitHub fact / GitHub 事实:** The repository has a later GitHub Release, [`v2026.11-nov15-identity-reconciliation`](https://github.com/lostlight530/research-software-identity-audit/releases/tag/v2026.11-nov15-identity-reconciliation), published 2026-11-15T15:55:57Z / 已存在 11 月 15 日发布的新 GitHub Release
 - **Version DOI boundary / DOI 边界:** The last exact Zenodo version DOI independently documented by this repository's prior release reconciliation is `10.5281/zenodo.23839900`, belonging to the **October 31** release, not the November 15 tag / 已核实的 10 月 31 日 Zenodo DOI 不得转嫁给 11 月 15 日发行版
 - **Unknown / 未核实:** No new Zenodo exact-version DOI for the November 15 GitHub Release was established in this November 17 review, so cite the November 15 GitHub tag URL for that precise GitHub object until its Zenodo archive identity is independently verified / 未核实新 DOI 前，精确引用 11 月 15 日 GitHub Release 链接
@@ -82,7 +89,7 @@ The OSF preregistration DOI still refers to the frozen study design; no RS11, qu
 
 ## November 26, 2026 — current-main OSF pair metadata scope update
 
-The live main-branch `CITATION.cff` and `codemeta.json` now describe the shared CONTROL repository as supporting both OSF study pairs and include the two Study Registration DOIs. This is a **current-main metadata clarification after the October 31, 2026 archived release**. It does not rewrite the October 31 Git tag or its Zenodo version archive; that immutable archived package is not retroactively claimed to contain the later VSHWK registration DOI or this two-pair description.
+The live main-branch `CITATION.cff` and `codemeta.json` describe the shared CONTROL repository as supporting both OSF study pairs. As inspected on December 1, CFF explicitly lists both Study Registration DOIs, while CodeMeta uses the software concept DOI as its identifier and describes the two studies in prose. The two formats need not carry identical fields. This is a **current-main metadata clarification after the October 31, 2026 archived release**. It does not rewrite the October 31 Git tag or its Zenodo version archive; that immutable archived package is not retroactively claimed to contain the later VSHWK registration DOI or this two-pair description.
 
 No new GitHub Release or Zenodo version DOI is created by this update. Cite the exact archive when referring to the October 31 software version, and cite the OSF Project / Study Registration DOI appropriate to the scholarly object being discussed. The four-object mapping and DataCite source-fidelity limits are recorded in the [2026-11-26 OSF pair crosswalk](../studies/osf-object-pairing-crosswalk-2026-11-26.md).
 

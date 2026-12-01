@@ -836,27 +836,26 @@ Prospective longitudinal observation
 Evidence and reproducible analysis
 ```
 
-The OSF preregistration is public and frozen.
+Both OSF registrations retain their original and approved revision identities; neither is amended by current GitHub documentation.
 
-This repository provides the live operational layer for the prospective research lifecycle.
-
-Prospective observations are kept distinct from the historical baseline.
-
-Pre-eligibility monitoring is also kept separate from the prospective dataset under `history/diagnostics/`.
+This repository provides the live operational layer for two independent study designs. See the [daily workspace index](studies/README.md) for the current execution ledger. Study 1 monitoring remains separate from its frozen baseline and eligible prospective records; historical diagnostics live under `history/diagnostics/`, while new diagnostics live under `studies/osf-wa5v8/`. Study 2 maintains its separate event- or review-initiated cycle ledger under `studies/osf-vshwk/cycles/`. An operational day label is not a scientific trigger.
 
 ---
 
 # Citation
 
-The frozen preregistered research plan can be cited as:
+The Study 1 frozen preregistered research plan can be cited as:
 
 > Jiang, X. (2026, October 5). *Longitudinal Audit of Research Software Identity Propagation Across Open Scholarly Infrastructures*. OSF. https://doi.org/10.17605/OSF.IO/5B329
+
+For Study 2, cite the [VSHWK Study Registration](https://doi.org/10.17605/OSF.IO/VSHWK). Associated Project DOIs are separate scholarly objects; see [citation guidance](scholarly/CITATION.md).
 
 The research software infrastructure is also archived and citable through Zenodo:
 
 - **Concept DOI (all versions):** https://doi.org/10.5281/zenodo.23166490
-- **Latest GitHub Release observed at the 2026-11-17 repository review / 2026-11-17 核对的最新 GitHub 发行版:** [`v2026.11-nov15-identity-reconciliation`](https://github.com/lostlight530/research-software-identity-audit/releases/tag/v2026.11-nov15-identity-reconciliation) (published 2026-11-15T15:55:57Z) — its new exact Zenodo version DOI is **NOT_VERIFIED** in this review / 本次未核实该发行版的新 Zenodo 版本 DOI
-- **Most recent exact Zenodo version DOI independently documented here / 本仓现有证据最后确认的 Zenodo 版本 DOI:** [`v2026.10-control-lifecycle-reconciliation`](https://github.com/lostlight530/research-software-identity-audit/releases/tag/v2026.10-control-lifecycle-reconciliation) (published 2026-10-31) — https://doi.org/10.5281/zenodo.23839900
+- **Latest GitHub Release in the bounded 2026-12-01 repository release-list review / 本次仓库发行列表核对:** [`v2026.11-nov15-identity-reconciliation`](https://github.com/lostlight530/research-software-identity-audit/releases/tag/v2026.11-nov15-identity-reconciliation) (published 2026-11-15T15:55:57Z).
+- **Latest documented exact archive identity / 已有证据支持的最新归档版本:** [10.5281/zenodo.24249720](https://doi.org/10.5281/zenodo.24249720) (Zenodo record 24249720; November 26 retained registry representations). The November 17 unknown was resolved by the [November 26 reconciliation](RELEASE_POLICY.md#2026-11-26--sixth-control-release-identity-reconciliation-day-3), not retrospectively verified on November 17. The [December 1 diagnostic](studies/osf-wa5v8/day8/monitoring/2026-12-01/01-independent-periodic-recheck/record.json) rechecked a November 26 extractor representation, not a new deposit or fresh provider census.
+- **Previous October 31 exact version:** `v2026.10-control-lifecycle-reconciliation` — https://doi.org/10.5281/zenodo.23839900
 - **Identity rule / 身份规则:** A newer GitHub Release does not by itself establish a new Zenodo archive or DOI, and a current `main` citation field does not retrospectively change immutable archived tag bytes / 新 GitHub 发行版不自动证明已有新 Zenodo 归档或 DOI，当前 `main` 的引用字段不能倒改旧归档字节
 - **Previous evidence-integrity release:** `v2026.10-evidence-integrity` (2026-10-18) — https://doi.org/10.5281/zenodo.23446162
 - **Previous evidence-reconciliation release:** https://doi.org/10.5281/zenodo.23284570

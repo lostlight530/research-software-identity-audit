@@ -367,3 +367,32 @@ osf_pair_register_2026_11_26:
     synchronization_or_edit_timestamp: "UNKNOWN"
     overwrite_preserved_osf_project_description: false
     protocol_authority: "approved VSHWK Schema Response 6afdcc7108de91a0f0cefd6c"
+
+
+# Derived index entry added on 2026-12-01 from retained November 26 evidence.
+# Prior October 7/18 fields and November 26 OSF pair register are unchanged.
+postpublication_release_reconciliation_2026_11_26:
+  record_class: "derived_identifier_index_from_retained_evidence_not_new_acquisition"
+  indexed_at_utc: "2026-12-01T14:14:46.375Z"
+  source_commit: "7e0eebf2a3eb5c8a97e4fe8ec11cd320d71ba4cd"
+  source_record: "studies/osf-wa5v8/day3/monitoring/2026-11-26/01-periodic-identity-infrastructure-recheck/record.json"
+  source_git_blob_sha: "91fc7658b0073ef97940e1196416a32afbbc676e"
+  release_tag: "v2026.11-nov15-identity-reconciliation"
+  github_release_published_at_utc: "2026-11-15T15:55:57Z"
+  zenodo_version_record_id: 24249720
+  zenodo_version_doi: "10.5281/zenodo.24249720"
+  zenodo_concept_doi: "10.5281/zenodo.23166490"
+  zenodo_version_created_at_utc: "2026-11-15T15:56:01.850820+00:00"
+  datacite_findable_in_retained_representation: true
+  registry_extractor_acquired_day: "2026-11-26"
+  provider_origin_http_bytes_retained: false
+  exact_provider_acquisition_timestamp: null
+  archived_tag_embedded_previous_version: true
+  archive_bytes_rehashed: false
+  historical_november_17_unknown_preserved: true
+  supplementary_recheck_record: "studies/osf-wa5v8/day8/monitoring/2026-12-01/01-independent-periodic-recheck/record.json"
+  supplementary_recheck_git_blob_sha: "035b3cf4f6df8ba1ce060fdd07d721305255c4da"
+  supplementary_recheck_extractor_acquired_day: "2026-11-26"
+  new_deposit_verified_by_recheck: false
+  control_repository_is_rs11: false
+  new_prospective_observation: false
