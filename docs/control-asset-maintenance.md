@@ -48,7 +48,7 @@ A shared directory name is not evidence that every file beneath it is generic. I
 | [`schedule/`](../schedule/README.md) | Study 1 operational timing representation | No invented timepoints or retrospective schedule declarations |
 | [`schema/`](../schema/counting-rules.md) | Study 1 machine-readable scientific constraints | Do not replace with generic rules or reuse as Study 2 schema |
 | [`scholarly/`](../scholarly/README.md) | CONTROL publication and identifier governance plus dated reviews | Distinguish current navigation from dated source assertions |
-| [`studies/`](../studies/README.md) | Independent study workspaces | Protected from shared-asset cleanup; no new day or cycle by directory changes |
+| [`studies/`](../studies/README.md) | Independent study workspaces | Protected from shared-asset cleanup; use the [shared calendar](../studies/README.md#shared-daily-workspace-calendar) for daily navigation; no acquisition or scientific cycle by directory changes |
 | [`templates/`](../templates/README.md) | Mixed record aids, including Study 1-specific envelopes | Reuse only within declared scope; no template is a result |
 | [`tests/`](../tests/) | Shared engineering location for generic and study-specific regression tests | Test implementation behavior, not external scientific truth |
 | [`tools/`](../tools/README.md) | Shared engineering location for generic helpers, study validators and dated verifiers | Use narrowest existing entrypoint; retain sealed historical verifier identities |

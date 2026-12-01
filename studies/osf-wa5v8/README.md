@@ -4,14 +4,14 @@
 
 This is **Pair 1** in the [2026-11-26 OSF Project–Registration crosswalk](../osf-object-pairing-crosswalk-2026-11-26.md). The Project DOI and Registration DOI identify distinct OSF/DataCite records; the registration is the frozen protocol object. **Daily research template:** [daily-research-template.md](daily-research-template.md), which separates release-event eligibility monitoring from a formally eligible 60-unit scheduled observation.
 
-Daily operational material belongs here. Calendar: America/Los_Angeles, Day 0 = 2026-11-23, Day 1 = 2026-11-24, Day 2 = 2026-11-25. At the earlier pre-acquisition review the owner confirmed no new Day 2 acquisition **yet**; subsequent independent Day 2 source reads now exist at [Day 2](day2/README.md), with their own timestamps and evidence. This is a later operational addition, not an alteration of the earlier review. [Day 0](day0/README.md), [Day 1](day1/README.md), and [Day 2](day2/README.md) are workspace folders, not registrations or scientific timepoints. Later days use the same scoped monitoring/evidence layout. The Day 1 contract alignment is archived in its day folder. Existing live contract entrypoints, fixed corpus, baseline, earlier historical governance and conditional prospective data retain their established root paths.
+Daily operational material belongs here. Calendar: America/Los_Angeles, Day 0 = 2026-11-23, Day 1 = 2026-11-24, Day 2 = 2026-11-25. At the earlier pre-acquisition review the owner confirmed no new Day 2 acquisition **yet**; subsequent independent Day 2 source reads now exist at [Day 2](day2/README.md), with their own timestamps and evidence. This is a later operational addition, not an alteration of the earlier review. [Day 0](day0/README.md), [Day 1](day1/README.md), and [Day 2](day2/README.md) are workspace folders, not registrations or scientific timepoints. Derive later Day N labels from the [shared operational calendar](../README.md#shared-daily-workspace-calendar) without daily owner reassignment. New captures use the matching scoped monitoring/evidence layout; existing Day 5 custody paths for later reporting dates are preserved and linked through the [dated reconciliation](../operational-day-reconciliation-2026-12-01.json). The Day 1 contract alignment is archived in its day folder. Existing live contract entrypoints, fixed corpus, baseline, earlier historical governance and conditional prospective data retain their established root paths.
 
 - [Original registration mapping](../../contract/preregistration.md)
 - [Historical monitoring index](../../history/diagnostics/README.md)
 - [Historical evidence index](../../history/evidence/README.md)
 - [Original-to-current path and Git blob mapping](path-migration-2026-11-25.json)
 
-The historical diagnostic classification is unchanged; there is no new acquisition, OSF write or prospective observation.
+The historical diagnostic classification is unchanged by navigation maintenance; see the dated records below for actual acquisitions.
 
 ## Independent Day 2 material
 
@@ -28,3 +28,12 @@ The historical diagnostic classification is unchanged; there is no new acquisiti
 ## Day 5 independent material
 
 [2026-11-28 bounded diagnostic](day5/README.md), zero scheduled prospective cells.
+
+
+## Day 6–8 independent material
+
+- [Day 6 — 2026-11-29 Pacific](day6/README.md): diagnostic and continuation gate.
+- [Day 7 — 2026-11-30 Pacific](day7/README.md): three distinct diagnostic reviews.
+- [Day 8 — 2026-12-01 Pacific](day8/README.md): retained diagnostic review.
+
+All remain monitoring only; zero scheduled prospective cells. The new indexes do not constitute new acquisition.

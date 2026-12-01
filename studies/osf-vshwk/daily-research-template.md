@@ -14,6 +14,8 @@
 
 ## 2. Daily gate — a day is not a cycle
 
+Derive operational Day N from the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-calendar) (Day 0 = 2026-11-23); no daily owner reassignment is required. Maintain that day's navigation index for the actual gate and any independent cycles, without duplicating evidence. A reporting day alone proves no work and cannot trigger a cycle.
+
 The approved VSHWK protocol allows a cycle to be initiated by either:
 
 - a relevant public-infrastructure event; or
@@ -58,7 +60,7 @@ Capture shared Project 490 and shared ORCID evidence once. Reference it in both 
 
 ### Daily review identity
 
-- Operational task day:
+- Operational Day N (calendar-derived):
 - Reporting date:
 - Reporting timezone (America/Los_Angeles):
 - Reviewer:

@@ -15,6 +15,8 @@ The studies share this CONTROL repository only as a governance and evidence-cust
 
 ## Start here — documentation and repository navigation
 
+The [shared operational calendar](studies/README.md#shared-daily-workspace-calendar) derives Day N from the declared America/Los_Angeles reporting date, with Day 0 = 2026-11-23. Day numbering is navigation only; it neither authorizes Study 1 prospective observations nor triggers Study 2 cycles.
+
 For shared infrastructure maintenance, start with the [CONTROL asset maintenance index](docs/control-asset-maintenance.md). It identifies root governance files, directory ownership, change classes and preservation boundaries independently of either study's daily records.
 
 This is the architecture entrypoint for the shared CONTROL repository. The [documentation map](docs/README.md) owns directory responsibilities, evidence classes, and docs-only maintenance rules; each approved OSF registration and revision remains the authority for its respective scientific protocol.
@@ -22,8 +24,8 @@ This is the architecture entrypoint for the shared CONTROL repository. The [docu
 | Scope | Current operational entrypoints | Ownership boundary |
 | --- | --- | --- |
 | **Shared CONTROL infrastructure** | [Directory and ownership map](docs/README.md#2-directory-map-where-to-read-and-where-a-future-contribution-belongs) · [tools](tools/README.md) · [tests](tests/) | Shared governance, validation and evidence custody do not merge either study's scientific objects or denominators |
-| **Study 1 · 5b329 / wa5v8** | [Study entry](studies/osf-wa5v8/README.md) · [Daily template](studies/osf-wa5v8/daily-research-template.md) · [Day 0](studies/osf-wa5v8/day0/README.md) · [Day 1](studies/osf-wa5v8/day1/README.md) · [Day 2](studies/osf-wa5v8/day2/README.md) | Its canonical contract, fixed corpus, schema and schedule remain at established root paths; the frozen baseline remains at root, while legacy diagnostics and evidence are consolidated under `history/` |
-| **Study 2 · AUHJF / VSHWK** | [Study entry](studies/osf-vshwk/README.md) · [Daily template](studies/osf-vshwk/daily-research-template.md) · [Day 0](studies/osf-vshwk/day0/README.md) · [Day 1](studies/osf-vshwk/day1/README.md) · [Day 2](studies/osf-vshwk/day2/README.md) | Project 490 / paired lineages own a separate contract, cycle ledger and daily indexes under `studies/osf-vshwk/` |
+| **Study 1 · 5b329 / wa5v8** | [Study entry](studies/osf-wa5v8/README.md) · [Daily template](studies/osf-wa5v8/daily-research-template.md) · [Daily calendar and indexes](studies/README.md#daily-workspace-index--both-studies-separate-records) | Its canonical contract, fixed corpus, schema and schedule remain at established root paths; the frozen baseline remains at root, while legacy diagnostics and evidence are consolidated under `history/` |
+| **Study 2 · AUHJF / VSHWK** | [Study entry](studies/osf-vshwk/README.md) · [Daily template](studies/osf-vshwk/daily-research-template.md) · [Daily calendar and indexes](studies/README.md#daily-workspace-index--both-studies-separate-records) | Project 490 / paired lineages own a separate contract, cycle ledger and daily indexes under `studies/osf-vshwk/` |
 
 **Physical ownership rule:** Study 1's frozen `baseline/` remains at its canonical root path. The former root-level diagnostic and evidence archives are consolidated under `history/diagnostics/` and `history/evidence/`; historical repository reviews and pinned inventories live under `history/documentation/` and `history/repository-inventory/`. Current operational work is indexed under `studies/`, while `tools/`, `tests/` and `.github/` remain shared CONTROL engineering. `history/` is not an active acquisition surface.
 
