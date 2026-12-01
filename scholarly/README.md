@@ -6,8 +6,9 @@ This repository participates in a wider scholarly-object graph, but each surface
 
 - **GitHub repository:** https://github.com/lostlight530/research-software-identity-audit
 - **Zenodo concept DOI (all versions):** https://doi.org/10.5281/zenodo.23166490
-- **Most recent independently documented exact Zenodo version DOI / 当前证据最后核实的 Zenodo 版本 DOI:** https://doi.org/10.5281/zenodo.23839900 — October 31, 2026 control-software release, verified in the repository's November 1 release reconciliation
-- **Latest GitHub Release observed on 2026-11-17 / 2026-11-17 核对的最新 GitHub 发行版:** [`v2026.11-nov15-identity-reconciliation`](https://github.com/lostlight530/research-software-identity-audit/releases/tag/v2026.11-nov15-identity-reconciliation) — published 2026-11-15T15:55:57Z; its corresponding new Zenodo exact-version DOI is `NOT_VERIFIED` in this review / 本次未核实该版本对应的新 Zenodo DOI
+- **Latest documented exact Zenodo version DOI / 已有证据支持的最新版本 DOI:** [10.5281/zenodo.24249720](https://doi.org/10.5281/zenodo.24249720) — Zenodo record 24249720, version `v2026.11-nov15-identity-reconciliation`; November 26 retained registry representations. The earlier November 17 unknown is resolved in the [dated reconciliation](../RELEASE_POLICY.md#2026-11-26--sixth-control-release-identity-reconciliation-day-3); the exact original provider acquisition clock and archive byte verification remain unavailable.
+- **Latest GitHub Release in the 2026-12-01 bounded repository release-list review:** [`v2026.11-nov15-identity-reconciliation`](https://github.com/lostlight530/research-software-identity-audit/releases/tag/v2026.11-nov15-identity-reconciliation) — published 2026-11-15T15:55:57Z. The [Day 8 recheck](../studies/osf-wa5v8/day8/monitoring/2026-12-01/01-independent-periodic-recheck/record.json) retains the same version DOI literal from a November 26 extract; this is not proof of a newly created deposit or current provider-wide census.
+- **Previous October 31 exact-version DOI:** https://doi.org/10.5281/zenodo.23839900 — retained November 1 reconciliation.
 - **Historical October 18 evidence-integrity version DOI / 10 月 18 日历史版本 DOI:** https://doi.org/10.5281/zenodo.23446162
 - **Previous evidence-reconciliation release DOI (2026-10-10):** https://doi.org/10.5281/zenodo.23284570
 - **Previous initial-runtime release DOI:** https://doi.org/10.5281/zenodo.23176748
@@ -19,7 +20,7 @@ This repository participates in a wider scholarly-object graph, but each surface
 - **Two-pair crosswalk:** [OSF Project–Registration mapping and DataCite Commons reconciliation](../studies/osf-object-pairing-crosswalk-2026-11-26.md)
 - **Author ORCID:** https://orcid.org/0009-0001-3617-0832
 
-Machine-readable identifier roles are recorded in `identifiers.yaml`. Human citation guidance is in `CITATION.md`.
+Machine-readable identifier roles and dated representations are recorded in [identifiers.yaml](identifiers.yaml), including the later November 26 release reconciliation recorded as a derived index entry on December 1. Its original October 7 fields remain dated, not current pointers. Human citation guidance is in [CITATION.md](CITATION.md).
 
 **2026-11-15 maintainer-interface cross-platform crosswalk:** [ORCID / DataCite / OpenAIRE / OpenAlex / WorkflowHub / OSF count and identifier reconciliation](maintainer-interface-crosswalk-2026-11-15.md) compares the separately sourced 102-known-DOI direct request cohort with the supplied 103-DOI DataCite ORCID facet, records two independent OSF Registration/Project pairs and OpenAlex version-aggregation semantics, and preserves unresolved membership/clock gaps. This is interpretive, non-prospective, not an amendment, provider recapture, new DOI or scientific adoption result.
 

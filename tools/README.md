@@ -11,11 +11,16 @@ Use the narrowest existing checker for the surface being reviewed. This index gr
 | Study 2 approved protocol / cycles | [`check_vshwk_contract.py`](check_vshwk_contract.py) · [cycle contract tests](../tests/test_vshwk_contract.py) | Separate VSHWK manifest, cycle accounting and source/derived boundaries |
 | Public artifact and path integrity | [`check_public_artifact_manifest.py`](check_public_artifact_manifest.py) · [`check_repository_text_integrity.py`](check_repository_text_integrity.py) · [`check_record_paths.py`](check_record_paths.py) | Byte digests, tracked-text syntax, links and path shape; not scientific validity |
 | Retained historical diagnostics | [`check_retained_all.py`](check_retained_all.py) and dated `check_research_*` / `check_retained_*` scripts | Bounded source-specific rechecks, not a complete historical API replay |
+| Daily package format and custody | [`check_daily_packages.py`](check_daily_packages.py) | Day 1 onward in both studies; substantive entrypoints, nonblank files, JSON/JSONL parsing, naming, source inventories and blob references; advisory only |
 | Newly added dated records | [`check_new_record_entrypoints.py`](check_new_record_entrypoints.py) | PR-only structural entrypoint guard, not a retroactive requirement for old packages |
 | Public source diagnostic / projection | [`public_source_recheck.py`](public_source_recheck.py) · [`public_source_transport.py`](public_source_transport.py) · [`public_source_semantics.py`](public_source_semantics.py) | Bounded explicit diagnostics, not automatic enrollment in prospective data |
 | Exploratory analysis | [Analysis guidance](../analysis/README.md) · [Zenodo benchmark workflow](../.github/workflows/exploratory-zenodo-benchmark.yml) | Labeled exploratory comparisons, not preregistered primary inference |
 
 **CI entrypoint:** [`validate.yml`](../.github/workflows/validate.yml) distinguishes blocking structural checks from advisory results and publishes individual outcomes. A green job cannot certify external evidence or scholarly interpretations. See [contribution rules](../CONTRIBUTING.md) before tightening enforcement.
+
+## Daily package format and custody (2026-12-01)
+
+Run `python -B tools/check_daily_packages.py` for the common daily-package presentation contract documented in [record path conventions](../docs/record-path-conventions.md#daily-package-presentation-format-day-1-onward). It reads local files, checks naming and nonempty content, parses JSON/JSONL, checks report sections, summary fields, identity/calendar, evidence links and blob references. Missing historical pinned commits in a shallow checkout are explicitly reported rather than counted as verified. It retains unknown Day 1 attempts and scientific boundaries; it does not independently adjudicate eligibility, verify scientific validity or access providers. The [CI workflow](../.github/workflows/validate.yml) runs it as a separate advisory step and publishes its actual outcome.
 
 ## Study 2 — OSF VSHWK contract and cycle validation
 
@@ -34,7 +39,7 @@ This validator is separate from the Study 1 RS01–RS10 checker. It does not que
 
 Run `python tools/check_retained_all.py` to verify the retained October 14–15 diagnostic packages without rewriting their `offline-verification.json` files. The command calls the existing verification functions, prints an aggregate summary and returns a nonzero exit code if any check fails. It makes no network requests and does not create a new observation.
 
-Run `python tools/check.py --mode strict` separately for the research contract. The aggregate command is limited to its listed retained packages; it does not claim verification of every historical package or a live institutional state. The targeted `.gitattributes` rules preserve their sealed LF bytes on Windows checkout. Neither command is added to cloud CI by this update.
+Run `python tools/check.py --mode strict` separately for the research contract. The aggregate command is limited to its listed retained packages; it does not claim verification of every historical package or a live institutional state. The targeted `.gitattributes` rules preserve their sealed LF bytes on Windows checkout. Both the aggregate retained-evidence replay and strict contract checker now run as separate advisory steps in the current CI; the earlier local-only statement described their original introduction.
 
 This directory contains small validators, collectors, normalizers, and analysis helpers that implement the repository's explicit contracts.
 
@@ -118,27 +123,27 @@ No external API credentials, cookies, session data, or secrets belong in the rep
 
 The 32-row independent [version-counters-independent.csv](../history/diagnostics/2026-10-10/02-reconciliation/version-counters-independent.csv) is a **derived** public-field extract reviewed against Zenodo search, `/versions`, and individual-version endpoints. It is **not** a preserved 32-response raw HTTP transport archive, and its batch windows are not per-request server times.
 
-Its contract is specified in [schema/counting-rules.md](../schema/counting-rules.md#supplementary-zenodo-version-family-reconciliation-2026-10-10). Any locally executed replay/checker must retain per-family identifier joins and flag attached aggregate disagreements instead of fabricating missing counts. **No new retained-evidence checker is added to GitHub Actions**; the existing advisory CI validates only its configured contract checks.
+Its contract is specified in [schema/counting-rules.md](../schema/counting-rules.md#supplementary-zenodo-version-family-reconciliation-2026-10-10). Any locally executed replay/checker must retain per-family identifier joins and flag attached aggregate disagreements instead of fabricating missing counts. **Historical introduction boundary:** this note did not itself add a checker to Actions. The current workflow includes the separate configured retained-evidence advisory steps listed above.
 
 ## October 14 retained diagnostics
 
-Run `python tools/check_retained_reconciliation_20261014.py` locally to verify the three October 14 packages, canonical IDs, hashes, source fields, DOI route convergence, counters and source separation. It makes no network calls and is not added to GitHub Actions
+Run `python tools/check_retained_reconciliation_20261014.py` locally to verify the three October 14 packages, canonical IDs, hashes, source fields, DOI route convergence, counters and source separation. It makes no network calls. Current CI invokes its verification function through the advisory `check_retained_all.py` aggregate.
 
 ## Evening new-release verification
 
-Run `python tools/check_retained_evening_20261014.py` locally for the new release/DOI/version/page joins. It makes no network requests and is not added to cloud CI
+Run `python tools/check_retained_evening_20261014.py` locally for the new release/DOI/version/page joins. It makes no network requests. Current CI invokes its verification function through the advisory `check_retained_all.py` aggregate.
 
 ## October 15 morning retained evidence
 
-Run `python tools/check_retained_morning_20261015.py` locally for the new source, aggregation, version-count and identity joins. The checker is offline and not added to cloud CI
+Run `python tools/check_retained_morning_20261015.py` locally for the new source, aggregation, version-count and identity joins. The checker is offline; current CI invokes its verification function through the advisory `check_retained_all.py` aggregate.
 
 ## October 18 research capture
 
-Run `python -B tools/archive/check_research_capture_20261018.py` for read-only public-artifact hashes, field joins and count consistency. Original raw response/ZIP bytes are locally retained and not included in this public field-extract package. This command is not added to cloud CI.
+Run `python -B tools/archive/check_research_capture_20261018.py` for read-only public-artifact hashes, field joins and count consistency. Original raw response/ZIP bytes are locally retained and not included in this public field-extract package. Current CI runs this path-aware checker as a separate advisory step.
 
 ## October 20 research recheck
 
-`python -B tools/archive/check_research_recheck_20261020.py` verifies the new diagnostic package offline without writes or network. It is not added to cloud CI.
+`python -B tools/archive/check_research_recheck_20261020.py` verifies the new diagnostic package offline without writes or network. Current CI runs this path-aware checker as a separate advisory step.
 
 ## Read-only Zenodo family/URL-shape replay (2026-10-24)
 
