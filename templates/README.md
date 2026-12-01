@@ -29,3 +29,8 @@ These are navigation and workflow templates only. They do not create a schedule,
 Nothing under `templates/` is part of the prospective dataset.
 
 Automated analysis must read operational records from their designated directories, never from `templates/`.
+
+
+## Shared daily presentation (not a scientific schema)
+
+For either study, use the [daily package presentation format](../docs/record-path-conventions.md#daily-package-presentation-format-day-1-onward) after executing its own gate or review. The shared report/summary/evidence entrypoints do not replace either study's independent source records. Fresh closure uses `original_presentation: []`, `aligned_at_utc: null`, and the committed source snapshot as `source_commit`; a later reconciliation records real alignment time and superseded presentation pins. A blocked or gate-only day retains its actual supporting record instead of inventing an acquisition. Run `python -B tools/check_daily_packages.py` for advisory custody checks.

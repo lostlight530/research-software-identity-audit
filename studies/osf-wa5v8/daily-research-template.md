@@ -99,6 +99,13 @@ Choose a bounded description; do not force a positive result:
 - Next review trigger:
 - Notes:
 
+### Daily package closure (presentation only)
+
+- Commit actual gate, diagnostic/cycle and evidence records first; use that source snapshot as `source_commit`.
+- Fresh daily summary: `original_presentation: []`, `aligned_at_utc: null`; later reconciliation: actual alignment clock and pinned superseded presentation refs.
+- Record the actual number of retained reviews, all source references, complete evidence inventory, and explicit clock limitations. Do not create a new source observation to fill a presentation field.
+- Run `python -B tools/check_daily_packages.py`; report missing historical pins as partial custody verification, not PASS. The check is advisory and does not replace this study's gate or validator.
+
 ## 5. Interpretation and closure rules
 
 - A successful source request is not proof of a verified cross-platform relationship.
