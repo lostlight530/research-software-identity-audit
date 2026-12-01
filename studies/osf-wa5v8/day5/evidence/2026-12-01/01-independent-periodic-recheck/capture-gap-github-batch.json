@@ -1,0 +1,15 @@
+{
+  "record_class": "CAPTURE_CUSTODY_GAP",
+  "detected_at_utc": "2026-12-01T12:40:58.818Z",
+  "failing_layer": "Code Mode orchestration",
+  "error": "Script error: Code Mode exceeded the maximum number of tool calls.",
+  "last_verified_checkpoint": {
+    "path": "studies/osf-wa5v8/day5/evidence/2026-12-01/01-independent-periodic-recheck/github-1-3.jsonl",
+    "commit": "5f2cb9624d0dbbb2d0bf2c8ed1556d6de90ef943",
+    "blob": "80f99b92f6ca3a73c86937eb5a09a60e4dad76c7"
+  },
+  "unretained_attempt_count": null,
+  "known_next_batch": "RS04–RS06; no returned source receipts",
+  "absence_inferred": false,
+  "disposition": "PARTIAL; separately invoked continuation with new clocks; do not infer zero attempts or reconstruct missing original responses"
+}
