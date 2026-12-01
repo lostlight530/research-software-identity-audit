@@ -6,6 +6,100 @@
   "task_day": "DAY_2",
   "reporting_day": "2026-11-25",
   "reporting_timezone": "America/Los_Angeles",
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "DIAGNOSTIC_RETAINED_PARTIAL",
+    "work_scope": "bounded_diagnostic_monitoring",
+    "results": "81 retained source-check rows: 10 exact main heads, 10 latest releases, 10 pinned citation checks, 10 Zenodo concept, 10 DataCite, 10 OpenAIRE, 10 OpenAlex, 10 SWH and one shared ORCID check. Ten exact concept DOI excerpts and ten version record excerpts; eight exact DataCite DOI excerpts and eight OpenAIRE scoped total-one excerpts. No structured live SWH visit verified. Zero prospective cells.",
+    "comparison": {
+      "interpretation": "New independent review; Day 1 was governance only. No Day 0 or Day 1 observation values imputed and no matched numerical delta asserted by the source.",
+      "source_records": [
+        {
+          "path": "studies/osf-wa5v8/day1/contract/record.json",
+          "git_blob_sha": "a191005774313d4a9692e2b8b5f3af91195fd04c"
+        }
+      ]
+    },
+    "limitations": "The 81 rows are source checks, not analytical units. Connector windows are not provider acquisition timestamps. SWH documentation fragments and ORCID shared works do not verify current object relationships.",
+    "acquisition": {
+      "new_acquisition_by_alignment": false,
+      "original_review_count": 1,
+      "original_acquisition_window_utc": {
+        "start": "2026-11-25T13:37:24.215Z",
+        "end": "2026-11-25T13:39:29.001Z",
+        "precision": "per-source connector invocation or bounded batch envelope, not provider acquisition clock"
+      },
+      "window_note": "Original collector invocation envelope."
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day2/summary.json",
+        "git_blob_sha": "18d74ef84308414d688dca85dcfe0fcd8099472c",
+        "commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+      },
+      {
+        "path": "studies/osf-wa5v8/day2/precollection-declaration.json",
+        "git_blob_sha": "654d24aa807a78967e106b30e2bdfd4ef7aa5b6b"
+      },
+      {
+        "path": "studies/osf-wa5v8/day2/zenodo-current-identity-crosswalk.json",
+        "git_blob_sha": "8b7a98272bb5e8cba299ced761d3a5c024d94c3a"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/osf-wa5v8/day2/evidence/github-fixed-corpus-rs01-rs05.jsonl",
+        "git_blob_sha": "1c5db237954a4446246c2bf760909db1f14172da"
+      },
+      {
+        "path": "studies/osf-wa5v8/day2/evidence/github-fixed-corpus-rs06-rs10.jsonl",
+        "git_blob_sha": "fc6f8dcaf9eb84006fbea32c1298aca12baee05b"
+      },
+      {
+        "path": "studies/osf-wa5v8/day2/evidence/openaire-openalex-discovery-attempts.jsonl",
+        "git_blob_sha": "acd56ba4a32a986a2c3ca0070a6e1f91916bd4b2"
+      },
+      {
+        "path": "studies/osf-wa5v8/day2/evidence/pinned-citation-doi-attempts.jsonl",
+        "git_blob_sha": "860e9864ac49806e534fc47dbc5cc98043a611ba"
+      },
+      {
+        "path": "studies/osf-wa5v8/day2/evidence/swh-orcid-source-attempts.jsonl",
+        "git_blob_sha": "0472a29a901779f22002e1f8e5436401b77fcb99"
+      },
+      {
+        "path": "studies/osf-wa5v8/day2/evidence/zenodo-datacite-current-attempts.jsonl",
+        "git_blob_sha": "6298bb5c52f0d3b160f230e30430488d060b7aff"
+      },
+      {
+        "path": "studies/osf-wa5v8/day2/precollection-declaration.json",
+        "git_blob_sha": "654d24aa807a78967e106b30e2bdfd4ef7aa5b6b"
+      },
+      {
+        "path": "studies/osf-wa5v8/day2/zenodo-current-identity-crosswalk.json",
+        "git_blob_sha": "8b7a98272bb5e8cba299ced761d3a5c024d94c3a"
+      }
+    ],
+    "original_presentation": [
+      {
+        "path": "studies/osf-wa5v8/day2/README.md",
+        "git_blob_sha": "a9f9b24c0ad5750f65005bd7f1a05b176f214940",
+        "commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+      },
+      {
+        "path": "studies/osf-wa5v8/day2/summary.json",
+        "git_blob_sha": "18d74ef84308414d688dca85dcfe0fcd8099472c",
+        "commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+      },
+      {
+        "path": "studies/osf-wa5v8/day2/evidence/README.md",
+        "git_blob_sha": "0f172ecd432dff529d627558601ee4a5cf3867e5",
+        "commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+      }
+    ],
+    "aligned_at_utc": "2026-12-01T13:48:30.299Z",
+    "source_commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+  },
   "current_approved_osf_response": "6afdcc3a7fb0a89b0e3dd7e4",
   "precollection_declaration": "studies/osf-wa5v8/day2/precollection-declaration.json",
   "actual_collector_window_utc": {

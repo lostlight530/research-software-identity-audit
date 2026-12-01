@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "record_class": "DERIVED_DAILY_RESEARCH_SUMMARY_NOT_NEW_ACQUISITION",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_1",
+  "reporting_day": "2026-11-24",
+  "reporting_timezone": "America/Los_Angeles",
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "GOVERNANCE_COMPLETED_NO_NEW_ACQUISITION",
+    "work_scope": "contract_governance",
+    "results": "Approved November 18 authority aligned in PR #147 on November 24 (13:23:11 UTC). Five governance records are identified, one byte-identically relocated and four pinned at the original governance commit. No new external acquisition or prospective cells.",
+    "comparison": {
+      "interpretation": "Day 0 is an earlier diagnostic, not a comparator for this governance operation. No scientific measurement delta is applicable.",
+      "source_records": [
+        {
+          "path": "studies/osf-wa5v8/day0/README.md",
+          "git_blob_sha": "78bbf5dfc683050c0451fc3e6458a1855518c286"
+        }
+      ]
+    },
+    "limitations": "No separate external acquisition asserted; approval and repository merge clocks are distinct. No schedule offsets declared.",
+    "acquisition": {
+      "new_acquisition_by_alignment": false,
+      "original_review_count": 0,
+      "original_acquisition_window_utc": null,
+      "window_note": "Not applicable: governance only."
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day1/contract/record.json",
+        "git_blob_sha": "a191005774313d4a9692e2b8b5f3af91195fd04c"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/osf-wa5v8/day1/contract/osf-approved-revision-2026-11-18.md",
+        "git_blob_sha": "544650cdb91e92979869265955cb73961bb45d8c"
+      },
+      {
+        "path": "studies/osf-wa5v8/day1/contract/record.json",
+        "git_blob_sha": "a191005774313d4a9692e2b8b5f3af91195fd04c"
+      }
+    ],
+    "original_presentation": [
+      {
+        "path": "studies/osf-wa5v8/day1/README.md",
+        "git_blob_sha": "4f9bcc6e1ba2553e36e3d3088bdb08be5ea61a91",
+        "commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+      }
+    ],
+    "aligned_at_utc": "2026-12-01T13:48:29.447Z",
+    "source_commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+  },
+  "prospective_cells_added": 0,
+  "diagnostic_reviews": [],
+  "governance": {
+    "record_class": "completed_contract_governance_not_new_acquisition",
+    "project": "wa5v8",
+    "registration": "5b329",
+    "reporting_date": "2026-11-24",
+    "reporting_timezone": "America/Los_Angeles",
+    "source_pr": 147,
+    "source_commit": "c84a738a6fbf7b4ed96feeaada5158f6c9bb3a3e",
+    "merge_timestamp_utc": "2026-11-24T13:23:11Z",
+    "approved_schema_response": "6afdcc3a7fb0a89b0e3dd7e4",
+    "osf_write": false,
+    "prospective_cells_added": 0,
+    "records": [
+      {
+        "source_path": "contract/osf-approved-revision-2026-11-18.md",
+        "source_commit": "c84a738a6fbf7b4ed96feeaada5158f6c9bb3a3e",
+        "source_git_blob_sha": "544650cdb91e92979869265955cb73961bb45d8c",
+        "disposition": "physically_relocated_byte_identical",
+        "current_path": "studies/osf-wa5v8/day1/contract/osf-approved-revision-2026-11-18.md"
+      },
+      {
+        "source_path": "contract/preregistration.md",
+        "source_commit": "c84a738a6fbf7b4ed96feeaada5158f6c9bb3a3e",
+        "source_git_blob_sha": "ecf920a4cab3ffaec084bea41b109d16330ada11",
+        "disposition": "live_governance_retained_pinned_day1_version",
+        "current_path": "contract/preregistration.md"
+      },
+      {
+        "source_path": "contract/known-limitations.md",
+        "source_commit": "c84a738a6fbf7b4ed96feeaada5158f6c9bb3a3e",
+        "source_git_blob_sha": "58667ebc75e4522d6d338e460569d6fd593789fe",
+        "disposition": "live_governance_retained_pinned_day1_version",
+        "current_path": "contract/known-limitations.md"
+      },
+      {
+        "source_path": "contract/osf-overview-crosswalk-2026-10-08.md",
+        "source_commit": "c84a738a6fbf7b4ed96feeaada5158f6c9bb3a3e",
+        "source_git_blob_sha": "e0b0e06f661a073e8c3560d758c42a6d5cd18f15",
+        "disposition": "live_governance_retained_pinned_day1_version",
+        "current_path": "contract/osf-overview-crosswalk-2026-10-08.md"
+      },
+      {
+        "source_path": "schedule/README.md",
+        "source_commit": "c84a738a6fbf7b4ed96feeaada5158f6c9bb3a3e",
+        "source_git_blob_sha": "6d2583f27ec85c5968859a896dd5c8a7dd7407e4",
+        "disposition": "live_governance_retained_pinned_day1_version",
+        "current_path": "schedule/README.md"
+      }
+    ]
+  },
+  "new_acquisition": false
+}
