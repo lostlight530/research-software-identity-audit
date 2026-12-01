@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.0",
+  "record_class": "DERIVED_DAILY_RESEARCH_SUMMARY_NOT_NEW_ACQUISITION",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_8",
+  "reporting_day": "2026-12-01",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-01T13:38:23.962Z",
+  "source_tree": "d19982f86bd84f1f84a03b146f67770487d2dba0",
+  "source_main_before_path_migration": "7c3bb951020b9cbd4c8a9ba4e0cc7b472082fd90",
+  "path_migration": "studies/day-package-path-migration-2026-12-01.json",
+  "fixed_corpus_count": 10,
+  "preregistered_layers": 6,
+  "operational_platforms": 7,
+  "analytical_units_per_eligible_timepoint": 60,
+  "possible_object_platform_checks": 70,
+  "diagnostic_reviews": [
+    {
+      "event": "01-independent-periodic-recheck",
+      "source_record": {
+        "path": "studies/osf-wa5v8/day8/monitoring/2026-12-01/01-independent-periodic-recheck/record.json",
+        "git_blob_sha": "035b3cf4f6df8ba1ce060fdd07d721305255c4da"
+      },
+      "source_report": {
+        "path": "studies/osf-wa5v8/day8/monitoring/2026-12-01/01-independent-periodic-recheck/README.md",
+        "git_blob_sha": "0939917a3beb03681ad57b50e29e736b7672d666"
+      },
+      "precollection": {
+        "path": "studies/osf-wa5v8/day8/monitoring/2026-12-01/01-independent-periodic-recheck/precollection-declaration.json",
+        "git_blob_sha": "ca12cd5e34d80fccc640a9eb400bc401095ee566"
+      },
+      "original_task_day": "UNASSIGNED_INDEPENDENT_REVIEW",
+      "record_compiled_utc": "2026-12-01T12:49:47.674Z",
+      "prior_comparator_record": {
+        "path": "studies/osf-wa5v8/day7/monitoring/2026-11-30/03-final-independent-review/record.json",
+        "git_blob_sha": "ccb7c920604be58ac17fa2b781cf8efd1fcb82b6"
+      },
+      "record_class": "diagnostic_monitoring_only",
+      "disposition": "PARTIAL",
+      "gate": {
+        "fixed_ten_release_rows": 80,
+        "post_registration_date_candidates": 50,
+        "earliest_returned_candidate": {
+          "id": 412628982,
+          "tag": "v2026.10-fourteen-day-evidence-checkpoint",
+          "published_at": "2026-10-14T11:14:44Z",
+          "draft": false,
+          "prerelease": false,
+          "target_commitish": "main",
+          "object_id": "RS01"
+        },
+        "first_eligible_release_adjudicated": false,
+        "complete_historical_release_census": false,
+        "schedule_declared": false,
+        "schedule_blob": "1b03a46c019bc5160770c2a657c7c7844599917f",
+        "prospective_batch_initiated": false,
+        "disposition": "POST_REGISTRATION_RELEASE_CANDIDATES_ELIGIBILITY_NOT_ADJUDICATED"
+      },
+      "prospective_cells_added": 0,
+      "material_change": null,
+      "reported_metrics": {
+        "github": {
+          "repos_checked": 11,
+          "repo_head_pr_release_requests": 33,
+          "head_changes_vs_prior_fixed_ten": 10,
+          "open_prs_first_page": 0,
+          "fixed_ten_release_rows": 80,
+          "control_release_rows": 6,
+          "release_id_lists_changed": 0,
+          "source_cff_blobs_unchanged": 11,
+          "source_research_template_blobs_unchanged": 10,
+          "traffic_local_source_rechecked": false,
+          "other_source_metadata_not_rechecked": true,
+          "custody_gap": "capture-gap-github-batch.json; unknown unretained attempts, independently continued"
+        },
+        "zenodo": {
+          "new_version_queries": 10,
+          "doi_tag_literals": 10,
+          "exact_four_counter_projections": 9,
+          "comparable_equal": 9,
+          "incomplete": 1,
+          "incomplete_record_id": "24683503",
+          "extract_date": "2026-11-30",
+          "prior_ten_version_counter_projection": {
+            "views": 4942,
+            "downloads": 70,
+            "version_views": 0,
+            "version_downloads": 1
+          },
+          "current_full_ten_counter_sum": null,
+          "old_version_cohort": {
+            "requests": 70,
+            "exact_id_doi_counter_literals": 66,
+            "incomplete": 4,
+            "comparable_to_immediate_prior": 64,
+            "comparable_equal": 64,
+            "prior_exact_unavailable": 2,
+            "exact_on_reporting_day": 0,
+            "complete_rollup": null,
+            "comparable_delta": null
+          },
+          "complete_80_version_rollup": null,
+          "concept_latest_queries": 10,
+          "concept_latest_new_tag_visible": 0,
+          "concept_latest_extract_date": "2026-11-26"
+        },
+        "datacite": {
+          "new_version_queries": 10,
+          "doi_tag_findable_literals": 10,
+          "software_literal_visible": 5,
+          "focal_orcid_literal_visible": 10,
+          "prior_orcid_literal_visible": 6,
+          "interpretation": "excerpt visibility not attribution/type change",
+          "concept_queries": 10,
+          "concept_doi_literals": 9,
+          "new_version_literals": 0,
+          "concept_extract_date": "2026-11-25"
+        },
+        "openaire": {
+          "new_version_queries": 10,
+          "doi_literal_visible": 5,
+          "prior_literal_visible": 1,
+          "extract_date": "2026-11-30",
+          "scoped_hit_count_verified": false,
+          "concept_queries": 10,
+          "concept_doi_literals": 4,
+          "concept_new_version_literals": 0
+        },
+        "openalex": {
+          "new_version_queries": 10,
+          "connector_content_returned": 10,
+          "exact_doi_literal_visible": 0,
+          "canonical_new_version_work_verified": 0,
+          "extract_date": "2026-12-01",
+          "prior_extractor_http_404_reports": 10,
+          "concept_queries": 10,
+          "concept_doi_literals": 5,
+          "concept_new_version_literals": 0
+        },
+        "software_heritage": {
+          "queries": 10,
+          "full_visit_snapshot_literals": 10,
+          "visit_dates_before_nov30_releases": true,
+          "new_release_preservation_verified": false
+        },
+        "orcid": {
+          "shared_works_request": 1,
+          "extract_date": "2026-11-27",
+          "new_version_groups_verified": false
+        },
+        "control_archive": {
+          "extract_date": "2026-11-26",
+          "version_doi_visible": "10.5281/zenodo.24249720",
+          "new_deposit_verified": false
+        },
+        "supplementary": {
+          "attempted": 34,
+          "content_returned": 29,
+          "unresolved": 5,
+          "unresolved_surfaces": {
+            "retained_in_source_record": true,
+            "row_count": 5
+          },
+          "access_category_changes": 0
+        },
+        "institutional": {
+          "comparators": 4,
+          "changed_fields": 0
+        },
+        "limitations": [
+          "Source receipts are minimized literal/field projections, not complete raw origin response bytes; external acquisition dates vary and no current full counter census, no actual traffic retrieval.",
+          "OSF authority re-requested but old extractor snapshots; no evidence of later amendment absence.",
+          "No full historical release census; schedule absent; no prospective unit.",
+          "GitHub collector orchestration failure after first checkpoint, unknown original attempt count; subsequent independent continuation retained."
+        ]
+      },
+      "evidence_file_count": 21
+    }
+  ],
+  "scoped_gate": null,
+  "day_interpretation": "Ten source HEADs changed versus Day 7 review 03; no new release ID. Ten new-version DOI/tag literals remained visible; only nine complete four-counter projections, all equal to comparable prior projections. The old 70-version cohort retained 66 exact projections, 64 immediately comparable equal and four incomplete. No complete current 10/80-version rollup or current-day exact old-version counter total. DataCite and OpenAIRE literal visibility changed, not proven attribution/indexing change; OpenAlex returned content for all ten new-version requests but no exact new DOI literal. Ten SWH visit/snapshot projections predate the releases. A new custody gap was recorded.",
+  "prospective_cells_added": 0,
+  "new_acquisition": false,
+  "source_inventory": [
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/README.md",
+      "git_blob_sha": "a5697837d2facd2b78777bcef96cb709c2324113"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/authority-review.jsonl",
+      "git_blob_sha": "1db19b32681480c0aeff31f339d6f6cdd400fe27"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/capture-gap-github-batch.json",
+      "git_blob_sha": "1464879c9df6986431b12dd258f01123040eed71"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/concept-archive-pid.jsonl",
+      "git_blob_sha": "e02ccabde31b6d2db5a3d85b801bc02c8a05f699"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/concept-discovery.jsonl",
+      "git_blob_sha": "242d33add689f857a7e436789461efd8cda68950"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/datacite-new-versions.jsonl",
+      "git_blob_sha": "15aa685d1f56b552894e992f5b5487281f9e633f"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/discovery-new-versions.jsonl",
+      "git_blob_sha": "fecd84225e9a6f38615b393e0106d1c511a60d8c"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/github-1-3.jsonl",
+      "git_blob_sha": "80f99b92f6ca3a73c86937eb5a09a60e4dad76c7"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/github-10-control.jsonl",
+      "git_blob_sha": "9b6eb85aac49a489ac3ba8890b6518defd9503d7"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/github-4-6.jsonl",
+      "git_blob_sha": "93176c2836538356712d1b97cb6d3701549c5bed"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/github-7-9.jsonl",
+      "git_blob_sha": "6255e7962bbbf576d116a3b62a6e8c691e034bae"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/institutional-interactions.jsonl",
+      "git_blob_sha": "011802bb83d59ab9f4a39dc45da56fa57f67e3d5"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/supplementary-1-17.jsonl",
+      "git_blob_sha": "236c13650fb2c7f41244bdac77705d56bfeb84e0"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/supplementary-18-34.jsonl",
+      "git_blob_sha": "e31b68423ea58e28b0c84ccf9df79dbfa37319dc"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/swh-orcid-control.jsonl",
+      "git_blob_sha": "a7040e746eb0c5d71dca2ab0352e78a9ec8f794a"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/zenodo-direct-new-versions.jsonl",
+      "git_blob_sha": "76718fe96932f0f6018b0ae3fac32fe873885139"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/zenodo-same-version-01-10.jsonl",
+      "git_blob_sha": "9e1342cf699fdc722aa2911b02d1fffc208b9fc9"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/zenodo-same-version-11-25.jsonl",
+      "git_blob_sha": "9479500858b2ec8aad0d39c45a6ee61fa685395c"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/zenodo-same-version-26-40.jsonl",
+      "git_blob_sha": "529077337e460e1a2b6d2ea83c07394949261466"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/zenodo-same-version-41-55.jsonl",
+      "git_blob_sha": "d21fc4a88a1f7e91d547ae35033dd6eda69b43e2"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/evidence/2026-12-01/01-independent-periodic-recheck/zenodo-same-version-56-70.jsonl",
+      "git_blob_sha": "6a41262cd4d99b38057995e398e860ec60254000"
+    }
+  ],
+  "supporting_day_files": [],
+  "limitations": "Original acquisition records and actual invocation clocks are authoritative. This is a retrospective derived daily summary of retained source records, not a replay or new observation. Reported platform counts retain their original scopes and extractor freshness. No unknown total imputed; no sum across repeat reviews. Source paths inside original records remain verbatim and resolve via the migration map."
+}
