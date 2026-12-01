@@ -1,4 +1,12 @@
-# Day 1 — wa5v8 — 2026-11-24 Pacific
+# Day 1 — OSF wa5v8 / 5b329 — 2026-11-24 Pacific
+
+## Research status and scope
+
+**GOVERNANCE_COMPLETED_NO_NEW_ACQUISITION** — Approved November 18 authority aligned in PR #147 on November 24 (13:23:11 UTC). Five governance records are identified, one byte-identically relocated and four pinned at the original governance commit. No new external acquisition or prospective cells. This reporting-day package is a later format reconciliation, not a new acquisition or a scheduled timepoint.
+
+## Results and comparison
+
+Day 0 is an earlier diagnostic, not a comparator for this governance operation. No scientific measurement delta is applicable.
 
 **Completed operational work: approved contract authority alignment.** [PR #147](https://github.com/lostlight530/research-software-identity-audit/pull/147) merged at 2026-11-24T13:23:11Z (05:23:11 PST). Its new 5b329 revision crosswalk and related contract/schedule updates are the Day 1 research-governance output, not a new external acquisition.
 
@@ -11,4 +19,12 @@
 
 Existing live governance files remain at their established paths; the pinned links identify the exact Day 1 versions without duplicating mutable authorities. The approval date (November 18) is distinct from the repository alignment date (November 24 Pacific). No separate external acquisition is asserted. No new OSF write, registration change, schedule offsets or prospective cells.
 
-November 25 Pacific is Day 2; no new research acquisition for either OSF as of the owner-confirmed review.
+Historical as-of statement: at the earlier owner-confirmed review, no new Day 2 acquisition had yet occurred. Later independent Day 2 records are not backdated into this governance record.
+
+## Evidence and provenance
+
+[Machine summary](summary.json) · [Complete evidence index](evidence/README.md) · [Study 2 Day 1](../../osf-vshwk/day1/README.md). The machine summary preserves original records, source Git blob identities and the previous presentation at the pinned pre-alignment commit.
+
+## Limitations and disposition
+
+No separate external acquisition asserted; approval and repository merge clocks are distinct. No schedule offsets declared. No prospective cells added; no historical source data imputed.

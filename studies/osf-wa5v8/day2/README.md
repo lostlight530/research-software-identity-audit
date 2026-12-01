@@ -1,15 +1,23 @@
-# Day 2 — OSF 5b329 / wa5v8 — independent research record
+# Day 2 — OSF wa5v8 / 5b329 — 2026-11-25 Pacific
+
+## Research status and scope
+
+**DIAGNOSTIC_RETAINED_PARTIAL** — 81 retained source-check rows: 10 exact main heads, 10 latest releases, 10 pinned citation checks, 10 Zenodo concept, 10 DataCite, 10 OpenAIRE, 10 OpenAlex, 10 SWH and one shared ORCID check. Ten exact concept DOI excerpts and ten version record excerpts; eight exact DataCite DOI excerpts and eight OpenAIRE scoped total-one excerpts. No structured live SWH visit verified. Zero prospective cells. This reporting-day package is a later format reconciliation, not a new acquisition or a scheduled timepoint.
+
+## Results and comparison
+
+New independent review; Day 1 was governance only. No Day 0 or Day 1 observation values imputed and no matched numerical delta asserted by the source.
 
 **Reporting day:** 2026-11-25, America/Los_Angeles (PST)  
 **Actual new query window (tool-call envelopes):** 2026-11-25T13:37:24.215Z to 2026-11-25T13:39:29.001Z UTC  
 **Current approved OSF authority:** schema response `6afdcc3a7fb0a89b0e3dd7e4`  
 **Record class:** independently captured bounded diagnostic, **not a scheduled prospective timepoint**
 
-## Day 2 is new content, not a continuation of Day 1 values
+### Day 2 is new content, not a continuation of Day 1 values
 
 [Precollection declaration](precollection-declaration.json) was committed before the first Day 2 source reads. Day 0 / Day 1 material was used only to understand the expected file organization; **no earlier observation measurements, status counts, or conclusions were copied or imputed**. The fixed RS01–RS10 sample and approved 6-layer/7-platform vocabulary come from the governing contract, not yesterday's records.
 
-## Observed source checks
+### Observed source checks
 
 - **GitHub:** 10/10 exact current main commit SHAs and 10/10 latest published non-prerelease release records retrieved; all ten latest-release results identify `v2026.11-twenty-day-evidence-checkpoint`, published 2026-11-20 UTC. These are source-read results, not an assertion that all release history or scheduled-release eligibility has been verified
 - **Pinned metadata:** 10/10 `CITATION.cff` at those exact source main revisions yielded one reported Zenodo concept DOI per sample
@@ -22,7 +30,7 @@
 
 This run retained **81 source-check rows**, including repeated queries for the same sample and shared ORCID evidence. Do not treat 81 checks as 81 scientific units. The preregistered denominator remains **10 × 6 = 60 object-layer units per eligible scheduled timepoint**, while 10 × 7 = 70 refers only to possible operational object-platform checks.
 
-## Interpretation and bounded disposition
+### Interpretation and bounded disposition
 
 This Day 2 review does **not** validate a new eligible release event plus a separately declared operational follow-up point. It therefore creates **zero scheduled prospective cells**. That does not downgrade or cancel the approved formal OSF study. No OSF write, new DOI, release, or source-repo mutation was performed.
 
@@ -33,3 +41,11 @@ This Day 2 review does **not** validate a new eligible release event plus a sepa
 - [Version / concept identity crosswalk](zenodo-current-identity-crosswalk.json)
 
 Retrieval windows are connector invocation envelopes; provider-origin HTTP bytes/status were not saved. Unresolved source fidelity and absence checks remain unresolved.
+
+## Evidence and provenance
+
+[Machine summary](summary.json) · [Complete evidence index](evidence/README.md) · [Study 2 Day 2](../../osf-vshwk/day2/README.md). The machine summary preserves original records, source Git blob identities and the previous presentation at the pinned pre-alignment commit.
+
+## Limitations and disposition
+
+The 81 rows are source checks, not analytical units. Connector windows are not provider acquisition timestamps. SWH documentation fragments and ORCID shared works do not verify current object relationships. No prospective cells added; no historical source data imputed.

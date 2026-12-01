@@ -1,8 +1,16 @@
 # Day 5 — OSF AUHJF / VSHWK — 2026-11-28 Pacific
 
+## Research status and scope
+
+**CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS** — 2 independent cycles. This reporting-day package is a later format reconciliation, not a new acquisition or cycle.
+
+## Results and comparison
+
+Compare the primary retrieval and relationship classification counts of each cycle with its recorded immediate predecessor, without treating classification differences as provider-state changes. Supplementary execution receipts are separate; repeated cycle attempts and nested lineage bundles are not independent samples.
+
 **Independent workflow-study daily report**, retrospectively derived from existing canonical cycle and supplementary evidence; not a new acquisition or cycle. [Machine summary](summary.json) includes per-layer/nested classifications, prior-cycle count comparisons, actual acquisition windows, and source Git blob references.
 
-## Primary endpoint accounting
+### Primary endpoint accounting
 
 | Cycle | Actual collector window UTC | Attempts | Complete/partial/error | Direct/found-unverified/unresolved |
 | --- | --- | ---: | ---: | ---: |
@@ -11,7 +19,7 @@
 
 Both cycles account for 22 primary attempts with 2 complete, 16 partial and 4 errors. Compared with Day 4 (9 direct, 5 found/unverified, 8 unresolved), the retained relationship classifications were 8/5/9 and 2/5/15 respectively; the later conservative literal-evidence classification must not be interpreted as provider relationship loss. Separate supplementary checks verify the same two scheduled run IDs, not four unique runs. Cycle 02 is a new review of the same identities, not a replay of cycle 01 outcomes.
 
-## Supplementary execution and authority evidence
+### Supplementary execution and authority evidence
 
 Distinct retained focal run IDs in this day's review cohort: `46104260675`, `46103709507`. Repeated receipts are not additional run identities, and actual event timestamps can fall on a different Pacific date. No independent artifact-byte/digest verification or registered v9 execution equivalence is inferred.
 
@@ -26,3 +34,11 @@ Distinct retained focal run IDs in this day's review cohort: `46104260675`, `461
 [Evidence index](evidence/README.md) · [Day 4 comparator](../day4/README.md) · [Study 1 Day 5](../../osf-wa5v8/day5/README.md)
 
 One independent Project 490 case, two paired v9 lineages, eight project-layer bundles and sixteen nested bundles per complete cycle; 22 endpoints are collection grain, not sample size. All cycles retain unresolved relationships. The original cycle contract and evidence stay under `cycles/`; no provider writes, schedule-based trigger or new cycle created by this daily report.
+
+## Evidence and provenance
+
+[Machine summary](summary.json) · [Complete evidence index](evidence/README.md) · [Study 1 Day 5](../../osf-wa5v8/day5/README.md). Canonical cycle and custody records retain their original paths, source Git blob identities, clocks and limitations. The prior presentation is pinned in the machine summary.
+
+## Limitations and disposition
+
+Canonical cycle package remains under cycles/ with original precollection intent, primary outcome index, receipts and clocks. This day-level summary derives from existing records; no scientific units are added and no primary errors are overwritten. Repeated cycles are not independent samples; do not sum them into a new sample size. No new cycle, analytical units or primary attempts created by alignment.

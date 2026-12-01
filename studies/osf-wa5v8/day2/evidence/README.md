@@ -1,12 +1,16 @@
-# Day 2 — independent evidence index — wa5v8
+# Day 2 — Evidence — OSF wa5v8 / 5b329 — 2026-11-25 Pacific
 
-These records were acquired **after** the Day 2 [precollection declaration](../precollection-declaration.json), and are independent from Day 0/Day 1. The raw provider-origin HTTP responses were not retained; connector JSON selections and third-party web-extractor snippets are identified explicitly.
+## Retained records
 
-- [github-fixed-corpus-rs01-rs05.jsonl](./github-fixed-corpus-rs01-rs05.jsonl) — 10 retained Day 2 rows
-- [github-fixed-corpus-rs06-rs10.jsonl](./github-fixed-corpus-rs06-rs10.jsonl) — 10 retained Day 2 rows
-- [pinned-citation-doi-attempts.jsonl](./pinned-citation-doi-attempts.jsonl) — 10 retained Day 2 rows
-- [zenodo-datacite-current-attempts.jsonl](./zenodo-datacite-current-attempts.jsonl) — 20 retained Day 2 rows
-- [openaire-openalex-discovery-attempts.jsonl](./openaire-openalex-discovery-attempts.jsonl) — 20 retained Day 2 rows
-- [swh-orcid-source-attempts.jsonl](./swh-orcid-source-attempts.jsonl) — 11 retained Day 2 rows
+- [evidence/github-fixed-corpus-rs01-rs05.jsonl](github-fixed-corpus-rs01-rs05.jsonl)
+- [evidence/github-fixed-corpus-rs06-rs10.jsonl](github-fixed-corpus-rs06-rs10.jsonl)
+- [evidence/openaire-openalex-discovery-attempts.jsonl](openaire-openalex-discovery-attempts.jsonl)
+- [evidence/pinned-citation-doi-attempts.jsonl](pinned-citation-doi-attempts.jsonl)
+- [evidence/swh-orcid-source-attempts.jsonl](swh-orcid-source-attempts.jsonl)
+- [evidence/zenodo-datacite-current-attempts.jsonl](zenodo-datacite-current-attempts.jsonl)
+- [precollection-declaration.json](../precollection-declaration.json)
+- [zenodo-current-identity-crosswalk.json](../zenodo-current-identity-crosswalk.json)
 
-The [machine summary](../summary.json) is derived from the listed source-check rows, not itself an original platform response.
+## Scope and limitations
+
+The 81 rows are source checks, not analytical units. Connector windows are not provider acquisition timestamps. SWH documentation fragments and ORCID shared works do not verify current object relationships. The listed source records and ledgers retain original clocks and status. The [daily machine summary](../summary.json) inventories 8 retained files (file accounting only) and pins the original presentation. No new evidence created by alignment.
