@@ -78,6 +78,7 @@ def local_target_exists(root: Path, source: Path, target: str) -> bool:
     # the append-only path ledger. Never rewrite the historical source bytes.
     source_relative = source.as_posix()
     source_aliases = (
+        ("history/documentation/scholarly-reviews/", "scholarly/"),
         ("history/documentation/record-path-conventions.source.md", "monitoring/NAMING.md"),
         ("history/diagnostics/", "monitoring/"),
         ("history/evidence/", "evidence/"),
@@ -91,6 +92,16 @@ def local_target_exists(root: Path, source: Path, target: str) -> bool:
             break
 
     target_aliases = (
+        ("scholarly/closeout-review-2026-10-10.md", "history/documentation/scholarly-reviews/closeout-review-2026-10-10.md"),
+        ("scholarly/control-repository-review-2026-10-12.md", "history/documentation/scholarly-reviews/control-repository-review-2026-10-12.md"),
+        ("scholarly/fixed-ten-release-identity-review-2026-10-10.md", "history/documentation/scholarly-reviews/fixed-ten-release-identity-review-2026-10-10.md"),
+        ("scholarly/identity-footprint-delta-2026-10-10.md", "history/documentation/scholarly-reviews/identity-footprint-delta-2026-10-10.md"),
+        ("scholarly/identity-footprint-new-dois-2026-10-10.csv", "history/documentation/scholarly-reviews/identity-footprint-new-dois-2026-10-10.csv"),
+        ("scholarly/infrastructure-review-2026-10-10.md", "history/documentation/scholarly-reviews/infrastructure-review-2026-10-10.md"),
+        ("scholarly/maintainer-interface-crosswalk-2026-11-15.md", "history/documentation/scholarly-reviews/maintainer-interface-crosswalk-2026-11-15.md"),
+        ("scholarly/release-identity-reconciliation-2026-10-18.md", "history/documentation/scholarly-reviews/release-identity-reconciliation-2026-10-18.md"),
+        ("scholarly/release-readiness-2026-10-18.md", "history/documentation/scholarly-reviews/release-readiness-2026-10-18.md"),
+        ("provenance/candidate-path-map-2026-10-15.csv", "history/migrations/candidate-path-map-2026-10-15.csv"),
         ("monitoring/NAMING.md", "history/documentation/record-path-conventions.source.md"),
         ("monitoring/path-migration-2026-10-08.csv", "history/migrations/monitoring-path-migration-2026-10-08.csv"),
         ("monitoring/", "history/diagnostics/"),

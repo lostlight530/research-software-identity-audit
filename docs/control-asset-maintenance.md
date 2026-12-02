@@ -44,10 +44,10 @@ A shared directory name is not evidence that every file beneath it is generic. I
 | [`docs/`](README.md) | Shared current navigation and maintenance | Maintain role links; no new measurements in durable guidance |
 | [`history/`](../history/README.md) | Historical diagnostics, evidence, documents and inventories | Preserve source bytes and attribution; no new acquisition here |
 | [`observations/`](../observations/raw/README.md) | Study 1 reserved raw and derived prospective surfaces | Eligibility-gated; not a general record destination |
-| [`provenance/`](../provenance/README.md) | Shared lineage policy plus retained dated path map | Policy may be clarified; historical CSV remains a source artifact |
+| [`provenance/`](../provenance/README.md) | Shared lineage policy; dated path map retained under history/migrations | Policy may be clarified; historical CSV remains a byte-preserved source artifact |
 | [`schedule/`](../schedule/README.md) | Study 1 operational timing representation | No invented timepoints or retrospective schedule declarations |
 | [`schema/`](../schema/counting-rules.md) | Study 1 machine-readable scientific constraints | Do not replace with generic rules or reuse as Study 2 schema |
-| [`scholarly/`](../scholarly/README.md) | CONTROL publication and identifier governance plus dated reviews | Distinguish current navigation from dated source assertions |
+| [`scholarly/`](../scholarly/README.md) | CONTROL publication and identifier governance; dated reviews archived | Distinguish current navigation from [dated source assertions](../history/documentation/scholarly-reviews/README.md) |
 | [`studies/`](../studies/README.md) | Independent study workspaces | Protected from shared-asset cleanup; use the [shared calendar](../studies/README.md#shared-daily-workspace-calendar) and [record conventions](record-path-conventions.md) for substantive daily reports, machine summaries and evidence custody; no acquisition or scientific cycle by directory changes |
 | [`templates/`](../templates/README.md) | Mixed record aids, including Study 1-specific envelopes | Reuse only within declared scope; no template is a result |
 | [`tests/`](../tests/) | Shared engineering location for generic and study-specific regression tests | Test implementation behavior, not external scientific truth |

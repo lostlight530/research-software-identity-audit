@@ -1,5 +1,7 @@
 # Provenance
 
+The historical [October 15 candidate path/digest map](../history/migrations/candidate-path-map-2026-10-15.csv) is retained byte-for-byte under the archive with its [December 2 migration record](../history/migrations/path-migration-2026-12-02.csv). This is not a change to the current provenance discipline.
+
 ## 中文专业对应与范围 / Chinese subject counterpart and scope
 
 **实质研究对象 / Exact subject:** 溯源记录要区分源码、真实 API 响应、衍生字段、保存时钟和后续状态解释

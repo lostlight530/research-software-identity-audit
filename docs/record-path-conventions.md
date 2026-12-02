@@ -65,7 +65,7 @@ Historical `record.yaml` and `record.json` variants remain accepted. An explicit
 5. Historical path strings inside old records, inventories and artifact manifests remain source assertions. Resolve them through the migration map or an explicit compatibility resolver; do not silently rewrite original records
 6. A Git blob proves source-byte custody at a Git revision, not independent platform authenticity or scientific validity
 
-The [October 8 path migration](../history/migrations/monitoring-path-migration-2026-10-08.csv) and [November 26 archive consolidation](../history/migrations/path-migration-2026-11-26.csv) preserve their respective path/identity mappings. The earlier [November 25 documentation migration](../history/migrations/path-migration-2026-11-25.csv) remains a historical record.
+The [October 8 path migration](../history/migrations/monitoring-path-migration-2026-10-08.csv) and [November 26 archive consolidation](../history/migrations/path-migration-2026-11-26.csv) preserve their respective path/identity mappings. The earlier [November 25 documentation migration](../history/migrations/path-migration-2026-11-25.csv) remains a historical record. The [December 2 scholarly/provenance migration](../history/migrations/path-migration-2026-12-02.csv) preserves ten source blobs and their original locators. The [study-runtime provenance review](../history/documentation/study-runtime-provenance-2026-12-02.md) records why dated study custody files remain in their owning workspace.
 
 ## Research boundary
 

@@ -117,5 +117,22 @@ class RepositoryTextIntegrityTests(unittest.TestCase):
         self.assertEqual(result["error_count"], 0)
 
 
+    def test_migrated_scholarly_review_preserves_source_relative_links(self):
+        self.write("contract/preregistration.md", "# frozen contract\n")
+        self.write("scholarly/identifiers.yaml", "identifier: historical\n")
+        archive = "history/documentation/scholarly-reviews/"
+        self.write(archive + "closeout-review-2026-10-10.md", "# retained review\n")
+        self.write(archive + "infrastructure-review-2026-10-10.md",
+                   "[contract](../contract/preregistration.md)\n"
+                   "[identifiers](identifiers.yaml)\n"
+                   "[peer](closeout-review-2026-10-10.md)\n")
+        self.write("history/migrations/candidate-path-map-2026-10-15.csv", "a,b\nx,y\n")
+        self.write("docs/source.md",
+                   "[old review](../scholarly/closeout-review-2026-10-10.md)\n"
+                   "[old map](../provenance/candidate-path-map-2026-10-15.csv)\n")
+        result = audit(self.root, [archive + "infrastructure-review-2026-10-10.md", "docs/source.md"])
+        self.assertEqual(result["error_count"], 0)
+
+
 if __name__ == "__main__":
     unittest.main()
