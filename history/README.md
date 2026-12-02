@@ -13,6 +13,8 @@
 | [`migrations/`](migrations/README.md) | Prior migration ledgers and this consolidation | Append-only old-path → new-path records with Git blob identities | Path custody only; not source revalidation |
 | [`catalogs/`](catalogs/README.md) | Historical role catalog | 768-row filename-based inventory of the former root `monitoring/` and `evidence/` files | Filename classification only; not a semantic audit |
 
+The [December 2 scholarly review archive](documentation/scholarly-reviews/README.md) and [study runtime provenance review](documentation/study-runtime-provenance-2026-12-02.md) distinguish remaining pre-Day 0 historical records from active study custody. The [December 2 migration ledger](migrations/path-migration-2026-12-02.csv) records ten exact blob relocations, including the October 15 candidate path map.
+
 ## What remains outside this archive
 
 - `baseline/` remains the canonical frozen Study 1 baseline at its established root path; it is not folded into the generic diagnostic/evidence archive

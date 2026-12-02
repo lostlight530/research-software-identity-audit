@@ -9,6 +9,11 @@ This directory contains the 35 historical repository-control documents relocated
 - The current repository path and ownership policy is [`docs/record-path-conventions.md`](../../docs/record-path-conventions.md)
 - The unified archive map is [`history/README.md`](../README.md)
 
+## Additional historical reviews
+
+- [Scholarly reviews from before Day 0](scholarly-reviews/README.md) — nine byte-preserved historical records and supporting data; original source paths pinned
+- [Independent study runtime and historical custody review — 2026-12-02](study-runtime-provenance-2026-12-02.md) — dated provenance and archive disposition, not new scientific data
+
 ## Categories
 
 - [`inventory-ledgers/`](inventory-ledgers/) — Git path/blob inventories, commit and PR ledgers, governance and lifecycle snapshots

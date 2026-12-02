@@ -2,6 +2,8 @@
 
 This repository participates in a wider scholarly-object graph, but each surface has a distinct role.
 
+Historical dated reviews are now in the [scholarly review archive](../history/documentation/scholarly-reviews/README.md). The original historical path strings in identifiers.yaml are retained; the [migration ledger](../history/migrations/path-migration-2026-12-02.csv) resolves those locators without changing historical metadata.
+
 ## Canonical identifiers
 
 - **GitHub repository:** https://github.com/lostlight530/research-software-identity-audit
@@ -22,7 +24,7 @@ This repository participates in a wider scholarly-object graph, but each surface
 
 Machine-readable identifier roles and dated representations are recorded in [identifiers.yaml](identifiers.yaml), including the later November 26 release reconciliation recorded as a derived index entry on December 1. Its original October 7 fields remain dated, not current pointers. Human citation guidance is in [CITATION.md](CITATION.md).
 
-**2026-11-15 maintainer-interface cross-platform crosswalk:** [ORCID / DataCite / OpenAIRE / OpenAlex / WorkflowHub / OSF count and identifier reconciliation](maintainer-interface-crosswalk-2026-11-15.md) compares the separately sourced 102-known-DOI direct request cohort with the supplied 103-DOI DataCite ORCID facet, records two independent OSF Registration/Project pairs and OpenAlex version-aggregation semantics, and preserves unresolved membership/clock gaps. This is interpretive, non-prospective, not an amendment, provider recapture, new DOI or scientific adoption result.
+**2026-11-15 maintainer-interface cross-platform crosswalk:** [ORCID / DataCite / OpenAIRE / OpenAlex / WorkflowHub / OSF count and identifier reconciliation](../history/documentation/scholarly-reviews/maintainer-interface-crosswalk-2026-11-15.md) compares the separately sourced 102-known-DOI direct request cohort with the supplied 103-DOI DataCite ORCID facet, records two independent OSF Registration/Project pairs and OpenAlex version-aggregation semantics, and preserves unresolved membership/clock gaps. This is interpretive, non-prospective, not an amendment, provider recapture, new DOI or scientific adoption result.
 
 ## Zenodo role
 
@@ -58,19 +60,19 @@ GitHub repository identity, Zenodo concept record, Zenodo version record, OSF re
 
 ## October 10 supplementary verification and correction
 
-The [dated scholarly-infrastructure reconciliation](infrastructure-review-2026-10-10.md) records independently accessible RSD software/person/ten-software project links, the publicly searchable control-repository RRID `SCR_029105`, open upstream RSD Issues #1870/#1871, still-open rseng PR #498, DataCite concept/version DOI relations, and explicit OpenAIRE/SWH/OpenAlex access or interface uncertainties. It does **not** imply institutional accreditation, formal collaboration, platform account login verification, or scientific review.
+The [dated scholarly-infrastructure reconciliation](../history/documentation/scholarly-reviews/infrastructure-review-2026-10-10.md) records independently accessible RSD software/person/ten-software project links, the publicly searchable control-repository RRID `SCR_029105`, open upstream RSD Issues #1870/#1871, still-open rseng PR #498, DataCite concept/version DOI relations, and explicit OpenAIRE/SWH/OpenAlex access or interface uncertainties. It does **not** imply institutional accreditation, formal collaboration, platform account login verification, or scientific review.
 
 **Control repository has two archived version DOIs**, not only the historical beta: `10.5281/zenodo.23166491` (beta) and `10.5281/zenodo.23176748` (October runtime), both under concept DOI `10.5281/zenodo.23166490`. This extends the earlier beta-only explanatory example without changing the prior historical release record.
 
-The older `identifiers.yaml` `recorded_date=2026-10-07` and `rrid.public_indexing_state=pending` describe that **dated** state. The [October 10 reconciliation](infrastructure-review-2026-10-10.md) separately verifies **public RRID search visibility**, while the exact indexing-event time, full curator-workflow status and ORCID ownership association are still unknown.
+The older `identifiers.yaml` `recorded_date=2026-10-07` and `rrid.public_indexing_state=pending` describe that **dated** state. The [October 10 reconciliation](../history/documentation/scholarly-reviews/infrastructure-review-2026-10-10.md) separately verifies **public RRID search visibility**, while the exact indexing-event time, full curator-workflow status and ORCID ownership association are still unknown.
 
 ## Fixed-ten cross-repository release-identity closeout (2026-10-10)
 
-The [ten-repository DOI and PR merge review](fixed-ten-release-identity-review-2026-10-10.md) traces all RS01–RS10 concept DOIs to their three archived Version DOIs, the dated 2026-10-10 one-file RELEASE_POLICY documentation fixes, exact merged PRs/main commits, and the distinction between successful configured workflows and unexecuted local checks. The ten software repositories were corrected **without** a new release, while this research-control repository remains separate from the ten-object corpus. This report does not reclassify any external institutional submission as merged or accepted.
+The [ten-repository DOI and PR merge review](../history/documentation/scholarly-reviews/fixed-ten-release-identity-review-2026-10-10.md) traces all RS01–RS10 concept DOIs to their three archived Version DOIs, the dated 2026-10-10 one-file RELEASE_POLICY documentation fixes, exact merged PRs/main commits, and the distinction between successful configured workflows and unexecuted local checks. The ten software repositories were corrected **without** a new release, while this research-control repository remains separate from the ten-object corpus. This report does not reclassify any external institutional submission as merged or accepted.
 
 ## October 10 final repository-side documentary audit
 
-[Final evidence-bounded closeout](closeout-review-2026-10-10.md) covers current source and institution-facing status, all ten **read-only** `RESEARCH_TEMPLATE.md` comparisons, the original-vs-independent October 10 Zenodo version records, and outstanding `UNKNOWN/NOT_EXECUTED` conditions. The historical beta example above remains valid for that beta only; the already published formal initial-runtime version DOI is **`10.5281/zenodo.23176748`**, distinct from the beta DOI, under the same concept. No new release or extra RS object is implied.
+[Final evidence-bounded closeout](../history/documentation/scholarly-reviews/closeout-review-2026-10-10.md) covers current source and institution-facing status, all ten **read-only** `RESEARCH_TEMPLATE.md` comparisons, the original-vs-independent October 10 Zenodo version records, and outstanding `UNKNOWN/NOT_EXECUTED` conditions. The historical beta example above remains valid for that beta only; the already published formal initial-runtime version DOI is **`10.5281/zenodo.23176748`**, distinct from the beta DOI, under the same concept. No new release or extra RS object is implied.
 
 ## Later October 10 OpenAlex–WorkflowHub author Works observation
 
@@ -80,20 +82,20 @@ The same review retained unresolved **OpenAlex author-profile 16 vs 30 vs filter
 
 ## October 9 full-platform footprint → October 10 bounded reconciliation
 
-[Cross-platform DOI and public-identity footprint update](identity-footprint-delta-2026-10-10.md) compares the researcher's historically sourced 2026-10-09 **50 known DOIs** with **three** new DOI metadata identities registered on 2026-10-10, producing **53 known DOI records**, *not* 53 independent research objects or a simultaneously rerun 53-DOI census. The [new-DOI registry field summary](identity-footprint-new-dois-2026-10-10.csv) retains creation/registration timestamps and the separate later retrieval window.
+[Cross-platform DOI and public-identity footprint update](../history/documentation/scholarly-reviews/identity-footprint-delta-2026-10-10.md) compares the researcher's historically sourced 2026-10-09 **50 known DOIs** with **three** new DOI metadata identities registered on 2026-10-10, producing **53 known DOI records**, *not* 53 independent research objects or a simultaneously rerun 53-DOI census. The [new-DOI registry field summary](../history/documentation/scholarly-reviews/identity-footprint-new-dois-2026-10-10.csv) retains creation/registration timestamps and the separate later retrieval window.
 
 This dated comparison preserves source-provided earlier WorkflowHub, ORCID, OpenAIRE, Crossref, Semantic Scholar, Software Heritage, GitHub traffic and other platform outcomes **without misrepresenting them as fresh October 10 tests**. Later October 10 OpenAlex author Works **18** and the researcher's 23:54 Zenodo **1,933 fixed-ten / 74 separate audit-control** family views have their own independently checked evidence. The newly archived `v2026.10-evidence-reconciliation` Zenodo DOI `10.5281/zenodo.23284570` is a **third** version of the same control concept `10.5281/zenodo.23166490`; the older statement above about **two** archived versions is preserved as a prior point-in-time statement, not current cardinality. No RS11, OSF amendment or prospective start is inferred.
 
 ## October 12 control-repository-only audit
 
-[October 12 bounded seven-platform control-only review](control-repository-review-2026-10-12.md) checks the **research-control repository only**, with current `CITATION.cff`/`codemeta.json` aligned to the already archived October 10 software release. The earlier **immutable tag's embedded older citation metadata** remains preserved; DataCite's concept DOI lists two `HasVersion` links while Zenodo lists three versions and the latest registered DOI has `IsVersionOf`.
+[October 12 bounded seven-platform control-only review](../history/documentation/scholarly-reviews/control-repository-review-2026-10-12.md) checks the **research-control repository only**, with current `CITATION.cff`/`codemeta.json` aligned to the already archived October 10 software release. The earlier **immutable tag's embedded older citation metadata** remains preserved; DataCite's concept DOI lists two `HasVersion` links while Zenodo lists three versions and the latest registered DOI has `IsVersionOf`.
 
 This later independently queried surface returned the audit-control's new `10.5281/zenodo.23284570` DOI in **OpenAIRE (one exact-PID software result)** and **OpenAlex Work `W7221337741`**, while the author's filtered OpenAlex list contained **21** Works versus the prior October 10 list's 18. The two workflow v4 Works were also independently associated with the same public ORCID. SWH access challenge, ORCID structured-count gap, historical HTTP raw-byte limitation, and OpenAlex full-profile counter conflict remain explicitly unresolved. This is **diagnostic control-only research**, not RS11 or an eligible prospective observation.
 
 
 ## October 18 verified control release and attribution update
 
-The fourth public control GitHub Release `v2026.10-evidence-integrity` was independently confirmed with new Zenodo **version DOI `10.5281/zenodo.23446162`** and unchanged concept `10.5281/zenodo.23166490`. Its **immutable tag embeds older October 10 CITATION/CodeMeta version fields**; later live `main` metadata correction is not an archive rewrite. See [postpublication reconciliation](release-identity-reconciliation-2026-10-18.md) and [updated citation guidance](CITATION.md).
+The fourth public control GitHub Release `v2026.10-evidence-integrity` was independently confirmed with new Zenodo **version DOI `10.5281/zenodo.23446162`** and unchanged concept `10.5281/zenodo.23166490`. Its **immutable tag embeds older October 10 CITATION/CodeMeta version fields**; later live `main` metadata correction is not an archive rewrite. See [postpublication reconciliation](../history/documentation/scholarly-reviews/release-identity-reconciliation-2026-10-18.md) and [updated citation guidance](CITATION.md).
 
 The researcher's subsequent ORCID `Update ORCID work` action is documented separately for the old [Beta DOI](../history/diagnostics/2026-10-18/02-orcid-openaire-work-refresh/README.md): **one explicit successful authenticated confirmation**, plus user-reported actions across 11 links; DataCite Software and OpenAIRE Dataset source views have the same DOI. No proven OpenAIRE green-icon sync or new scholarly object is inferred.
 
