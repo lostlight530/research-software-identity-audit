@@ -12,7 +12,9 @@ The public repository `lostlight530/research-software-identity-audit` is the onl
 
 The term "startup gate" in the [dated November 26 source record](startup-gate-review-2026-11-26.json) is preserved as its historical label; it refers to the bounded eligibility/initiation review, not the initial launch of either study. Registration status, research runtime status, prospective eligibility, actual acquisition, and evidence quality are separate dimensions. The current OSF authorities and study-specific gates remain unchanged.
 
-**中文口径：** 两项独立研究均已正式进入研究运行阶段，共用 Day 0 工作日历不构成共同科学触发；Study 1 已开展独立诊断与资格审查，尚无符合冻结合同的前瞻性分析单元；Study 2 已按独立获批合同采集正式 Cycle。历史归档不等于重新启动研究，零适格单元不等于研究未启动。
+**Planned execution versus actual research:** the preregistered execution path describes the intended, best-case methodological alignment, not an institutional approval or permission to conduct independent research. Research continues through actual diagnostics, observations, deviations, incomplete retrievals and unresolved outcomes. In Study 1, `eligible` means a particular release/timepoint/record meets the original prospective inclusion rules; it is not a rating of the study, researcher or scientific usefulness of other evidence. Preserve the actual research record even when the planned path is not achieved; report what can and cannot be analyzed under each evidence class. The unresolved first-event and schedule details need not be artificially decided to continue research. If the design is ever substantively changed, use a separately dated and transparent amendment/deviation as appropriate, not retroactive promotion. Study 2's event/review initiation and attempt accounting are likewise data-production rules, not authorization to research; a closed cycle need not have all successful responses.
+
+**中文口径：** 两项独立研究均已正式进入研究运行阶段，共用 Day 0 工作日历不构成共同科学触发；Study 1 已开展独立诊断与数据纳入条件核查，尚无符合冻结合同的前瞻性分析单元；Study 2 已按独立获批合同采集正式 Cycle。历史归档不等于重新启动研究，零适格单元不等于研究未启动。 预注册执行路径是方法上预期的最佳情况，不是研究许可；适格仅描述原前瞻数据集的纳入条件，未达到预期也应保留实际观测、偏差、失败和未知，不人为补齐或追认。
 
 ## Shared daily workspace calendar
 
