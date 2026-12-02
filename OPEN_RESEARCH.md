@@ -98,7 +98,7 @@ baseline != prospective dataset
 later success != earlier success
 ```
 
-Study 1 prospective collection begins only under its frozen contract and operational schedule. Study 2 uses its own event/review-initiated cycle contract. Neither shared guidance nor a daily folder creates an eligible observation.
+Both independent study runtimes are already active; see the [runtime and eligibility distinction](studies/README.md#independent-study-runtime-and-prospective-eligibility). Study 1 prospective collection begins only under its frozen contract and operational schedule; zero eligible cells does not imply an unstarted study. Study 2 uses its own event/review-initiated cycle contract. Neither shared guidance nor a daily folder creates an eligible observation.
 
 ## Evidence discipline
 
