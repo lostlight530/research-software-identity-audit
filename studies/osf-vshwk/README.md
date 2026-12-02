@@ -14,6 +14,8 @@ This is **Pair 2** in the [2026-11-26 OSF Project–Registration crosswalk](../o
 - Original VSHWK response `6af56f49221ba1b47e9f7490` and its 2347 v2 framing remain registration history; the approved amendment governs current prospective collection
 - The supplied DataCite Commons VSHWK Work description also retains the earlier three-wave phrase. DataCite Work descriptions and OSF registration-page descriptions are descriptive metadata, not Schema Responses; the approved response above controls the current protocol.
 
+**Research runtime: active, with formal prospective cycle collection.** The independent runtime and first precollection intent were established before the first primary acquisition on Pacific Day 0; see the [source-linked chronology](../README.md#independent-study-runtime-and-prospective-eligibility) and [Cycle 01](cycles/cycle-2026-11-23-pst-01/README.md). Later daily indexing or historical archive consolidation does not restart the study. The [canonical cycle ledger](cycles/README.md) preserves each cycle and separate custody gap under the unchanged approved initiation rules.
+
 ## Current approved research case
 
 The amended focal case is **one bounded WorkflowHub project**, [Project 490](https://workflowhub.org/projects/490), containing two paired embedded workflow lineages:
