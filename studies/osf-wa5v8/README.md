@@ -4,6 +4,8 @@
 
 This is **Pair 1** in the [2026-11-26 OSF Project–Registration crosswalk](../osf-object-pairing-crosswalk-2026-11-26.md). The Project DOI and Registration DOI identify distinct OSF/DataCite records; the registration is the frozen protocol object. **Daily research template:** [daily-research-template.md](daily-research-template.md), which separates release-event eligibility monitoring from a formally eligible 60-unit scheduled observation.
 
+**Research runtime: active.** The separate daily operating series begins with the retained Pacific Day 0 diagnostic; its later relocation is not a new research start. The [source-linked runtime chronology](../README.md#independent-study-runtime-and-prospective-eligibility) distinguishes active research from prospective enrollment. Through the retained Day 0–8 records, zero eligible scheduled prospective cells have been added; first eligible release adjudication and applicable predeclared schedule remain unresolved. This does not downgrade the formal study or reclassify monitoring. Follow the unchanged [schedule boundary](../../schedule/README.md) and daily gate.
+
 ## Scientific and operational entrypoints
 
 - [Approved November 18 authority crosswalk](day1/contract/osf-approved-revision-2026-11-18.md), [original registration mapping](../../contract/preregistration.md), [fixed corpus](../../corpus/object-manifest.csv), [schedule boundary](../../schedule/README.md) and [frozen baseline](../../baseline/README.md).
