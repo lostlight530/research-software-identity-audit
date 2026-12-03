@@ -6,12 +6,12 @@
 
 ## Stable path and identity
 
-Recommended future directory pattern: `cycle-YYYY-MM-DD-pacific-NN/`. The date is the America/Los_Angeles reporting-day label only. Keep actual acquisition timestamps in UTC and Asia/Shanghai. Existing historical cycle IDs are not renamed. Link new cycle or custody records from the calendar-derived [operational Day N](../../README.md#shared-daily-workspace-calendar) workspace, with a substantive day report, derived machine summary and evidence index; the calendar date does not authorize acquisition. Preserve the canonical cycle receipt paths.
+Directory pattern (existing repository convention): `cycle-YYYY-MM-DD-pst-NN/`. The date is the America/Los_Angeles reporting-day label only. Keep actual acquisition timestamps in UTC and Asia/Shanghai. Existing historical cycle IDs are not renamed. Link new cycle or custody records from the calendar-derived [operational Day N](../../README.md#shared-daily-workspace-calendar) workspace, with a substantive day report, derived machine summary and evidence index; the calendar date does not authorize acquisition. Preserve the canonical cycle receipt paths.
 
 ## Required package
 
 ```text
-cycle-YYYY-MM-DD-pacific-NN/
+cycle-YYYY-MM-DD-pst-NN/
 ├── README.md
 ├── precollection-intent.json
 ├── endpoint-outcome-index.jsonl
@@ -42,7 +42,7 @@ The protocol has no fixed calendar interval, predetermined wave count, or fixed 
 - Record collector invocation times, provider event timestamps, extractor acquisition dates and freshness separately. A cached or undated extract is not a contemporaneous provider observation. A record condition flag needs its own evidence; extraction age alone is not proof of provider metadata staleness.
 - Keep only focal public identifiers and necessary verification fields; document excerpting/redaction and do not retain unrelated public-work entries or private/sensitive incidental material.
 - At most one researcher-initiated retry for transient 5xx / timeout / rate-limit cases; respect visible `Retry-After`; if the intermediary hides the provider response, record opaque transport and do not claim retry compliance
-- Capture shared Project 490 and ORCID evidence once; reference it in both lineage analyses without multiplying the underlying record
+- Capture shared Project 490 (`shared`) and ORCID (`shared_candidate`) evidence once; reference both scopes in both lineage analyses without multiplying the underlying record. Validate derived endpoint-reference sets against the declared manifest, not only the count of sixteen nested bundles
 - Do not infer workflow execution from a file, registry card, or schedule declaration; require exact workflow identity, run ID, source revision, event, conclusion and associated evidence
 
 ## After acquisition
@@ -52,7 +52,7 @@ The protocol has no fixed calendar interval, predetermined wave count, or fixed 
 3. `cycle-summary.json` with denominators, retrieval-state counts, relationship-state counts, per-layer and per-lineage classifications, source-fidelity limits, and disposition
 4. `README.md` with the human-readable report and bounded conclusion
 5. Update the cycle index only after the package is retained
-6. Verify receipt-to-index coverage, exact manifest locators, unique IDs, clocks, ledger blob SHAs and summary counts. If acquisition/custody fails and the package cannot be closed faithfully, preserve the gap separately and keep unknown attempt counts unknown. Never use later acquisition to reconstruct missing originals.
+6. Verify receipt-to-index coverage, exact manifest locators, unique IDs, clocks, ledger blob SHAs, summary counts and per-lineage nested endpoint-reference sets. Preserve historical summary versions by commit/path/blob and record any derived correction explicitly. If acquisition/custody fails and the package cannot be closed faithfully, preserve the gap separately and keep unknown attempt counts unknown. Never use later acquisition to reconstruct missing originals.
 
 ## Required report sections
 

@@ -12,6 +12,14 @@ Same primary retrieval and relationship count distributions as Day 3 cycle 03. S
 
 [Authority-history follow-up](authority-history-followup.jsonl): November 26 acquired-day list excerpts show both original and November 18 approved responses, next null; not a live origin census. [Pinned workflow and run follow-up](supplementary-execution.jsonl) and [jobs/artifact metadata](supplementary-run-jobs-artifacts.jsonl): November 27 scheduled successful runs 45937040261 and 45936516569, two jobs and one artifact per run. Supplementary not primary manifest attempts; historical v9 execution equivalence, artifact bytes and advisory command outcomes not independently verified.
 
+### Primary endpoint accounting (retained source clocks)
+
+| Cycle | Actual collector window UTC | Attempts | Complete / partial / error | Direct / found-unverified / unresolved / not assessed |
+| --- | --- | ---: | ---: | ---: |
+| [01](../cycles/cycle-2026-11-27-pst-01/README.md) | 2026-11-27T11:11:33.984Z – 2026-11-27T11:12:29.709Z | 22/22 | 2 / 16 / 4 | 9 / 5 / 8 / 0 |
+
+Counts are the original cycle classifications. The table is a retrospective presentation of retained sources, not a new acquisition. See the [Day 0–9 integrity review](../reviews/2026-12-03-day0-day9/README.md) for the longitudinal comparison boundary.
+
 ## Evidence and provenance
 
 [Machine summary](summary.json) · [Complete evidence index](evidence/README.md) · [Study 1 Day 4](../../osf-wa5v8/day4/README.md). Canonical cycle and custody records retain their original paths, source Git blob identities, clocks and limitations. The prior presentation is pinned in the machine summary.

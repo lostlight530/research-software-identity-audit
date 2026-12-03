@@ -177,8 +177,13 @@
     {
       "lineage": "A",
       "layer": "L7_researcher_attribution",
-      "endpoint_ids": [],
-      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+      "endpoint_ids": [
+        "L7-shared-orcid-works"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+      "shared_evidence_not_double_counted": [
+        "L7-shared-orcid-works"
+      ]
     },
     {
       "lineage": "A",
@@ -243,8 +248,13 @@
     {
       "lineage": "B",
       "layer": "L7_researcher_attribution",
-      "endpoint_ids": [],
-      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+      "endpoint_ids": [
+        "L7-shared-orcid-works"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+      "shared_evidence_not_double_counted": [
+        "L7-shared-orcid-works"
+      ]
     },
     {
       "lineage": "B",
@@ -290,5 +300,17 @@
   "disposition": "CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS",
   "limitations": [
     "Primary exact Actions URLs rejected by connector; two Zenodo extractor errors; external excerpts partial and dated. Flags not serialized. Supplementary run/job/artifact metadata does not replace primary errors; artifact bytes not retained."
-  ]
+  ],
+  "derived_reference_reconciliation": {
+    "record_class": "DERIVED_REFERENCE_CORRECTION_NOT_NEW_OBSERVATION",
+    "recorded_at_utc": "2026-12-03T07:11:41.951Z",
+    "correction_path": "studies/osf-vshwk/cycles/corrections/nested-shared-attribution-reference-reconciliation-2026-12-03.json",
+    "original_summary": {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-01/cycle-summary.json",
+      "git_blob_sha": "e8c10f7c5ed9b61ab6123798954320b94466204c",
+      "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+    },
+    "scientific_classification_changed": false,
+    "new_endpoint_attempts": 0
+  }
 }

@@ -55,6 +55,10 @@ The owner-confirmed recovery review and PR #148 remained part of the earlier Day
 - [November 29 continuation gate](../day6/gate-review-2026-11-29-pst-02.json): no new cycle initiated. [Path migration](../../day-package-path-migration-2026-12-01.json) preserves original receipt bytes.
 - [Capture-gap procedure](../capture-gaps/README.md) governs any future interrupted custody; preserve known and unknown attempt accounting.
 
+## Derived reference correction — 2026-12-03
+
+The [append-only correction](corrections/nested-shared-attribution-reference-reconciliation-2026-12-03.json) repairs six missing nested shared-ORCID references in Day 7 cycle 01, Day 8 cycle 01 and Day 9 cycle 01. Current derived cycle summaries and matching day projections are corrected at their original paths; prior versions are pinned. No primary source receipt, normalized endpoint outcome, count, clock, relationship state or scientific contract changed. See the [retained Day 0–9 audit](../reviews/2026-12-03-day0-day9/README.md) for the pre-correction evidence replay and bounded comparisons.
+
 ## Reusable entrypoint
 
 Use the [cycle record template](record-template.md) and [daily workflow template](../daily-research-template.md). The [common Day 0 onward presentation format](../../../docs/record-path-conventions.md#daily-package-presentation-format-day-0-onward) organizes derived daily reports without copying canonical cycle evidence or changing scientific contracts. Never reuse or backdate previous outcomes.

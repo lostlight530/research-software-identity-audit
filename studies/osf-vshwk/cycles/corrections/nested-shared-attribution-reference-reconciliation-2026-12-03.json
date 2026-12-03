@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "record_class": "APPEND_ONLY_DERIVED_NESTED_REFERENCE_RECONCILIATION_NOT_NEW_OBSERVATION",
+  "study": "OSF_VSHWK",
+  "recorded_at_utc": "2026-12-03T07:05:02.508Z",
+  "source_commit": "a09fc04990c1ef01ef6229c9db05e56646544d77",
+  "manifest": {
+    "path": "studies/osf-vshwk/contract/endpoints-v1.json",
+    "git_blob_sha": "d34e53993100b54da870c4808e4cd441bd90c10f",
+    "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+  },
+  "reason": "Three cycle summary projections omitted shared_candidate from nested lineage matching. Manifest L7-shared-orcid-works scope is shared_candidate, not shared. All 13 cycles retain the shared primary endpoint exactly once. Add references to both nested bundles without copying evidence or changing original retrieval or relationship states.",
+  "affected_cycle_count": 3,
+  "affected_nested_bundle_references": 6,
+  "changes": [
+    {
+      "cycle_id": "cycle-2026-11-30-pst-01",
+      "source_summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-01/cycle-summary.json",
+        "git_blob_sha": "e8c10f7c5ed9b61ab6123798954320b94466204c",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "source_index": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "b84ea49624180b9f9b8e8353002e4afe71c36b40",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "source_ledger": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-01/evidence/preservation-discovery-attribution.jsonl",
+        "git_blob_sha": "f77cfe2fdfa778eedaf488fca5ba57e711aa27dc"
+      },
+      "primary_endpoint_id": "L7-shared-orcid-works",
+      "primary_relationship_state": "RECORD_FOUND_LINK_UNVERIFIED",
+      "changes": [
+        {
+          "lineage": "A",
+          "layer": "L7_researcher_attribution",
+          "original_endpoint_ids": [],
+          "effective_endpoint_ids": [
+            "L7-shared-orcid-works"
+          ],
+          "preserved_classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+          "shared_evidence_not_double_counted": [
+            "L7-shared-orcid-works"
+          ]
+        },
+        {
+          "lineage": "B",
+          "layer": "L7_researcher_attribution",
+          "original_endpoint_ids": [],
+          "effective_endpoint_ids": [
+            "L7-shared-orcid-works"
+          ],
+          "preserved_classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+          "shared_evidence_not_double_counted": [
+            "L7-shared-orcid-works"
+          ]
+        }
+      ]
+    },
+    {
+      "cycle_id": "cycle-2026-12-01-pst-01",
+      "source_summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/cycle-summary.json",
+        "git_blob_sha": "33c5edd1f05799efd39db91f819975fe6da38d43",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "source_index": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "ed9e379349aa979cde16aa34b01668043d44b0c6",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "source_ledger": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/evidence/preservation-discovery-attribution.jsonl",
+        "git_blob_sha": "be5aab6a4a164b2119e36b67fbb61c89524222ee"
+      },
+      "primary_endpoint_id": "L7-shared-orcid-works",
+      "primary_relationship_state": "RECORD_FOUND_LINK_UNVERIFIED",
+      "changes": [
+        {
+          "lineage": "A",
+          "layer": "L7_researcher_attribution",
+          "original_endpoint_ids": [],
+          "effective_endpoint_ids": [
+            "L7-shared-orcid-works"
+          ],
+          "preserved_classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+          "shared_evidence_not_double_counted": [
+            "L7-shared-orcid-works"
+          ]
+        },
+        {
+          "lineage": "B",
+          "layer": "L7_researcher_attribution",
+          "original_endpoint_ids": [],
+          "effective_endpoint_ids": [
+            "L7-shared-orcid-works"
+          ],
+          "preserved_classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+          "shared_evidence_not_double_counted": [
+            "L7-shared-orcid-works"
+          ]
+        }
+      ]
+    },
+    {
+      "cycle_id": "cycle-2026-12-02-pst-01",
+      "source_summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-02-pst-01/cycle-summary.json",
+        "git_blob_sha": "5a61f7513dea7e871357a2c14deb3556a0edeb73",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "source_index": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-02-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "ae23aa6e3ed5f47b4bad59e90a37b396a0ae9d87",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "source_ledger": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-02-pst-01/evidence/preservation-discovery-attribution.jsonl",
+        "git_blob_sha": "024217cde64aef6c6439f5b923ae9ceccae6bc12"
+      },
+      "primary_endpoint_id": "L7-shared-orcid-works",
+      "primary_relationship_state": "UNRESOLVED",
+      "changes": [
+        {
+          "lineage": "A",
+          "layer": "L7_researcher_attribution",
+          "original_endpoint_ids": [],
+          "effective_endpoint_ids": [
+            "L7-shared-orcid-works"
+          ],
+          "preserved_classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+          "shared_evidence_not_double_counted": [
+            "L7-shared-orcid-works"
+          ]
+        },
+        {
+          "lineage": "B",
+          "layer": "L7_researcher_attribution",
+          "original_endpoint_ids": [],
+          "effective_endpoint_ids": [
+            "L7-shared-orcid-works"
+          ],
+          "preserved_classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+          "shared_evidence_not_double_counted": [
+            "L7-shared-orcid-works"
+          ]
+        }
+      ]
+    }
+  ],
+  "new_endpoint_attempts": 0,
+  "new_project_layer_bundles": 0,
+  "new_nested_lineage_bundles": 0,
+  "scientific_classification_changed": false,
+  "original_canonical_files_rewritten": true,
+  "application": "Correct the current canonical derived cycle summaries and their daily projections at their original paths. Preserve original summary bytes at source_commit:path and Git blob SHA. Only the listed nested reference fields and correction provenance change in cycle-summary.json. The correction is not an authority amendment or scientific observation.",
+  "original_primary_evidence_rewritten": false,
+  "original_normalized_indexes_rewritten": false,
+  "original_summary_versions_preserved_by_pin": true,
+  "applied_at_utc": "2026-12-03T07:11:41.951Z",
+  "application_mode": "CORRECT_CURRENT_DERIVED_SUMMARIES_WITH_PINNED_ORIGINALS"
+}

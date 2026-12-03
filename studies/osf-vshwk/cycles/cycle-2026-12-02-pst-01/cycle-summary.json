@@ -177,8 +177,13 @@
     {
       "lineage": "A",
       "layer": "L7_researcher_attribution",
-      "endpoint_ids": [],
-      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+      "endpoint_ids": [
+        "L7-shared-orcid-works"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+      "shared_evidence_not_double_counted": [
+        "L7-shared-orcid-works"
+      ]
     },
     {
       "lineage": "A",
@@ -243,8 +248,13 @@
     {
       "lineage": "B",
       "layer": "L7_researcher_attribution",
-      "endpoint_ids": [],
-      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+      "endpoint_ids": [
+        "L7-shared-orcid-works"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+      "shared_evidence_not_double_counted": [
+        "L7-shared-orcid-works"
+      ]
     },
     {
       "lineage": "B",
@@ -312,7 +322,12 @@
       "A": "b29e7b97752013f9f394673fcc911403cf9f94e9",
       "B": "c36bef53514d23012c5d0edb9ff9408a07b63275"
     },
-    "swh_snapshot_extracts_unchanged": true
+    "swh_snapshot_extracts_unchanged": true,
+    "prior_summary_original_ref": {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/cycle-summary.json",
+      "git_blob_sha": "33c5edd1f05799efd39db91f819975fe6da38d43",
+      "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+    }
   },
   "supplementary_execution": {
     "primary_attempts_unchanged": true,
@@ -363,5 +378,17 @@
     "Actions exact URLs rejected and Zenodo extraction 500; no researcher retry or replacement. Supplemental receipts separate.",
     "ORCID focal grouping unresolved; SWH snapshots match Day 8, current/registered commit membership unverified. No global absence.",
     "Pre-merge staged projections minimized, removing nonfocal public identifiers; no change to capture clocks or requests. Initial supplementary 10-run list and pinned file read only bounded clock; later separate 50-run list exact invocation clocks. No artifact bytes/digest re-computation."
-  ]
+  ],
+  "derived_reference_reconciliation": {
+    "record_class": "DERIVED_REFERENCE_CORRECTION_NOT_NEW_OBSERVATION",
+    "recorded_at_utc": "2026-12-03T07:11:41.951Z",
+    "correction_path": "studies/osf-vshwk/cycles/corrections/nested-shared-attribution-reference-reconciliation-2026-12-03.json",
+    "original_summary": {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-02-pst-01/cycle-summary.json",
+      "git_blob_sha": "5a61f7513dea7e871357a2c14deb3556a0edeb73",
+      "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+    },
+    "scientific_classification_changed": false,
+    "new_endpoint_attempts": 0
+  }
 }

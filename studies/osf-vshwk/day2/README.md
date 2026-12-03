@@ -18,6 +18,14 @@ Day 2 contains its **own independently initiated research content**, with only f
 
 The task-day label is a workflow calendar, **not an additional OSF fixed wave count or an inferred acquisition timestamp**.
 
+### Primary endpoint accounting (retained source clocks)
+
+| Cycle | Actual collector window UTC | Attempts | Complete / partial / error | Direct / found-unverified / unresolved / not assessed |
+| --- | --- | ---: | ---: | ---: |
+| [01](../cycles/cycle-2026-11-25-pst-01/README.md) | 2026-11-25T13:35:07.326Z – 2026-11-25T13:36:22.146Z | 22/22 | 2 / 16 / 4 | 12 / 4 / 4 / 2 |
+
+Counts are the original cycle classifications. The table is a retrospective presentation of retained sources, not a new acquisition. See the [Day 0–9 integrity review](../reviews/2026-12-03-day0-day9/README.md) for the longitudinal comparison boundary.
+
 ## Evidence and provenance
 
 [Machine summary](summary.json) · [Complete evidence index](evidence/README.md) · [Study 1 Day 2](../../osf-wa5v8/day2/README.md). Canonical cycle and custody records retain their original paths, source Git blob identities, clocks and limitations. The prior presentation is pinned in the machine summary.

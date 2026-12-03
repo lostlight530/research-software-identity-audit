@@ -40,3 +40,5 @@
 ## Scope and limitations
 
 Canonical cycle package remains under cycles/ with original precollection intent, primary outcome index, receipts and clocks. This day-level summary derives from existing records; no scientific units are added and no primary errors are overwritten. Repeated cycles are not independent samples; do not sum them into a new sample size. The [daily machine summary](../summary.json) inventories 34 retained files (file accounting only). Canonical cycles are not copied; no new evidence created by alignment.
+
+- [Derived shared-attribution reference reconciliation](../../cycles/corrections/nested-shared-attribution-reference-reconciliation-2026-12-03.json) — `45572f63df3ec1d17ff1437d73ccf087d73e90bd`; original versions pinned in the daily summary.

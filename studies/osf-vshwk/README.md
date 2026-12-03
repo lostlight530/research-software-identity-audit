@@ -80,6 +80,8 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 8 | 2026-12-01 | [Report](day8/README.md) · [Summary](day8/summary.json) | Independent cycle 01 |
 | 9 | 2026-12-02 | [Report](day9/README.md) · [Summary](day9/summary.json) | Independent cycle 01; 22/22 attempts, unresolved results |
 
+The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
+
 ## Operational entrypoints
 
 - [Contract and authority](contract/README.md), [eight-layer scope](contract/endpoint-scope-crosswalk.md), [immutable endpoint manifest v1](contract/endpoints-v1.json).

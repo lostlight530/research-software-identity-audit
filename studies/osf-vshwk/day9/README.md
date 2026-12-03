@@ -12,6 +12,10 @@
 
 One independent full-scope review; 22/22 attempts, 2 complete/16 partial/4 errors; 2 direct/4 found-unverified/16 unresolved. Both HEADs changed, pinned workflow blobs unchanged. Two new scheduled runs each completed successfully with two successful jobs and one artifact metadata record; artifact bytes/digests not independently verified. Exact Actions locator failures and Zenodo extraction errors remain. The [Day 8 comparator](../day8/README.md) retained 2/16/4 retrieval and 2/5/15 relationship states. ORCID is unresolved in the new retained focal projection; no provider-state change inferred. Both SWH visit/snapshot representations match the November 30 extraction retained on Day 8; no current HEAD membership established. The two new focal run IDs are `46932604697`, `46931244759`; prior repeated IDs not counted as new. Per-layer and nested classifications are copied from the canonical cycle summary.
 
+### Derived reference correction (2026-12-03)
+
+The canonical derived L7 bundles now reference the one shared ORCID receipt for both lineages. See [correction record](../cycles/corrections/nested-shared-attribution-reference-reconciliation-2026-12-03.json). Counts, clocks and relationship states are unchanged; prior report/summary/evidence index versions are pinned in the daily machine summary.
+
 ## Evidence and provenance
 
 [Cycle report](../cycles/cycle-2026-12-02-pst-01/README.md) · [Machine summary](summary.json) · [Evidence index](evidence/README.md). The canonical cycle package retains original intent, endpoint-level rows, source receipts, actual clocks, acquisition ages and supplementary run/job/artifact records; all files indexed by Git blob SHA.

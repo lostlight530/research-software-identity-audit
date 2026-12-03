@@ -54,7 +54,7 @@ The daily gate disposition is workflow bookkeeping, not a new research-state tax
 | L8 Discovery and aggregation | 4 |
 | **Total** | **22** |
 
-Capture shared Project 490 and shared ORCID evidence once. Reference it in both lineage analyses without duplicating the underlying source record.
+Capture shared Project 490 (`shared`) and shared ORCID (`shared_candidate`) evidence once. Reference both scopes in both lineage analyses without duplicating the underlying source record. Check each nested bundle's endpoint IDs against manifest v1; a correct bundle count alone does not establish reference completeness. Keep the original summary pinned when correcting derived references.
 
 ## 4. Daily entry — copy only after the gate
 
