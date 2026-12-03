@@ -726,6 +726,58 @@
       },
       "issues": [],
       "label_differences": []
+    },
+    {
+      "cycle_id": "cycle-2026-12-02-pst-01",
+      "source": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-02-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "ae23aa6e3ed5f47b4bad59e90a37b396a0ae9d87",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "ledgers": [
+        {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-12-02-pst-01/evidence/github-attempts.jsonl",
+          "git_blob_sha": "1a4bbbf14dee4e744408040bf464ff110bee29b0",
+          "rows": 6,
+          "blob_verified": true
+        },
+        {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-12-02-pst-01/evidence/registry-pid-archive.jsonl",
+          "git_blob_sha": "3ac24d83e0f482fcb4ba1ac6b2837622ea0f4de0",
+          "rows": 9,
+          "blob_verified": true
+        },
+        {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-12-02-pst-01/evidence/preservation-discovery-attribution.jsonl",
+          "git_blob_sha": "024217cde64aef6c6439f5b923ae9ceccae6bc12",
+          "rows": 7,
+          "blob_verified": true
+        }
+      ],
+      "counts": {
+        "rows": 22,
+        "exact_source_id_and_url": 22,
+        "exact_source_clocks": 22,
+        "source_clock_fields_unavailable": 0,
+        "explicit_line_pointers_checked": 22,
+        "raw_retrieval_labels_compared": 0,
+        "raw_relationship_labels_compared": 0
+      },
+      "issues": [],
+      "label_differences": []
     }
-  ]
+  ],
+  "totals": {
+    "rows": 286,
+    "exact_source_id_and_url": 286,
+    "exact_source_clocks": 286,
+    "source_clock_fields_unavailable": 0,
+    "explicit_line_pointers_checked": 88,
+    "raw_retrieval_labels_compared": 176,
+    "raw_relationship_labels_compared": 148,
+    "ledger_files": 44,
+    "structural_issues": 0,
+    "raw_to_normalized_label_differences": 37
+  },
+  "review_completed_at_utc": "2026-12-03T07:04:10.668Z"
 }
