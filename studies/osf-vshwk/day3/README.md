@@ -19,6 +19,15 @@ Owner-requested independent [cycle 03](../cycles/cycle-2026-11-26-pst-03/README.
 
 The [startup gate](../../startup-gate-review-2026-11-26.json), [capture gap 01](../capture-gaps/2026-11-26-pst-01/README.md) (unknown attempts; not a validated cycle), and [independent cycle 02](../cycles/cycle-2026-11-26-pst-02/README.md) share the Day 3 Pacific reporting date. The [shared calendar](../../README.md#shared-daily-workspace-calendar) indexes them here without changing their original labels, clocks or dispositions. Cycle 03 remains independent.
 
+### Primary endpoint accounting (retained source clocks)
+
+| Cycle | Actual collector window UTC | Attempts | Complete / partial / error | Direct / found-unverified / unresolved / not assessed |
+| --- | --- | ---: | ---: | ---: |
+| [02](../cycles/cycle-2026-11-26-pst-02/README.md) | 2026-11-26T08:10:03.138Z – 2026-11-26T08:10:59.971Z | 22/22 | 4 / 14 / 4 | 13 / 2 / 7 / 0 |
+| [03](../cycles/cycle-2026-11-26-pst-03/README.md) | 2026-11-26T13:58:52.175Z – 2026-11-26T13:59:39.693Z | 22/22 | 2 / 16 / 4 | 9 / 5 / 8 / 0 |
+
+Counts are the original cycle classifications. The table is a retrospective presentation of retained sources, not a new acquisition. See the [Day 0–9 integrity review](../reviews/2026-12-03-day0-day9/README.md) for the longitudinal comparison boundary.
+
 ## Evidence and provenance
 
 [Machine summary](summary.json) · [Complete evidence index](evidence/README.md) · [Study 1 Day 3](../../osf-wa5v8/day3/README.md). Canonical cycle and custody records retain their original paths, source Git blob identities, clocks and limitations. The prior presentation is pinned in the machine summary.

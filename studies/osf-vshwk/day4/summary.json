@@ -104,10 +104,25 @@
         "path": "studies/osf-vshwk/day4/README.md",
         "git_blob_sha": "562512010221599f4c0d3721b7c9b1b0fe6faeed",
         "commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+      },
+      {
+        "path": "studies/osf-vshwk/day4/README.md",
+        "git_blob_sha": "8c3fe448f4cb62f5d58ed2f8613b7f022d589ddf",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      {
+        "path": "studies/osf-vshwk/day4/summary.json",
+        "git_blob_sha": "236ee483b02c4f8791dd45427a23301c960734f6",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      {
+        "path": "studies/osf-vshwk/day4/evidence/README.md",
+        "git_blob_sha": "0795c8bf51060aea433195c00d12c47666b144ac",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
       }
     ],
-    "aligned_at_utc": "2026-12-01T13:50:28.720Z",
-    "source_commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+    "aligned_at_utc": "2026-12-03T07:09:33.489Z",
+    "source_commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
   },
   "project_case_count": 1,
   "project_id": 490,
@@ -517,5 +532,15 @@
     "distinct_run_count": 2,
     "artifact_bytes_independently_verified": false,
     "note": "Deduplicated identities from supplementary evidence; not primary endpoints or scientific samples."
+  },
+  "presentation_reconciliation_2026_12_03": {
+    "record_class": "PRESENTATION_ONLY_NO_NEW_ACQUISITION",
+    "recorded_at_utc": "2026-12-03T07:09:33.489Z",
+    "previous_source_commit": "f65543496d2725cc866fe3e73be3e5b57febfaba",
+    "previous_aligned_at_utc": "2026-12-01T13:50:28.720Z",
+    "changes": [
+      "Expose original per-cycle UTC acquisition windows and all four observed relationship classification categories in human report."
+    ],
+    "scientific_fields_changed": false
   }
 }
