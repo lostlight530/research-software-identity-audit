@@ -78,6 +78,7 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 6 | 2026-11-29 | [Report](day6/README.md) · [Summary](day6/summary.json) | Cycle 01 and separate continuation gate |
 | 7 | 2026-11-30 | [Report](day7/README.md) · [Summary](day7/summary.json) | Three independent cycles 01–03 |
 | 8 | 2026-12-01 | [Report](day8/README.md) · [Summary](day8/summary.json) | Independent cycle 01 |
+| 9 | 2026-12-02 | [Report](day9/README.md) · [Summary](day9/summary.json) | Independent cycle 01; 22/22 attempts, unresolved results |
 
 ## Operational entrypoints
 
