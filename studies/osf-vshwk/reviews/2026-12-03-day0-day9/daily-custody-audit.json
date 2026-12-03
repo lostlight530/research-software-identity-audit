@@ -371,7 +371,7 @@
     },
     {
       "path": "studies/osf-vshwk/reviews/2026-12-03-day0-day9/canonical-summary-audit.json",
-      "git_blob_sha": "af5f2323e30e787f3077eccf32960c38887a9720"
+      "git_blob_sha": "798c0045ed1378ca9e94b7b71183490a87405268"
     },
     {
       "path": "studies/osf-vshwk/reviews/2026-12-03-day0-day9/ledger-replay.json",
@@ -379,5 +379,5 @@
     }
   ],
   "issues": [],
-  "limitations": "Reference counts are occurrences, not unique source files or scientific units. All original pinned paths were checked against exact commit trees. A source_commit field without a paired path/blob is provenance metadata, not checked by the daily reference traversal; Day 9 pre-squash snapshot is accessible but diverged from main. Daily projection nested values are source-era preserved; read the explicit append-only shared ORCID reference correction. No live infrastructure query or new observation."
+  "limitations": "Reference counts are occurrences, not unique source files or scientific units. All original pinned paths were checked against exact commit trees. A source_commit field without a paired path/blob is provenance metadata, not checked by the daily reference traversal; the original Day 9 pre-squash snapshot is accessible but diverged from main. This audit describes the pinned pre-correction snapshot, not the subsequently corrected current summaries. No live infrastructure query or new observation."
 }
