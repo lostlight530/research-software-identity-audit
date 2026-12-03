@@ -1,0 +1,295 @@
+{
+  "schema_version": "1.0",
+  "record_class": "CANONICAL_SUMMARY_AND_NESTED_REFERENCE_AUDIT_NOT_NEW_ACQUISITION",
+  "study": "OSF_VSHWK",
+  "source_commit": "a09fc04990c1ef01ef6229c9db05e56646544d77",
+  "reviewed_at_utc": "2026-12-03T07:05:05.816Z",
+  "cycles": [
+    {
+      "cycle_id": "cycle-2026-11-23-pst-01",
+      "source_summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-23-pst-01/cycle-summary.json",
+        "git_blob_sha": "c64b9750e8451eaf8befed92996c8970a5947a00",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "canonical_counts_match": true,
+      "layer_accounting_match": true,
+      "nested_bundle_count": 16,
+      "original_nested_reference_gaps": [],
+      "precollection_intent_commit": "PR #141 (source-era record)",
+      "intent_declared_at_utc": "2026-11-24T07:05:22.196Z",
+      "issues": []
+    },
+    {
+      "cycle_id": "cycle-2026-11-25-pst-01",
+      "source_summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-25-pst-01/cycle-summary.json",
+        "git_blob_sha": "ba2b553ebc0bbad8b25ab58f12aa9457b8ed764f",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "canonical_counts_match": true,
+      "layer_accounting_match": true,
+      "nested_bundle_count": 16,
+      "original_nested_reference_gaps": [],
+      "precollection_intent_commit": "05325a1c2cf6b9289eac1a230743c8753bfd8576",
+      "intent_declared_at_utc": "2026-11-25T13:34:22.306Z",
+      "issues": []
+    },
+    {
+      "cycle_id": "cycle-2026-11-26-pst-02",
+      "source_summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/cycle-summary.json",
+        "git_blob_sha": "7b49553c6a2eecd139c4cfa8608d0355a0350bb6",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "canonical_counts_match": true,
+      "layer_accounting_match": true,
+      "nested_bundle_count": 16,
+      "original_nested_reference_gaps": [],
+      "precollection_intent_commit": "f09b335bf1d0307e2b26d5be8af0fed41dde89ea",
+      "intent_declared_at_utc": "2026-11-26T08:09:38.402Z",
+      "issues": []
+    },
+    {
+      "cycle_id": "cycle-2026-11-26-pst-03",
+      "source_summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-03/cycle-summary.json",
+        "git_blob_sha": "e34655c641caa156fd2efe4643b6a183f3429c26",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "canonical_counts_match": true,
+      "layer_accounting_match": true,
+      "nested_bundle_count": 16,
+      "original_nested_reference_gaps": [],
+      "precollection_intent_commit": "2863079d6c860df3a0c772896b12e1083034dcfa",
+      "intent_declared_at_utc": "2026-11-26T13:58:37.717Z",
+      "issues": []
+    },
+    {
+      "cycle_id": "cycle-2026-11-27-pst-01",
+      "source_summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-27-pst-01/cycle-summary.json",
+        "git_blob_sha": "102ac666532b0f171d364a20ee35f27f7ad8acff",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "canonical_counts_match": true,
+      "layer_accounting_match": true,
+      "nested_bundle_count": 16,
+      "original_nested_reference_gaps": [],
+      "precollection_intent_commit": "0e35a3bb1ea47fc44fd0e5e63a819c85f15332e8",
+      "intent_declared_at_utc": "2026-11-27T11:11:21.707Z",
+      "issues": []
+    },
+    {
+      "cycle_id": "cycle-2026-11-28-pst-01",
+      "source_summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-28-pst-01/cycle-summary.json",
+        "git_blob_sha": "7d917b61b46da71588cb2c989c0ff10caacf8776",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "canonical_counts_match": true,
+      "layer_accounting_match": true,
+      "nested_bundle_count": 16,
+      "original_nested_reference_gaps": [],
+      "precollection_intent_commit": "098621d2b805594c7e76e12cf9c5b277428f1df4",
+      "intent_declared_at_utc": "2026-11-28T13:55:21.324Z",
+      "issues": []
+    },
+    {
+      "cycle_id": "cycle-2026-11-28-pst-02",
+      "source_summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-28-pst-02/cycle-summary.json",
+        "git_blob_sha": "19ce62e2e469e72da6c1139bb0600add211ea694",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "canonical_counts_match": true,
+      "layer_accounting_match": true,
+      "nested_bundle_count": 16,
+      "original_nested_reference_gaps": [],
+      "precollection_intent_commit": "b11f293b5e3f338bcf064dd6bb8ef00801c0b24e",
+      "intent_declared_at_utc": "2026-11-29T02:31:45.563Z",
+      "issues": []
+    },
+    {
+      "cycle_id": "cycle-2026-11-29-pst-01",
+      "source_summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-29-pst-01/cycle-summary.json",
+        "git_blob_sha": "9fc0ca21ba3e34514f5b87787558524e717f8e40",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "canonical_counts_match": true,
+      "layer_accounting_match": true,
+      "nested_bundle_count": 16,
+      "original_nested_reference_gaps": [],
+      "precollection_intent_commit": "fc6f26eb07f368e5d62a84f01228b34c2f43b6bb",
+      "intent_declared_at_utc": "2026-11-29T11:36:26.396Z",
+      "issues": []
+    },
+    {
+      "cycle_id": "cycle-2026-11-30-pst-01",
+      "source_summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-01/cycle-summary.json",
+        "git_blob_sha": "e8c10f7c5ed9b61ab6123798954320b94466204c",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "canonical_counts_match": true,
+      "layer_accounting_match": true,
+      "nested_bundle_count": 16,
+      "original_nested_reference_gaps": [
+        {
+          "lineage": "A",
+          "layer": "L7_researcher_attribution",
+          "original_endpoint_ids": [],
+          "expected_endpoint_ids": [
+            "L7-shared-orcid-works"
+          ],
+          "preserved_classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+          "missing": [
+            "L7-shared-orcid-works"
+          ],
+          "unexpected": []
+        },
+        {
+          "lineage": "B",
+          "layer": "L7_researcher_attribution",
+          "original_endpoint_ids": [],
+          "expected_endpoint_ids": [
+            "L7-shared-orcid-works"
+          ],
+          "preserved_classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+          "missing": [
+            "L7-shared-orcid-works"
+          ],
+          "unexpected": []
+        }
+      ],
+      "precollection_intent_commit": "fe4723959fb3a4b8137f3762a7f322f5988b7c4d",
+      "intent_declared_at_utc": "2026-11-30T13:08:14.753Z",
+      "issues": []
+    },
+    {
+      "cycle_id": "cycle-2026-11-30-pst-02",
+      "source_summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-02/cycle-summary.json",
+        "git_blob_sha": "0e89975b8c09276d121ae1f02e46725007af09e9",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "canonical_counts_match": true,
+      "layer_accounting_match": true,
+      "nested_bundle_count": 16,
+      "original_nested_reference_gaps": [],
+      "precollection_intent_commit": "27e8854653b3481184750d9d36805778cd5fd482",
+      "intent_declared_at_utc": "2026-11-30T14:31:47.920Z",
+      "issues": []
+    },
+    {
+      "cycle_id": "cycle-2026-11-30-pst-03",
+      "source_summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-03/cycle-summary.json",
+        "git_blob_sha": "6f922d2fdb3aff51692694207e32381f2f7d1253",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "canonical_counts_match": true,
+      "layer_accounting_match": true,
+      "nested_bundle_count": 16,
+      "original_nested_reference_gaps": [],
+      "precollection_intent_commit": "860f4434592f91dd7135ac78fb05db477ba3e80b",
+      "intent_declared_at_utc": "2026-11-30T14:47:32.579Z",
+      "issues": []
+    },
+    {
+      "cycle_id": "cycle-2026-12-01-pst-01",
+      "source_summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/cycle-summary.json",
+        "git_blob_sha": "33c5edd1f05799efd39db91f819975fe6da38d43",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "canonical_counts_match": true,
+      "layer_accounting_match": true,
+      "nested_bundle_count": 16,
+      "original_nested_reference_gaps": [
+        {
+          "lineage": "A",
+          "layer": "L7_researcher_attribution",
+          "original_endpoint_ids": [],
+          "expected_endpoint_ids": [
+            "L7-shared-orcid-works"
+          ],
+          "preserved_classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+          "missing": [
+            "L7-shared-orcid-works"
+          ],
+          "unexpected": []
+        },
+        {
+          "lineage": "B",
+          "layer": "L7_researcher_attribution",
+          "original_endpoint_ids": [],
+          "expected_endpoint_ids": [
+            "L7-shared-orcid-works"
+          ],
+          "preserved_classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+          "missing": [
+            "L7-shared-orcid-works"
+          ],
+          "unexpected": []
+        }
+      ],
+      "precollection_intent_commit": "290d696e54631604f0e5a6b5791531de28675125",
+      "intent_declared_at_utc": "2026-12-01T12:37:36.746Z",
+      "issues": []
+    },
+    {
+      "cycle_id": "cycle-2026-12-02-pst-01",
+      "source_summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-02-pst-01/cycle-summary.json",
+        "git_blob_sha": "5a61f7513dea7e871357a2c14deb3556a0edeb73",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "canonical_counts_match": true,
+      "layer_accounting_match": true,
+      "nested_bundle_count": 16,
+      "original_nested_reference_gaps": [
+        {
+          "lineage": "A",
+          "layer": "L7_researcher_attribution",
+          "original_endpoint_ids": [],
+          "expected_endpoint_ids": [
+            "L7-shared-orcid-works"
+          ],
+          "preserved_classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+          "missing": [
+            "L7-shared-orcid-works"
+          ],
+          "unexpected": []
+        },
+        {
+          "lineage": "B",
+          "layer": "L7_researcher_attribution",
+          "original_endpoint_ids": [],
+          "expected_endpoint_ids": [
+            "L7-shared-orcid-works"
+          ],
+          "preserved_classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+          "missing": [
+            "L7-shared-orcid-works"
+          ],
+          "unexpected": []
+        }
+      ],
+      "precollection_intent_commit": "640d65dd5e37e03220fd559bbc995a22a040d008",
+      "intent_declared_at_utc": "2026-12-03T06:38:44.269Z",
+      "issues": []
+    }
+  ],
+  "issues": [],
+  "correction": {
+    "path": "studies/osf-vshwk/cycles/corrections/nested-shared-attribution-reference-reconciliation-2026-12-03.json",
+    "git_blob_sha": "4f414433f2dcc19d0f300b14df808ab294fea063"
+  },
+  "canonical_summaries_reviewed": 13,
+  "all_eight_layer_accounting_match": true,
+  "all_canonical_counts_match": true,
+  "all_nested_bundle_counts_16": true,
+  "nested_reference_gap_cycles": 3
+}
