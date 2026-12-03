@@ -1,0 +1,283 @@
+{
+  "schema_version": "1.0",
+  "record_class": "RETAINED_PRIMARY_LEDGER_REPLAY_NOT_NEW_ACQUISITION",
+  "source_commit": "a09fc04990c1ef01ef6229c9db05e56646544d77",
+  "method": "Parse primary source ledger JSONL and match each index row by exact ID, exact manifest URL, Git blob SHA, explicit line pointer if serialized, and recognized UTC clock aliases. Raw versus normalized label differences are separate and do not imply error or automatically reclassify; unavailable fields remain explicit.",
+  "cycles": [
+    {
+      "cycle_id": "cycle-2026-11-23-pst-01",
+      "source": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-23-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "36aadb11371583ca05e0608e3c0febdee4d92bb4",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "ledgers": [
+        {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-11-23-pst-01/evidence/github-attempts.jsonl",
+          "git_blob_sha": "53550bd57e00530e58aad39756bfc50af94f6904",
+          "rows": 6,
+          "blob_verified": true
+        },
+        {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-11-23-pst-01/evidence/external-attempts-batch-01.jsonl",
+          "git_blob_sha": "cd6c8ebdcdd8e23d0547d2380be1384927fb3a76",
+          "rows": 4,
+          "blob_verified": true
+        },
+        {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-11-23-pst-01/evidence/external-attempts-batch-02.jsonl",
+          "git_blob_sha": "bb427834da8e2053295221b7afccd5161ce8f7c8",
+          "rows": 4,
+          "blob_verified": true
+        },
+        {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-11-23-pst-01/evidence/external-attempts-batch-03.jsonl",
+          "git_blob_sha": "179216715a4ab4fa4b103ee192637615b6684cc8",
+          "rows": 4,
+          "blob_verified": true
+        },
+        {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-11-23-pst-01/evidence/external-attempts-batch-04.jsonl",
+          "git_blob_sha": "29019357332fe3bdec108044b73c7912a65a57e2",
+          "rows": 4,
+          "blob_verified": true
+        }
+      ],
+      "counts": {
+        "rows": 22,
+        "exact_source_id_and_url": 22,
+        "exact_source_clocks": 22,
+        "source_clock_fields_unavailable": 0,
+        "explicit_line_pointers_checked": 0,
+        "raw_retrieval_labels_compared": 22,
+        "raw_relationship_labels_compared": 22
+      },
+      "issues": [],
+      "label_differences": [
+        {
+          "id": "L1-A-head",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "VERIFIED_DIRECT_LINK"
+        },
+        {
+          "id": "L1-A-workflow",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "VERIFIED_DIRECT_LINK"
+        },
+        {
+          "id": "L1-B-head",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "VERIFIED_DIRECT_LINK"
+        },
+        {
+          "id": "L1-B-workflow",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "VERIFIED_DIRECT_LINK"
+        },
+        {
+          "id": "L2-A-version9",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "RECORD_FOUND_LINK_UNVERIFIED"
+        },
+        {
+          "id": "L2-B-version9",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "RECORD_FOUND_LINK_UNVERIFIED"
+        },
+        {
+          "id": "L2-shared-project490",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "RECORD_FOUND_LINK_UNVERIFIED"
+        },
+        {
+          "id": "L4-A-datacite",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "VERIFIED_DIRECT_LINK"
+        },
+        {
+          "id": "L4-A-doi-resolve",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "VERIFIED_DIRECT_LINK"
+        },
+        {
+          "id": "L4-B-datacite",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "VERIFIED_DIRECT_LINK"
+        },
+        {
+          "id": "L4-B-doi-resolve",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "VERIFIED_DIRECT_LINK"
+        }
+      ]
+    },
+    {
+      "cycle_id": "cycle-2026-11-25-pst-01",
+      "source": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-25-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "654497b98240035803836d37347205e98e5adf0d",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "ledgers": [
+        {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-11-25-pst-01/evidence/github-primary-attempts.jsonl",
+          "git_blob_sha": "23138d682a0dc7cf692d85e856c77b2397e020ab",
+          "rows": 6,
+          "blob_verified": true
+        },
+        {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-11-25-pst-01/evidence/external-extraction-attempts.jsonl",
+          "git_blob_sha": "287cfd04eac06e7a33455cb7e99dbf24cb383829",
+          "rows": 16,
+          "blob_verified": true
+        }
+      ],
+      "counts": {
+        "rows": 22,
+        "exact_source_id_and_url": 22,
+        "exact_source_clocks": 22,
+        "source_clock_fields_unavailable": 0,
+        "explicit_line_pointers_checked": 0,
+        "raw_retrieval_labels_compared": 22,
+        "raw_relationship_labels_compared": 16
+      },
+      "issues": [],
+      "label_differences": [
+        {
+          "id": "L2-A-version9",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "VERIFIED_DIRECT_LINK"
+        },
+        {
+          "id": "L2-B-version9",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "VERIFIED_DIRECT_LINK"
+        },
+        {
+          "id": "L2-shared-project490",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "RECORD_FOUND_LINK_UNVERIFIED"
+        },
+        {
+          "id": "L3-A-zenodo-search",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "UNRESOLVED"
+        },
+        {
+          "id": "L3-B-zenodo-search",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "UNRESOLVED"
+        },
+        {
+          "id": "L4-A-datacite",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "VERIFIED_DIRECT_LINK"
+        },
+        {
+          "id": "L4-A-doi-resolve",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "VERIFIED_DIRECT_LINK"
+        },
+        {
+          "id": "L4-B-datacite",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "VERIFIED_DIRECT_LINK"
+        },
+        {
+          "id": "L4-B-doi-resolve",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "VERIFIED_DIRECT_LINK"
+        },
+        {
+          "id": "L7-shared-orcid-works",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "RECORD_FOUND_LINK_UNVERIFIED"
+        },
+        {
+          "id": "L8-A-openaire",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "UNRESOLVED"
+        },
+        {
+          "id": "L8-A-openalex",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "VERIFIED_DIRECT_LINK"
+        },
+        {
+          "id": "L8-B-openaire",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "UNRESOLVED"
+        },
+        {
+          "id": "L8-B-openalex",
+          "field": "relationship_verification_state",
+          "receipt": "NOT_ASSESSED",
+          "index": "VERIFIED_DIRECT_LINK"
+        }
+      ]
+    },
+    {
+      "cycle_id": "cycle-2026-11-26-pst-02",
+      "source": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "2b18b2abb18072c8f8142ba6f8718259ebd1fe43",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      "ledgers": [
+        {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/evidence/github-attempts.jsonl",
+          "git_blob_sha": "f670f6914441b346bccaeed2c6aa09d336c1601d",
+          "rows": 6,
+          "blob_verified": true
+        },
+        {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/evidence/external-attempts-batch-01.jsonl",
+          "git_blob_sha": "d7af6a9539644af15c50eeb0c8eb946b618ba057",
+          "rows": 9,
+          "blob_verified": true
+        },
+        {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/evidence/external-attempts-batch-02.jsonl",
+          "git_blob_sha": "b1595f48e52b11f8dfd4c5bd64f7fa42279a92f0",
+          "rows": 7,
+          "blob_verified": true
+        }
+      ],
+      "counts": {
+        "rows": 22,
+        "exact_source_id_and_url": 22,
+        "exact_source_clocks": 22,
+        "source_clock_fields_unavailable": 0,
+        "explicit_line_pointers_checked": 0,
+        "raw_retrieval_labels_compared": 22,
+        "raw_relationship_labels_compared": 0
+      },
+      "issues": [],
+      "label_differences": []
+    }
+  ]
+}
