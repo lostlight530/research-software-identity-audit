@@ -34,17 +34,17 @@
     "source_records": [
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/cycle-summary.json",
-        "git_blob_sha": "33c5edd1f05799efd39db91f819975fe6da38d43"
+        "git_blob_sha": "95c76f5ede11143bcaeb99f67320d76243deeef2"
       }
     ],
     "source_inventory": [
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/README.md",
-        "git_blob_sha": "348623cdebc225b3943be43cf16d983f16a00cf0"
+        "git_blob_sha": "346c5a1c88dbd8bbeda212e08a3775bf98d1b6b1"
       },
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/cycle-summary.json",
-        "git_blob_sha": "33c5edd1f05799efd39db91f819975fe6da38d43"
+        "git_blob_sha": "95c76f5ede11143bcaeb99f67320d76243deeef2"
       },
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/endpoint-outcome-index.jsonl",
@@ -85,6 +85,10 @@
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/precollection-intent.json",
         "git_blob_sha": "19d4f2981d802878c451fcfabaa068572ad1ed61"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/corrections/nested-shared-attribution-reference-reconciliation-2026-12-03.json",
+        "git_blob_sha": "45572f63df3ec1d17ff1437d73ccf087d73e90bd"
       }
     ],
     "original_presentation": [
@@ -102,10 +106,25 @@
         "path": "studies/osf-vshwk/day8/evidence/README.md",
         "git_blob_sha": "a7b0e369fd434d9262d05d490eac283e64dfb8d7",
         "commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+      },
+      {
+        "path": "studies/osf-vshwk/day8/README.md",
+        "git_blob_sha": "8630a64abcbd8f2ce1a7849aa37d69b7a4c078b1",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      {
+        "path": "studies/osf-vshwk/day8/summary.json",
+        "git_blob_sha": "22b83d73c0ab70caf782a69a91e918c2c49517bc",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      {
+        "path": "studies/osf-vshwk/day8/evidence/README.md",
+        "git_blob_sha": "0d3342ab8106d1f6b2db7599674d11cf085489fa",
+        "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
       }
     ],
-    "aligned_at_utc": "2026-12-01T13:51:08.685Z",
-    "source_commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+    "aligned_at_utc": "2026-12-03T07:12:58.267Z",
+    "source_commit": "de8f0a105464f7e6dd80ed0569f57e679940ccaa"
   },
   "compiled_at_utc": "2026-12-01T13:40:00.873Z",
   "source_tree": "2fddb6d1e9fee18d93bee6d00bfc625e588ea3cd",
@@ -134,7 +153,7 @@
       "original_task_day": "UNASSIGNED_INDEPENDENT_REVIEW",
       "summary": {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/cycle-summary.json",
-        "git_blob_sha": "33c5edd1f05799efd39db91f819975fe6da38d43"
+        "git_blob_sha": "95c76f5ede11143bcaeb99f67320d76243deeef2"
       },
       "intent": {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/precollection-intent.json",
@@ -146,7 +165,7 @@
       },
       "report": {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/README.md",
-        "git_blob_sha": "348623cdebc225b3943be43cf16d983f16a00cf0"
+        "git_blob_sha": "346c5a1c88dbd8bbeda212e08a3775bf98d1b6b1"
       },
       "evidence_index": {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/evidence/README.md",
@@ -321,8 +340,13 @@
         {
           "lineage": "A",
           "layer": "L7_researcher_attribution",
-          "endpoint_ids": [],
-          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+          "endpoint_ids": [
+            "L7-shared-orcid-works"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+          "shared_evidence_not_double_counted": [
+            "L7-shared-orcid-works"
+          ]
         },
         {
           "lineage": "A",
@@ -387,8 +411,13 @@
         {
           "lineage": "B",
           "layer": "L7_researcher_attribution",
-          "endpoint_ids": [],
-          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+          "endpoint_ids": [
+            "L7-shared-orcid-works"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED",
+          "shared_evidence_not_double_counted": [
+            "L7-shared-orcid-works"
+          ]
         },
         {
           "lineage": "B",
@@ -503,6 +532,18 @@
             "checkpoint_commit": "635f237f861b090d6371815652e9313c73986f11"
           }
         ]
+      },
+      "derived_reference_reconciliation": {
+        "record_class": "DERIVED_REFERENCE_CORRECTION_NOT_NEW_OBSERVATION",
+        "recorded_at_utc": "2026-12-03T07:11:41.951Z",
+        "correction_path": "studies/osf-vshwk/cycles/corrections/nested-shared-attribution-reference-reconciliation-2026-12-03.json",
+        "original_summary": {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/cycle-summary.json",
+          "git_blob_sha": "33c5edd1f05799efd39db91f819975fe6da38d43",
+          "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+        },
+        "scientific_classification_changed": false,
+        "new_endpoint_attempts": 0
       }
     }
   ],
@@ -534,11 +575,11 @@
   "source_inventory": [
     {
       "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/README.md",
-      "git_blob_sha": "348623cdebc225b3943be43cf16d983f16a00cf0"
+      "git_blob_sha": "346c5a1c88dbd8bbeda212e08a3775bf98d1b6b1"
     },
     {
       "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/cycle-summary.json",
-      "git_blob_sha": "33c5edd1f05799efd39db91f819975fe6da38d43"
+      "git_blob_sha": "95c76f5ede11143bcaeb99f67320d76243deeef2"
     },
     {
       "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/endpoint-outcome-index.jsonl",
@@ -579,10 +620,28 @@
     {
       "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/precollection-intent.json",
       "git_blob_sha": "19d4f2981d802878c451fcfabaa068572ad1ed61"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/corrections/nested-shared-attribution-reference-reconciliation-2026-12-03.json",
+      "git_blob_sha": "45572f63df3ec1d17ff1437d73ccf087d73e90bd"
     }
   ],
   "day_supporting_records": [],
   "new_cycle_initiated_by_summary": false,
   "new_source_acquisition": false,
-  "limitations": "Canonical cycle package remains under cycles/ with original precollection intent, primary outcome index, receipts and clocks. This day-level summary derives from existing records; no scientific units are added and no primary errors are overwritten. Repeated cycles are not independent samples; do not sum them into a new sample size."
+  "limitations": "Canonical cycle package remains under cycles/ with original precollection intent, primary outcome index, receipts and clocks. This day-level summary derives from existing records; no scientific units are added and no primary errors are overwritten. Repeated cycles are not independent samples; do not sum them into a new sample size.",
+  "presentation_reconciliation_2026_12_03": {
+    "record_class": "PRESENTATION_ONLY_NO_NEW_ACQUISITION",
+    "recorded_at_utc": "2026-12-03T07:12:58.267Z",
+    "previous_source_commit": "f65543496d2725cc866fe3e73be3e5b57febfaba",
+    "previous_aligned_at_utc": "2026-12-01T13:51:08.685Z",
+    "correction": {
+      "path": "studies/osf-vshwk/cycles/corrections/nested-shared-attribution-reference-reconciliation-2026-12-03.json",
+      "git_blob_sha": "45572f63df3ec1d17ff1437d73ccf087d73e90bd"
+    },
+    "changes": [
+      "Synchronize corrected canonical nested shared ORCID references and current blob identities; original summaries and presentation pinned."
+    ],
+    "scientific_fields_changed": false
+  }
 }

@@ -30,6 +30,10 @@ Distinct retained focal run IDs in this day's review cohort: `46626421705`, `466
 
 One independent Project 490 case, two paired v9 lineages, eight project-layer bundles and sixteen nested bundles per complete cycle; 22 endpoints are collection grain, not sample size. All cycles retain unresolved relationships. The original cycle contract and evidence stay under `cycles/`; no provider writes, schedule-based trigger or new cycle created by this daily report.
 
+### Derived reference correction (2026-12-03)
+
+The canonical derived L7 bundles now reference the one shared ORCID receipt for both lineages. See [correction record](../cycles/corrections/nested-shared-attribution-reference-reconciliation-2026-12-03.json). Counts, clocks and relationship states are unchanged; prior report/summary/evidence index versions are pinned in the daily machine summary.
+
 ## Evidence and provenance
 
 [Machine summary](summary.json) · [Complete evidence index](evidence/README.md) · [Study 1 Day 8](../../osf-wa5v8/day8/README.md). Canonical cycle and custody records retain their original paths, source Git blob identities, clocks and limitations. The prior presentation is pinned in the machine summary.

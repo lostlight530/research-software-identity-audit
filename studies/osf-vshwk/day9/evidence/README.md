@@ -2,8 +2,8 @@
 
 ## Retained records
 
-- [README.md](../../cycles/cycle-2026-12-02-pst-01/README.md) — `e1272fb10ac41653c5797df9c8a1551fda4face8`
-- [cycle-summary.json](../../cycles/cycle-2026-12-02-pst-01/cycle-summary.json) — `5a61f7513dea7e871357a2c14deb3556a0edeb73`
+- [README.md](../../cycles/cycle-2026-12-02-pst-01/README.md) — `c6e547fb5922dd96f5c97fe9d82b55eff7833abe`
+- [cycle-summary.json](../../cycles/cycle-2026-12-02-pst-01/cycle-summary.json) — `ec2d7ea87d5f1ac1d282951e7902faa63fe8f64a`
 - [endpoint-outcome-index.jsonl](../../cycles/cycle-2026-12-02-pst-01/endpoint-outcome-index.jsonl) — `ae23aa6e3ed5f47b4bad59e90a37b396a0ae9d87`
 - [precollection-intent.json](../../cycles/cycle-2026-12-02-pst-01/precollection-intent.json) — `53d1a92067f8506fe6e0adcf09fc9097ee7bca1c`
 - [evidence/README.md](../../cycles/cycle-2026-12-02-pst-01/evidence/README.md) — `68ce55c6e2818811d5a19426be2a43b2e16a01bf`
@@ -19,3 +19,5 @@
 ## Scope and limitations
 
 Canonical cycle receipts are referenced, not duplicated. Primary and supplementary acquisition clocks are distinct; no provider-origin HTTP bytes or verified artifact bytes. This index does not add scientific units or assert provider freshness.
+
+- [Derived shared-attribution reference reconciliation](../../cycles/corrections/nested-shared-attribution-reference-reconciliation-2026-12-03.json) — `45572f63df3ec1d17ff1437d73ccf087d73e90bd`; original versions pinned in the daily summary.
