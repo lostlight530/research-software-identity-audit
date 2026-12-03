@@ -16,9 +16,10 @@
       "layer_accounting_match": true,
       "nested_bundle_count": 16,
       "original_nested_reference_gaps": [],
-      "precollection_intent_commit": "PR #141 (source-era record)",
+      "precollection_intent_commit": null,
       "intent_declared_at_utc": "2026-11-24T07:05:22.196Z",
-      "issues": []
+      "issues": [],
+      "precollection_intent_provenance_note": "Original cycle report records PR #141 as precollection provenance; no exact intent commit SHA is asserted here."
     },
     {
       "cycle_id": "cycle-2026-11-25-pst-01",
@@ -285,11 +286,12 @@
   "issues": [],
   "correction": {
     "path": "studies/osf-vshwk/cycles/corrections/nested-shared-attribution-reference-reconciliation-2026-12-03.json",
-    "git_blob_sha": "4f414433f2dcc19d0f300b14df808ab294fea063"
+    "git_blob_sha": "45572f63df3ec1d17ff1437d73ccf087d73e90bd"
   },
   "canonical_summaries_reviewed": 13,
   "all_eight_layer_accounting_match": true,
   "all_canonical_counts_match": true,
   "all_nested_bundle_counts_16": true,
-  "nested_reference_gap_cycles": 3
+  "nested_reference_gap_cycles": 3,
+  "audit_snapshot": "Pre-correction audit of source_commit; original gaps retained as findings, not the current corrected state."
 }

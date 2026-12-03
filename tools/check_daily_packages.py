@@ -86,6 +86,28 @@ def presentation_errors(d):
     return errors
 
 
+def nested_reference_errors(manifest, bundles):
+    """Advisory v1 derived-reference check, not new scientific eligibility."""
+    expected = {}
+    for endpoint in manifest["endpoint_manifest"]:
+        scope = endpoint["scope"]
+        lineages = ("A", "B") if scope in ("shared", "shared_candidate") else (scope,)
+        for lineage in lineages:
+            expected.setdefault((lineage, endpoint["layer"]), set()).add(endpoint["endpoint_id"])
+    errors, seen = [], set()
+    for bundle in bundles:
+        key = (bundle.get("lineage"), bundle.get("layer"))
+        ids = bundle.get("endpoint_ids")
+        if key not in expected or key in seen:
+            errors.append(f"unexpected or duplicate nested bundle {key}")
+        elif not isinstance(ids, list) or len(ids) != len(set(ids)) or set(ids) != expected[key]:
+            errors.append(f"nested endpoint reference mismatch {key}")
+        seen.add(key)
+    if seen != set(expected):
+        errors.append("missing or unexpected nested bundle keys")
+    return errors
+
+
 def cycle_projection_errors(root, cycle, reporting_day, inventory):
     """Check daily projection against its canonical cycle, without new scientific rules."""
     cid = cycle.get("cycle_id")
@@ -114,6 +136,9 @@ def cycle_projection_errors(root, cycle, reporting_day, inventory):
                 "nested_lineage_layer_classification", "study_units", "disposition"):
         if key not in cycle or key not in actual or cycle[key] != actual[key]:
             errors.append(f"{cid}: canonical projection mismatch {key}")
+    if actual.get("manifest_version") == 1:
+        manifest = json.loads((root / "studies/osf-vshwk/contract/endpoints-v1.json").read_text(encoding="utf-8"))
+        errors.extend(f"{cid}: {msg}" for msg in nested_reference_errors(manifest, actual["nested_lineage_layer_classification"]))
     expected_files = {p.relative_to(root).as_posix() for p in (root / folder).rglob("*") if p.is_file()}
     if not expected_files <= inventory:
         errors.append(f"{cid}: missing canonical inventory paths {sorted(expected_files-inventory)}")

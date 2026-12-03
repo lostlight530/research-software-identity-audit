@@ -5,7 +5,7 @@ import subprocess
 import tempfile
 import unittest
 
-from tools.check_daily_packages import git_blob, verify_source_ref, presentation_errors, cycle_projection_errors, structured_source_refs
+from tools.check_daily_packages import git_blob, verify_source_ref, presentation_errors, cycle_projection_errors, structured_source_refs, nested_reference_errors
 
 
 class DailyPackageTests(unittest.TestCase):
@@ -74,6 +74,25 @@ class DailyPackageTests(unittest.TestCase):
         summary = {"daily_package": {"source_records": [a]},
                    "projection": [{"source": b}, {"repeated": a}, {"path": "not-a-blob-ref"}]}
         self.assertEqual(list(structured_source_refs(summary)), [a, b, a])
+
+    def test_shared_candidate_reference_is_required_for_both_lineages(self):
+        manifest = {"endpoint_manifest": [
+            {"endpoint_id": "a", "layer": "L1", "scope": "A"},
+            {"endpoint_id": "b", "layer": "L1", "scope": "B"},
+            {"endpoint_id": "project", "layer": "L2", "scope": "shared"},
+            {"endpoint_id": "orcid", "layer": "L7", "scope": "shared_candidate"},
+        ]}
+        bundles = [{"lineage": l, "layer": layer, "endpoint_ids": ids}
+                   for l, local in (("A", "a"), ("B", "b"))
+                   for layer, ids in (("L1", [local]), ("L2", ["project"]), ("L7", ["orcid"]))]
+        self.assertEqual(nested_reference_errors(manifest, bundles), [])
+        bundles[-1]["endpoint_ids"] = []
+        self.assertTrue(nested_reference_errors(manifest, bundles))
+        bundles[-1]["endpoint_ids"] = ["orcid", "orcid"]
+        self.assertTrue(nested_reference_errors(manifest, bundles))
+        bundles[-1]["endpoint_ids"] = ["orcid"]
+        self.assertTrue(nested_reference_errors(manifest, bundles[:-1]))
+        self.assertTrue(nested_reference_errors(manifest, bundles + [bundles[0]]))
 
     def test_day0_legacy_projection_preserves_source_fields(self):
         day = "2026-11-23"
