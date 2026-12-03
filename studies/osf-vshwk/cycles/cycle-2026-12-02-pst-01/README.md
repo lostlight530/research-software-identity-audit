@@ -31,3 +31,7 @@ A [run 46932604697](https://github.com/lostlight530/welcome-to-github/actions/ru
 ## Evidence and limitations
 
 [Machine summary](cycle-summary.json) · [Endpoint index](endpoint-outcome-index.jsonl) · [Evidence](evidence/README.md). Authority extraction dates Nov22/Nov26; no live revision census. External acquisition dates differ from invocation; no fresh provider-state proof. No condition flags serialized, not zero flags. No researcher retry, replacement endpoint, provider writes, Study 1 enrollment or origin HTTP byte retention. Next priorities: origin responses, snapshot commit membership, focal attribution, redirect chain and artifact verification. No inference of global absence.
+
+## Derived reference correction — 2026-12-03
+
+The [append-only reconciliation](../corrections/nested-shared-attribution-reference-reconciliation-2026-12-03.json) restores `L7-shared-orcid-works` to both lineage L7 bundles in the current [cycle summary](cycle-summary.json). The primary endpoint was already collected once. Original summary [pinned at a09fc04990c1](https://github.com/lostlight530/research-software-identity-audit/blob/a09fc04990c1ef01ef6229c9db05e56646544d77/studies/osf-vshwk/cycles/cycle-2026-12-02-pst-01/cycle-summary.json) is retained; the endpoint index, source receipts, clocks, relationship classifications and denominators are unchanged. No new acquisition or relationship upgrade.

@@ -9,3 +9,7 @@ Both main commits changed versus Nov29. Two exact Actions requests rejected by c
 Supplementary run metadata: A push 46416947314 and schedule 46345249261; B push 46416927939 and schedule 46344312328. All four runs successful; each push read-only job succeeded and guarded apply skipped, zero artifacts returned; each schedule two successful jobs and one unexpired artifact metadata record. Declared digest not independently recomputed. Current main and run workflow blobs agree for each lineage and differ from registered historical source anchors; no archive-byte or semantic equivalence claim. Primary errors retained.
 
 [Intent](precollection-intent.json) · [Outcome index](endpoint-outcome-index.jsonl) · [Summary](cycle-summary.json) · [Evidence](evidence/README.md)
+
+## Derived reference correction — 2026-12-03
+
+The [append-only reconciliation](../corrections/nested-shared-attribution-reference-reconciliation-2026-12-03.json) restores `L7-shared-orcid-works` to both lineage L7 bundles in the current [cycle summary](cycle-summary.json). The primary endpoint was already collected once. Original summary [pinned at a09fc04990c1](https://github.com/lostlight530/research-software-identity-audit/blob/a09fc04990c1ef01ef6229c9db05e56646544d77/studies/osf-vshwk/cycles/cycle-2026-11-30-pst-01/cycle-summary.json) is retained; the endpoint index, source receipts, clocks, relationship classifications and denominators are unchanged. No new acquisition or relationship upgrade.

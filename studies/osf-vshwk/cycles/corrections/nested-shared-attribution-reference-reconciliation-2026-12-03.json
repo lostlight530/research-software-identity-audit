@@ -153,6 +153,11 @@
   "new_project_layer_bundles": 0,
   "new_nested_lineage_bundles": 0,
   "scientific_classification_changed": false,
-  "original_canonical_files_rewritten": false,
-  "application": "Read original canonical summary first, then apply only effective_endpoint_ids and shared_evidence_not_double_counted for the listed lineage/layer. Daily projections remain exact copies of the source-era summary; this correction is the effective read-time reference overlay. Not an authority amendment or scientific observation."
+  "original_canonical_files_rewritten": true,
+  "application": "Correct the current canonical derived cycle summaries and their daily projections at their original paths. Preserve original summary bytes at source_commit:path and Git blob SHA. Only the listed nested reference fields and correction provenance change in cycle-summary.json. The correction is not an authority amendment or scientific observation.",
+  "original_primary_evidence_rewritten": false,
+  "original_normalized_indexes_rewritten": false,
+  "original_summary_versions_preserved_by_pin": true,
+  "applied_at_utc": "2026-12-03T07:11:41.951Z",
+  "application_mode": "CORRECT_CURRENT_DERIVED_SUMMARIES_WITH_PINNED_ORIGINALS"
 }
