@@ -37,6 +37,7 @@ All retained canonical cycle summaries are enumerated below, separate from the b
 | 7 | 2026-11-30 | [cycle-2026-11-30-pst-02](cycle-2026-11-30-pst-02/README.md) | v1 | 22/22 | 2 / 14 / 6 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 | 7 | 2026-11-30 | [cycle-2026-11-30-pst-03](cycle-2026-11-30-pst-03/README.md) | v1 | 22/22 | 2 / 16 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 | 8 | 2026-12-01 | [cycle-2026-12-01-pst-01](cycle-2026-12-01-pst-01/README.md) | v1 | 22/22 | 2 / 16 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
+| 9 | 2026-12-02 | [cycle-2026-12-02-pst-01](cycle-2026-12-02-pst-01/README.md) | v1 | 22/22 | 2 / 16 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 
 The November 23 Pacific cycle was acquired on November 24 UTC/Asia-Shanghai. The November 28 Pacific second cycle was acquired on November 29 UTC/Asia-Shanghai. Actual intent and acquisition clocks, source-era task labels, per-layer and nested classifications, supplementary execution and evidence receipts are retained in the individual cycle records. See the [daily workspace index](../../README.md#daily-workspace-index--both-studies-separate-records) and each day report for comparisons. Calendar labels do not initiate cycles.
 
