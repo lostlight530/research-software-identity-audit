@@ -165,7 +165,7 @@ def main():
     for study, (sid, project) in STUDIES.items():
         study_root = ROOT / "studies" / study
         days = {int(p.name[3:]): p for p in study_root.iterdir() if p.is_dir() and re.fullmatch(r"day(?:0|[1-9][0-9]*)", p.name)}
-        require(set(range(9)) <= set(days), f"{study}: missing reconciled Day 0–8")
+        require(set(range(12)) <= set(days), f"{study}: missing reconciled Day 0–11")
         for n, day in sorted(days.items()):
             context = f"{study}/day{n}"
             local = {p.relative_to(day).as_posix() for p in day.rglob("*") if p.is_file()}

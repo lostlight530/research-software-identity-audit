@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "record_class": "DERIVED_RETROSPECTIVE_DAILY_PRESENTATION_NOT_NEW_ACQUISITION",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_10",
+  "reporting_day": "2026-12-03",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-04T09:26:46.559Z",
+  "reporting_interval_utc": {
+    "start_inclusive": "2026-12-03T08:00:00Z",
+    "end_exclusive": "2026-12-04T08:00:00Z"
+  },
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "ORIGINAL_DAILY_ACQUISITION_NOT_VERIFIED",
+    "work_scope": "retrospective_daily_presentation",
+    "results": "The existing December 4 retrospective review establishes the bounded evidence-recovery result for December 3 Pacific. No original Study 1 daily acquisition ledger or clock was recovered. Two scheduled workflow runs are documented in the shared review, but they cover only two source repositories and do not establish a ten-object diagnostic or eligible scheduled timepoint.",
+    "comparison": {
+      "interpretation": "Day 8 diagnostic and Day 11 gate remain separate actual observations; their results are not copied into Day 10. No change in release eligibility or schedule is inferred.",
+      "source_records": [
+        {
+          "path": "studies/osf-wa5v8/day8/summary.json",
+          "git_blob_sha": "0fd63e7889d00d51f42bca3a17b113c3b661d772"
+        },
+        {
+          "path": "studies/osf-wa5v8/day11/summary.json",
+          "git_blob_sha": "47e051e292a7b136cafcb064479ba8fd2aeea918"
+        }
+      ]
+    },
+    "limitations": "The Day 10 interval is 2026-12-03 08:00 UTC to 2026-12-04 08:00 UTC, exclusive end (Asia/Shanghai December 3 16:00 to December 4 16:00). The recovery review was later, on December 4. Historical acquisition count and window remain unknown; no prospective cell is added.",
+    "acquisition": {
+      "original_review_count": 0,
+      "original_acquisition_window_utc": null,
+      "original_attempt_count": null,
+      "window_note": "No verified original review in this study's daily workspace; actual historical acquisition count and clock are not inferred.",
+      "new_acquisition_by_alignment": false
+    },
+    "source_records": [
+      {
+        "path": "studies/day10-custody-reconciliation-2026-12-04.md",
+        "git_blob_sha": "fbccfef7752773f5f1e5747a2afb563efb476491"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/day10-custody-reconciliation-2026-12-04.md",
+        "git_blob_sha": "fbccfef7752773f5f1e5747a2afb563efb476491"
+      },
+      {
+        "path": "studies/osf-wa5v8/day8/summary.json",
+        "git_blob_sha": "0fd63e7889d00d51f42bca3a17b113c3b661d772"
+      },
+      {
+        "path": "studies/osf-wa5v8/day11/summary.json",
+        "git_blob_sha": "47e051e292a7b136cafcb064479ba8fd2aeea918"
+      }
+    ],
+    "source_commit": "c27a7974c2beb082a588d1f9b9245fef08d57b94",
+    "original_presentation": [],
+    "aligned_at_utc": null
+  },
+  "source_inventory": [
+    {
+      "path": "studies/day10-custody-reconciliation-2026-12-04.md",
+      "git_blob_sha": "fbccfef7752773f5f1e5747a2afb563efb476491"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/summary.json",
+      "git_blob_sha": "0fd63e7889d00d51f42bca3a17b113c3b661d772"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/summary.json",
+      "git_blob_sha": "47e051e292a7b136cafcb064479ba8fd2aeea918"
+    }
+  ],
+  "new_source_acquisition": false,
+  "prospective_cells_added": 0,
+  "new_formal_prospective_acquisition": false,
+  "original_acquisition_attempt_count": null
+}

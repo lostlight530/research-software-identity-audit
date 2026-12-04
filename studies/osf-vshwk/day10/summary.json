@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "record_class": "DERIVED_RETROSPECTIVE_DAILY_PRESENTATION_NOT_NEW_ACQUISITION",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_10",
+  "reporting_day": "2026-12-03",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-04T09:26:46.559Z",
+  "reporting_interval_utc": {
+    "start_inclusive": "2026-12-03T08:00:00Z",
+    "end_exclusive": "2026-12-04T08:00:00Z"
+  },
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "SUPPLEMENTARY_EXECUTION_CONTEXT_ONLY",
+    "work_scope": "retrospective_daily_presentation",
+    "results": "Two scheduled runs occurred within the reporting day: lineage A run 47205719150, artifact metadata 15774735936 created 2026-12-03 21:22:12 UTC; lineage B run 47204405971, artifact metadata 15773419125 created 2026-12-03 21:16:02 UTC. Both have two successful jobs in the retained later check. These are source-event timestamps, not workflow start or collector acquisition times. Original Day 10 formal Cycle intent and primary receipts were not recovered.",
+    "comparison": {
+      "interpretation": "Day 9 contains an independent 22-attempt Cycle; Day 11 contains a separate 22-attempt Cycle. Day 11 precollection supplementary retrieval occurred 2026-12-04 08:29:20.443–08:29:21.197 UTC, outside Day 10. It corroborates the two dated source events but creates no Day 10 Cycle.",
+      "source_records": [
+        {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-12-02-pst-01/cycle-summary.json",
+          "git_blob_sha": "ec2d7ea87d5f1ac1d282951e7902faa63fe8f64a"
+        }
+      ]
+    },
+    "limitations": "Day 10 actual original acquisition clock and primary attempt count unknown. Artifact bytes and digests not independently verified; no equivalence to registered v9 revisions asserted. Zero validated Day 10 cycles in the retained ledger is not zero historical attempts.",
+    "acquisition": {
+      "original_review_count": 0,
+      "original_acquisition_window_utc": null,
+      "original_attempt_count": null,
+      "window_note": "No verified original review in this study's daily workspace; actual historical acquisition count and clock are not inferred.",
+      "new_acquisition_by_alignment": false
+    },
+    "source_records": [
+      {
+        "path": "studies/day10-custody-reconciliation-2026-12-04.md",
+        "git_blob_sha": "fbccfef7752773f5f1e5747a2afb563efb476491"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-01/cycle-summary.json",
+        "git_blob_sha": "971985511ff91f5d2390f23f72a44e057ff82105"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/day10-custody-reconciliation-2026-12-04.md",
+        "git_blob_sha": "fbccfef7752773f5f1e5747a2afb563efb476491"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-01/cycle-summary.json",
+        "git_blob_sha": "971985511ff91f5d2390f23f72a44e057ff82105"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-02-pst-01/cycle-summary.json",
+        "git_blob_sha": "ec2d7ea87d5f1ac1d282951e7902faa63fe8f64a"
+      }
+    ],
+    "source_commit": "c27a7974c2beb082a588d1f9b9245fef08d57b94",
+    "original_presentation": [],
+    "aligned_at_utc": null
+  },
+  "source_inventory": [
+    {
+      "path": "studies/day10-custody-reconciliation-2026-12-04.md",
+      "git_blob_sha": "fbccfef7752773f5f1e5747a2afb563efb476491"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-01/cycle-summary.json",
+      "git_blob_sha": "971985511ff91f5d2390f23f72a44e057ff82105"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-02-pst-01/cycle-summary.json",
+      "git_blob_sha": "ec2d7ea87d5f1ac1d282951e7902faa63fe8f64a"
+    }
+  ],
+  "new_source_acquisition": false,
+  "project_id": 490,
+  "manifest_version": 1,
+  "independent_cycles": [],
+  "primary_endpoint_attempts": null,
+  "actual_acquisition_window_utc": null,
+  "new_cycle_initiated_by_summary": false
+}

@@ -25,7 +25,8 @@ This is **Pair 1** in the [2026-11-26 OSF Project–Registration crosswalk](../o
 | 6 | 2026-11-29 | [Report](day6/README.md) · [Summary](day6/summary.json) | Diagnostic and separate continuation gate |
 | 7 | 2026-11-30 | [Report](day7/README.md) · [Summary](day7/summary.json) | Three independent diagnostics |
 | 8 | 2026-12-01 | [Report](day8/README.md) · [Summary](day8/summary.json) | Independent diagnostic |
-| 10 | 2026-12-03 | [Later custody review](../day10-custody-reconciliation-2026-12-04.md) | Original acquisition clock, count, and daily artifact not verified; no retroactive eligibility or scheduled timepoint |
+| 9 | 2026-12-02 | [Report](day9/README.md) · [Summary](day9/summary.json) | Retrospective presentation; no independent Study 1 acquisition verified |
+| 10 | 2026-12-03 | [Report](day10/README.md) · [Summary](day10/summary.json) | Retrospective presentation; original acquisition clock and count unknown |
 | 11 | 2026-12-04 | [Report](day11/README.md) · [Summary](day11/summary.json) | Bounded release eligibility gate; no applicable scheduled observation |
 
 All recorded Day 0–8 diagnostic work adds zero eligible scheduled prospective cells. Ten fixed objects, six layers, seven operational platforms and 60 analytical units per eligible scheduled point remain distinct. CONTROL is not RS11. No day label or navigation change establishes a new observation.
