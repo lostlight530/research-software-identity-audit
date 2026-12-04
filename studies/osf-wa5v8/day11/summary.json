@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "record_class": "bounded_eligibility_gate",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_11",
+  "reporting_day": "2026-12-04",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-04T08:32:11.625Z",
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "RELEASE_CANDIDATES_ELIGIBILITY_NOT_ADJUDICATED",
+    "work_scope": "bounded_eligibility_gate",
+    "results": "Ten sources, 80 visible releases and 50 post-registration date candidates. No applicable predeclared timepoint; zero eligible prospective cells added.",
+    "comparison": {
+      "interpretation": "Compared with Day 8: exact ordered equality of 80 scoped ID/tag/publication/state projections; no change to the candidate set. An evidence-checkpoint candidate is not an adjudicated first eligible event.",
+      "source_records": [
+        {
+          "path": "studies/osf-wa5v8/day8/monitoring/2026-12-01/01-independent-periodic-recheck/record.json",
+          "git_blob_sha": "035b3cf4f6df8ba1ce060fdd07d721305255c4da"
+        }
+      ]
+    },
+    "limitations": "Control is outside RS01–RS10. An empty bounded page is not global absence. Dated OSF extracts are not a live revision census. No new scheduled acquisition or retrospectively assigned timepoint.",
+    "acquisition": {
+      "original_review_count": 1,
+      "actual_window_utc": [
+        "2026-12-04T08:27:43.673Z",
+        "2026-12-04T08:27:45.854Z"
+      ],
+      "window_note": "Release GET window is separate from subsequent authority/schedule checks; see the gate record.",
+      "new_acquisition_by_alignment": false
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day11/monitoring/2026-12-04/01-bounded-eligibility-gate/record.json",
+        "git_blob_sha": "050453bd7a858b549b22fda643e801959563c92f"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/osf-wa5v8/day11/evidence/2026-12-04/01-bounded-eligibility-gate/README.md",
+        "git_blob_sha": "a5c5d4a878f5af813e63f0bb47abb2c5439f058e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day11/evidence/2026-12-04/01-bounded-eligibility-gate/github-release-receipts.jsonl",
+        "git_blob_sha": "a3f522eed7ea867ccc32d6151e1fbd4a69586bf9"
+      },
+      {
+        "path": "studies/osf-wa5v8/day11/monitoring/2026-12-04/01-bounded-eligibility-gate/README.md",
+        "git_blob_sha": "bd4dcd569d006b043e3dce02dcf562ac3ea140ff"
+      },
+      {
+        "path": "studies/osf-wa5v8/day11/monitoring/2026-12-04/01-bounded-eligibility-gate/record.json",
+        "git_blob_sha": "050453bd7a858b549b22fda643e801959563c92f"
+      },
+      {
+        "path": "studies/osf-wa5v8/day11/monitoring/README.md",
+        "git_blob_sha": "bfac8d87e26f1bc049755154e38c2790e5f96344"
+      }
+    ],
+    "source_commit": "ba5dc0cc5be8d476053ca06b0bf110480ed00103",
+    "original_presentation": [],
+    "aligned_at_utc": null
+  },
+  "source_inventory": [
+    {
+      "path": "studies/osf-wa5v8/day11/evidence/2026-12-04/01-bounded-eligibility-gate/README.md",
+      "git_blob_sha": "a5c5d4a878f5af813e63f0bb47abb2c5439f058e"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/evidence/2026-12-04/01-bounded-eligibility-gate/github-release-receipts.jsonl",
+      "git_blob_sha": "a3f522eed7ea867ccc32d6151e1fbd4a69586bf9"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/monitoring/2026-12-04/01-bounded-eligibility-gate/README.md",
+      "git_blob_sha": "bd4dcd569d006b043e3dce02dcf562ac3ea140ff"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/monitoring/2026-12-04/01-bounded-eligibility-gate/record.json",
+      "git_blob_sha": "050453bd7a858b549b22fda643e801959563c92f"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/monitoring/README.md",
+      "git_blob_sha": "bfac8d87e26f1bc049755154e38c2790e5f96344"
+    }
+  ],
+  "prospective_cells_added": 0,
+  "new_formal_prospective_acquisition": false,
+  "gate": "POST_REGISTRATION_RELEASE_CANDIDATES_ELIGIBILITY_NOT_ADJUDICATED",
+  "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT",
+  "scoped_gate": {
+    "path": "studies/osf-wa5v8/day11/monitoring/2026-12-04/01-bounded-eligibility-gate/record.json",
+    "git_blob_sha": "050453bd7a858b549b22fda643e801959563c92f"
+  }
+}
