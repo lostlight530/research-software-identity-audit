@@ -1,0 +1,57 @@
+{
+  "record_class": "bounded_eligibility_gate",
+  "task_day": "DAY_11",
+  "reporting_day": "2026-12-04",
+  "reporting_timezone": "America/Los_Angeles",
+  "control_base": "88f30951b5ac901a817ed290a0e586f85864a599",
+  "fixed_corpus_count": 10,
+  "control_in_corpus": false,
+  "layers": 6,
+  "operational_platforms": 7,
+  "analytical_units_per_eligible_timepoint": 60,
+  "actual_release_query_window_utc": [
+    "2026-12-04T08:27:43.673Z",
+    "2026-12-04T08:27:45.854Z"
+  ],
+  "actual_release_query_window_shanghai": [
+    "2026-12-04T16:27:43.673+08:00",
+    "2026-12-04T16:27:45.854+08:00"
+  ],
+  "schedule_and_open_pr_check_window_utc": [
+    "2026-12-04T08:27:45.855Z",
+    "2026-12-04T08:27:46.189Z"
+  ],
+  "retained_release_ids": 80,
+  "exact_prior_projection_matches": 80,
+  "post_registration_date_candidates": 50,
+  "earliest_visible_candidate": {
+    "repository": "lostlight530/welcome-to-github",
+    "id": 412628982,
+    "published_at": "2026-10-14T11:14:44Z",
+    "commit": "d1e732f81a03497af1c5afe43c1a00a77e87a828",
+    "source": "https://api.github.com/repos/lostlight530/welcome-to-github/releases/412628982"
+  },
+  "prior_record": {
+    "path": "studies/osf-wa5v8/day8/monitoring/2026-12-01/01-independent-periodic-recheck/record.json",
+    "git_blob_sha": "035b3cf4f6df8ba1ce060fdd07d721305255c4da"
+  },
+  "approved_schema_response": "6afdcc3a7fb0a89b0e3dd7e4",
+  "authority_request_window_utc": [
+    "2026-12-04T08:28:01.850Z",
+    "2026-12-04T08:28:03.353Z"
+  ],
+  "authority_extractor_dates": {
+    "https://osf.io/wa5v8/overview": "2026-11-24",
+    "https://osf.io/5b329/overview": "2026-10-06",
+    "https://api.osf.io/v2/registrations/5b329/schema_responses/": "2026-11-26",
+    "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/": "2026-11-22"
+  },
+  "authority_freshness": "dated extracts; live origin revision census unverified",
+  "schedule_file": "schedule/README.md",
+  "schedule_blob": "1b03a46c019bc5160770c2a657c7c7844599917f",
+  "gate": "POST_REGISTRATION_RELEASE_CANDIDATES_ELIGIBILITY_NOT_ADJUDICATED",
+  "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT",
+  "formal_prospective_acquisition_started": false,
+  "prospective_cells_added": 0,
+  "ledger_path": "studies/osf-wa5v8/day11/evidence/2026-12-04/01-bounded-eligibility-gate/github-release-receipts.jsonl"
+}
