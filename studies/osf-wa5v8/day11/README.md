@@ -2,6 +2,8 @@
 
 ## Research status and scope
 
+**Formal research observation start: Pacific Day 0 (2026-11-23).** Study 1 has been active since its Day 0 diagnostic observation. Prospective dataset inclusion is the intended best-case path, not a prerequisite for formal research observation. This day's actual evidence and inclusion status remain as documented below. See the [shared start and calendar](../../README.md#shared-daily-workspace-calendar).
+
 **RELEASE_CANDIDATES_ELIGIBILITY_NOT_ADJUDICATED** — bounded eligibility gate on the shared Pacific reporting calendar
 
 ## Results and comparison

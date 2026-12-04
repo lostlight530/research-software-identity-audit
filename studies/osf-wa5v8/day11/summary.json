@@ -60,8 +60,19 @@
       }
     ],
     "source_commit": "ba5dc0cc5be8d476053ca06b0bf110480ed00103",
-    "original_presentation": [],
-    "aligned_at_utc": null
+    "original_presentation": [
+      {
+        "path": "studies/osf-wa5v8/day11/summary.json",
+        "git_blob_sha": "47e051e292a7b136cafcb064479ba8fd2aeea918",
+        "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
+      },
+      {
+        "path": "studies/osf-wa5v8/day11/README.md",
+        "git_blob_sha": "8f0066ed6b63b4f6e94d52d7672083367d0c6ec9",
+        "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
+      }
+    ],
+    "aligned_at_utc": "2026-12-04T09:45:20.172Z"
   },
   "source_inventory": [
     {
@@ -92,5 +103,12 @@
   "scoped_gate": {
     "path": "studies/osf-wa5v8/day11/monitoring/2026-12-04/01-bounded-eligibility-gate/record.json",
     "git_blob_sha": "050453bd7a858b549b22fda643e801959563c92f"
+  },
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "diagnostic_observation",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
   }
 }
