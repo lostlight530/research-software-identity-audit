@@ -74,7 +74,19 @@
       "new_path": "studies/osf-wa5v8/day0/monitoring/2026-11-24/01-periodic-identity-infrastructure-recheck/README.md",
       "original_git_blob_sha": "7e7730285ea7b09baa4e3ac0466f402407993002",
       "relocated_git_blob_sha": "55fcc636f300483d04de6aa2495e4ede52da0b65",
-      "disposition": "locator_only_update"
+      "disposition": "locator_only_update",
+      "subsequent_locator_corrections": [
+        {
+          "recorded_at_utc": "2026-12-04T10:20:24.178Z",
+          "parent_commit": "b74188b60dc73843179771c249f51b88c246782a",
+          "prior_git_blob_sha": "55fcc636f300483d04de6aa2495e4ede52da0b65",
+          "current_git_blob_sha": "26c188436532f80929495c7315a2705d23dcecab",
+          "line": 7,
+          "change": "Two comparator links ../../../../../../monitoring/2026-11-22/... -> ../../../../../../history/diagnostics/2026-11-22/... after the 2026-11-26 archive consolidation; both targets verified to exist.",
+          "scientific_content_changed": false,
+          "original_relocation_fields_unchanged": true
+        }
+      ]
     },
     {
       "old_path": "monitoring/2026-11-24/01-periodic-identity-infrastructure-recheck/record.json",

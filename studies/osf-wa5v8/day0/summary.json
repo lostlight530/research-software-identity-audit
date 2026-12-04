@@ -76,7 +76,7 @@
       },
       {
         "path": "studies/osf-wa5v8/day0/monitoring/2026-11-24/01-periodic-identity-infrastructure-recheck/README.md",
-        "git_blob_sha": "55fcc636f300483d04de6aa2495e4ede52da0b65"
+        "git_blob_sha": "26c188436532f80929495c7315a2705d23dcecab"
       },
       {
         "path": "studies/osf-wa5v8/day0/monitoring/2026-11-24/01-periodic-identity-infrastructure-recheck/record.json",
@@ -119,9 +119,14 @@
         "path": "studies/osf-wa5v8/day0/README.md",
         "git_blob_sha": "3b0882705bd33e698e4a1e46b904d79936e36fc3",
         "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
+      },
+      {
+        "path": "studies/osf-wa5v8/day0/summary.json",
+        "git_blob_sha": "878f6fb8b309b88425726d53e6bf8bcf69e45a95",
+        "commit": "b74188b60dc73843179771c249f51b88c246782a"
       }
     ],
-    "aligned_at_utc": "2026-12-04T09:44:58.680Z",
+    "aligned_at_utc": "2026-12-04T10:20:24.178Z",
     "source_commit": "ac62fa87d74a8021ddef770a959e84473d5fdd07"
   },
   "prospective_cells_added": 0,
@@ -249,5 +254,21 @@
     "reporting_timezone": "America/Los_Angeles",
     "first_observation_class": "diagnostic_observation",
     "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  },
+  "locator_reference_correction": {
+    "recorded_at_utc": "2026-12-04T10:20:24.178Z",
+    "reason": "Day 0 monitoring README line 7 comparator links pointed at the retired root monitoring/ path; corrected to history/diagnostics/2026-11-22/ (locator-only). The inventory reference now carries the corrected blob; the prior blob is pinned.",
+    "corrected_source": {
+      "path": "studies/osf-wa5v8/day0/monitoring/2026-11-24/01-periodic-identity-infrastructure-recheck/README.md",
+      "git_blob_sha": "55fcc636f300483d04de6aa2495e4ede52da0b65",
+      "commit": "b74188b60dc73843179771c249f51b88c246782a"
+    },
+    "prior_summary": {
+      "path": "studies/osf-wa5v8/day0/summary.json",
+      "git_blob_sha": "878f6fb8b309b88425726d53e6bf8bcf69e45a95",
+      "commit": "b74188b60dc73843179771c249f51b88c246782a"
+    },
+    "migration_ledger": "studies/osf-wa5v8/path-migration-2026-11-25.json",
+    "scientific_content_changed": false
   }
 }

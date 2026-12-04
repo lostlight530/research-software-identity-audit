@@ -29,7 +29,15 @@ def main():
         if (ROOT / old).exists():
             errors.append(f"duplicate active old path: {old}")
         path = ROOT / new
-        if not path.is_file() or blob(path) != row["relocated_git_blob_sha"]:
+        # Append-only locator corrections keep the original relocation identity
+        # and chain each later blob from the one before it.
+        expected = row["relocated_git_blob_sha"]
+        for fix in row.get("subsequent_locator_corrections", []):
+            if (fix.get("prior_git_blob_sha") != expected or fix.get("scientific_content_changed") is not False
+                    or old.endswith(".jsonl")):
+                errors.append(f"invalid locator correction chain: {new}")
+            expected = fix.get("current_git_blob_sha")
+        if not path.is_file() or blob(path) != expected:
             errors.append(f"relocated file missing or changed: {new}")
         if old.endswith(".jsonl") and (row["disposition"] != "byte_preserved" or row["original_git_blob_sha"] != row["relocated_git_blob_sha"]):
             errors.append(f"source ledger identity changed: {old}")
