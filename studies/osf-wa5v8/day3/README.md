@@ -2,6 +2,8 @@
 
 ## Research status and scope
 
+**Formal research observation start: Pacific Day 0 (2026-11-23).** Study 1 has been active since its Day 0 diagnostic observation. Prospective dataset inclusion is the intended best-case path, not a prerequisite for formal research observation. This day's actual evidence and inclusion status remain as documented below. See the [shared start and calendar](../../README.md#shared-daily-workspace-calendar).
+
 **DIAGNOSTIC_RETAINED_PARTIAL** — One full diagnostic plus separate startup gate and follow-up. Ten fixed source HEADs changed vs Day 2; 70 matched older version rows retained (4,605 views-field and 64 downloads-field literals). Follow-up requested 20 release-list pages, 70 distinct returned IDs, 40 post-registration date candidates and ten empty terminal pages; 13 RSD receipts recovered byte-identically. Zero prospective cells. This reporting-day package is a later format reconciliation, not a new acquisition or a scheduled timepoint.
 
 ## Results and comparison

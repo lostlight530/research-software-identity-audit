@@ -2,6 +2,8 @@
 
 ## Research status and scope
 
+**Formal research observation start: Pacific Day 0 (2026-11-23).** Study 1 has been active since its Day 0 diagnostic observation. Prospective dataset inclusion is the intended best-case path, not a prerequisite for formal research observation. This day's actual evidence and inclusion status remain as documented below. See the [shared start and calendar](../../README.md#shared-daily-workspace-calendar).
+
 **GOVERNANCE_COMPLETED_NO_NEW_ACQUISITION** — Approved November 18 authority aligned in PR #147 on November 24 (13:23:11 UTC). Five governance records are identified, one byte-identically relocated and four pinned at the original governance commit. No new external acquisition or prospective cells. This reporting-day package is a later format reconciliation, not a new acquisition or a scheduled timepoint.
 
 ## Results and comparison

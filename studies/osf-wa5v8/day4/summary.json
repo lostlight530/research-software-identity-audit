@@ -188,9 +188,19 @@
         "path": "studies/osf-wa5v8/day4/README.md",
         "git_blob_sha": "090e0976a67a5b150a83e650be8934b5157c284c",
         "commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+      },
+      {
+        "path": "studies/osf-wa5v8/day4/summary.json",
+        "git_blob_sha": "bc10bffb0b76b65ae10992e2fb8201bee6d61def",
+        "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
+      },
+      {
+        "path": "studies/osf-wa5v8/day4/README.md",
+        "git_blob_sha": "613cf24883025582e6132c9bcf40e6946331aed7",
+        "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
       }
     ],
-    "aligned_at_utc": "2026-12-01T13:48:32.447Z",
+    "aligned_at_utc": "2026-12-04T09:44:58.680Z",
     "source_commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
   },
   "prospective_cells_added": 0,
@@ -386,5 +396,12 @@
       }
     }
   ],
-  "new_acquisition": false
+  "new_acquisition": false,
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "diagnostic_observation",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  }
 }

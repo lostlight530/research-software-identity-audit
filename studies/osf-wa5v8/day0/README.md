@@ -2,6 +2,8 @@
 
 ## Research status and scope
 
+**Formal research observation start: Pacific Day 0 (2026-11-23).** Study 1 has been active since its Day 0 diagnostic observation. Prospective dataset inclusion is the intended best-case path, not a prerequisite for formal research observation. This day's actual evidence and inclusion status remain as documented below. See the [shared start and calendar](../../README.md#shared-daily-workspace-calendar).
+
 **DIAGNOSTIC_RETAINED_PARTIAL** — One bounded diagnostic and a separate additive seven-attempt failure-custody follow-up. Eleven repository HEADs changed versus November 22; no new published release, no open PR. Matched 70-version views-field literals 4,409 → 4,464 (+55), downloads-field 62 → 62. Ten exact DataCite DOI representations findable. Initial supplementary cohort 26 content returns / 8 connector errors; seven additional follow-up attempts all connector errors, without reconstructing original missing reasons. Zero prospective cells.
 
 ## Results and comparison
