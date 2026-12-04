@@ -1,0 +1,21 @@
+# Day 11 — wa5v8 — 2026-12-04 Pacific
+
+## Research status and scope
+
+**RELEASE_CANDIDATES_ELIGIBILITY_NOT_ADJUDICATED** — bounded eligibility gate on the shared Pacific reporting calendar
+
+## Results and comparison
+
+Ten sources, 80 visible releases and 50 post-registration date candidates. No applicable predeclared timepoint; zero eligible prospective cells added.
+
+Compared with Day 8: exact ordered equality of 80 scoped ID/tag/publication/state projections; no change to the candidate set. An evidence-checkpoint candidate is not an adjudicated first eligible event.
+
+## Evidence and provenance
+
+[Machine summary](summary.json) · [Retained evidence](evidence/README.md)
+
+Source checkpoint: `ba5dc0cc5be8d476053ca06b0bf110480ed00103`. Release GET window is separate from subsequent authority/schedule checks; see the gate record.
+
+## Limitations and disposition
+
+Control is outside RS01–RS10. An empty bounded page is not global absence. Dated OSF extracts are not a live revision census. No new scheduled acquisition or retrospectively assigned timepoint.
