@@ -8,6 +8,8 @@ Use the [shared operational calendar](../studies/README.md#shared-daily-workspac
 
 A completed daily review must contain substantive `README.md`, `summary.json` (derived only, with original record refs and actual clocks), and `evidence/README.md` plus the applicable monitoring/cycle entries, intent, receipts, unresolved states and bounded comparison. If only a gate or non-execution is supported, explicitly state that instead of inventing a full package. A presentation-only reconciliation may align existing day packages without changing source-era acquisition records. Preserve any superseded report, summary and index at an explicitly pinned commit and Git blob, and retain original historical source paths and clocks.
 
+For Study 1, a full end-to-end review is the preferred operational path, not an evaluation standard for the study, researcher or agent, nor a condition of research validity. Preserve partial work and judge claims by their supporting evidence and scope; provider outcomes, prospective inclusion and internal human–agent follow-through are distinct. See the [Study 1 closure distinction](../studies/osf-wa5v8/README.md#review-closure). These entrypoints are a presentation and custody convention, not a research quality score or a demand for exhaustive daily acquisition.
+
 | Surface | Current path | Ownership |
 |---|---|---|
 | Study 1 daily diagnostic work | `studies/osf-wa5v8/dayN/monitoring/YYYY-MM-DD/NN-event/` | Day-scoped operational diagnostics; each day has its own index |

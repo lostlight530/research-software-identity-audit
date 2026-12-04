@@ -8,6 +8,10 @@ This is **Pair 1** in the [2026-11-26 OSF Project–Registration crosswalk](../o
 
 First primary acquisition: `2026-11-23T16:13:17.652Z` to `2026-11-23T16:24:26.422Z` UTC, Nov 23 Pacific / Nov 24 Asia/Shanghai. See [Day 0](day0/README.md). Prospective enrollment is the intended best-case path, not a prerequisite for formal research observation.
 
+<a id="review-closure"></a>
+
+**Study 1 review closure — intended best case, not an evaluation standard / Study 1 闭环调研是最优执行路径，不是评判标准.** A full review covering planned acquisition, evidence retention, analysis, interpretation and reporting is the preferred operational outcome, not a prerequisite for valid research or a criterion for rating the study, researcher, or agent. Full coverage, successful provider retrieval, formal prospective inclusion and internal workflow closure are distinct dimensions. External institutions and services are observed research targets, not parties responsible for completing our internal workflow. Preserve bounded, partial, interrupted and unresolved research at its actual scope; assess individual claims by their evidence and limits, not by whether the ideal workflow was achieved. Human–agent collaboration should continue to improve internal follow-through and record unfinished work honestly, without treating it as an external provider failure, requiring exhaustive reviews on every day, or declaring unfinished work complete. This operational clarification does not change the approved protocol or prospective dataset inclusion rules.
+
 ## Scientific and operational entrypoints
 
 - [Approved November 18 authority crosswalk](day1/contract/osf-approved-revision-2026-11-18.md), [original registration mapping](../../contract/preregistration.md), [fixed corpus](../../corpus/object-manifest.csv), [schedule boundary](../../schedule/README.md) and [frozen baseline](../../baseline/README.md).
