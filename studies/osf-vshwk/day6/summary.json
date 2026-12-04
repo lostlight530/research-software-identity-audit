@@ -110,9 +110,19 @@
         "path": "studies/osf-vshwk/day6/evidence/README.md",
         "git_blob_sha": "6fed80f6b70124a2589acc2f837378a4d2f46975",
         "commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+      },
+      {
+        "path": "studies/osf-vshwk/day6/summary.json",
+        "git_blob_sha": "393c32117c92d2a4b639826d13c8df08715bd9e5",
+        "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
+      },
+      {
+        "path": "studies/osf-vshwk/day6/README.md",
+        "git_blob_sha": "f2bcb4b5432591378aded93accbdc1151fe2226b",
+        "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
       }
     ],
-    "aligned_at_utc": "2026-12-01T13:51:05.655Z",
+    "aligned_at_utc": "2026-12-04T09:46:07.217Z",
     "source_commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
   },
   "compiled_at_utc": "2026-12-01T13:39:59.004Z",
@@ -572,5 +582,12 @@
   ],
   "new_cycle_initiated_by_summary": false,
   "new_source_acquisition": false,
-  "limitations": "Canonical cycle package remains under cycles/ with original precollection intent, primary outcome index, receipts and clocks. This day-level summary derives from existing records; no scientific units are added and no primary errors are overwritten. Repeated cycles are not independent samples; do not sum them into a new sample size."
+  "limitations": "Canonical cycle package remains under cycles/ with original precollection intent, primary outcome index, receipts and clocks. This day-level summary derives from existing records; no scientific units are added and no primary errors are overwritten. Repeated cycles are not independent samples; do not sum them into a new sample size.",
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "formal_prospective_cycle",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  }
 }
