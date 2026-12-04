@@ -56,9 +56,19 @@
         "path": "studies/osf-vshwk/day1/README.md",
         "git_blob_sha": "7d5b11b89c2c29b57bacd0a3ff86fb3c16b732d8",
         "commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
+      },
+      {
+        "path": "studies/osf-vshwk/day1/summary.json",
+        "git_blob_sha": "462c6babdc1c809d6fefc03a076f1d1ac971c191",
+        "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
+      },
+      {
+        "path": "studies/osf-vshwk/day1/README.md",
+        "git_blob_sha": "2fde044b54b292a700803785536249c5142c040c",
+        "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
       }
     ],
-    "aligned_at_utc": "2026-12-01T13:50:22.633Z",
+    "aligned_at_utc": "2026-12-04T09:45:42.793Z",
     "source_commit": "f65543496d2725cc866fe3e73be3e5b57febfaba"
   },
   "project_case_count": 1,
@@ -136,5 +146,12 @@
     "recovery_rule": "Recover exact original source ledgers and original precollection intent with provenance; add a complete verified package in a separate correction. Do not substitute later observations or reconstruct missing clocks. Keep this historical custody-gap record."
   },
   "primary_endpoint_attempts": null,
-  "actual_acquisition_window_utc": null
+  "actual_acquisition_window_utc": null,
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "formal_prospective_cycle",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  }
 }

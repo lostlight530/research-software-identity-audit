@@ -2,6 +2,8 @@
 
 ## Research status and scope
 
+**Formal research observation start: Pacific Day 0 (2026-11-23).** Study 2 has been active since its first Day 0 Cycle. The prescribed prospective path is best-case methodological alignment, not a prerequisite for formal research observation. Each additional formal Cycle retains its independent initiation and actual evidence. See the [shared start and calendar](../../README.md#shared-daily-workspace-calendar).
+
 **CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS** — One independent attempt-closed cycle under manifest v1: 22/22 attempts, 4 complete, 9 partial and 9 endpoint errors; 8 direct, 3 found-link-unverified and 11 not assessed relationship classifications. Five independent error follow-ups and registered/current workflow source crosschecks remain supplementary. Registered v9 and later source blobs differ; this measures version evolution, not a defect.
 
 ## Results and comparison

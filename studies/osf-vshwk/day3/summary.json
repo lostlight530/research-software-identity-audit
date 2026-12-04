@@ -211,9 +211,19 @@
         "path": "studies/osf-vshwk/day3/evidence/README.md",
         "git_blob_sha": "18c0d6d07350555cc17648f69997facbbf175003",
         "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      {
+        "path": "studies/osf-vshwk/day3/summary.json",
+        "git_blob_sha": "28bf6525f76afc31056e4b472b4a7a7a31e9d2c0",
+        "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
+      },
+      {
+        "path": "studies/osf-vshwk/day3/README.md",
+        "git_blob_sha": "59ca3ade3059a3d40fd06f576dbb66e3114a21e4",
+        "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
       }
     ],
-    "aligned_at_utc": "2026-12-03T07:09:32.933Z",
+    "aligned_at_utc": "2026-12-04T09:45:42.793Z",
     "source_commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
   },
   "project_case_count": 1,
@@ -1057,5 +1067,12 @@
       "Expose original per-cycle UTC acquisition windows and all four observed relationship classification categories in human report."
     ],
     "scientific_fields_changed": false
+  },
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "formal_prospective_cycle",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
   }
 }
