@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "task_day": "DAY_11",
+  "study": "OSF_VSHWK",
+  "cycle_id": "cycle-2026-12-04-pst-01",
+  "status": "INITIATED_PENDING_COLLECTION",
+  "reporting_day": {
+    "date": "2026-12-04",
+    "timezone": "America/Los_Angeles",
+    "utc_offset_at_event": "-08:00"
+  },
+  "protocol_clock_zones": [
+    "UTC",
+    "Asia/Shanghai"
+  ],
+  "manifest_ref": "studies/osf-vshwk/contract/endpoints-v1.json",
+  "manifest_version": 1,
+  "manifest_blob": "d34e53993100b54da870c4808e4cd441bd90c10f",
+  "latest_approved_schema_response": "6afdcc7108de91a0f0cefd6c",
+  "authority_freshness": "Official OSF detail and revision list returned through dated December 3 extracts, re-requested December 4 08:28 UTC; approved amendment exhibited; live revision census unknown.",
+  "reason_before_collection": "Owner-requested full-scope independent Study 2 review. A separate precollection trigger check identified newly retained scheduled GitHub runs 47205719150 and 47204405971, distinct from the Day 9 runs. Pacific day label is navigation only.",
+  "case_project_id": 490,
+  "lineages": [
+    2332,
+    2334
+  ],
+  "predeclared_endpoint_count": 22,
+  "expected_project_layer_bundles": 8,
+  "expected_nested_lineage_layer_bundles": 16,
+  "collection_started": false,
+  "observation_records_at_intent_time": 0,
+  "precollection_repo_base_commit": "88f30951b5ac901a817ed290a0e586f85864a599",
+  "capture_policy": "Bounded primary manifest batches; commit minimized connector receipts and verify exact readback before requesting next batch. No unregistered fallback locators or researcher retry. Capture actual collector invocation clocks, distinguish cached excerpts and provider-origin limitations.",
+  "source_repositories_read_only": true,
+  "all_external_platforms_read_only": true,
+  "prior_data_reused": false,
+  "declared_at_utc": "2026-12-04T08:29:39.750Z",
+  "trigger_source_urls": [
+    "https://github.com/lostlight530/welcome-to-github/actions/runs/47205719150",
+    "https://github.com/lostlight530/zero-entropy-lab/actions/runs/47204405971"
+  ]
+}
