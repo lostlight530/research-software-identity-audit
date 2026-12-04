@@ -102,6 +102,8 @@ later success != earlier success
 
 Both independent study runtimes are already active; see the [runtime and eligibility distinction](studies/README.md#independent-study-runtime-and-prospective-eligibility). Study 1 original prospective dataset enrollment follows its frozen contract and operational schedule; zero eligible cells does not imply an unstarted study. Study 2 uses its own event/review-initiated cycle contract. Neither shared guidance nor a daily folder creates an eligible observation. The preregistered path describes intended best-case methodological alignment, not permission to undertake independent research. Eligibility is an inclusion rule for the original prospective dataset, not a judgment that other research is invalid. Preserve actual evidence and disclose departures, failures and unknowns without inventing decisions or retroactively changing their class.
 
+For Study 1, a full end-to-end review is the preferred operational path, not an evaluation standard for the study, researcher or agent, nor a condition of research validity. Preserve partial work and judge claims by their supporting evidence and scope; provider outcomes, prospective inclusion and internal human–agent follow-through are distinct. See the [Study 1 closure distinction](studies/osf-wa5v8/README.md#review-closure).
+
 ## Evidence discipline
 
 Prefer the smallest evidence artifact that verifies the claim.
