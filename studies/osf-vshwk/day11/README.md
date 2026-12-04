@@ -12,6 +12,8 @@ One new independent Cycle, 22/22 primary attempts: 4 complete, 16 partial, 2 end
 
 Versus Day 9, connector-derived retrieval counts differ; no provider-state change inferred. Current repository HEADs changed while both exact workflow blobs remained equal to Day 9; supplementary run metadata is separate.
 
+**Day 0–11 retained-record review (added 2026-12-04, offline, no acquisition):** across all fourteen canonical cycles, 308 known primary rows = 34 complete / 213 partial / 61 endpoint error; only GitHub L1 locators were ever complete. This Cycle's two Zenodo errors continue an unbroken 14/14 error series for L3-A and L3-B; its two partial Actions rows break a 12/14 L6 error series that the retained refusal text attributes to the earlier collector's URL allowlist (inference: transport limitation, not provider absence). See the [Study 2 review](../README.md#day-0-11-retained-record-review).
+
 ## Evidence and provenance
 
 [Machine summary](summary.json) · [Retained evidence](evidence/README.md)

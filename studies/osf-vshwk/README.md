@@ -86,10 +86,60 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 
 The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
 
+The [Day 0–11 retained-record review](#day-0-11-retained-record-review) below extends the same offline accounting through Day 11 (14 cycles, 308 known primary rows) and identifies the four systematically failing endpoints; it adds no file, cycle or acquisition.
+
 ## Operational entrypoints
 
 - [Contract and authority](contract/README.md), [eight-layer scope](contract/endpoint-scope-crosswalk.md), [immutable endpoint manifest v1](contract/endpoints-v1.json).
 - [Canonical cycle ledger](cycles/README.md), [cycle template](cycles/record-template.md), [daily research template](daily-research-template.md), [capture-gap procedure](capture-gaps/README.md).
 - [Historical calendar reconciliation](../operational-day-reconciliation-2026-12-01.json) and [path migration](../day-package-path-migration-2026-12-01.json) preserve original labels and canonical cycle identities. Day 1 remains a custody gap; Day 2 does not replace it. Supplementary attempts are not primary outcomes.
+
+<a id="day-0-11-retained-record-review"></a>
+
+## Day 0–11 retained-record review — 2026-12-04
+
+Offline review of the retained Study 2 records at main [`b74188b6`](https://github.com/lostlight530/research-software-identity-audit/tree/b74188b60dc73843179771c249f51b88c246782a), compiled 2026-12-04 10:21 UTC (18:21 Asia/Shanghai; Day 11 Pacific, 02:21 PST). It reads the fourteen canonical `endpoint-outcome-index.jsonl` files and their source ledgers. **It performs no source acquisition, initiates no Cycle, adds no file, and changes no canonical cycle record, count, clock or classification.** It supersedes nothing in the [Day 0–9 integrity review](reviews/2026-12-03-day0-day9/README.md); its Day 0–9 subtotals match that review exactly (13 cycles, 286 rows, 30 / 197 / 59).
+
+### Facts — cumulative accounting (derived from retained records)
+
+- **Calendar coverage:** 14 validated attempt-closed cycles on 10 of 12 Pacific reporting days. Day 1 is the historical custody gap (attempt count unknown); Day 10 has no verified formal Cycle (supplementary execution context only); Day 3 additionally retains blocked capture attempt 01 (attempt count unknown); Day 6 adds a scoped gate with zero primary attempts. Multiple cycles: Day 3 (2), Day 5 (2), Day 7 (3). The protocol prescribes no interval, so these are not protocol deviations.
+- **Known primary endpoint rows:** 14 × 22 = **308** (Day 0–8: 264; Day 9: 22; Day 11: 22). Retrieval: **34 complete (11.0%) / 213 partial / 61 endpoint error**; no `NOT_QUERIED`, `RATE_LIMITED` or `ACCESS_BLOCKED` row was ever recorded. Relationship: 75 verified direct / 66 found-link-unverified / 154 unresolved / 13 not assessed. Rows are collection checks, not samples.
+- **Only GitHub source-repository locators ever returned `RESPONSE_COMPLETE`** (L1 heads 28/28, workflow blobs 6/28). No WorkflowHub, Zenodo, DataCite, DOI resolver, Software Heritage, Actions, ORCID, OpenAIRE or OpenAlex row was ever complete; the dominant state is extractor/connector `RESPONSE_PARTIAL` without provider-origin HTTP bytes.
+
+| Endpoint(s) | Rows | Complete | Partial | Error | Retained failure evidence |
+| --- | ---: | ---: | ---: | ---: | --- |
+| L1-A-head, L1-B-head | 14 each | 14 | 0 | 0 | — |
+| L1-A-workflow, L1-B-workflow | 14 each | 3 | 9 | 2 | Day 3 c03 and Day 7 c02: collector parse error `SyntaxError … "name: NEXUS"… is not valid JSON` (raw YAML fed to a JSON parser; the Day 3 c03 index `error` is null but its source ledger retains the message) |
+| L2 ×3 (2332 v9, 2334 v9, Project 490) | 14 each | 0 | 14 | 0 | — (bounded extracts) |
+| **L3-A-zenodo-search, L3-B-zenodo-search** | 14 each | 0 | 0 | **14** | Error detail null on Day 0–Day 4 and Day 5 c01; from Day 5 c02 onward the extractor reports `http_error` with reported status **500** (fields `http_status_code`, `extractor_http_status` or `reported_http_status`) |
+| L4 ×4 (DataCite, DOI resolver) | 14 each | 0 | 14 | 0 | — |
+| L5-A-swh-visit | 14 | 0 | 14 | 0 | — |
+| L5-B-swh-visit | 14 | 0 | 13 | 1 | Day 0 only (batch-rejected, follow-up error) |
+| **L6-A-actions, L6-B-actions** | 14 each | 0 | 2 | **12** | GitHub connector (`mcp__GitHub__fetch`) refusal `INVALID_ARGUMENT … 400: GitHub Fetch URL is not an allowed public GitHub repository or search endpoint (Response: None)`; detail null in some early rows. The two partial rows (Day 3 c03, Day 11 c01) used a web extractor |
+| L7-shared-orcid-works | 14 | 0 | 14 | 0 | — |
+| L8 ×4 (OpenAIRE, OpenAlex) | 14 each | 0 | 13 | 1 | Day 0 only (batch-rejected, follow-up error) |
+
+The four endpoints that fail systematically are therefore **L3-A, L3-B (28/28 errors) and L6-A, L6-B (24/28 errors)**; all other errors (9 rows) are isolated Day 0 batch failures or two collector parse/transport errors.
+
+### Inference — failure modes (not established by the records)
+
+- **L6 Actions:** the refusal text is produced by the collector's own URL allowlist before any provider request (`Response: None`, provider status null). This is most plausibly a **collector transport limitation, not a GitHub API failure or absence of runs**; the Day 3 c03 and Day 11 c01 web-extractor rows and the separately retained scheduled runs (Day 10 context) support that runs exist. Not verified with provider-origin bytes.
+- **L3 Zenodo:** a repeated extractor-reported HTTP 500 for the exact registered search locator over eleven days is consistent with a stable extractor/origin interaction (e.g. the extractor's egress or query handling), but no origin status, headers or body were retained. The records do **not** show HTTP 403 or a datacenter-IP block; that explanation remains an untested hypothesis. Neither mode establishes absence of a Zenodo record.
+- **OSF API changes** (e.g. any Projects API deprecation) cannot explain any manifest-v1 failure: none of the 22 locators is an OSF endpoint. OSF is read only for authority freshness outside the endpoint denominator.
+- Retrieval counts move with collector and classification changes (Day 5 c02 relationship-classification shift; Day 11 transport change), so cross-cycle count differences are not provider-state transitions.
+
+### Record inconsistencies found (retained, not rewritten)
+
+1. Day 2 cycle L6-A/L6-B rows pair `ENDPOINT_ERROR` with `RECORD_FOUND_LINK_UNVERIFIED`; every other error row is `UNRESOLVED` or `NOT_ASSESSED`.
+2. Day 0 error rows use relationship `NOT_ASSESSED` (13 rows total); later cycles use `UNRESOLVED` for the same retrieval outcome — a vocabulary shift, not a provider change.
+3. The error field has five serializations across cycles (null; string; `{error_type, http_status_code}`; `{error_type, extractor_http_status, content}`; `{reported_type, reported_http_status}`). Readers must not count null as "no error detail existed at source".
+4. The Day 1 custody directory `cycle-2026-11-24-pst-01` is called "Cycle 02" in the shared index; this is the source-era label, not a second Day 1 cycle.
+5. No README, ledger or day summary count disagreed with its canonical cycle summary; `check_vshwk_contract.py` and `check_daily_packages.py` pass at the reviewed snapshot.
+
+### Disposition
+
+Manifest v1 stays immutable. Any transport change for L3/L6 (e.g. a collector that can issue the exact registered GET and retain origin bytes) must be logged per the manifest `change_control` before the affected future Cycle; it must not be applied retroactively or as an unregistered fallback locator.
+
+**中文摘要：** 基于已保存记录的 Day 0–11 离线复核（不新增采集、不新开 Cycle、不改写任何原始记录）。14 个已闭合 Cycle 共 308 条端点记录：完整 34（11.0%）、部分 213、错误 61；只有 GitHub 源仓库端点出现过“完整”。系统性失败的 4 个端点为 Zenodo 两条（28/28 错误，后期提取器报告 HTTP 500）和 GitHub Actions 两条（24/28 错误，连接器白名单拒绝该 URL，属采集通道限制而非 GitHub 本身失败——此为推断）。记录中没有 403 或数据中心 IP 封锁的证据；OSF 接口变更与 22 个端点无关。Day 1 与 Day 10 无有效 Cycle，保持未知而非零。
 
 [Prior expanded navigation](https://github.com/lostlight530/research-software-identity-audit/blob/ac62fa87d74a8021ddef770a959e84473d5fdd07/studies/osf-vshwk/README.md) remains available at its source revision.
