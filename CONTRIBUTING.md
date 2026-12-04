@@ -1,5 +1,7 @@
 # Contributing
 
+Both studies formally began research observation on Pacific Day 0 (2026-11-23). The preregistered prospective path is intended best-case alignment, not a prerequisite for formal research observation; actual evidence classes and inclusion rules remain distinct. See [shared chronology](studies/README.md#independent-study-runtime-and-prospective-eligibility).
+
 Contributions are welcome when they improve the study runtime, evidence quality,
 reproducibility, validation, documentation, metadata, or developer experience
 without changing the frozen research contract by implication.

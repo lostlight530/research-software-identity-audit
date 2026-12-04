@@ -2,6 +2,8 @@
 
 ## Research status and scope
 
+**Formal research observation start: Pacific Day 0 (2026-11-23).** Study 2 has been active since its first Day 0 Cycle. The prescribed prospective path is best-case methodological alignment, not a prerequisite for formal research observation. Each additional formal Cycle retains its independent initiation and actual evidence. See the [shared start and calendar](../../README.md#shared-daily-workspace-calendar).
+
 **SUPPLEMENTARY_EXECUTION_CONTEXT_ONLY** — retrospective daily presentation, compiled 2026-12-04T09:26:46.559Z. The Pacific reporting interval is 2026-12-03T08:00:00Z inclusive to 2026-12-04T08:00:00Z exclusive. This is not a new acquisition.
 
 ## Results and comparison

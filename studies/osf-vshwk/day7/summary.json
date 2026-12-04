@@ -221,9 +221,19 @@
         "path": "studies/osf-vshwk/day7/evidence/README.md",
         "git_blob_sha": "839f8269e1f1a5091b7440b6656338a4fcc8ee46",
         "commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
+      },
+      {
+        "path": "studies/osf-vshwk/day7/summary.json",
+        "git_blob_sha": "35544a4dee9070cab4987ca967151308ef3a2730",
+        "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
+      },
+      {
+        "path": "studies/osf-vshwk/day7/README.md",
+        "git_blob_sha": "88d62f972e471bbaa7d2d672f188a46c466ecbd1",
+        "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
       }
     ],
-    "aligned_at_utc": "2026-12-03T07:12:58.267Z",
+    "aligned_at_utc": "2026-12-04T09:46:07.217Z",
     "source_commit": "de8f0a105464f7e6dd80ed0569f57e679940ccaa"
   },
   "compiled_at_utc": "2026-12-01T13:40:00.414Z",
@@ -1471,5 +1481,12 @@
       "Synchronize corrected canonical nested shared ORCID references and current blob identities; original summaries and presentation pinned."
     ],
     "scientific_fields_changed": false
+  },
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "formal_prospective_cycle",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
   }
 }

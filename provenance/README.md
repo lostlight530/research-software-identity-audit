@@ -1,5 +1,7 @@
 # Provenance
 
+Both studies formally began research observation on Pacific Day 0 (2026-11-23). The preregistered prospective path is intended best-case alignment, not a prerequisite for formal research observation; actual evidence classes and inclusion rules remain distinct. Preserve original retrieval clocks and source-era record labels separately from this study-level date. See [shared chronology](../studies/README.md#independent-study-runtime-and-prospective-eligibility).
+
 The historical [October 15 candidate path/digest map](../history/migrations/candidate-path-map-2026-10-15.csv) is retained byte-for-byte under the archive with its [December 2 migration record](../history/migrations/path-migration-2026-12-02.csv). This is not a change to the current provenance discipline.
 
 ## 中文专业对应与范围 / Chinese subject counterpart and scope

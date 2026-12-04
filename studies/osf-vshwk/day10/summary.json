@@ -58,8 +58,19 @@
       }
     ],
     "source_commit": "c27a7974c2beb082a588d1f9b9245fef08d57b94",
-    "original_presentation": [],
-    "aligned_at_utc": null
+    "original_presentation": [
+      {
+        "path": "studies/osf-vshwk/day10/summary.json",
+        "git_blob_sha": "b41caa7dd34ca4146863017564436f1e50d8c922",
+        "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
+      },
+      {
+        "path": "studies/osf-vshwk/day10/README.md",
+        "git_blob_sha": "35c6d81e3e5c7187333c87c0211b976a8994c737",
+        "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
+      }
+    ],
+    "aligned_at_utc": "2026-12-04T09:46:07.217Z"
   },
   "source_inventory": [
     {
@@ -81,5 +92,12 @@
   "independent_cycles": [],
   "primary_endpoint_attempts": null,
   "actual_acquisition_window_utc": null,
-  "new_cycle_initiated_by_summary": false
+  "new_cycle_initiated_by_summary": false,
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "formal_prospective_cycle",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  }
 }

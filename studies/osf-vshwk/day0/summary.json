@@ -96,9 +96,19 @@
         "path": "studies/osf-vshwk/day0/README.md",
         "git_blob_sha": "c2d9d8e2d4d9d31fd5520c06d1002c319170dc96",
         "commit": "ac62fa87d74a8021ddef770a959e84473d5fdd07"
+      },
+      {
+        "path": "studies/osf-vshwk/day0/summary.json",
+        "git_blob_sha": "d5f14f978c1ef5202b3148ec9f3da46c633c0617",
+        "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
+      },
+      {
+        "path": "studies/osf-vshwk/day0/README.md",
+        "git_blob_sha": "f4e314820a75bb6f288bc0ba0b5f119bd1cde5d4",
+        "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
       }
     ],
-    "aligned_at_utc": "2026-12-01T14:50:01.983Z",
+    "aligned_at_utc": "2026-12-04T09:45:42.793Z",
     "source_commit": "ac62fa87d74a8021ddef770a959e84473d5fdd07"
   },
   "project_case_count": 1,
@@ -472,5 +482,12 @@
   ],
   "new_cycle_initiated_by_summary": false,
   "new_source_acquisition": false,
-  "limitations": "Provider-origin HTTP bodies and statuses not retained. Manifest v1 does not independently cover every possible institutional surface. No verified lifecycle execution, workflow archive link, structured live SWH visit or OpenAIRE/OpenAlex workflow link. The source-era nested bundle and conclusion keys differ from later cycles and are projected without reclassification."
+  "limitations": "Provider-origin HTTP bodies and statuses not retained. Manifest v1 does not independently cover every possible institutional surface. No verified lifecycle execution, workflow archive link, structured live SWH visit or OpenAIRE/OpenAlex workflow link. The source-era nested bundle and conclusion keys differ from later cycles and are projected without reclassification.",
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "formal_prospective_cycle",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  }
 }

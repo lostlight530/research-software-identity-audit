@@ -1,5 +1,7 @@
 # Documentation map and maintenance guide
 
+**Formal research observation start / 正式研究观察启动：Pacific Day 0 — 2026-11-23 (America/Los_Angeles).** Both independent studies formally began observation on this reporting day and remain active. Study 1 began diagnostic observations; Study 2 began its first formal prospective Cycle. The preregistered prospective path is the intended best-case methodological alignment, not a prerequisite for conducting formal research or observations. Eligibility governs inclusion in the original prospective dataset only. Actual diagnostic, partial, failed and unresolved observations remain research records within their evidenced classes; do not retrospectively promote them or invent a schedule. See [study chronology](../studies/README.md#independent-study-runtime-and-prospective-eligibility).
+
 For repository-level maintenance independent of study execution, see the [CONTROL asset maintenance index](control-asset-maintenance.md). This is the consolidated root-file and directory role index; the present guide retains scientific ownership, existing maintenance procedures and dated review links.
 
 ## Current OSF authority and 2 × 2 object mapping — 2026-11-26

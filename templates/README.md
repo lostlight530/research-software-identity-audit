@@ -1,5 +1,7 @@
 # Research templates
 
+Both studies formally began research observation on Pacific Day 0 (2026-11-23). The preregistered prospective path is intended best-case alignment, not a prerequisite for formal research observation; actual evidence classes and inclusion rules remain distinct. Retain the fixed Day 0 start in daily presentations, but never treat it as a later cycle's acquisition clock or a schedule declaration. See [shared chronology](../studies/README.md#independent-study-runtime-and-prospective-eligibility).
+
 This directory contains existing research-record aids. Several envelopes (observation, batch, schedule and correction) are tied to the established Study 1 contract and are not automatically valid for Study 2. Study 2 uses its own cycle and daily record templates. Shared location does not imply interchangeable schemas.
 
 Templates are **not observations, evidence, amendments, deviations, or results**. They become study records only after they are copied into the appropriate operational directory, assigned real identifiers/timestamps, and completed with evidence.

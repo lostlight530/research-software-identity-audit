@@ -1,5 +1,7 @@
 # Open Research / 开放科研
 
+**Formal research observation start / 正式研究观察启动：Pacific Day 0 — 2026-11-23 (America/Los_Angeles).** Both independent studies formally began observation on this reporting day and remain active. Study 1 began diagnostic observations; Study 2 began its first formal prospective Cycle. The preregistered prospective path is the intended best-case methodological alignment, not a prerequisite for conducting formal research or observations. Eligibility governs inclusion in the original prospective dataset only. Actual diagnostic, partial, failed and unresolved observations remain research records within their evidenced classes; do not retrospectively promote them or invent a schedule. See [study chronology](studies/README.md#independent-study-runtime-and-prospective-eligibility).
+
 Status: durable open-research production guide  
 Scope: shared research-production guidance for both independently governed studies, evidence, provenance, correction, release, and scholarly-metadata boundaries
 
@@ -98,7 +100,7 @@ baseline != prospective dataset
 later success != earlier success
 ```
 
-Both independent study runtimes are already active; see the [runtime and eligibility distinction](studies/README.md#independent-study-runtime-and-prospective-eligibility). Study 1 prospective collection begins only under its frozen contract and operational schedule; zero eligible cells does not imply an unstarted study. Study 2 uses its own event/review-initiated cycle contract. Neither shared guidance nor a daily folder creates an eligible observation. The preregistered path describes intended best-case methodological alignment, not permission to undertake independent research. Eligibility is an inclusion rule for the original prospective dataset, not a judgment that other research is invalid. Preserve actual evidence and disclose departures, failures and unknowns without inventing decisions or retroactively changing their class.
+Both independent study runtimes are already active; see the [runtime and eligibility distinction](studies/README.md#independent-study-runtime-and-prospective-eligibility). Study 1 original prospective dataset enrollment follows its frozen contract and operational schedule; zero eligible cells does not imply an unstarted study. Study 2 uses its own event/review-initiated cycle contract. Neither shared guidance nor a daily folder creates an eligible observation. The preregistered path describes intended best-case methodological alignment, not permission to undertake independent research. Eligibility is an inclusion rule for the original prospective dataset, not a judgment that other research is invalid. Preserve actual evidence and disclose departures, failures and unknowns without inventing decisions or retroactively changing their class.
 
 ## Evidence discipline
 

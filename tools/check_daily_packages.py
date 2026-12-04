@@ -182,6 +182,16 @@ def main():
                 require(summary["study"] == sid and summary["project"] == project and summary["task_day"] == f"DAY_{n}", f"{context}: study/day identity mismatch")
                 expected = (date(2026, 11, 23) + timedelta(days=n)).isoformat()
                 require(summary["reporting_day"] == expected and summary["reporting_timezone"] == "America/Los_Angeles", f"{context}: reporting date mismatch")
+                # Presentation only: a shared study start does not confer prospective eligibility.
+                start = summary.get("observation_program_start", {})
+                require(start == {
+                    "task_day": "DAY_0",
+                    "reporting_day": "2026-11-23",
+                    "reporting_timezone": "America/Los_Angeles",
+                    "first_observation_class": "diagnostic_observation" if study == "osf-wa5v8" else "formal_prospective_cycle",
+                    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation",
+                }, f"{context}: formal Day 0 observation start presentation mismatch")
+                require("Formal research observation start: Pacific Day 0 (2026-11-23)" in report, f"{context}: missing formal Day 0 observation start label")
                 require(report.startswith(f"# Day {n} ") and expected in report.splitlines()[0], f"{context}: report title mismatch")
                 require(all(len(re.findall(r"^## "+re.escape(h)+r"$", report, re.M)) == 1 for h in HEADINGS), f"{context}: report sections missing/duplicated")
                 require(evidence.startswith(f"# Day {n} ") and "## Retained records\n" in evidence and "## Scope and limitations\n" in evidence, f"{context}: evidence index format")

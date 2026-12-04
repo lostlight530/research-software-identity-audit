@@ -2,6 +2,8 @@
 
 ## Research status and scope
 
+**Formal research observation start: Pacific Day 0 (2026-11-23).** Study 2 has been active since its first Day 0 Cycle. The prescribed prospective path is best-case methodological alignment, not a prerequisite for formal research observation. Each additional formal Cycle retains its independent initiation and actual evidence. See the [shared start and calendar](../../README.md#shared-daily-workspace-calendar).
+
 **BLOCKED_ORIGINAL_RECORDS_NOT_AVAILABLE** — The retained evidence index and custody-gap record identify 12 missing original paths. Original endpoint-attempt count and acquisition window remain unknown; no validated cycle or observation bundles can be inferred. Historical owner clarification retains the recovery review and PR #148 as Day 1. This reporting-day package is a later format reconciliation, not a new acquisition or cycle.
 
 ## Results and comparison

@@ -1,5 +1,7 @@
 # Derived observations
 
+Study 1 formally began research observation on Pacific Day 0 (2026-11-23). This directory's original prospective dataset rules define the ideal preregistered inclusion path, not whether research has started or whether other observations are valid research records. For independent diagnostic evidence see [Study 1](../../studies/osf-wa5v8/README.md); for Study 2 see [its cycle ledger](../../studies/osf-vshwk/cycles/README.md).
+
 Derived artifacts are computed from raw observations and must remain traceable to their inputs.
 
 Permitted derivations include direct counts, proportions, directly measurable latency, propagation order, state-transition sequences, aggregation recurrence, and semantically valid cross-layer comparisons.
