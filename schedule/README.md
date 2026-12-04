@@ -4,6 +4,8 @@
 
 ## Formal OSF prospective-contract status
 
+**Formal research observation started on Pacific Day 0 (2026-11-23).** The schedule below defines the intended best-case inclusion path for Study 1's original prospective dataset, not a prerequisite for conducting formal research or diagnostics. Retain actual observations independently; do not declare a scheduled point retroactively. See [study status and start](../studies/README.md#independent-study-runtime-and-prospective-eligibility).
+
 OSF 5b329 is a formal, approved prospective longitudinal repeated-measures observational study. Its current approved Schema Response is [6afdcc3a7fb0a89b0e3dd7e4](https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/), approved 2026-11-18. The revision justification explicitly says the observation schedule is unchanged.
 
 The registered timing rule is:

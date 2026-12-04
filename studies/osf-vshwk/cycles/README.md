@@ -1,5 +1,7 @@
 # VSHWK prospective observation-cycle ledger
 
+**Formal research observation start: Pacific Day 0 (2026-11-23).** The first retained primary Cycle began on that reporting date at `2026-11-24T07:07:37.297Z` UTC. The prescribed prospective cycle path is intended methodological alignment, not a prerequisite for formal research. Later cycles and their actual clocks remain independent.
+
 **OSF Project / Study Registration pair:** [AUHJF](https://osf.io/auhjf/) / [VSHWK](https://osf.io/vshwk/) · [2026-11-26 pair crosswalk](../../osf-object-pairing-crosswalk-2026-11-26.md)
 
 **Study:** OSF VSHWK  
