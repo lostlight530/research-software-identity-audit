@@ -43,4 +43,43 @@ All recorded Day 0–11 diagnostic and gate work adds zero eligible scheduled pr
 <a id="day-5-independent-material"></a>
 <a id="day-68-independent-material"></a>
 
+<a id="day-0-11-retained-record-review"></a>
+
+## Day 0–11 retained-record review — 2026-12-04
+
+Offline review of the retained Study 1 day workspaces at main [`b74188b6`](https://github.com/lostlight530/research-software-identity-audit/tree/b74188b60dc73843179771c249f51b88c246782a), compiled 2026-12-04 10:23 UTC (18:23 Asia/Shanghai; Day 11 Pacific). **No source acquisition, no new file, no promoted observation, no schedule decision.** Values below are copied from the existing day reports and summaries; their original scopes, cohorts and extractor freshness apply.
+
+### Facts — what Day 0–11 retained
+
+| Day | Retained work | Key retained values |
+| --- | --- | --- |
+| 0 | 1 diagnostic + failure-custody follow-up | Matched 70-version cohort: 4,409 views-field / 62 downloads-field literals; supplementary cohort 26/34 content returns; 7 follow-up attempts all connector errors |
+| 1 | Authority governance only | No acquisition |
+| 2 | 1 diagnostic, 81 source-check rows | 10 concept DOI + 10 version excerpts; 8/10 DataCite and 8/10 OpenAIRE exact excerpts; no structured live SWH visit |
+| 3 | 1 diagnostic + gate + follow-up | 70-version cohort 4,605 / 64; 70 release IDs, 40 post-registration date candidates |
+| 4 | 1 diagnostic | 70-version cohort 4,655 / 64; 29/34 supplementary returns; GitHub custody gap (unknown attempts) |
+| 5 | 2 diagnostics | Review 01: 4,842 / 66 (+187 / +2 vs Day 4); review 02: 65/70 exact projections, no comparable total |
+| 6 | 1 diagnostic + scoped gate | 66/70 exact projections (63 equal to prior); custody gap |
+| 7 | 3 diagnostics | Ten new public releases → 80 release IDs / 50 post-registration date candidates; ten new DOI/tag literals and ten DataCite findable version records; old-cohort coverage 55 → 63 → 66 of 70; archive-candidate batch connector-rate-limited |
+| 8 | 1 diagnostic | No new release; 9 complete four-counter projections for the new versions; 66/70 old-cohort projections; SWH projections predate the releases; new custody gap |
+| 9 | None verified | Retained Dec 2 review belongs to Study 2 only |
+| 10 | None verified | Original acquisition clock and count unknown |
+| 11 | Bounded eligibility gate | 80 release IDs exactly equal to Day 8 projections; 50 post-registration date candidates; earliest visible candidate `welcome-to-github` release 412628982 published 2026-10-14 11:14:44 UTC; no applicable predeclared timepoint |
+
+- **Prospective cells added Day 0–11: 0.** Eleven diagnostic reviews on eight days (Day 0, 2–8; two on Day 5, three on Day 7), one gate-only day (11), one governance-only day (1), two days without a verified Study 1 acquisition (9, 10).
+- **Matched old 70-version Zenodo literals** (same cohort only): views 4,409 → 4,605 → 4,655 → 4,842 and downloads 62 → 64 → 64 → 66 at Day 0 / 3 / 4 / 5 review 01. After Day 5 no complete 70- or 80-version rollup was retained, so no later total or delta exists.
+- **Release candidates:** 70 IDs / 40 date candidates (Day 3) → 80 / 50 after the Day 7 releases → unchanged on Day 8 and Day 11.
+- **Recurring limitations:** no provider-origin HTTP bodies; Software Heritage live visit never verified for the new releases; OpenAlex returned no exact new-version DOI literal (Day 8); OpenAIRE/ORCID structured counts remain bounded; three GitHub custody gaps (Day 4, 6, 8) and one rate-limited archive batch (Day 7) keep unknown attempt counts, not zero.
+
+### Inference — not established by the records
+
+- The 50 post-registration date candidates, the earliest dated 2026-10-14, indicate that candidate release events may predate Day 0. Whether any is the first *eligible* fixed-corpus release event under the frozen 5b329 contract remains **unadjudicated**; this review does not select a trigger or schedule.
+- The literal counter increases are field-literal differences across collector invocations, not verified provider usage growth.
+
+### Consistency checks
+
+Daily summaries, the [daily workspace index](#daily-workspace-index) and the [shared calendar](../README.md#shared-daily-workspace-calendar) agree on status, review counts and zero prospective cells for every Day 0–11 package. One stale locator was found: Day 0 monitoring README line 7 pointed to the retired root `monitoring/2026-11-22/` path. It was corrected locator-only to `history/diagnostics/2026-11-22/`; the [relocation ledger](path-migration-2026-11-25.json) appends the blob chain and the [Day 0 summary](day0/summary.json) pins the prior bytes.
+
+**中文摘要：** Study 1 Day 0–11 离线复核（不新增采集、不新增文件、不追认观测）。共 11 次诊断性复核、1 次资格门（Day 11）、1 天仅治理（Day 1），Day 9 与 Day 10 无可验证的 Study 1 采集；新增合格前瞻单元为 0。同一 70 版本队列的 Zenodo 字段文字值：浏览 4,409→4,842、下载 62→66（Day 0→Day 5），之后无完整汇总。发布候选 80 个、注册后日期候选 50 个（最早 2026-10-14），首个合格发布事件仍未裁定。已修正 Day 0 中一处指向旧 monitoring 路径的链接（仅路径，内容不变）。
+
 [Prior expanded navigation](https://github.com/lostlight530/research-software-identity-audit/blob/ac62fa87d74a8021ddef770a959e84473d5fdd07/studies/osf-wa5v8/README.md) remains available at its source revision.

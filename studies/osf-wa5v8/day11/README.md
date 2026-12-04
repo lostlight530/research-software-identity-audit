@@ -12,6 +12,8 @@ Ten sources, 80 visible releases and 50 post-registration date candidates. No ap
 
 Compared with Day 8: exact ordered equality of 80 scoped ID/tag/publication/state projections; no change to the candidate set. An evidence-checkpoint candidate is not an adjudicated first eligible event.
 
+**Day 0–11 retained-record review (added 2026-12-04, offline, no acquisition):** eleven diagnostic reviews on eight days, one governance day, this gate, and no verified Study 1 acquisition on Day 9 or Day 10; zero eligible prospective cells throughout. The candidate set (80 release IDs, 50 post-registration date candidates, earliest 2026-10-14) has been unchanged since the Day 7 releases; first eligible event remains unadjudicated. See the [Study 1 review](../README.md#day-0-11-retained-record-review).
+
 ## Evidence and provenance
 
 [Machine summary](summary.json) · [Retained evidence](evidence/README.md)
