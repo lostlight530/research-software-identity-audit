@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "record_class": "bounded_independent_diagnostic_review",
+  "study": "OSF_5B329",
+  "task_day": "DAY_11",
+  "reporting_day": "2026-12-04",
+  "reporting_timezone": "America/Los_Angeles",
+  "actual_acquisition_window_utc": [
+    "2026-12-05T05:01:28.333Z",
+    "2026-12-05T05:03:06.228Z"
+  ],
+  "base_commit": "64e43024c1af66b22f66b59107624bad6f947056",
+  "precollection_declaration_commit": "adbbba979ecbcdcf11f405928ee67d7ec5a17a88",
+  "compiled_at_utc": "2026-12-05T05:05:26.796Z",
+  "disposition": "PARTIAL_OR_UNRESOLVED",
+  "authority": {
+    "approved_schema_response": "6afdcc3a7fb0a89b0e3dd7e4",
+    "extract_id": "extract_99bccf75320a0b088f2953f7d6d6b1de",
+    "invocation_window_utc": [
+      "2026-12-05T04:59:04.354Z",
+      "2026-12-05T04:59:05.841Z"
+    ],
+    "detail_extract_date": "2026-11-22",
+    "revision_list_extract_date": "2026-11-26",
+    "fresh_live_revision_census": false
+  },
+  "eligibility": {
+    "fixed_corpus_count": 10,
+    "control_in_corpus": false,
+    "preregistered_layers": 6,
+    "operational_platforms": 7,
+    "units_per_eligible_timepoint": 60,
+    "retained_release_ids": 80,
+    "post_registration_date_candidates": 50,
+    "earliest_visible_candidate": {
+      "id": 412628982,
+      "tag_name": "v2026.10-fourteen-day-evidence-checkpoint",
+      "published_at": "2026-10-14T11:14:44Z",
+      "draft": false,
+      "prerelease": false,
+      "target_commitish": "main",
+      "html_url": "https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.10-fourteen-day-evidence-checkpoint",
+      "object_id": "RS01",
+      "repository": "https://github.com/lostlight530/welcome-to-github"
+    },
+    "date_filter": "published_at >= 2026-10-06T00:00:00Z, conservative day-after-registration candidate filter; not eligibility",
+    "first_eligible_event": "UNRESOLVED",
+    "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT",
+    "schedule_blob": "c42456f274997b014a5e3c8a06d7720c515baca3"
+  },
+  "prospective_dataset_member": false,
+  "prospective_cells_added": 0,
+  "github": {
+    "release_list_attempts": 10,
+    "exact_ordered_projection_matches_day8": 80,
+    "per_object": [
+      {
+        "object_id": "RS01",
+        "exact_ordered_projection_equal": true,
+        "records": 8
+      },
+      {
+        "object_id": "RS02",
+        "exact_ordered_projection_equal": true,
+        "records": 8
+      },
+      {
+        "object_id": "RS03",
+        "exact_ordered_projection_equal": true,
+        "records": 8
+      },
+      {
+        "object_id": "RS04",
+        "exact_ordered_projection_equal": true,
+        "records": 8
+      },
+      {
+        "object_id": "RS05",
+        "exact_ordered_projection_equal": true,
+        "records": 8
+      },
+      {
+        "object_id": "RS06",
+        "exact_ordered_projection_equal": true,
+        "records": 8
+      },
+      {
+        "object_id": "RS07",
+        "exact_ordered_projection_equal": true,
+        "records": 8
+      },
+      {
+        "object_id": "RS08",
+        "exact_ordered_projection_equal": true,
+        "records": 8
+      },
+      {
+        "object_id": "RS09",
+        "exact_ordered_projection_equal": true,
+        "records": 8
+      },
+      {
+        "object_id": "RS10",
+        "exact_ordered_projection_equal": true,
+        "records": 8
+      }
+    ]
+  },
+  "zenodo": {
+    "new_version_queries": 10,
+    "doi_tag_literal_count": 10,
+    "exact_four_counter_projections": 9,
+    "comparable_equal": 9,
+    "complete_ten_version_rollup": null,
+    "old_70_version_cohort_rechecked": false,
+    "concept_latest_rechecked": false
+  },
+  "datacite": {
+    "new_version_queries": 10,
+    "doi_tag_findable_literals": 10,
+    "concept_rechecked": false
+  },
+  "discovery": {
+    "openaire_attempts": 10,
+    "openaire_doi_literal_visible": 10,
+    "openaire_returned_doi_field_visible": 0,
+    "openalex_attempts": 10,
+    "openalex_exact_version_doi_visible": 0,
+    "openalex_concept_return_candidates": 10
+  },
+  "preservation": {
+    "swh_attempts": 10,
+    "full_status_literal_count": 10,
+    "new_release_preservation_verified": false
+  },
+  "orcid": {
+    "shared_attempts": 1,
+    "new_version_doi_literals": [],
+    "global_absence_inferred": false
+  },
+  "primary_locator_attempts": 61,
+  "provider_origin_http_bytes_retained": false,
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day11/evidence/2026-12-05/02-independent-periodic-recheck/github-release-receipts.jsonl",
+      "git_blob_sha": "b9c44790f98b2b4af64962b35d9b23390d8d0fee"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/evidence/2026-12-05/02-independent-periodic-recheck/zenodo-direct-new-versions.jsonl",
+      "git_blob_sha": "aaee98c705ba6da1f517094cdf77d72f10c03bed"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/evidence/2026-12-05/02-independent-periodic-recheck/datacite-new-versions.jsonl",
+      "git_blob_sha": "7bb8292ce52fce64a525bf6e58318b32ef4affdb"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/evidence/2026-12-05/02-independent-periodic-recheck/discovery-new-versions.jsonl",
+      "git_blob_sha": "48307a97ff4c8c36837b5769b7ee52cd10ca706e"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/evidence/2026-12-05/02-independent-periodic-recheck/swh-orcid-control.jsonl",
+      "git_blob_sha": "dca15eef8e5564ab0498eac0883676aa3e99e65e"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/monitoring/2026-12-05/02-independent-periodic-recheck/precollection-declaration.json",
+      "git_blob_sha": "0e6da41f470bb1c7dcb40a1889376b4159c01792"
+    }
+  ],
+  "limitations": [
+    "Bounded diagnostic, not full prior institutional review; old 70-version cohort, concept-level direct locators, repo heads/PR/CFF/templates, supplementary surfaces, Control archive and traffic not rechecked.",
+    "Extract dates Nov 27–Dec 1; not current origin counter census. RS10 lacks version-specific counters; no complete rollup.",
+    "OpenAIRE literal may be query echo; no returned record verified. OpenAlex returns concept DOI candidates rather than exact new version DOI. ORCID focal literals not retained; no attribution conclusion.",
+    "No retries, no global absence, no prospective cells."
+  ]
+}
