@@ -83,3 +83,5 @@ Daily summaries, the [daily workspace index](#daily-workspace-index) and the [sh
 **中文摘要：** Study 1 Day 0–11 离线复核（不新增采集、不新增文件、不追认观测）。共 11 次诊断性复核、1 次资格门（Day 11）、1 天仅治理（Day 1），Day 9 与 Day 10 无可验证的 Study 1 采集；新增合格前瞻单元为 0。同一 70 版本队列的 Zenodo 字段文字值：浏览 4,409→4,842、下载 62→66（Day 0→Day 5），之后无完整汇总。发布候选 80 个、注册后日期候选 50 个（最早 2026-10-14），首个合格发布事件仍未裁定。已修正 Day 0 中一处指向旧 monitoring 路径的链接（仅路径，内容不变）。
 
 [Prior expanded navigation](https://github.com/lostlight530/research-software-identity-audit/blob/ac62fa87d74a8021ddef770a959e84473d5fdd07/studies/osf-wa5v8/README.md) remains available at its source revision.
+
+**Additional Pacific Day 11 review — 2026-12-05 UTC / Asia-Shanghai:** [independent bounded diagnostic](day11/monitoring/2026-12-05/02-independent-periodic-recheck/README.md), 61 locator attempts across seven platforms; 80 release projections unchanged, zero prospective cells; old 70-version cohort and supplementary scope not rechecked. The previous Day 0–11 offline synthesis is a dated snapshot.

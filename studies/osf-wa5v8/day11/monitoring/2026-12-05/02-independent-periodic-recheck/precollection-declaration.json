@@ -1,0 +1,17 @@
+{
+  "study": "OSF_5B329",
+  "task_day": "DAY_11",
+  "reporting_date": "2026-12-04",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-12-05T04:59:44.697Z",
+  "control_base": "64e43024c1af66b22f66b59107624bad6f947056",
+  "reason": "Owner-requested independent Day 11 recheck; bounded diagnostic release eligibility and institutional source review, no prospective timepoint.",
+  "fixed_corpus": "RS01-RS10",
+  "control_excluded": true,
+  "authority": "6afdcc3a7fb0a89b0e3dd7e4",
+  "authority_freshness": "Parallel extracts 2026-11-22 / 2026-11-26, re-requested 2026-12-05T04:59:04.354Z; no live census",
+  "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT",
+  "prospective_cells_planned": 0,
+  "source_read_only": true,
+  "plan": "Bounded ten fixed repository release lists first; retain exact ID/tag/date/state projections, then bounded institutional checks only if durable evidence custody available. Separate extractor dates from invocation; no retrospective promotion."
+}

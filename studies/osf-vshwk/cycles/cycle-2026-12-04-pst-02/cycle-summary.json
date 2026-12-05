@@ -1,0 +1,332 @@
+{
+  "schema_version": "1.0",
+  "study": "OSF_VSHWK",
+  "task_day": "DAY_11",
+  "cycle_id": "cycle-2026-12-04-pst-02",
+  "logical_day": {
+    "date": "2026-12-04",
+    "tz": "America/Los_Angeles"
+  },
+  "latest_approved_schema_response": "6afdcc7108de91a0f0cefd6c",
+  "intent_declared_at_utc": "2026-12-05T04:59:29.432Z",
+  "precollection_committed_first_at": "88f76f64f066f5598c2963709e27beae755790ae",
+  "capture_window_utc": [
+    "2026-12-05T04:59:57.854Z",
+    "2026-12-05T05:01:12.834Z"
+  ],
+  "expected_endpoints": 22,
+  "primary_endpoint_attempts": 22,
+  "not_queried_endpoints": 0,
+  "primary_retrieval_statuses": {
+    "RESPONSE_COMPLETE": 2,
+    "RESPONSE_PARTIAL": 16,
+    "ENDPOINT_ERROR": 4
+  },
+  "relationship_verification_statuses": {
+    "VERIFIED_DIRECT_LINK": 2,
+    "RECORD_FOUND_LINK_UNVERIFIED": 8,
+    "UNRESOLVED": 12
+  },
+  "endpoint_outcome_index": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-02/endpoint-outcome-index.jsonl",
+  "per_layer_classification": [
+    {
+      "layer": "L1_source_repository",
+      "endpoint_count": 4,
+      "retrieval_status_counts": {
+        "RESPONSE_COMPLETE": 2,
+        "RESPONSE_PARTIAL": 2
+      },
+      "relationship_verification_status_counts": {
+        "VERIFIED_DIRECT_LINK": 2,
+        "RECORD_FOUND_LINK_UNVERIFIED": 2
+      },
+      "classification": "ACCOUNTED_BOUNDED"
+    },
+    {
+      "layer": "L2_workflow_registry",
+      "endpoint_count": 3,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 3
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 2,
+        "UNRESOLVED": 1
+      },
+      "classification": "ACCOUNTED_BOUNDED"
+    },
+    {
+      "layer": "L3_archival_repository",
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "ENDPOINT_ERROR": 2
+      },
+      "relationship_verification_status_counts": {
+        "UNRESOLVED": 2
+      },
+      "classification": "ACCOUNTED_BOUNDED"
+    },
+    {
+      "layer": "L4_identifier_registration_resolution",
+      "endpoint_count": 4,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 4
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 2,
+        "UNRESOLVED": 2
+      },
+      "classification": "ACCOUNTED_BOUNDED"
+    },
+    {
+      "layer": "L5_source_preservation",
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 2
+      },
+      "relationship_verification_status_counts": {
+        "UNRESOLVED": 2
+      },
+      "classification": "ACCOUNTED_BOUNDED"
+    },
+    {
+      "layer": "L6_testing_monitoring_execution",
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "ENDPOINT_ERROR": 2
+      },
+      "relationship_verification_status_counts": {
+        "UNRESOLVED": 2
+      },
+      "classification": "ACCOUNTED_BOUNDED"
+    },
+    {
+      "layer": "L7_researcher_attribution",
+      "endpoint_count": 1,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 1
+      },
+      "relationship_verification_status_counts": {
+        "UNRESOLVED": 1
+      },
+      "classification": "ACCOUNTED_BOUNDED"
+    },
+    {
+      "layer": "L8_discovery_aggregation",
+      "endpoint_count": 4,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 4
+      },
+      "relationship_verification_status_counts": {
+        "UNRESOLVED": 2,
+        "RECORD_FOUND_LINK_UNVERIFIED": 2
+      },
+      "classification": "ACCOUNTED_BOUNDED"
+    }
+  ],
+  "study_units": {
+    "project_case_count": 1,
+    "project_layer_bundles": 8,
+    "nested_lineage_layer_bundles": 16,
+    "independent_statistical_samples_not_16": true
+  },
+  "nested_lineage_layer_classification": [
+    {
+      "lineage": "A",
+      "layer": "L1_source_repository",
+      "endpoint_ids": [
+        "L1-A-head",
+        "L1-A-workflow"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L2_workflow_registry",
+      "endpoint_ids": [
+        "L2-A-version9",
+        "L2-shared-project490"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L3_archival_repository",
+      "endpoint_ids": [
+        "L3-A-zenodo-search"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L4_identifier_registration_resolution",
+      "endpoint_ids": [
+        "L4-A-datacite",
+        "L4-A-doi-resolve"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L5_source_preservation",
+      "endpoint_ids": [
+        "L5-A-swh-visit"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L6_testing_monitoring_execution",
+      "endpoint_ids": [
+        "L6-A-actions"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L7_researcher_attribution",
+      "endpoint_ids": [
+        "L7-shared-orcid-works"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L8_discovery_aggregation",
+      "endpoint_ids": [
+        "L8-A-openaire",
+        "L8-A-openalex"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L1_source_repository",
+      "endpoint_ids": [
+        "L1-B-head",
+        "L1-B-workflow"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L2_workflow_registry",
+      "endpoint_ids": [
+        "L2-B-version9",
+        "L2-shared-project490"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L3_archival_repository",
+      "endpoint_ids": [
+        "L3-B-zenodo-search"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L4_identifier_registration_resolution",
+      "endpoint_ids": [
+        "L4-B-datacite",
+        "L4-B-doi-resolve"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L5_source_preservation",
+      "endpoint_ids": [
+        "L5-B-swh-visit"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L6_testing_monitoring_execution",
+      "endpoint_ids": [
+        "L6-B-actions"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L7_researcher_attribution",
+      "endpoint_ids": [
+        "L7-shared-orcid-works"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L8_discovery_aggregation",
+      "endpoint_ids": [
+        "L8-B-openaire",
+        "L8-B-openalex"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    }
+  ],
+  "source_ledgers": [
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-02/evidence/batch-01-github.jsonl",
+      "git_blob_sha": "008c70857f55a45c85addc670034cd96440dcea9",
+      "rows": 4,
+      "checkpoint_commit": "a209509a9856898419f1c6c1a1b548c4e2832b21",
+      "readback_verified": true
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-02/evidence/batch-02-registry-archive.jsonl",
+      "git_blob_sha": "0dc95f99f72b975ba9281368189c8e794f13b012",
+      "rows": 5,
+      "checkpoint_commit": "96a68232e1eee47e695fb874c8bebf443ceaacfc",
+      "readback_verified": true
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-02/evidence/batch-03-identifiers-preservation.jsonl",
+      "git_blob_sha": "40d8e254d2b36d5a74261fa7459cfe67a434c83b",
+      "rows": 6,
+      "checkpoint_commit": "26ae6b9859d720aefde7aa208db872e788b7e755",
+      "readback_verified": true
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-02/evidence/batch-04-actions.jsonl",
+      "git_blob_sha": "2c196d2106a6129e114b0fdb7924093b24b45aa7",
+      "rows": 2,
+      "checkpoint_commit": "796db26de71ebf4bb4d14ddd461dc9d874000270",
+      "readback_verified": true
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-02/evidence/batch-05-attribution-discovery.jsonl",
+      "git_blob_sha": "d41cfbcd424e0cab4d9003bf9f86e76abb8390e1",
+      "rows": 5,
+      "checkpoint_commit": "9747e1e6335a7528c1f21c6c73d5afa42bac5247",
+      "readback_verified": true
+    }
+  ],
+  "supplementary_execution": {
+    "performed": false,
+    "runs": [],
+    "artifact_bytes_verified": false,
+    "digest_independently_verified": false
+  },
+  "comparison": {
+    "prior_cycle": "cycle-2026-12-04-pst-01",
+    "prior_summary_path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-01/cycle-summary.json",
+    "prior_retrieval_counts": {
+      "RESPONSE_COMPLETE": 4,
+      "RESPONSE_PARTIAL": 16,
+      "ENDPOINT_ERROR": 2
+    },
+    "interpretation": "Workflow text without blob classified partial; both Actions locators refused by connector; two Zenodo extractor errors repeated. Transport/classification change, not provider-state transition."
+  },
+  "provider_origin_http_bytes_retained": false,
+  "prior_day_source_values_reused": false,
+  "disposition": "CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS",
+  "limitations": [
+    "Origin HTTP bytes/status and headers unavailable; extractor acquisitions dated Nov 22 to Dec 5, not current origin census.",
+    "Workflow exact blob not returned; no execution or artifact verification. No fallback or retry.",
+    "Condition flags not serialized; no zero-flag claim."
+  ],
+  "manifest_version": 1
+}

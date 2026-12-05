@@ -92,3 +92,5 @@ Shared GitHub repository identities, contributors, or control-repository custody
 
 
 Superseded navigation prose is retained in the [previous pinned index](https://github.com/lostlight530/research-software-identity-audit/blob/ac62fa87d74a8021ddef770a959e84473d5fdd07/studies/README.md); original source and correction records remain unchanged.
+
+**Additional Day 11 review (2026-12-05 UTC / Asia-Shanghai; Dec 4 Pacific):** Study 1 [independent bounded diagnostic](osf-wa5v8/day11/monitoring/2026-12-05/02-independent-periodic-recheck/README.md), 61 locator attempts and zero prospective cells; Study 2 [independent Cycle 02](osf-vshwk/cycles/cycle-2026-12-04-pst-02/README.md), 22/22 attempts. Earlier Day 11 records remain separate.
