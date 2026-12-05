@@ -84,3 +84,17 @@ Use the [cycle record template](record-template.md) and [daily workflow template
 <a id="day-8--independent-review-2026-12-01-pacific-original-task-day-unassigned"></a>
 
 [Previous expanded navigation and source-era correction wording](https://github.com/lostlight530/research-software-identity-audit/blob/ac62fa87d74a8021ddef770a959e84473d5fdd07/studies/osf-vshwk/cycles/README.md) remain available at their pinned revision. No canonical cycle or failure receipt was removed.
+
+## Day 12 retained index replay
+
+**Offline derived reconciliation — 2026-12-05, Pacific Day 12.** Read all 16 canonical `endpoint-outcome-index.jsonl` files at [pinned main a2abb43](https://github.com/lostlight530/research-software-identity-audit/tree/a2abb43c4de819a6bcc2258a85261fe9685f82c2/studies/osf-vshwk/cycles), 22 rows each. Grouped exact retained `primary_retrieval_state` and `relationship_verification_state` fields; counted endpoint IDs with `ENDPOINT_ERROR`. No origin re-fetch, no reinterpretation of retained classifications.
+
+| Scope | Cycles | Known primary rows | Complete / partial / error | Direct / found-unverified / unresolved / not assessed |
+| --- | ---: | ---: | --- | --- |
+| Prior Day 11 cumulative | 15 | 330 | 36 / 229 / 65 | 77 / 74 / 166 / 13 |
+| Day 12 addition | 1 | 22 | 0 / 16 / 6 | 2 / 0 / 20 / 0 |
+| Day 0–12 replay | 16 | 352 | 36 / 245 / 71 | 79 / 74 / 186 / 13 |
+
+11 of 13 reporting days contain a retained formal Cycle. Day 1 and Day 10 have no verified formal Cycle; Day 3 blocked capture attempt 01 remains separate. Unknown attempts are not zero and not included in 352. The denominator is endpoint rows, not independent samples. Zenodo L3-A/B each have 16/16 endpoint errors; Actions L6-A/B each have 14/16; workflow L1-A/B each have 3/16 endpoint errors. The two new workflow errors are internal YAML parser failures, not provider errors. Day 12 Actions connector refusals and Zenodo extractor errors do not prove provider absence. Any future transport change must follow manifest change control before collection; no retroactive retry, fallback or classification change.
+
+[Day 12 endpoint index](cycle-2026-12-05-pst-01/endpoint-outcome-index.jsonl) (blob `5bb8fb2015a4aaa6bab4319654175816fea591d2`) and [daily report](../day12/README.md). Earlier cumulative sections remain dated snapshots. [Pre-synchronization navigation](https://github.com/lostlight530/research-software-identity-audit/blob/a2abb43c4de819a6bcc2258a85261fe9685f82c2/studies/osf-vshwk/cycles/README.md) (Git blob `bb96ef67605db36fa1e980bc50328d6823a05948`) preserves the prior presentation. This is an offline derived-accounting correction only; no acquisition, new Cycle, prospective cell or scientific reclassification.

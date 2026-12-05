@@ -82,7 +82,7 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 8 | 2026-12-01 | [Report](day8/README.md) · [Summary](day8/summary.json) | Independent cycle 01 |
 | 9 | 2026-12-02 | [Report](day9/README.md) · [Summary](day9/summary.json) | Independent cycle 01; 22/22 attempts, unresolved results |
 | 10 | 2026-12-03 | [Report](day10/README.md) · [Summary](day10/summary.json) | Supplementary execution context only; no verified original formal Cycle |
-| 11 | 2026-12-04 | [Report](day11/README.md) · [Summary](day11/summary.json) | Independent cycle 01; 22/22 attempts, unresolved results |
+| 11 | 2026-12-04 | [Report](day11/README.md) · [Summary](day11/summary.json) | Two independent cycles; 44/44 attempts, unresolved results |
 | 12 | 2026-12-05 | [Report](day12/README.md) · [Summary](day12/summary.json) | Independent cycle; 22/22 attempts, unresolved results |
 
 The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
@@ -146,3 +146,5 @@ Manifest v1 stays immutable. Any transport change for L3/L6 (e.g. a collector th
 [Prior expanded navigation](https://github.com/lostlight530/research-software-identity-audit/blob/ac62fa87d74a8021ddef770a959e84473d5fdd07/studies/osf-vshwk/README.md) remains available at its source revision.
 
 **Additional Pacific Day 11 Cycle 02 — 2026-12-05 UTC / Asia-Shanghai:** [canonical record](cycles/cycle-2026-12-04-pst-02/README.md), 22/22 attempts, 2 complete / 16 partial / 4 endpoint errors. Retained total 15 cycles / 330 known rows; previous Day 0–11 offline synthesis remains a dated 14-cycle snapshot.
+
+**Additional Pacific Day 12 derived status — 2026-12-05:** [Day 12 report](day12/README.md) and [canonical Cycle](cycles/cycle-2026-12-05-pst-01/README.md): 22/22 attempts, 0 complete / 16 partial / 6 endpoint errors. The [offline replay of all 16 retained endpoint indexes](cycles/README.md#day-12-retained-index-replay) gives 352 known primary rows: 36 complete / 245 partial / 71 error; 79 direct / 74 found-unverified / 186 unresolved / 13 not assessed. The earlier 14- and 15-cycle snapshots remain unchanged. This is one project case, not 352 independent samples. Unknown capture/custody gaps remain excluded. [Pre-synchronization navigation](https://github.com/lostlight530/research-software-identity-audit/blob/a2abb43c4de819a6bcc2258a85261fe9685f82c2/studies/osf-vshwk/README.md) (Git blob `4da118e8a7d35bbd13c6b34098b3a0f743a0d90c`) preserves the prior presentation. This is an offline derived-accounting correction only; no acquisition, new Cycle, prospective cell or scientific reclassification.
