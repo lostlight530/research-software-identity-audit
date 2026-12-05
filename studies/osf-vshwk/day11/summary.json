@@ -21,7 +21,7 @@
         }
       ]
     },
-    "limitations": "No origin raw HTTP body custody. Archived and current extraction clocks differ. Zenodo endpoint errors are not global absence. Successful supplementary jobs and artifact metadata do not verify artifact bytes or digests. Additional cycle no workflow blob or supplementary execution/artifact verification; origin bytes unavailable.",
+    "limitations": "No origin raw HTTP body custody. Archived and current extraction clocks differ. Zenodo endpoint errors are not global absence. Successful supplementary jobs and artifact metadata do not verify artifact bytes or digests. Additional cycle no workflow blob or supplementary execution/artifact verification; origin bytes unavailable. Offline execution reconciliation: five checkpoint blobs and all 22 Cycle 02 locator/receipt/index/clock links replayed without discrepancy. All 15 canonical indexes re-counted (330 rows). No new acquisition or provider verification.",
     "acquisition": {
       "original_review_count": 2,
       "actual_window_utc": null,
@@ -39,6 +39,14 @@
       }
     ],
     "source_inventory": [
+      {
+        "path": "studies/day11-execution-reconciliation-2026-12-05.json",
+        "git_blob_sha": "631ad35bca2a2ffa90e21454993cb7db4217fb1b"
+      },
+      {
+        "path": "studies/day11-execution-reconciliation-2026-12-05.md",
+        "git_blob_sha": "3fdc785dd80b9a8ed4611e3b7dccf32f3ace5dfd"
+      },
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-01/cycle-summary.json",
         "git_blob_sha": "971985511ff91f5d2390f23f72a44e057ff82105"
@@ -120,7 +128,7 @@
         "git_blob_sha": "2b858b59cecf41330e27a81990757b6d2ef7d58a"
       }
     ],
-    "source_commit": "23283a50b43b9c847a6b998e02f6d68668389e6f",
+    "source_commit": "7dd31d21592d1619497b05fbf238fc47e4d38486",
     "original_presentation": [
       {
         "path": "studies/osf-vshwk/day11/summary.json",
@@ -156,11 +164,34 @@
         "path": "studies/osf-vshwk/day11/evidence/README.md",
         "git_blob_sha": "9cc50d22215f44787acc8c556b2e5451030e9a8c",
         "commit": "64e43024c1af66b22f66b59107624bad6f947056"
+      },
+      {
+        "path": "studies/osf-vshwk/day11/summary.json",
+        "git_blob_sha": "abffc4824dfffc8d9806bcc8a28555a379c407aa",
+        "commit": "7c2a726f50faadf952ec48ecf03cab01495a6205"
+      },
+      {
+        "path": "studies/osf-vshwk/day11/README.md",
+        "git_blob_sha": "1056e335475e25b0f957f7501cbfcc691ad3c5ca",
+        "commit": "7c2a726f50faadf952ec48ecf03cab01495a6205"
+      },
+      {
+        "path": "studies/osf-vshwk/day11/evidence/README.md",
+        "git_blob_sha": "16e770e19c252606a55a17e717efead5ef52dda5",
+        "commit": "7c2a726f50faadf952ec48ecf03cab01495a6205"
       }
     ],
-    "aligned_at_utc": "2026-12-05T05:06:42.446Z"
+    "aligned_at_utc": "2026-12-05T05:35:23.385Z"
   },
   "source_inventory": [
+    {
+      "path": "studies/day11-execution-reconciliation-2026-12-05.json",
+      "git_blob_sha": "631ad35bca2a2ffa90e21454993cb7db4217fb1b"
+    },
+    {
+      "path": "studies/day11-execution-reconciliation-2026-12-05.md",
+      "git_blob_sha": "3fdc785dd80b9a8ed4611e3b7dccf32f3ace5dfd"
+    },
     {
       "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-01/cycle-summary.json",
       "git_blob_sha": "971985511ff91f5d2390f23f72a44e057ff82105"
@@ -1109,5 +1140,21 @@
       "NOT_ASSESSED": 13
     },
     "prior_offline_snapshot_preserved": true
+  },
+  "execution_reconciliation": {
+    "record_class": "offline_execution_and_custody_reconciliation_not_acquisition",
+    "compiled_at_utc": "2026-12-05T05:35:23.385Z",
+    "new_source_acquisition": false,
+    "source_records": [
+      {
+        "path": "studies/day11-execution-reconciliation-2026-12-05.md",
+        "git_blob_sha": "3fdc785dd80b9a8ed4611e3b7dccf32f3ace5dfd"
+      },
+      {
+        "path": "studies/day11-execution-reconciliation-2026-12-05.json",
+        "git_blob_sha": "631ad35bca2a2ffa90e21454993cb7db4217fb1b"
+      }
+    ],
+    "interpretation": "Offline execution reconciliation: five checkpoint blobs and all 22 Cycle 02 locator/receipt/index/clock links replayed without discrepancy. All 15 canonical indexes re-counted (330 rows). No new acquisition or provider verification."
   }
 }

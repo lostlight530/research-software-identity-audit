@@ -24,6 +24,9 @@
 - [studies/osf-vshwk/cycles/cycle-2026-12-04-pst-02/precollection-intent.json](../../cycles/cycle-2026-12-04-pst-02/precollection-intent.json)
 - [studies/osf-vshwk/cycles/cycle-2026-12-04-pst-02/README.md](../../cycles/cycle-2026-12-04-pst-02/README.md)
 
+- [studies/day11-execution-reconciliation-2026-12-05.md](../../../day11-execution-reconciliation-2026-12-05.md)
+- [studies/day11-execution-reconciliation-2026-12-05.json](../../../day11-execution-reconciliation-2026-12-05.json)
+
 ## Scope and limitations
 
 No origin raw HTTP body custody. Archived and current extraction clocks differ. Zenodo endpoint errors are not global absence. Successful supplementary jobs and artifact metadata do not verify artifact bytes or digests.
