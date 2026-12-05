@@ -14,6 +14,8 @@ Compared with Day 8: exact ordered equality of 80 scoped ID/tag/publication/stat
 
 **Day 0–11 retained-record review (added 2026-12-04, offline, no acquisition):** eleven diagnostic reviews on eight days, one governance day, this gate, and no verified Study 1 acquisition on Day 9 or Day 10; zero eligible prospective cells throughout. The candidate set (80 release IDs, 50 post-registration date candidates, earliest 2026-10-14) has been unchanged since the Day 7 releases; first eligible event remains unadjudicated. See the [Study 1 review](../README.md#day-0-11-retained-record-review).
 
+Independent additional Day 11 review (2026-12-05 UTC / Asia-Shanghai, still Dec 4 Pacific): 61 bounded locator attempts across seven operational platforms, 10 release lists / 80 visible releases / 50 date candidates, all 80 ordered projections equal Day 8. Zenodo 10 DOI/tag literals, 9 complete four-counter projections equal prior; RS10 incomplete. DataCite 10 DOI/tag/findable literals. OpenAIRE query echoes not returned record proof; OpenAlex concept candidates, no exact new-version DOI; SWH old visit snapshots; ORCID unresolved. Zero prospective cells. [Additional diagnostic](monitoring/2026-12-05/02-independent-periodic-recheck/README.md). Earlier Day 0–11 offline review above is a dated snapshot, not a claim covering the additional review.
+
 ## Evidence and provenance
 
 [Machine summary](summary.json) · [Retained evidence](evidence/README.md)

@@ -143,3 +143,5 @@ Manifest v1 stays immutable. Any transport change for L3/L6 (e.g. a collector th
 **中文摘要：** 基于已保存记录的 Day 0–11 离线复核（不新增采集、不新开 Cycle、不改写任何原始记录）。14 个已闭合 Cycle 共 308 条端点记录：完整 34（11.0%）、部分 213、错误 61；只有 GitHub 源仓库端点出现过“完整”。系统性失败的 4 个端点为 Zenodo 两条（28/28 错误，后期提取器报告 HTTP 500）和 GitHub Actions 两条（24/28 错误，连接器白名单拒绝该 URL，属采集通道限制而非 GitHub 本身失败——此为推断）。记录中没有 403 或数据中心 IP 封锁的证据；OSF 接口变更与 22 个端点无关。Day 1 与 Day 10 无有效 Cycle，保持未知而非零。
 
 [Prior expanded navigation](https://github.com/lostlight530/research-software-identity-audit/blob/ac62fa87d74a8021ddef770a959e84473d5fdd07/studies/osf-vshwk/README.md) remains available at its source revision.
+
+**Additional Pacific Day 11 Cycle 02 — 2026-12-05 UTC / Asia-Shanghai:** [canonical record](cycles/cycle-2026-12-04-pst-02/README.md), 22/22 attempts, 2 complete / 16 partial / 4 endpoint errors. Retained total 15 cycles / 330 known rows; previous Day 0–11 offline synthesis remains a dated 14-cycle snapshot.
