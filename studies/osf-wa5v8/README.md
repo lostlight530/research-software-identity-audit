@@ -34,6 +34,7 @@ First primary acquisition: `2026-11-23T16:13:17.652Z` to `2026-11-23T16:24:26.42
 | 9 | 2026-12-02 | [Report](day9/README.md) · [Summary](day9/summary.json) | Retrospective presentation; no independent Study 1 acquisition verified |
 | 10 | 2026-12-03 | [Report](day10/README.md) · [Summary](day10/summary.json) | Retrospective presentation; original acquisition clock and count unknown |
 | 11 | 2026-12-04 | [Report](day11/README.md) · [Summary](day11/summary.json) | Bounded release eligibility gate; no applicable scheduled observation |
+| 12 | 2026-12-05 | [Report](day12/README.md) · [Summary](day12/summary.json) | Independent diagnostic; eligibility unresolved; zero prospective cells |
 
 All recorded Day 0–11 diagnostic and gate work adds zero eligible scheduled prospective cells. Ten fixed objects, six layers, seven operational platforms and 60 analytical units per eligible scheduled point remain distinct. CONTROL is not RS11. No day label or navigation change establishes a new observation.
 
