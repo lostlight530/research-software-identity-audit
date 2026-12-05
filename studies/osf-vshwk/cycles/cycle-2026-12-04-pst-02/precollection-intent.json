@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "task_day": "DAY_11",
+  "study": "OSF_VSHWK",
+  "cycle_id": "cycle-2026-12-04-pst-02",
+  "status": "INITIATED_PENDING_COLLECTION",
+  "reporting_day": {
+    "date": "2026-12-04",
+    "timezone": "America/Los_Angeles",
+    "utc_offset_at_event": "-08:00"
+  },
+  "protocol_clock_zones": [
+    "UTC",
+    "Asia/Shanghai"
+  ],
+  "manifest_ref": "studies/osf-vshwk/contract/endpoints-v1.json",
+  "manifest_version": 1,
+  "manifest_blob": "d34e53993100b54da870c4808e4cd441bd90c10f",
+  "latest_approved_schema_response": "6afdcc7108de91a0f0cefd6c",
+  "authority_freshness": "Parallel extracts acquired 2026-12-03, requested 2026-12-05T04:59:04.354Z to 04:59:05.841Z; approved amendment exhibited, live census unverified; extract_id extract_99bccf75320a0b088f2953f7d6d6b1de",
+  "reason_before_collection": "Owner requested independent full-scope recheck of both Day 11 studies, separate from previous retained cycle. Not triggered by calendar alone.",
+  "case_project_id": 490,
+  "lineages": [
+    2332,
+    2334
+  ],
+  "predeclared_endpoint_count": 22,
+  "expected_project_layer_bundles": 8,
+  "expected_nested_lineage_layer_bundles": 16,
+  "collection_started": false,
+  "observation_records_at_intent_time": 0,
+  "precollection_repo_base_commit": "64e43024c1af66b22f66b59107624bad6f947056",
+  "capture_policy": "Bounded batches with committed minimized receipts and verified readback before next batch. No fallback URLs or researcher retry. GitHub connector and Parallel extractor; provider-origin HTTP bytes unavailable. Record actual clocks and extraction dates separately.",
+  "source_repositories_read_only": true,
+  "all_external_platforms_read_only": true,
+  "prior_data_reused": false,
+  "declared_at_utc": "2026-12-05T04:59:29.432Z",
+  "trigger_source_urls": []
+}
