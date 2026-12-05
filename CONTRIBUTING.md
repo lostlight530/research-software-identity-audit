@@ -92,7 +92,7 @@ IP addresses, unrelated telemetry, or incidental personal information.
 
 ## Verification
 
-Run the checks appropriate to the changed surface.
+Run the checks appropriate to the changed surface. For new or reconciled study packages, follow the [repository maintenance closure and preflight](docs/record-path-conventions.md#repository-maintenance-closure-and-preflight) before PR, including owning-index and inventory dependency closure, actual or explicitly bounded equivalent preflight, source-checkpoint reachability, failure recovery and post-merge CI verification.
 
 The repository checker is currently advisory by default:
 

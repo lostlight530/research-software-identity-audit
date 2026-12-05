@@ -25,3 +25,5 @@ Source checkpoint: `ba5dc0cc5be8d476053ca06b0bf110480ed00103`. Primary acquisiti
 ## Limitations and disposition
 
 No origin raw HTTP body custody. Archived and current extraction clocks differ. Zenodo endpoint errors are not global absence. Successful supplementary jobs and artifact metadata do not verify artifact bytes or digests.
+
+**Execution and custody reconciliation (offline, no acquisition):** Offline execution reconciliation: five checkpoint blobs and all 22 Cycle 02 locator/receipt/index/clock links replayed without discrepancy. All 15 canonical indexes re-counted (330 rows). No new acquisition or provider verification. [Day 11 execution and custody reconciliation](../../day11-execution-reconciliation-2026-12-05.md).

@@ -110,6 +110,8 @@ If a review remains partial or interrupted, retain the actual evidence and bound
 - Commit actual gate, diagnostic/cycle and evidence records first; use that source snapshot as `source_commit`.
 - Fresh daily summary: `original_presentation: []`, `aligned_at_utc: null`; later reconciliation: actual alignment clock and pinned superseded presentation refs.
 - Record the actual number of retained reviews, all source references, complete evidence inventory, and explicit clock limitations. Do not create a new source observation to fill a presentation field.
+- Before daily presentation, link each new event from the owning day monitoring index; verify the matching evidence event and all repeated inventory blobs. Use Pacific event date for new paths.
+- Complete the [repository maintenance closure and preflight](../../docs/record-path-conventions.md#repository-maintenance-closure-and-preflight), including actual base/head entrypoint guard (or labeled equivalent), diff review, PR recovery and merged-main CI verification.
 - Run `python -B tools/check_daily_packages.py`; report missing historical pins as partial custody verification, not PASS. The check is advisory and does not replace this study's gate or validator.
 
 ## 5. Interpretation and closure rules

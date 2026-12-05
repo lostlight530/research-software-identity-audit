@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "record_class": "offline_execution_and_custody_reconciliation_not_acquisition",
+  "compiled_at_utc": "2026-12-05T05:34:55.143Z",
+  "reviewed_main_commit": "7c2a726f50faadf952ec48ecf03cab01495a6205",
+  "related_pr": 188,
+  "prior_failed_run": 47482171530,
+  "corrected_pr_run": 47482361662,
+  "merged_main_run": 47482419066,
+  "reporting_day": "2026-12-04",
+  "reporting_timezone": "America/Los_Angeles",
+  "new_source_acquisition": false,
+  "new_cycle": false,
+  "new_prospective_cells": 0,
+  "study1": {
+    "primary_locator_attempts": 61,
+    "release_rows": 80,
+    "exact_ordered_release_projection_matches_day8": 80,
+    "post_registration_date_candidates": 50,
+    "first_eligible_event": "UNRESOLVED",
+    "zenodo_complete_four_counter_projections": 9,
+    "zenodo_equal_prior_projections": 9,
+    "openaire_collector_doi_visible_boolean_true": 10,
+    "openaire_retained_text_doi_literals": 0,
+    "openaire_returned_record_identity_verified": 0,
+    "zenodo_retained_focal_orcid_literals": 0,
+    "datacite_retained_focal_orcid_literals": 0,
+    "swh_full_status_literals": 10,
+    "swh_exact_origin_literals": 7,
+    "swh_origin_literal_missing": 3,
+    "limitations": "Zero retained text literals is not zero provider records. OpenAIRE and focal ORCID collector booleans are not independently replayable from minimized text. SWH 3 rows lack explicit origin text; all ten status/snapshot literals are not proof of current release preservation.",
+    "path_convention_deviation": {
+      "source_monitoring_path": "studies/osf-wa5v8/day11/monitoring/2026-12-05/02-independent-periodic-recheck/",
+      "source_evidence_path": "studies/osf-wa5v8/day11/evidence/2026-12-05/02-independent-periodic-recheck/",
+      "actual_pacific_date": "2026-12-04",
+      "recorded_folder_date": "2026-12-05",
+      "reason": "Original collector selected UTC/Asia-Shanghai date for event folder despite Pacific naming convention.",
+      "disposition": "PRESERVE_ORIGINAL_LOCATORS_EXPLICIT_DATE_LABEL_CORRECTION",
+      "new_paths_created": false
+    }
+  },
+  "study2": {
+    "cycle_id": "cycle-2026-12-04-pst-02",
+    "primary_endpoint_attempts": 22,
+    "receipt_index_locator_clock_blob_mismatches": 0,
+    "checkpoint_blobs_reverified": 5,
+    "precollection_intent_reverified": true,
+    "precollection_precedes_acquisition": true,
+    "cycles_replayed": 15,
+    "known_primary_endpoint_rows": 330,
+    "retrieval": {
+      "RESPONSE_COMPLETE": 36,
+      "RESPONSE_PARTIAL": 229,
+      "ENDPOINT_ERROR": 65
+    },
+    "relationships": {
+      "VERIFIED_DIRECT_LINK": 77,
+      "RECORD_FOUND_LINK_UNVERIFIED": 74,
+      "UNRESOLVED": 166,
+      "NOT_ASSESSED": 13
+    },
+    "systematic_transport_errors": {
+      "L3_A_zenodo": 15,
+      "L3_B_zenodo": 15,
+      "L6_A_actions": 13,
+      "L6_B_actions": 13
+    }
+  },
+  "internal_failure": {
+    "failed_invariant": "new event must be linked by owning monitoring index",
+    "failed_checker": "tools/check_new_record_entrypoints.py",
+    "original_head": "9e8247e379a93217d22f25813ee7f6692022d8b4",
+    "repaired_head": "af5cdd1460b6f89bc623ed6be3d5f9eb656208b1",
+    "root_cause": "Dependency closure and preflight execution were omitted; CI correctly blocked the PR. Owner follow-up was needed for recovery.",
+    "provenance_branch": "review/day11-independent-02",
+    "branch_head_verified": "af5cdd1460b6f89bc623ed6be3d5f9eb656208b1",
+    "local_checker_execution": "NOT_EXECUTED_IN_THIS_RECONCILIATION; connector readback and JS replay only; PR/main CI are independent execution evidence"
+  },
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day11/evidence/2026-12-05/02-independent-periodic-recheck/github-release-receipts.jsonl",
+      "git_blob_sha": "b9c44790f98b2b4af64962b35d9b23390d8d0fee",
+      "commit": "7c2a726f50faadf952ec48ecf03cab01495a6205"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/evidence/2026-12-05/02-independent-periodic-recheck/zenodo-direct-new-versions.jsonl",
+      "git_blob_sha": "aaee98c705ba6da1f517094cdf77d72f10c03bed",
+      "commit": "7c2a726f50faadf952ec48ecf03cab01495a6205"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/evidence/2026-12-05/02-independent-periodic-recheck/datacite-new-versions.jsonl",
+      "git_blob_sha": "7bb8292ce52fce64a525bf6e58318b32ef4affdb",
+      "commit": "7c2a726f50faadf952ec48ecf03cab01495a6205"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/evidence/2026-12-05/02-independent-periodic-recheck/discovery-new-versions.jsonl",
+      "git_blob_sha": "48307a97ff4c8c36837b5769b7ee52cd10ca706e",
+      "commit": "7c2a726f50faadf952ec48ecf03cab01495a6205"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/evidence/2026-12-05/02-independent-periodic-recheck/swh-orcid-control.jsonl",
+      "git_blob_sha": "dca15eef8e5564ab0498eac0883676aa3e99e65e",
+      "commit": "7c2a726f50faadf952ec48ecf03cab01495a6205"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/monitoring/2026-12-05/02-independent-periodic-recheck/record.json",
+      "git_blob_sha": "d25dd966eacdeb8e0ba4e462e7fca3d8f2906f70",
+      "commit": "7c2a726f50faadf952ec48ecf03cab01495a6205"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/summary.json",
+      "git_blob_sha": "e0fc3d5b02baa870dab7e4949f9d5c74e4a123c5",
+      "commit": "7c2a726f50faadf952ec48ecf03cab01495a6205"
+    },
+    {
+      "path": "studies/osf-vshwk/day11/summary.json",
+      "git_blob_sha": "abffc4824dfffc8d9806bcc8a28555a379c407aa",
+      "commit": "7c2a726f50faadf952ec48ecf03cab01495a6205"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-02/cycle-summary.json",
+      "git_blob_sha": "74d4d31af28c8dfe96b6c30f9a568386f80e5d9f",
+      "commit": "7c2a726f50faadf952ec48ecf03cab01495a6205"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-02/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "844f599ecf9ee69498e30b42565224274dbce508",
+      "commit": "7c2a726f50faadf952ec48ecf03cab01495a6205"
+    }
+  ],
+  "limitations": [
+    "Historical source bytes, original paths and scientific dispositions retained. No external platform calls were made during this offline replay.",
+    "Study 1 61 locator checks are a bounded diagnostic, not a full institutional recheck. 83 is the combined primary locator accounting, excluding authority requests and internal Git verification; not an analytical denominator.",
+    "Replay validates only retained projections and classifications, not provider authenticity or independent scientific validity."
+  ]
+}
