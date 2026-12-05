@@ -83,6 +83,7 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 9 | 2026-12-02 | [Report](day9/README.md) · [Summary](day9/summary.json) | Independent cycle 01; 22/22 attempts, unresolved results |
 | 10 | 2026-12-03 | [Report](day10/README.md) · [Summary](day10/summary.json) | Supplementary execution context only; no verified original formal Cycle |
 | 11 | 2026-12-04 | [Report](day11/README.md) · [Summary](day11/summary.json) | Independent cycle 01; 22/22 attempts, unresolved results |
+| 12 | 2026-12-05 | [Report](day12/README.md) · [Summary](day12/summary.json) | Independent cycle; 22/22 attempts, unresolved results |
 
 The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
 

@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "task_day": "DAY_12",
+  "reporting_day": {
+    "date": "2026-12-05",
+    "timezone": "America/Los_Angeles",
+    "utc_offset_at_event": "-08:00"
+  },
+  "precollection_repo_base_commit": "2708a777b8ec2c0b36735926a81eb6f46ab066d5",
+  "authority_freshness": "Parallel extract_ffa4cee38a37d018736882c3ea1f7998 invocation 2026-12-05T11:31:49.384Z–11:31:51.369Z; Study 1 detail/list acquired 2026-11-22/26; Study 2 detail/list acquired 2026-12-03. Approved IDs displayed, live revision census unverified. Direct web access failed.",
+  "source_repositories_read_only": true,
+  "all_external_platforms_read_only": true,
+  "prior_data_reused": false,
+  "study": "OSF_VSHWK",
+  "cycle_id": "cycle-2026-12-05-pst-01",
+  "status": "INITIATED_PENDING_COLLECTION",
+  "protocol_clock_zones": [
+    "UTC",
+    "Asia/Shanghai"
+  ],
+  "manifest_ref": "studies/osf-vshwk/contract/endpoints-v1.json",
+  "manifest_version": 1,
+  "manifest_blob": "d34e53993100b54da870c4808e4cd441bd90c10f",
+  "latest_approved_schema_response": "6afdcc7108de91a0f0cefd6c",
+  "reason_before_collection": "Owner explicitly requested independent full-scope Day 12 research review, not calendar alone.",
+  "case_project_id": 490,
+  "lineages": [
+    2332,
+    2334
+  ],
+  "predeclared_endpoint_count": 22,
+  "expected_project_layer_bundles": 8,
+  "expected_nested_lineage_layer_bundles": 16,
+  "collection_started": false,
+  "observation_records_at_intent_time": 0,
+  "capture_policy": "Bounded batches; commit minimized connector receipts and verify readback before subsequent batch; exact manifest only; no fallback or researcher retry; provider origin bytes unavailable.",
+  "trigger_source_urls": [],
+  "declared_at_utc": "2026-12-05T11:32:43.036Z"
+}

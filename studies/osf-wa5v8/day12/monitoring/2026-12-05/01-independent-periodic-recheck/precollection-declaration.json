@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "task_day": "DAY_12",
+  "reporting_day": {
+    "date": "2026-12-05",
+    "timezone": "America/Los_Angeles",
+    "utc_offset_at_event": "-08:00"
+  },
+  "precollection_repo_base_commit": "2708a777b8ec2c0b36735926a81eb6f46ab066d5",
+  "authority_freshness": "Parallel extract_ffa4cee38a37d018736882c3ea1f7998 invocation 2026-12-05T11:31:49.384Z–11:31:51.369Z; Study 1 detail/list acquired 2026-11-22/26; Study 2 detail/list acquired 2026-12-03. Approved IDs displayed, live revision census unverified. Direct web access failed.",
+  "source_repositories_read_only": true,
+  "all_external_platforms_read_only": true,
+  "prior_data_reused": false,
+  "study": "OSF_5B329",
+  "reason": "Owner requested independent Day 12 bounded release eligibility and infrastructure review, not a scheduled prospective timepoint.",
+  "fixed_corpus": "RS01-RS10",
+  "control_excluded": true,
+  "authority": "6afdcc3a7fb0a89b0e3dd7e4",
+  "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT",
+  "prospective_cells_planned": 0,
+  "plan": "Ten release lists plus independent repository head/PR inspection; compare prior retained receipts; bounded supplementary checks subject to durable custody.",
+  "declared_at_utc": "2026-12-05T11:32:45.392Z"
+}
