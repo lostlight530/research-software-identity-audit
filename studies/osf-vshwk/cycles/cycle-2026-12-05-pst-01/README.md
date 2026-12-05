@@ -5,3 +5,5 @@ Formal observation start: Pacific Day 0 (2026-11-23). Owner-requested full-scope
 Both Zenodo searches returned extractor HTTP 500; both Actions locators were rejected by connector. Two workflow requests returned YAML text that the collector incorrectly attempted to parse as JSON; no original YAML retained. Internal collector fault, not provider absence. Prior cycle 02 had 2 complete/16 partial/4 error; differing classification does not prove provider degradation. Dated excerpts exhibit both registry v9 DOIs, DataCite findable literals, SWH visit/snapshot, ORCID and OpenAlex DOI text; no fresh relationship closure. OpenAIRE text is query echo. No global absence or live origin claim.
 
 [Intent](precollection-intent.json) · [Index](endpoint-outcome-index.jsonl) · [Machine summary](cycle-summary.json) · [Evidence](evidence/README.md). Source checkpoint branch review/day12-independent-01 must remain reachable.
+
+**Disposition:** `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS`. Endpoint errors are not global absence.
