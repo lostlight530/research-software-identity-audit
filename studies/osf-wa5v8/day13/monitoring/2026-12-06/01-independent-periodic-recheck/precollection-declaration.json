@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "task_day": "DAY_13",
+  "reporting_day": {
+    "date": "2026-12-06",
+    "timezone": "America/Los_Angeles",
+    "utc_offset_at_event": "-08:00"
+  },
+  "precollection_repo_base_commit": "3525fcf749a76b3675f870943294a360ed3740dc",
+  "authority_freshness": "Dated extractor excerpts, no origin bytes or fresh complete revision census; retained approved authorities used with freshness limitation.",
+  "source_repositories_read_only": true,
+  "all_external_platforms_read_only": true,
+  "prior_data_reused": false,
+  "declared_at_utc": "2026-12-06T23:10:55.471Z",
+  "declared_at_shanghai": "2026-12-07T07:10:55.471+08:00",
+  "study": "OSF_5B329",
+  "reason": "Owner requests Day 13 independent full review. Bounded diagnostic only; no scheduled prospective point.",
+  "fixed_corpus": "RS01-RS10",
+  "control_excluded": true,
+  "authority": "6afdcc3a7fb0a89b0e3dd7e4",
+  "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT",
+  "prospective_cells_planned": 0,
+  "plan": "First-page ten release lists, eleven HEAD/PR/CFF checks, existing focal and supplementary locators in bounded batches; retain any actual partial coverage, do not impute omitted requests.",
+  "affected_paths": [
+    "studies/osf-wa5v8/day13/monitoring/2026-12-06/01-independent-periodic-recheck/",
+    "studies/osf-wa5v8/day13/evidence/2026-12-06/01-independent-periodic-recheck/",
+    "studies/osf-wa5v8/day13/monitoring/README.md",
+    "studies/osf-wa5v8/day13/README.md",
+    "studies/osf-wa5v8/day13/summary.json",
+    "studies/osf-wa5v8/day13/evidence/README.md",
+    "studies/osf-wa5v8/README.md",
+    "studies/README.md"
+  ]
+}
