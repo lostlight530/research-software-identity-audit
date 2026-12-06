@@ -6,38 +6,130 @@
   "task_day": "DAY_12",
   "reporting_day": "2026-12-05",
   "reporting_timezone": "America/Los_Angeles",
-  "compiled_at_utc": "2026-12-05T11:45:09.051Z",
+  "compiled_at_utc": "2026-12-06T04:20:47.501Z",
   "daily_package": {
     "format_version": "1.0",
     "status": "CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS",
     "work_scope": "independent_full_scope_review",
-    "results": "22/22 manifest endpoints attempted; 0 complete / 16 partial / 6 endpoint errors; 2 direct repository HEAD links / 20 unresolved relationships. 8 project-layer and 16 nested lineage-layer bundles; one independent project case. No supplementary execution verification.",
+    "results": "Two independently triggered manifest-v1 cycles on Day 12, each 22/22 attempts; 44 primary rows = 0 complete / 32 partial / 12 endpoint errors; 4 direct / 40 unresolved. Per cycle 8 project-layer and 16 nested lineage-layer bundles, one project case. Cycle 02 adds 22 rows (0/16/6; 2 direct / 20 unresolved). Separate supplementary execution: two bounded repository-wide lists, six unique focal run IDs, newest two runs succeeded and each returned two successful job records and one artifact metadata record.",
     "comparison": {
-      "interpretation": "Prior Day 11 cycle 02: 2 complete / 16 partial / 4 errors. Two YAML parser failures in Day 12 are internal collector faults; two HEADs conservatively partial. Repeat Zenodo extractor HTTP 500 and Actions connector refusals. No provider-state transition inferred.",
+      "interpretation": "Cycle 02 retrieval and relationship counts equal Cycle 01; both exact source HEAD identities changed. Recurring collector workflow response-type/parser errors, Zenodo extractor-reported 500 and Actions allowlist refusal. Separate exact-path-filtered run lists corroborate actual scheduled runs without changing primary classifications. Retained cumulative 17 cycles / 374 primary rows (36 complete / 261 partial / 77 errors; 81 direct / 74 found-unverified / 206 unresolved / 13 not assessed), derived by replay of all 17 indexes; no provider-state transition inferred.",
       "source_records": [
         {
           "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-02/cycle-summary.json",
           "git_blob_sha": "74d4d31af28c8dfe96b6c30f9a568386f80e5d9f"
+        },
+        {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/cycle-summary.json",
+          "git_blob_sha": "3e44772e223e4d4dcec7c84d0bf6a559d3c558a0"
         }
       ]
     },
-    "limitations": "Origin HTTP bytes unavailable. Extractor dates 2026-11-22 through 2026-12-05; not synchronized live census. Only minimized literal fragments retained; incidental excerpt context not used as evidence. Two workflow YAML parse failures are collector errors; no original YAML body retained. Do not treat as provider absence. Actions exact URL refused by connector; no execution claims. Registry v9 DOI and project member links appear in dated excerpts; source-commit link unresolved. DataCite, SWH, ORCID and OpenAlex focal text not fully verified as relationships; OpenAIRE query echo only.",
+    "limitations": "No provider-origin HTTP bodies, synchronized live census or fresh complete revision list. Extracted literals, potentially request echoes; unresolved relationships remain unresolved. Cycle 02 batch 05 original commit recovered after tool-call cap interrupted readback; no source re-query, no missing receipts. Main manifest Actions refusals remain primary failures; separate supplementary run/job/artifact metadata do not establish registered v9 source equivalence, artifact bytes or digest verification. Unknown historical attempt counts excluded, not zero.",
     "acquisition": {
-      "original_review_count": 1,
+      "original_review_count": 2,
       "actual_window_utc": [
         "2026-12-05T11:33:01.006Z",
-        "2026-12-05T11:33:57.759Z"
+        "2026-12-06T04:03:30.430Z"
       ],
-      "window_note": "Actual collector invocation windows in individual ledgers; extractor acquisition dates differ; no synchronized provider census.",
+      "individual_windows_utc": [
+        {
+          "cycle": "cycle-2026-12-05-pst-01",
+          "window": [
+            "2026-12-05T11:33:01.006Z",
+            "2026-12-05T11:33:57.759Z"
+          ]
+        },
+        {
+          "cycle": "cycle-2026-12-05-pst-02",
+          "window": [
+            "2026-12-06T04:03:09.109Z",
+            "2026-12-06T04:03:30.430Z"
+          ]
+        }
+      ],
+      "supplementary_window_utc": [
+        "2026-12-06T04:17:30.553Z",
+        "2026-12-06T04:17:47.282Z"
+      ],
+      "window_note": "Outer bounds span two independent primary cycles; supplementary execution separate. Actual collector invocation times not provider origin acquisition dates.",
       "new_acquisition_by_alignment": false
     },
     "source_records": [
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/cycle-summary.json",
         "git_blob_sha": "3e44772e223e4d4dcec7c84d0bf6a559d3c558a0"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/cycle-summary.json",
+        "git_blob_sha": "adf4ba78b1b3ce6feb5e0167d4e7c0541f6dba4a"
       }
     ],
     "source_inventory": [
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-23-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "36aadb11371583ca05e0608e3c0febdee4d92bb4"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-25-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "654497b98240035803836d37347205e98e5adf0d"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "2b18b2abb18072c8f8142ba6f8718259ebd1fe43"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-03/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "f08a0eb813f9a272b771631fa3c87f3c1d152a9e"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-27-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "95b8d878b04046d6a4c045ebe3c82f7151c89f88"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-28-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "09323adc1f6391e63a916c90c8047ceb7ac025b8"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-28-pst-02/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "1a651069109b6e172c16ca780b1475c60d142ae6"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-29-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "27c118651f592be7c88ceb3907578b07e39f59ab"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "b84ea49624180b9f9b8e8353002e4afe71c36b40"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-02/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "bc82643136d78294a11538d91af8a98557e2f7bd"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-03/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "3f09b04f8ee109498c501c7825fdbd20be694815"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "ed9e379349aa979cde16aa34b01668043d44b0c6"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-02-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "ae23aa6e3ed5f47b4bad59e90a37b396a0ae9d87"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "5d91a3321e193bc4ddf6d45fc9deecd9930a20db"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-02/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "844f599ecf9ee69498e30b42565224274dbce508"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/README.md",
+        "git_blob_sha": "59498b027b89d06f4660465f066830cc0faa4bd0"
+      },
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/cycle-summary.json",
         "git_blob_sha": "3e44772e223e4d4dcec7c84d0bf6a559d3c558a0"
@@ -45,6 +137,10 @@
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/endpoint-outcome-index.jsonl",
         "git_blob_sha": "5bb8fb2015a4aaa6bab4319654175816fea591d2"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/evidence/README.md",
+        "git_blob_sha": "718a9ecd46d9d8dd6c59f2656903e6fa437f59db"
       },
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/evidence/batch-01-github.jsonl",
@@ -67,27 +163,155 @@
         "git_blob_sha": "fd16f51a665c7a53ec48b807d0df46bdc20a9861"
       },
       {
-        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/evidence/README.md",
-        "git_blob_sha": "718a9ecd46d9d8dd6c59f2656903e6fa437f59db"
-      },
-      {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/precollection-intent.json",
         "git_blob_sha": "c3e17385d41739162af6e36b7762872008c66066"
       },
       {
-        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/README.md",
-        "git_blob_sha": "59498b027b89d06f4660465f066830cc0faa4bd0"
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/README.md",
+        "git_blob_sha": "ccb13d8bec311683dc8b2f6864dfc0e2586481a9"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/cycle-summary.json",
+        "git_blob_sha": "adf4ba78b1b3ce6feb5e0167d4e7c0541f6dba4a"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "5f1ffb869d28676d40f5878f93b60692738a71c5"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/README.md",
+        "git_blob_sha": "6c4471590ce884c0a7e17c1677641a520c07f676"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/batch-01-github.jsonl",
+        "git_blob_sha": "e5d0aad227a735f4993df519833035d05e6fdb10"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/batch-02-registry-archive.jsonl",
+        "git_blob_sha": "ee581df377226147e22a068cf8aa1f38e809a278"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/batch-03-identifiers-preservation.jsonl",
+        "git_blob_sha": "fda1edac93f69c49180c64a331494f60973514c3"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/batch-04-actions.jsonl",
+        "git_blob_sha": "5610a55a1010478d2f0c81433e39950f516b1ff1"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/batch-05-attribution-discovery.jsonl",
+        "git_blob_sha": "3c85826c8600711975b59b907feb4d6021852e6f"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/precollection-intent.json",
+        "git_blob_sha": "f6163d39cfdfcd114e3755cf0cea92950a7a38c6"
+      },
+      {
+        "path": "studies/osf-vshwk/day12/supplementary-execution-02.jsonl",
+        "git_blob_sha": "3bbd1ecf6515d6d10606d25c2dcfbeb9c0675ba0"
+      },
+      {
+        "path": "studies/osf-vshwk/day12/supplementary-execution-precollection-02.json",
+        "git_blob_sha": "a56cdf4952106df90f251f72393c16395716c8b4"
+      },
+      {
+        "path": "studies/osf-vshwk/day12/supplementary-run-jobs-artifacts-02.jsonl",
+        "git_blob_sha": "ec0e06c82ea560f52711316ccb4dde688e181d30"
       },
       {
         "path": "studies/osf-wa5v8/day12/authority-review.json",
         "git_blob_sha": "5587cb054a6827d517bb31d9517f39b57cd09f0a"
+      },
+      {
+        "path": "studies/osf-wa5v8/day12/evidence/2026-12-05/02-independent-periodic-recheck/authority-review.json",
+        "git_blob_sha": "19cdfab50aedb89635d83bea6e00740c9a0646c5"
       }
     ],
-    "source_commit": "ee3f197924b9a7794139c388c0e6f57f62a92e02",
-    "original_presentation": [],
-    "aligned_at_utc": null
+    "source_commit": "be878c3fccec3cc1c73578afd95ec424fdd6abee",
+    "original_presentation": [
+      {
+        "path": "studies/osf-vshwk/day12/README.md",
+        "git_blob_sha": "eaf7a1ea3aa242c04a236708222de8647c364488",
+        "commit": "d45248d3706d41049afc5a713b2dd86c7862819a"
+      },
+      {
+        "path": "studies/osf-vshwk/day12/summary.json",
+        "git_blob_sha": "cf451eb941398fc19c2dab8ffa0e19652fde7530",
+        "commit": "d45248d3706d41049afc5a713b2dd86c7862819a"
+      },
+      {
+        "path": "studies/osf-vshwk/day12/evidence/README.md",
+        "git_blob_sha": "662a137235b5c382d776cd81662d2a1e050efecf",
+        "commit": "d45248d3706d41049afc5a713b2dd86c7862819a"
+      }
+    ],
+    "aligned_at_utc": "2026-12-06T04:20:47.501Z"
   },
   "source_inventory": [
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-23-pst-01/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "36aadb11371583ca05e0608e3c0febdee4d92bb4"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-25-pst-01/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "654497b98240035803836d37347205e98e5adf0d"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "2b18b2abb18072c8f8142ba6f8718259ebd1fe43"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-03/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "f08a0eb813f9a272b771631fa3c87f3c1d152a9e"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-27-pst-01/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "95b8d878b04046d6a4c045ebe3c82f7151c89f88"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-28-pst-01/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "09323adc1f6391e63a916c90c8047ceb7ac025b8"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-28-pst-02/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "1a651069109b6e172c16ca780b1475c60d142ae6"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-29-pst-01/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "27c118651f592be7c88ceb3907578b07e39f59ab"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-01/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "b84ea49624180b9f9b8e8353002e4afe71c36b40"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-02/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "bc82643136d78294a11538d91af8a98557e2f7bd"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-03/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "3f09b04f8ee109498c501c7825fdbd20be694815"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "ed9e379349aa979cde16aa34b01668043d44b0c6"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-02-pst-01/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "ae23aa6e3ed5f47b4bad59e90a37b396a0ae9d87"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-01/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "5d91a3321e193bc4ddf6d45fc9deecd9930a20db"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-02/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "844f599ecf9ee69498e30b42565224274dbce508"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/README.md",
+      "git_blob_sha": "59498b027b89d06f4660465f066830cc0faa4bd0"
+    },
     {
       "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/cycle-summary.json",
       "git_blob_sha": "3e44772e223e4d4dcec7c84d0bf6a559d3c558a0"
@@ -95,6 +319,10 @@
     {
       "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/endpoint-outcome-index.jsonl",
       "git_blob_sha": "5bb8fb2015a4aaa6bab4319654175816fea591d2"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/evidence/README.md",
+      "git_blob_sha": "718a9ecd46d9d8dd6c59f2656903e6fa437f59db"
     },
     {
       "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/evidence/batch-01-github.jsonl",
@@ -117,20 +345,68 @@
       "git_blob_sha": "fd16f51a665c7a53ec48b807d0df46bdc20a9861"
     },
     {
-      "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/evidence/README.md",
-      "git_blob_sha": "718a9ecd46d9d8dd6c59f2656903e6fa437f59db"
-    },
-    {
       "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/precollection-intent.json",
       "git_blob_sha": "c3e17385d41739162af6e36b7762872008c66066"
     },
     {
-      "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/README.md",
-      "git_blob_sha": "59498b027b89d06f4660465f066830cc0faa4bd0"
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/README.md",
+      "git_blob_sha": "ccb13d8bec311683dc8b2f6864dfc0e2586481a9"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/cycle-summary.json",
+      "git_blob_sha": "adf4ba78b1b3ce6feb5e0167d4e7c0541f6dba4a"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/endpoint-outcome-index.jsonl",
+      "git_blob_sha": "5f1ffb869d28676d40f5878f93b60692738a71c5"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/README.md",
+      "git_blob_sha": "6c4471590ce884c0a7e17c1677641a520c07f676"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/batch-01-github.jsonl",
+      "git_blob_sha": "e5d0aad227a735f4993df519833035d05e6fdb10"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/batch-02-registry-archive.jsonl",
+      "git_blob_sha": "ee581df377226147e22a068cf8aa1f38e809a278"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/batch-03-identifiers-preservation.jsonl",
+      "git_blob_sha": "fda1edac93f69c49180c64a331494f60973514c3"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/batch-04-actions.jsonl",
+      "git_blob_sha": "5610a55a1010478d2f0c81433e39950f516b1ff1"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/batch-05-attribution-discovery.jsonl",
+      "git_blob_sha": "3c85826c8600711975b59b907feb4d6021852e6f"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/precollection-intent.json",
+      "git_blob_sha": "f6163d39cfdfcd114e3755cf0cea92950a7a38c6"
+    },
+    {
+      "path": "studies/osf-vshwk/day12/supplementary-execution-02.jsonl",
+      "git_blob_sha": "3bbd1ecf6515d6d10606d25c2dcfbeb9c0675ba0"
+    },
+    {
+      "path": "studies/osf-vshwk/day12/supplementary-execution-precollection-02.json",
+      "git_blob_sha": "a56cdf4952106df90f251f72393c16395716c8b4"
+    },
+    {
+      "path": "studies/osf-vshwk/day12/supplementary-run-jobs-artifacts-02.jsonl",
+      "git_blob_sha": "ec0e06c82ea560f52711316ccb4dde688e181d30"
     },
     {
       "path": "studies/osf-wa5v8/day12/authority-review.json",
       "git_blob_sha": "5587cb054a6827d517bb31d9517f39b57cd09f0a"
+    },
+    {
+      "path": "studies/osf-wa5v8/day12/evidence/2026-12-05/02-independent-periodic-recheck/authority-review.json",
+      "git_blob_sha": "19cdfab50aedb89635d83bea6e00740c9a0646c5"
     }
   ],
   "observation_program_start": {
@@ -401,8 +677,442 @@
         "independent_statistical_samples_not_16": true
       },
       "disposition": "CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS"
+    },
+    {
+      "cycle_id": "cycle-2026-12-05-pst-02",
+      "summary": {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/cycle-summary.json",
+        "git_blob_sha": "adf4ba78b1b3ce6feb5e0167d4e7c0541f6dba4a"
+      },
+      "expected_endpoints": 22,
+      "primary_endpoint_attempts": 22,
+      "not_queried_endpoints": 0,
+      "primary_retrieval_statuses": {
+        "RESPONSE_PARTIAL": 16,
+        "ENDPOINT_ERROR": 6
+      },
+      "relationship_verification_statuses": {
+        "VERIFIED_DIRECT_LINK": 2,
+        "UNRESOLVED": 20
+      },
+      "capture_window_utc": [
+        "2026-12-06T04:03:09.109Z",
+        "2026-12-06T04:03:30.430Z"
+      ],
+      "per_layer_classification": [
+        {
+          "layer": "L1_source_repository",
+          "endpoint_count": 4,
+          "retrieval_status_counts": {
+            "RESPONSE_PARTIAL": 2,
+            "ENDPOINT_ERROR": 2
+          },
+          "relationship_verification_status_counts": {
+            "VERIFIED_DIRECT_LINK": 2,
+            "UNRESOLVED": 2
+          },
+          "classification": "ACCOUNTED_BOUNDED"
+        },
+        {
+          "layer": "L2_workflow_registry",
+          "endpoint_count": 3,
+          "retrieval_status_counts": {
+            "RESPONSE_PARTIAL": 3
+          },
+          "relationship_verification_status_counts": {
+            "UNRESOLVED": 3
+          },
+          "classification": "ACCOUNTED_BOUNDED"
+        },
+        {
+          "layer": "L3_archival_repository",
+          "endpoint_count": 2,
+          "retrieval_status_counts": {
+            "ENDPOINT_ERROR": 2
+          },
+          "relationship_verification_status_counts": {
+            "UNRESOLVED": 2
+          },
+          "classification": "ACCOUNTED_BOUNDED"
+        },
+        {
+          "layer": "L4_identifier_registration_resolution",
+          "endpoint_count": 4,
+          "retrieval_status_counts": {
+            "RESPONSE_PARTIAL": 4
+          },
+          "relationship_verification_status_counts": {
+            "UNRESOLVED": 4
+          },
+          "classification": "ACCOUNTED_BOUNDED"
+        },
+        {
+          "layer": "L5_source_preservation",
+          "endpoint_count": 2,
+          "retrieval_status_counts": {
+            "RESPONSE_PARTIAL": 2
+          },
+          "relationship_verification_status_counts": {
+            "UNRESOLVED": 2
+          },
+          "classification": "ACCOUNTED_BOUNDED"
+        },
+        {
+          "layer": "L6_testing_monitoring_execution",
+          "endpoint_count": 2,
+          "retrieval_status_counts": {
+            "ENDPOINT_ERROR": 2
+          },
+          "relationship_verification_status_counts": {
+            "UNRESOLVED": 2
+          },
+          "classification": "ACCOUNTED_BOUNDED"
+        },
+        {
+          "layer": "L7_researcher_attribution",
+          "endpoint_count": 1,
+          "retrieval_status_counts": {
+            "RESPONSE_PARTIAL": 1
+          },
+          "relationship_verification_status_counts": {
+            "UNRESOLVED": 1
+          },
+          "classification": "ACCOUNTED_BOUNDED"
+        },
+        {
+          "layer": "L8_discovery_aggregation",
+          "endpoint_count": 4,
+          "retrieval_status_counts": {
+            "RESPONSE_PARTIAL": 4
+          },
+          "relationship_verification_status_counts": {
+            "UNRESOLVED": 4
+          },
+          "classification": "ACCOUNTED_BOUNDED"
+        }
+      ],
+      "nested_lineage_layer_classification": [
+        {
+          "lineage": "A",
+          "layer": "L1_source_repository",
+          "endpoint_ids": [
+            "L1-A-head",
+            "L1-A-workflow"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+        },
+        {
+          "lineage": "A",
+          "layer": "L2_workflow_registry",
+          "endpoint_ids": [
+            "L2-A-version9",
+            "L2-shared-project490"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+        },
+        {
+          "lineage": "A",
+          "layer": "L3_archival_repository",
+          "endpoint_ids": [
+            "L3-A-zenodo-search"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+        },
+        {
+          "lineage": "A",
+          "layer": "L4_identifier_registration_resolution",
+          "endpoint_ids": [
+            "L4-A-datacite",
+            "L4-A-doi-resolve"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+        },
+        {
+          "lineage": "A",
+          "layer": "L5_source_preservation",
+          "endpoint_ids": [
+            "L5-A-swh-visit"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+        },
+        {
+          "lineage": "A",
+          "layer": "L6_testing_monitoring_execution",
+          "endpoint_ids": [
+            "L6-A-actions"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+        },
+        {
+          "lineage": "A",
+          "layer": "L7_researcher_attribution",
+          "endpoint_ids": [
+            "L7-shared-orcid-works"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+        },
+        {
+          "lineage": "A",
+          "layer": "L8_discovery_aggregation",
+          "endpoint_ids": [
+            "L8-A-openaire",
+            "L8-A-openalex"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+        },
+        {
+          "lineage": "B",
+          "layer": "L1_source_repository",
+          "endpoint_ids": [
+            "L1-B-head",
+            "L1-B-workflow"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+        },
+        {
+          "lineage": "B",
+          "layer": "L2_workflow_registry",
+          "endpoint_ids": [
+            "L2-B-version9",
+            "L2-shared-project490"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+        },
+        {
+          "lineage": "B",
+          "layer": "L3_archival_repository",
+          "endpoint_ids": [
+            "L3-B-zenodo-search"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+        },
+        {
+          "lineage": "B",
+          "layer": "L4_identifier_registration_resolution",
+          "endpoint_ids": [
+            "L4-B-datacite",
+            "L4-B-doi-resolve"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+        },
+        {
+          "lineage": "B",
+          "layer": "L5_source_preservation",
+          "endpoint_ids": [
+            "L5-B-swh-visit"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+        },
+        {
+          "lineage": "B",
+          "layer": "L6_testing_monitoring_execution",
+          "endpoint_ids": [
+            "L6-B-actions"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+        },
+        {
+          "lineage": "B",
+          "layer": "L7_researcher_attribution",
+          "endpoint_ids": [
+            "L7-shared-orcid-works"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+        },
+        {
+          "lineage": "B",
+          "layer": "L8_discovery_aggregation",
+          "endpoint_ids": [
+            "L8-B-openaire",
+            "L8-B-openalex"
+          ],
+          "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+        }
+      ],
+      "study_units": {
+        "project_case_count": 1,
+        "project_layer_bundles": 8,
+        "nested_lineage_layer_bundles": 16,
+        "independent_statistical_samples_not_16": true
+      },
+      "disposition": "CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS"
     }
   ],
   "new_cycle_initiated_by_summary": false,
-  "new_source_acquisition": true
+  "new_source_acquisition": true,
+  "cumulative_replay": {
+    "source_commit": "3cc09e3e82d3e72bedfa673ca91a679d9247af31",
+    "method": "Read all 17 canonical indexes, verify path/blob and exact 22 unique manifest v1 endpoint IDs each; count literal state fields without reinterpretation.",
+    "retained_cycles": 17,
+    "known_primary_rows": 374,
+    "reporting_days_with_retained_formal_cycles": 11,
+    "reporting_day_count": 13,
+    "retrieval_statuses": {
+      "RESPONSE_COMPLETE": 36,
+      "RESPONSE_PARTIAL": 261,
+      "ENDPOINT_ERROR": 77
+    },
+    "relationship_statuses": {
+      "VERIFIED_DIRECT_LINK": 81,
+      "RECORD_FOUND_LINK_UNVERIFIED": 74,
+      "UNRESOLVED": 206,
+      "NOT_ASSESSED": 13
+    },
+    "systematic_endpoint_errors": {
+      "L3-A-zenodo-search": 17,
+      "L3-B-zenodo-search": 17,
+      "L6-A-actions": 15,
+      "L6-B-actions": 15,
+      "L1-A-workflow": 4,
+      "L1-B-workflow": 4
+    },
+    "source_indexes": [
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-23-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "36aadb11371583ca05e0608e3c0febdee4d92bb4"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-25-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "654497b98240035803836d37347205e98e5adf0d"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "2b18b2abb18072c8f8142ba6f8718259ebd1fe43"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-03/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "f08a0eb813f9a272b771631fa3c87f3c1d152a9e"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-27-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "95b8d878b04046d6a4c045ebe3c82f7151c89f88"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-28-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "09323adc1f6391e63a916c90c8047ceb7ac025b8"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-28-pst-02/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "1a651069109b6e172c16ca780b1475c60d142ae6"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-29-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "27c118651f592be7c88ceb3907578b07e39f59ab"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "b84ea49624180b9f9b8e8353002e4afe71c36b40"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-02/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "bc82643136d78294a11538d91af8a98557e2f7bd"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-11-30-pst-03/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "3f09b04f8ee109498c501c7825fdbd20be694815"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-01-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "ed9e379349aa979cde16aa34b01668043d44b0c6"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-02-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "ae23aa6e3ed5f47b4bad59e90a37b396a0ae9d87"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "5d91a3321e193bc4ddf6d45fc9deecd9930a20db"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-04-pst-02/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "844f599ecf9ee69498e30b42565224274dbce508"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-01/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "5bb8fb2015a4aaa6bab4319654175816fea591d2"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/endpoint-outcome-index.jsonl",
+        "git_blob_sha": "5f1ffb869d28676d40f5878f93b60692738a71c5"
+      }
+    ],
+    "unknown_attempt_counts_excluded": true,
+    "one_independent_project_case": true
+  },
+  "day_primary_totals": {
+    "cycles": 2,
+    "rows": 44,
+    "retrieval_statuses": {
+      "RESPONSE_PARTIAL": 32,
+      "ENDPOINT_ERROR": 12
+    },
+    "relationship_statuses": {
+      "VERIFIED_DIRECT_LINK": 4,
+      "UNRESOLVED": 40
+    }
+  },
+  "supplementary_execution": {
+    "scope": "Separate supplementary diagnostic; not manifest replacement",
+    "declaration": {
+      "path": "studies/osf-vshwk/day12/supplementary-execution-precollection-02.json",
+      "git_blob_sha": "a56cdf4952106df90f251f72393c16395716c8b4"
+    },
+    "declaration_commit": "66cd7d9514f0228a5128c68355428539861298f0",
+    "source_records": [
+      {
+        "path": "studies/osf-vshwk/day12/supplementary-execution-02.jsonl",
+        "git_blob_sha": "3bbd1ecf6515d6d10606d25c2dcfbeb9c0675ba0"
+      },
+      {
+        "path": "studies/osf-vshwk/day12/supplementary-run-jobs-artifacts-02.jsonl",
+        "git_blob_sha": "ec0e06c82ea560f52711316ccb4dde688e181d30"
+      }
+    ],
+    "checkpoint_commits": [
+      "1366489b6a3ca51d3edb35c77f6313734d3d8d37",
+      "3cc09e3e82d3e72bedfa673ca91a679d9247af31"
+    ],
+    "acquisition_window_utc": [
+      "2026-12-06T04:17:30.553Z",
+      "2026-12-06T04:17:47.282Z"
+    ],
+    "run_identity_key": "repository + run ID + run attempt",
+    "unique_run_count_within_current_lists": 6,
+    "global_new_run_count_not_asserted": true,
+    "runs_with_jobs_artifact_metadata": [
+      {
+        "lineage": "A",
+        "repository": "lostlight530/welcome-to-github",
+        "run_id": 47600948812,
+        "run_attempt": 1,
+        "workflow_id": 243437551,
+        "head_sha": "d12e76a4766525bbde539e98b7a14cbfb8878a85",
+        "event": "schedule",
+        "conclusion": "success",
+        "job_ids": [
+          145928803328,
+          145928803374
+        ],
+        "artifact_id": 15966857532
+      },
+      {
+        "lineage": "B",
+        "repository": "lostlight530/zero-entropy-lab",
+        "run_id": 47600277509,
+        "run_attempt": 1,
+        "workflow_id": 245525083,
+        "head_sha": "d0c7a159b435c1335f67c33091a311ffbaec4326",
+        "event": "schedule",
+        "conclusion": "success",
+        "job_ids": [
+          145926654954,
+          145926655197
+        ],
+        "artifact_id": 15966951227
+      }
+    ],
+    "artifact_bytes_verified": false,
+    "digest_independently_verified": false,
+    "primary_rows_added": 0
+  }
 }
