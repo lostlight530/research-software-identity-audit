@@ -30,7 +30,7 @@
 - [studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/README.md](../../cycles/cycle-2026-12-05-pst-02/README.md) — `ccb13d8bec311683dc8b2f6864dfc0e2586481a9`
 - [studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/cycle-summary.json](../../cycles/cycle-2026-12-05-pst-02/cycle-summary.json) — `adf4ba78b1b3ce6feb5e0167d4e7c0541f6dba4a`
 - [studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/endpoint-outcome-index.jsonl](../../cycles/cycle-2026-12-05-pst-02/endpoint-outcome-index.jsonl) — `5f1ffb869d28676d40f5878f93b60692738a71c5`
-- [studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/README.md](../../cycles/cycle-2026-12-05-pst-02/evidence/README.md) — `6c4471590ce884c0a7e17c1677641a520c07f676`
+- [studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/README.md](../../cycles/cycle-2026-12-05-pst-02/evidence/README.md) — `a1b3af1b10a3e74e7acac2176de216e89b251bd5`
 - [studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/batch-01-github.jsonl](../../cycles/cycle-2026-12-05-pst-02/evidence/batch-01-github.jsonl) — `e5d0aad227a735f4993df519833035d05e6fdb10`
 - [studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/batch-02-registry-archive.jsonl](../../cycles/cycle-2026-12-05-pst-02/evidence/batch-02-registry-archive.jsonl) — `ee581df377226147e22a068cf8aa1f38e809a278`
 - [studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/batch-03-identifiers-preservation.jsonl](../../cycles/cycle-2026-12-05-pst-02/evidence/batch-03-identifiers-preservation.jsonl) — `fda1edac93f69c49180c64a331494f60973514c3`
@@ -52,3 +52,5 @@ Source checkpoint `be878c3fccec3cc1c73578afd95ec424fdd6abee`; retain source bran
 - [Prior presentation studies/osf-vshwk/day12/README.md](https://github.com/lostlight530/research-software-identity-audit/blob/d45248d3706d41049afc5a713b2dd86c7862819a/studies/osf-vshwk/day12/README.md) — `eaf7a1ea3aa242c04a236708222de8647c364488`
 - [Prior presentation studies/osf-vshwk/day12/summary.json](https://github.com/lostlight530/research-software-identity-audit/blob/d45248d3706d41049afc5a713b2dd86c7862819a/studies/osf-vshwk/day12/summary.json) — `cf451eb941398fc19c2dab8ffa0e19652fde7530`
 - [Prior presentation studies/osf-vshwk/day12/evidence/README.md](https://github.com/lostlight530/research-software-identity-audit/blob/d45248d3706d41049afc5a713b2dd86c7862819a/studies/osf-vshwk/day12/evidence/README.md) — `662a137235b5c382d776cd81662d2a1e050efecf`
+
+- [Prior Cycle 02 evidence index before wording-only guard correction](https://github.com/lostlight530/research-software-identity-audit/blob/cb75e47dea33469ea4263005f3c95267f0b14ab9/studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/README.md) — `6c4471590ce884c0a7e17c1677641a520c07f676`
