@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "task_day": "DAY_13",
+  "reporting_day": {
+    "date": "2026-12-06",
+    "timezone": "America/Los_Angeles",
+    "utc_offset_at_event": "-08:00"
+  },
+  "precollection_repo_base_commit": "3525fcf749a76b3675f870943294a360ed3740dc",
+  "authority_freshness": "Dated extractor excerpts, no origin bytes or fresh complete revision census; retained approved authorities used with freshness limitation.",
+  "source_repositories_read_only": true,
+  "all_external_platforms_read_only": true,
+  "prior_data_reused": false,
+  "declared_at_utc": "2026-12-06T23:10:55.471Z",
+  "declared_at_shanghai": "2026-12-07T07:10:55.471+08:00",
+  "study": "OSF_VSHWK",
+  "cycle_id": "cycle-2026-12-06-pst-01",
+  "status": "INITIATED_PENDING_COLLECTION",
+  "protocol_clock_zones": [
+    "UTC",
+    "Asia/Shanghai"
+  ],
+  "manifest_ref": "studies/osf-vshwk/contract/endpoints-v1.json",
+  "manifest_version": 1,
+  "manifest_blob": "d34e53993100b54da870c4808e4cd441bd90c10f",
+  "latest_approved_schema_response": "6afdcc7108de91a0f0cefd6c",
+  "reason_before_collection": "Owner explicitly requests independent full-scope Day 13 review, not calendar alone.",
+  "case_project_id": 490,
+  "lineages": [
+    2332,
+    2334
+  ],
+  "predeclared_endpoint_count": 22,
+  "expected_project_layer_bundles": 8,
+  "expected_nested_lineage_layer_bundles": 16,
+  "collection_started": false,
+  "observation_records_at_intent_time": 0,
+  "capture_policy": "Exact manifest v1; five bounded batches; GitHub connector selected fields, Parallel extractor other endpoints; type check before parsing; verify committed receipts before proceeding; no fallback or retry; no origin body retained.",
+  "affected_paths": [
+    "studies/osf-vshwk/cycles/cycle-2026-12-06-pst-01/",
+    "studies/osf-vshwk/cycles/README.md",
+    "studies/osf-vshwk/day13/README.md",
+    "studies/osf-vshwk/day13/summary.json",
+    "studies/osf-vshwk/day13/evidence/README.md",
+    "studies/osf-vshwk/README.md",
+    "studies/README.md"
+  ],
+  "trigger_source_urls": []
+}

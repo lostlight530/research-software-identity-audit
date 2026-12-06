@@ -44,6 +44,7 @@ All retained canonical cycle summaries are enumerated below, separate from the b
 | 11 | 2026-12-04 | [cycle-2026-12-04-pst-02](cycle-2026-12-04-pst-02/README.md) | v1 | 22/22 | 2 / 16 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 | 12 | 2026-12-05 | [cycle-2026-12-05-pst-01](cycle-2026-12-05-pst-01/README.md) | v1 | 22/22 | 0 / 16 / 6 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 | 12 | 2026-12-05 | [cycle-2026-12-05-pst-02](cycle-2026-12-05-pst-02/README.md) | v1 | 22/22 | 0 / 16 / 6 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
+| 13 | 2026-12-06 | [cycle-2026-12-06-pst-01](cycle-2026-12-06-pst-01/README.md) | v1 | 22/22 | 0 / 18 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 
 **Earlier cumulative known primary rows, Day 0–11 (derived 2026-12-04 from the fourteen endpoint indexes above):** 308 rows = 34 complete / 213 partial / 61 endpoint error; relationship 75 direct / 66 found-unverified / 154 unresolved / 13 not assessed. Day 0–8 subtotal 264 = 28 / 181 / 55 (10.6% complete); the row count is not a sample size. Systematic errors: L3-A and L3-B Zenodo search 14/14 cycles each; L6-A and L6-B Actions 12/14 cycles each (collector allowlist refusal). Day 1 custody gap and Day 3 blocked capture keep unknown attempt counts and are excluded, not counted as zero. Failure table and inference boundary: [Study 2 Day 0–11 review](../README.md#day-0-11-retained-record-review).
 
@@ -112,3 +113,15 @@ Use the [cycle record template](record-template.md) and [daily workflow template
 | Day 0–12 cumulative | 17 | 374 | 36 / 261 / 77 | 81 / 74 / 206 / 13 |
 
 11 of 13 reporting days retain a formal Cycle. Day 1 and Day 10 lack verified formal Cycles; Day 3 capture attempt 01 remains a separate gap. Unknown attempts not zero and excluded. Zenodo L3-A/B each 17/17 endpoint errors; Actions L6-A/B each 15/17; workflow L1-A/B each 4/17. The latest two L1 failures are collector response-type/parser failures; latest Actions failures are allowlist refusals; Zenodo errors are extractor-reported 500, not verified origin status. The separate supplementary run-list/job metadata review in Day 12 does not alter 22 endpoint accounting, no global absence inference. Earlier 14/15/16-cycle summaries remain dated snapshots. [Pre-update presentation](https://github.com/lostlight530/research-software-identity-audit/blob/d45248d3706d41049afc5a713b2dd86c7862819a/studies/osf-vshwk/cycles/README.md) (Git blob `2b8756c3ade4f2df955cf9214423b6b2cb20e72d`).
+
+## Day 13 retained index replay
+
+**Offline derived reconciliation — 2026-12-06 Pacific.** Re-read all 18 canonical endpoint indexes at [source checkpoint 4b4ae1e](https://github.com/lostlight530/research-software-identity-audit/tree/4b4ae1e8d2010604cf76e071781fe437d1a80fc1/studies/osf-vshwk/cycles), 22 unique endpoint IDs each. Literal classifications counted; no provider re-fetch or reclassification in replay.
+
+| Scope | Cycles | Known rows | Complete / partial / error | Direct / found-unverified / unresolved / not assessed |
+| --- | ---: | ---: | --- | --- |
+| Day 0–12 | 17 | 374 | 36 / 261 / 77 | 81 / 74 / 206 / 13 |
+| Day 13 increment | 1 | 22 | 0 / 18 / 4 | 2 / 0 / 20 / 0 |
+| Day 0–13 cumulative | 18 | 396 | 36 / 279 / 81 | 83 / 74 / 226 / 13 |
+
+12 of 14 reporting days retain a formal cycle. Day 1/10 lack verified formal cycles; Day 3 blocked attempt remains separate; unknown counts excluded, not zero. Zenodo L3 A/B each 18/18 errors, Actions L6 A/B each 16/18, workflow L1 A/B each 4/18. Day 13 workflow text parsing no longer introduces errors; four remaining errors are extractor-reported HTTP 500 or connector refusals, not verified provider failure. [Day 13 report](../day13/README.md), [summary](../day13/summary.json). [Pre-update presentation](https://github.com/lostlight530/research-software-identity-audit/blob/3525fcf749a76b3675f870943294a360ed3740dc/studies/osf-vshwk/cycles/README.md) (Git blob `c8b08b4e7f390920afe767d36e1680c4789ddb07`).
