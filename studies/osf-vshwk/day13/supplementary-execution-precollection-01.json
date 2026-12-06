@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "record_class": "separate_supplementary_execution_review",
+  "task_day": "DAY_13",
+  "reporting_day": "2026-12-06",
+  "declared_at_utc": "2026-12-06T23:19:08.304Z",
+  "declared_at_shanghai": "2026-12-07T07:19:08.304+08:00",
+  "related_cycle": "cycle-2026-12-06-pst-01",
+  "reason": "Independent supplementary corroboration of actual execution; primary manifest Actions endpoints refused by connector. Not replacement, retry or manifest change.",
+  "scope": {
+    "repositories": [
+      "welcome-to-github",
+      "zero-entropy-lab"
+    ],
+    "repository_wide_lists": "first page per_page=20",
+    "exact_path": ".github/workflows/nexus-life-cycle.yml",
+    "followup": "Latest focal run per repository; bounded jobs and artifacts metadata, not binary artifacts."
+  },
+  "source_repositories_read_only": true,
+  "primary_endpoint_accounting_changed": false
+}
