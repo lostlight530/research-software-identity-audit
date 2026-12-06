@@ -1,6 +1,6 @@
 # Cycle 02 evidence inventory
 
-Provider-origin HTTP bytes unavailable. Selected connector/extractor receipts are original retained projections, not raw provider responses. Exact source locator, clocks and error type are retained per row. The normalized outcome index is derived. Batch 05 was recovered at its original commit after the readback interruption; no source was queried again.
+The provider-origin HTTP bytes are unavailable. Selected connector/extractor receipts are original retained projections, not raw provider responses. Exact source locator, clocks and error type are retained per row. The normalized outcome index is derived. Batch 05 was recovered at its original commit after the readback interruption; no source was queried again.
 
 | Source ledger | Rows | Git blob | Checkpoint commit |
 | --- | ---: | --- | --- |
