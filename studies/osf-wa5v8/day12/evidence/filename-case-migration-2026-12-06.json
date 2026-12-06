@@ -1,0 +1,76 @@
+{
+  "record_class": "byte_preserving_evidence_path_migration",
+  "reviewed_at_utc": "2026-12-06T04:15:53.062Z",
+  "reporting_day": "2026-12-05",
+  "task_day": "DAY_12",
+  "source_base_commit": "d45248d3706d41049afc5a713b2dd86c7862819a",
+  "pre_migration_candidate_commit": "55c8b7c6b752e9f7e990ab517c3fafccd2244c55",
+  "reason": "Actual main CI job 145665188710, run 47517165773, daily_packages advisory FAILED on four event 01 uppercase JSONL filenames despite successful top-level workflow. Event 02 inherited five uppercase names. Normalize only names to existing lowercase convention; preserve Git blob identities, original commit:path locators and embedded original record references.",
+  "prior_ci": {
+    "run_id": 47517165773,
+    "job_id": 145665188710,
+    "head_sha": "d45248d3706d41049afc5a713b2dd86c7862819a",
+    "workflow_conclusion": "success",
+    "daily_packages_actual": "failure",
+    "error_count": 4
+  },
+  "moves": [
+    {
+      "old_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/01-independent-periodic-recheck/github-head-pr-RS01-RS05.jsonl",
+      "new_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/01-independent-periodic-recheck/github-head-pr-rs01-rs05.jsonl",
+      "source_git_blob_sha": "cac8cb8fc5ecf13593515e810f1d50b6e635afee",
+      "source_commit": "d45248d3706d41049afc5a713b2dd86c7862819a"
+    },
+    {
+      "old_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/01-independent-periodic-recheck/github-head-pr-RS06-CONTROL.jsonl",
+      "new_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/01-independent-periodic-recheck/github-head-pr-rs06-control.jsonl",
+      "source_git_blob_sha": "ee1e895561cf49db26e1f3e371b932163d9ff36f",
+      "source_commit": "d45248d3706d41049afc5a713b2dd86c7862819a"
+    },
+    {
+      "old_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/01-independent-periodic-recheck/github-releases-RS01-RS05.jsonl",
+      "new_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/01-independent-periodic-recheck/github-releases-rs01-rs05.jsonl",
+      "source_git_blob_sha": "bf9bc0ab3860041fe90566ca700d476009a8fa5c",
+      "source_commit": "d45248d3706d41049afc5a713b2dd86c7862819a"
+    },
+    {
+      "old_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/01-independent-periodic-recheck/github-releases-RS06-RS10.jsonl",
+      "new_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/01-independent-periodic-recheck/github-releases-rs06-rs10.jsonl",
+      "source_git_blob_sha": "07874623c1ba26d8ea479ffc02ec68feaafc5ecf",
+      "source_commit": "d45248d3706d41049afc5a713b2dd86c7862819a"
+    },
+    {
+      "old_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/02-independent-periodic-recheck/github-head-pr-cff-CONTROL.jsonl",
+      "new_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/02-independent-periodic-recheck/github-head-pr-cff-control.jsonl",
+      "source_git_blob_sha": "711e33b698d3d4aa4ad7e497a6ff288fc3332c23",
+      "source_commit": "55c8b7c6b752e9f7e990ab517c3fafccd2244c55"
+    },
+    {
+      "old_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/02-independent-periodic-recheck/github-head-pr-cff-RS01-RS05.jsonl",
+      "new_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/02-independent-periodic-recheck/github-head-pr-cff-rs01-rs05.jsonl",
+      "source_git_blob_sha": "840ba869a484697e011e2c60cf5be7d9d9acf48b",
+      "source_commit": "55c8b7c6b752e9f7e990ab517c3fafccd2244c55"
+    },
+    {
+      "old_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/02-independent-periodic-recheck/github-head-pr-cff-RS06-RS10.jsonl",
+      "new_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/02-independent-periodic-recheck/github-head-pr-cff-rs06-rs10.jsonl",
+      "source_git_blob_sha": "2ea946495b784c549a82c496954c56fd517933da",
+      "source_commit": "55c8b7c6b752e9f7e990ab517c3fafccd2244c55"
+    },
+    {
+      "old_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/02-independent-periodic-recheck/github-releases-RS01-RS05.jsonl",
+      "new_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/02-independent-periodic-recheck/github-releases-rs01-rs05.jsonl",
+      "source_git_blob_sha": "67e43ea66de15b690cf56ec6ecfacd471ea1be3b",
+      "source_commit": "55c8b7c6b752e9f7e990ab517c3fafccd2244c55"
+    },
+    {
+      "old_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/02-independent-periodic-recheck/github-releases-RS06-RS10.jsonl",
+      "new_path": "studies/osf-wa5v8/day12/evidence/2026-12-05/02-independent-periodic-recheck/github-releases-rs06-rs10.jsonl",
+      "source_git_blob_sha": "25b2559233b63dbf87d799be71934be8294d4ee8",
+      "source_commit": "55c8b7c6b752e9f7e990ab517c3fafccd2244c55"
+    }
+  ],
+  "original_canonical_records_unchanged": true,
+  "provider_observation_or_scientific_reclassification": false,
+  "checkpoint_branch_retained": "chatgpt/2026-12-05-day12-independent-recheck-02"
+}

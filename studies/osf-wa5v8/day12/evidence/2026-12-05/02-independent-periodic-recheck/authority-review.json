@@ -1,0 +1,64 @@
+{
+  "record_class": "preflight_authority_excerpt_reconciliation",
+  "compiled_at_utc": "2026-12-06T04:17:13.501Z",
+  "invocation_window_utc": [
+    "2026-12-06T03:59:47.891Z",
+    "2026-12-06T03:59:49.762Z"
+  ],
+  "extract_id": "extract_26dbd436ed8ff10dfa4c4717bc4ed221",
+  "origin_http_bytes": false,
+  "direct_web_access": "unavailable",
+  "study1": {
+    "detail": {
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/",
+      "acquired_at": "2026-11-22T00:00:00Z",
+      "selected_fields": {
+        "id": "6afdcc3a7fb0a89b0e3dd7e4",
+        "reviews_state": "approved",
+        "date_submitted": "2026-11-18T18:58:21.950303Z",
+        "updated_response_keys": [
+          "344-86",
+          "344-47"
+        ]
+      }
+    },
+    "list": {
+      "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+      "acquired_at": "2026-11-26T00:00:00Z",
+      "selected_ids": [
+        "6afdcc3a7fb0a89b0e3dd7e4",
+        "6af57c509950cc35b3fe0538",
+        "6ac4c12fed97b8b77ce88a9c",
+        "6ac3ae5e6da32e3d0576ed72"
+      ],
+      "completeness": "not independently verified"
+    }
+  },
+  "study2": {
+    "detail": {
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+      "acquired_at": "2026-12-03T00:00:00Z",
+      "selected_fields": {
+        "id": "6afdcc7108de91a0f0cefd6c",
+        "reviews_state": "approved",
+        "project": 490,
+        "lineages": [
+          2332,
+          2334
+        ],
+        "version": 9
+      },
+      "trigger_literal": "An observation cycle may be initiated when a relevant public infrastructure event is identified or when a documented full-scope research review is undertaken."
+    },
+    "list": {
+      "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+      "acquired_at": "2026-12-03T00:00:00Z",
+      "selected_ids": [
+        "6afdcc7108de91a0f0cefd6c",
+        "6af56f49221ba1b47e9f7490"
+      ],
+      "completeness": "not independently verified"
+    }
+  },
+  "fidelity": "Selected fields from returned excerpts; compiled after acquisition, not provider origin or new request. Not a precollection declaration. Actual intents independently committed before study acquisition. No live revision census or later revision absence claim."
+}

@@ -1,0 +1,22 @@
+{
+  "record_class": "supplementary_execution_precollection_scope",
+  "study": "OSF_VSHWK",
+  "task_day": "DAY_12",
+  "reporting_day": "2026-12-05",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-12-06T04:17:13.501Z",
+  "declared_at_shanghai": "2026-12-06T12:17:13.501+08:00",
+  "scope": "Independent supplementary repository-wide run-list diagnostic using existing Day 9 method; not manifest-v1 primary endpoint replacement, no Cycle reclassification, no additional formal endpoints. Owner requested actual execution evidence. Retain exact focal workflow path, run ID, event, head, status, conclusion and bounded jobs/artifact metadata for newest run per lineage if available. Deduplicate run IDs within diagnostic and compare available prior retained records. No artifact-byte or scientific-execution equivalence claim.",
+  "locators": [
+    "https://api.github.com/repos/lostlight530/welcome-to-github/actions/runs?per_page=50",
+    "https://api.github.com/repos/lostlight530/zero-entropy-lab/actions/runs?per_page=50"
+  ],
+  "focal_workflow_path": ".github/workflows/nexus-life-cycle.yml",
+  "lineages": [
+    2332,
+    2334
+  ],
+  "collection_started": false,
+  "manifest_unchanged": true,
+  "expected_primary_rows_added": 0
+}
