@@ -13,7 +13,7 @@ Checked the tracked study trees at CONTROL main [88f30951](https://github.com/lo
 
 ## Supplementary execution evidence for Day 10
 
-The separate [Day 11 canonical Cycle summary](osf-vshwk/cycles/cycle-2026-12-04-pst-01/cycle-summary.json) retains actual December 4 precollection checks. Two scheduled source-repository runs and their artifact metadata fall within Day 10. The source event day does not replace the Day 11 retrieval clock.
+The separate [Day 11 canonical Cycle summary](../osf-vshwk/cycles/cycle-2026-12-04-pst-01/cycle-summary.json) retains actual December 4 precollection checks. Two scheduled source-repository runs and their artifact metadata fall within Day 10. The source event day does not replace the Day 11 retrieval clock.
 
 | Scheduled run | Jobs observed successful | Artifact metadata ID | Artifact metadata created UTC | Pacific |
 | --- | --- | --- | --- | --- |
