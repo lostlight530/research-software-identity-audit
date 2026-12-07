@@ -2,7 +2,7 @@
 
 **Disposition:** `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS`.
 
-This is a separately initiated review, not a repair of [attempt 01](../../capture-gaps/2026-11-26-pst-01/README.md). The original attempt count remains unknown. See [precollection intent](precollection-intent.json), [startup gate review](../../../governance/startup-gate-review-2026-11-26.json), and the immutable manifest v1. The last documented approved VSHWK response is `6afdcc7108de91a0f0cefdc6`; a fresh exhaustive revision-list check is unavailable. No operational task-day number is assigned.
+This is a separately initiated review, not a repair of [attempt 01](../../capture-gaps/2026-11-26-pst-01/README.md). The original attempt count remains unknown. See [precollection intent](precollection-intent.json), [startup gate review](../../../governance/startup-gate-review-2026-11-26.json), and the immutable manifest v1. The last documented approved VSHWK response is `6afdcc7108de91a0f0cefd6c`; a fresh exhaustive revision-list check is unavailable. No operational task-day number is assigned.
 
 ## Acquisition and counting
 
@@ -34,3 +34,5 @@ The relation classifications (13 directly linked returned representations, 2 can
 - [Endpoint index](endpoint-outcome-index.jsonl)
 - [Machine summary](cycle-summary.json)
 - [Evidence custody](evidence/README.md)
+
+**Locator/display correction (2026-12-07 UTC):** The authority ID above now matches the unchanged original [precollection intent](precollection-intent.json). The prior report transposed its final characters (`...fdc6`); no protocol, acquisition, or disposition changed. Original report bytes are pinned in the [shared governance migration ledger](../../../governance/README.md).

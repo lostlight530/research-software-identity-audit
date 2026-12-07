@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import csv
 import io
+import hashlib
 import json
 import re
 import subprocess
@@ -122,6 +123,19 @@ def local_target_exists(root: Path, source: Path, target: str) -> bool:
         if candidate.exists():
             return True
         relative = candidate.relative_to(root.resolve()).as_posix()
+        # The blocked Day 3 attempt's original report is byte-preserved evidence.
+        # Resolve its one historical gate locator only when BOTH exact blobs survive.
+        if (source_relative == "studies/osf-vshwk/capture-gaps/2026-11-26-pst-01/original-report.md"
+                and relative == "studies/startup-gate-review-2026-11-26.json"):
+            original = root / source_relative
+            relocated = root / "studies/governance/startup-gate-review-2026-11-26.json"
+            def blob_id(path):
+                raw = path.read_bytes()
+                return hashlib.sha1(b"blob " + str(len(raw)).encode("ascii") + b"\0" + raw).hexdigest()
+            if (original.is_file() and relocated.is_file()
+                    and blob_id(original) == "c8db689eb3dceade411f2f4ae305580e5f0747e5"
+                    and blob_id(relocated) == "dae4d3395ec63e63b8b7e7cdb2e29fc44c3a03b4"):
+                return True
         for old_prefix, new_prefix in target_aliases:
             if relative == old_prefix.rstrip("/") or relative.startswith(old_prefix):
                 destination = root / (new_prefix + relative[len(old_prefix):])
