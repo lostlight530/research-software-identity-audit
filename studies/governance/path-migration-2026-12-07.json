@@ -351,5 +351,46 @@
   "scientific_reclassification": false,
   "external_writes": false,
   "source_repository_writes": false,
-  "validation_boundary": "Tree/reference preflight and subsequent PR/main CI; no local Python checker execution. The index and this ledger are excluded from the pre-index tree comparison."
+  "validation_boundary": "Tree/reference preflight and subsequent PR/main CI; no local Python checker execution. The index and this ledger are excluded from the pre-index tree comparison.",
+  "custody_recovery": {
+    "recorded_at_utc": "2026-12-07T02:33:41.530Z",
+    "first_pr_ci_run_id": 47736076483,
+    "first_pr_ci_job_id": 146356326320,
+    "custody_status": "PARTIAL_UNAVAILABLE_PIN",
+    "reference_counts": {
+      "verified_current": 1560,
+      "verified_pinned": 191,
+      "unavailable": 2,
+      "errors": 0
+    },
+    "unavailable_original_refs_reverified": [
+      {
+        "commit": "55c8b7c6b752e9f7e990ab517c3fafccd2244c55",
+        "path": "studies/osf-wa5v8/day12/evidence/2026-12-05/02-independent-periodic-recheck/README.md",
+        "git_blob_sha": "b13e651f46ed647bd88e184ade8e5267d5b57022"
+      },
+      {
+        "commit": "cb75e47dea33469ea4263005f3c95267f0b14ab9",
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/README.md",
+        "git_blob_sha": "6c4471590ce884c0a7e17c1677641a520c07f676"
+      }
+    ],
+    "prior_custody_branch_queries": [
+      {
+        "branch": "evidence-custody-day12-review02-dd44c7a",
+        "result": "HTTP_404_ON_BRANCH_AND_REF_READ"
+      },
+      {
+        "branch": "evidence-custody-day13-review01-33230ea",
+        "result": "HTTP_404_ON_BRANCH_AND_REF_READ"
+      }
+    ],
+    "cause_of_missing_refs": "UNKNOWN; do not infer deletion actor or policy",
+    "retention_strategy": "Preserve original source-head ancestry via explicit additional parents; require normal merge for this governance-only PR rather than squash. Candidate file tree changes only this recovery note and ledger entry relative to prior candidate. No source pin substitutions, validator weakening, raw acquisition change or scientific reclassification.",
+    "original_source_heads": [
+      "dd44c7a22106dcf131b7bdd3a0183105da1fc65b",
+      "33230ea03fad1743368208d237314040d23b789f"
+    ],
+    "final_ci_and_merge_status": "Verify through subsequent actual PR and main CI records; not preclaimed."
+  }
 }
