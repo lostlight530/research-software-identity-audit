@@ -10,7 +10,7 @@
 
 Use the immediate prior comparator recorded for each individual review, with matched identity and field scope only; do not aggregate repeat reviews, compare incompatible cohorts, or infer provider-state transitions from extractor visibility.
 
-**Record class:** bounded diagnostic monitoring; **zero eligible scheduled prospective cells**. This day package contains the actual retained research records, not only navigation. [Daily machine summary](summary.json) is a later derived reconciliation, not a new source observation. [Path migration and original Git identities](../../day-package-path-migration-2026-12-01.json).
+**Record class:** bounded diagnostic monitoring; **zero eligible scheduled prospective cells**. This day package contains the actual retained research records, not only navigation. [Daily machine summary](summary.json) is a later derived reconciliation, not a new source observation. [Path migration and original Git identities](../../governance/day-package-path-migration-2026-12-01.json).
 
 ### Retained reviews and comparison
 

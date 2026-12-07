@@ -68,7 +68,7 @@
 - [monitoring/2026-11-26/01-periodic-identity-infrastructure-recheck/record.json](../monitoring/2026-11-26/01-periodic-identity-infrastructure-recheck/record.json)
 - [monitoring/README.md](../monitoring/README.md)
 - [precollection-declaration.json](../precollection-declaration.json)
-- [studies/startup-gate-review-2026-11-26.json](../../../startup-gate-review-2026-11-26.json)
+- [studies/governance/startup-gate-review-2026-11-26.json](../../../governance/startup-gate-review-2026-11-26.json)
 
 ## Scope and limitations
 

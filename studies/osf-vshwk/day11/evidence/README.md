@@ -24,8 +24,8 @@
 - [studies/osf-vshwk/cycles/cycle-2026-12-04-pst-02/precollection-intent.json](../../cycles/cycle-2026-12-04-pst-02/precollection-intent.json)
 - [studies/osf-vshwk/cycles/cycle-2026-12-04-pst-02/README.md](../../cycles/cycle-2026-12-04-pst-02/README.md)
 
-- [studies/day11-execution-reconciliation-2026-12-05.md](../../../day11-execution-reconciliation-2026-12-05.md)
-- [studies/day11-execution-reconciliation-2026-12-05.json](../../../day11-execution-reconciliation-2026-12-05.json)
+- [studies/governance/day11-execution-reconciliation-2026-12-05.md](../../../governance/day11-execution-reconciliation-2026-12-05.md)
+- [studies/governance/day11-execution-reconciliation-2026-12-05.json](../../../governance/day11-execution-reconciliation-2026-12-05.json)
 
 ## Scope and limitations
 

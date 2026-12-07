@@ -1,0 +1,396 @@
+{
+  "schema_version": "1.0",
+  "record_class": "shared_study_governance_path_and_locator_migration_not_acquisition",
+  "recorded_at_utc": "2026-12-07T02:28:52.567Z",
+  "source_main": "27b8df623d3f66d81b52d3d4bcadff96bcb00ce1",
+  "validated_candidate_tree_before_index": "0d298ff66349258f81756686cabac32210dbb6dd",
+  "scope": "Seven shared records relocated to studies/governance; existing Study 1 day architecture and Study 2 day/cycle/contract/capture-gap/review architecture unchanged. Original intents, provider receipts, canonical endpoint indexes, scientific results, protocol authority and manifests unchanged.",
+  "moves": [
+    {
+      "old_path": "studies/day-package-path-migration-2026-12-01.json",
+      "new_path": "studies/governance/day-package-path-migration-2026-12-01.json",
+      "original_git_blob_sha": "30b0ebc126fda868ad25669c540ed10c7fc6956c",
+      "current_git_blob_sha": "30b0ebc126fda868ad25669c540ed10c7fc6956c",
+      "disposition": "byte_preserved"
+    },
+    {
+      "old_path": "studies/day10-custody-reconciliation-2026-12-04.md",
+      "new_path": "studies/governance/day10-custody-reconciliation-2026-12-04.md",
+      "original_git_blob_sha": "fbccfef7752773f5f1e5747a2afb563efb476491",
+      "current_git_blob_sha": "1c3b33ed28fc7256cd7045eddf3c37a11ba001b1",
+      "disposition": "relative_link_rebase_only"
+    },
+    {
+      "old_path": "studies/day11-execution-reconciliation-2026-12-05.json",
+      "new_path": "studies/governance/day11-execution-reconciliation-2026-12-05.json",
+      "original_git_blob_sha": "631ad35bca2a2ffa90e21454993cb7db4217fb1b",
+      "current_git_blob_sha": "631ad35bca2a2ffa90e21454993cb7db4217fb1b",
+      "disposition": "byte_preserved"
+    },
+    {
+      "old_path": "studies/day11-execution-reconciliation-2026-12-05.md",
+      "new_path": "studies/governance/day11-execution-reconciliation-2026-12-05.md",
+      "original_git_blob_sha": "3fdc785dd80b9a8ed4611e3b7dccf32f3ace5dfd",
+      "current_git_blob_sha": "2d36c5a809b4769b594952d98347dfc116e0ccde",
+      "disposition": "relative_link_rebase_only"
+    },
+    {
+      "old_path": "studies/operational-day-reconciliation-2026-12-01.json",
+      "new_path": "studies/governance/operational-day-reconciliation-2026-12-01.json",
+      "original_git_blob_sha": "5f445e7256abfd4703c79f2531470715ae36974f",
+      "current_git_blob_sha": "5f445e7256abfd4703c79f2531470715ae36974f",
+      "disposition": "byte_preserved"
+    },
+    {
+      "old_path": "studies/osf-object-pairing-crosswalk-2026-11-26.md",
+      "new_path": "studies/governance/osf-object-pairing-crosswalk-2026-11-26.md",
+      "original_git_blob_sha": "d7470c1db768a18ab69e87f4c0e5c3af095021d3",
+      "current_git_blob_sha": "61f1c9a593eedfd40510108f72366447c77279ee",
+      "disposition": "relative_link_rebase_only"
+    },
+    {
+      "old_path": "studies/startup-gate-review-2026-11-26.json",
+      "new_path": "studies/governance/startup-gate-review-2026-11-26.json",
+      "original_git_blob_sha": "dae4d3395ec63e63b8b7e7cdb2e29fc44c3a03b4",
+      "current_git_blob_sha": "dae4d3395ec63e63b8b7e7cdb2e29fc44c3a03b4",
+      "disposition": "byte_preserved"
+    }
+  ],
+  "dependent_locator_corrections": [
+    {
+      "path": "README.md",
+      "original_git_blob_sha": "75008bb142c1615ce7c7cf57046a7a7fb82e3b54",
+      "current_git_blob_sha": "0dfe3a6541bbe75fcb7906e234404c0631531e58",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "RELEASE_POLICY.md",
+      "original_git_blob_sha": "a4de7c16e8dbb633a9fe18c055a1381952cba4d9",
+      "current_git_blob_sha": "e11b12f6bcf489ae358d1f6ec894d58a0b67d8f9",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "contract/preregistration.md",
+      "original_git_blob_sha": "d42ecee01ec0efdbb4578e0f924e84a5d55f453f",
+      "current_git_blob_sha": "278ccb1c649bb17e0d41459ef268e57b4564b121",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "docs/README.md",
+      "original_git_blob_sha": "9b5c571b26382396ea0baf34df7a818982b9551c",
+      "current_git_blob_sha": "aa46cfbbe19208a128c6b00c1da62c18f15b2a4c",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "docs/record-path-conventions.md",
+      "original_git_blob_sha": "8b68952f93066b5bff769ab1c84cb2b130eb1a41",
+      "current_git_blob_sha": "73cc9a07b9cee68fea55d43aad9dda751a833f86",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "schedule/README.md",
+      "original_git_blob_sha": "c42456f274997b014a5e3c8a06d7720c515baca3",
+      "current_git_blob_sha": "a6f0c96df6ed70e1e2e0aeba63de1264b6fdad88",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "scholarly/CITATION.md",
+      "original_git_blob_sha": "67da754c7b70170f09f5ed51136800c45107c626",
+      "current_git_blob_sha": "3ab697252b2797e15b909bc368955acbb4f9a672",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "scholarly/README.md",
+      "original_git_blob_sha": "381b6e6b639ff9d2a4c040735fdcf51c6ab956be",
+      "current_git_blob_sha": "8f8af25b3cbe32efb241064e3f69aa82b8975450",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/README.md",
+      "original_git_blob_sha": "f2cd3e92eff5091709cf8d3356f46f5619510b32",
+      "current_git_blob_sha": "e13702453d49b4cdc06816e5165d85fba721b47f",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-vshwk/README.md",
+      "original_git_blob_sha": "b855967a42616d1b67e19db8c3f48062b4df12a0",
+      "current_git_blob_sha": "93d117ed9139070ac9911396dd2edd70632fdc52",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-vshwk/capture-gaps/2026-11-26-pst-01/README.md",
+      "original_git_blob_sha": "d3be881877968878a383eb41345eaf3a11245143",
+      "current_git_blob_sha": "09d53d7c0f790c6f74cd22d2a85a3b2f041f73f3",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-vshwk/contract/README.md",
+      "original_git_blob_sha": "58e9668781119405940d13bcdb6a78613a6de488",
+      "current_git_blob_sha": "11e0e67abd83cfaf007b7033153c08585cd4746a",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-vshwk/contract/endpoint-scope-crosswalk.md",
+      "original_git_blob_sha": "e9b5ba95d6cbf8f17c4a35cc643b711960c591ee",
+      "current_git_blob_sha": "3ae8ce9dd02036f3994cd38c7d324ba8b2c64224",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/README.md",
+      "original_git_blob_sha": "cec85a90863faf00fe0042a9d63b2decf1e7e65a",
+      "current_git_blob_sha": "72111bf27df4607d74622aa88b9f17e8788b7eac",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/README.md",
+      "original_git_blob_sha": "13191fb47125b7298935c120b13d469103718e09",
+      "current_git_blob_sha": "88e3985540869549fac77b1b5a737a9849f6f1a5",
+      "disposition": "locator_and_authority_id_display_correction"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/record-template.md",
+      "original_git_blob_sha": "867c334cb264a722f1d57713f3df9e9020c1e19b",
+      "current_git_blob_sha": "c30d15e8925cc9eb2e9f7390714567a644548204",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-vshwk/daily-research-template.md",
+      "original_git_blob_sha": "cfff382a79fcc5e440074184e24f6f336bbf1286",
+      "current_git_blob_sha": "98b878c33c6e02e1332759a4e8165d736eb77c8b",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-vshwk/day10/evidence/README.md",
+      "original_git_blob_sha": "bf8eaa7dc38785ec710e7af1eeeee798d0b76d90",
+      "current_git_blob_sha": "6611b486b0efde77425620a26fe9b8ace17f9bf6",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-vshwk/day10/summary.json",
+      "original_git_blob_sha": "18909ed84c6aa417d2fb6b84f01df9e61ad7a185",
+      "current_git_blob_sha": "e7ebf6b8c83d4519754d68e4a11afe1c1878be9a",
+      "disposition": "derived_reference_alignment_and_prior_pins"
+    },
+    {
+      "path": "studies/osf-vshwk/day11/README.md",
+      "original_git_blob_sha": "58674154876ddbbdb73d9b3ea849b3c08ccaac5e",
+      "current_git_blob_sha": "ce706c1bbdf283a1ae6c27dec586e557c7c6c593",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-vshwk/day11/evidence/README.md",
+      "original_git_blob_sha": "535220ce89cb7298dba5bbaf1c242742bae548cf",
+      "current_git_blob_sha": "e36b16f3bd5cb55e77557589c2fdb9ed943995bd",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-vshwk/day11/summary.json",
+      "original_git_blob_sha": "04c5fd4f5769e7cc85711b49bb77fdaaf55e78b2",
+      "current_git_blob_sha": "644857b0aaebe695a20f3f3778b5caf025a46b2c",
+      "disposition": "derived_reference_alignment_and_prior_pins"
+    },
+    {
+      "path": "studies/osf-vshwk/day3/README.md",
+      "original_git_blob_sha": "38e8c3eb4a5d454ca9535e5ef9a61a4a001d62d6",
+      "current_git_blob_sha": "69b1a565df9d433503ad4f7ace9d9c4ae5e89fde",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-vshwk/day3/evidence/README.md",
+      "original_git_blob_sha": "18c0d6d07350555cc17648f69997facbbf175003",
+      "current_git_blob_sha": "d0920273987b088378948f42f47573959d3b70c1",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-vshwk/day3/summary.json",
+      "original_git_blob_sha": "e5af7ee13218d297d028105c3d1af1a98f36ae5c",
+      "current_git_blob_sha": "8d9152983c8c8833cf6531e75cc7fcbfe0ce184d",
+      "disposition": "derived_reference_alignment_and_prior_pins"
+    },
+    {
+      "path": "studies/osf-wa5v8/README.md",
+      "original_git_blob_sha": "3531d34e7defa2265dd4067b0760b6fc5d05c229",
+      "current_git_blob_sha": "64fde43f03452b183ec4e1d296f167c8a17efa54",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-wa5v8/daily-research-template.md",
+      "original_git_blob_sha": "ddd019e6b2369378a041e70b4e0a00866017475b",
+      "current_git_blob_sha": "d943d1fcbbfc92580dc90f1a1b60ec91ab04dd45",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-wa5v8/day10/evidence/README.md",
+      "original_git_blob_sha": "37facdd98d935cfaae990684301e29799893c50e",
+      "current_git_blob_sha": "5867a0ccef6c20643899920880e87561711c76aa",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-wa5v8/day10/summary.json",
+      "original_git_blob_sha": "8d02ec82f5c03d1f470249297aff45824237e7b9",
+      "current_git_blob_sha": "b8c6293a1b31c871820d00d617fc03d05685fcee",
+      "disposition": "derived_reference_alignment_and_prior_pins"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/README.md",
+      "original_git_blob_sha": "259d01e1465060cc52ec6e6746ddb158ffa9ed05",
+      "current_git_blob_sha": "35699185e3b2284ffcfacc3d2b73eba9cf5c35f5",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/evidence/README.md",
+      "original_git_blob_sha": "658dcc22d596281e61adc404cfd1c51f25bd6d12",
+      "current_git_blob_sha": "e6e3cb09de6df3e684fe06def111c03b172c1450",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-wa5v8/day11/summary.json",
+      "original_git_blob_sha": "658f5a224936a3a31ab10aef3b3740c85fb371d2",
+      "current_git_blob_sha": "a2af226db9e2ef50420422cc25b340359b8807c1",
+      "disposition": "derived_reference_alignment_and_prior_pins"
+    },
+    {
+      "path": "studies/osf-wa5v8/day3/README.md",
+      "original_git_blob_sha": "7e447ceedaf9e914d8a5980223e2806c26adc75d",
+      "current_git_blob_sha": "10793a8d787a171df6db2fbe6dbadcc6b71e170e",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-wa5v8/day3/evidence/README.md",
+      "original_git_blob_sha": "a271d514aa998d20f3cf6b109a6501c3bd67065e",
+      "current_git_blob_sha": "4dae7bd47b33e267c2843f7c6ceeb2f23cdf4bd9",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-wa5v8/day3/summary.json",
+      "original_git_blob_sha": "dc823ca7a5664be4a4f00e04f78abc8d9c5ddd8d",
+      "current_git_blob_sha": "a8d66f06d42d637a8423f6812239547d54230680",
+      "disposition": "derived_reference_alignment_and_prior_pins"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/README.md",
+      "original_git_blob_sha": "b899812c3dcd69afe8cb13defa22de9ec5551e4a",
+      "current_git_blob_sha": "3df866f7f8412f4363d3962868022e70a49ba48a",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-wa5v8/day5/summary.json",
+      "original_git_blob_sha": "36d26ad6407fe041d251711c59dfa667baf688d6",
+      "current_git_blob_sha": "0b8afce1dc3280129b94914bd6f7e0e38ac20f6e",
+      "disposition": "derived_reference_alignment_and_prior_pins"
+    },
+    {
+      "path": "studies/osf-wa5v8/day6/README.md",
+      "original_git_blob_sha": "803fb4a720049facc726694c49e3d27d7081e7a0",
+      "current_git_blob_sha": "3ccf183ae0c827fc2d33c9192080011a34dcbeb7",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-wa5v8/day6/summary.json",
+      "original_git_blob_sha": "1e3274bf19207f7e6ce16c4f12928ac326dca699",
+      "current_git_blob_sha": "318e9ca74119b15bd006f8a9c107c2b302287e19",
+      "disposition": "derived_reference_alignment_and_prior_pins"
+    },
+    {
+      "path": "studies/osf-wa5v8/day7/README.md",
+      "original_git_blob_sha": "6a7cddc276f5f55f96f17a5e58c44974c2a5c503",
+      "current_git_blob_sha": "375628152066aa6fbc581a84f9314d23adb93bb3",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-wa5v8/day7/summary.json",
+      "original_git_blob_sha": "bf272a2a106e0df3d198958b837b5a2b4143319b",
+      "current_git_blob_sha": "9ff9864095a2e37187639918ea92550a22677226",
+      "disposition": "derived_reference_alignment_and_prior_pins"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/README.md",
+      "original_git_blob_sha": "577fe29df2bb31f317dd88f375c45c5af6a27a51",
+      "current_git_blob_sha": "59f17a308f38e23817d624abf3682aa216cab2c4",
+      "disposition": "navigation_locator_only_or_governance_note"
+    },
+    {
+      "path": "studies/osf-wa5v8/day8/summary.json",
+      "original_git_blob_sha": "5161a1ae78da7f6548524147f6a1dbbd0f0ffd3e",
+      "current_git_blob_sha": "d4c551be31cbea98f1cdafeaf204edb14dcfb08b",
+      "disposition": "derived_reference_alignment_and_prior_pins"
+    },
+    {
+      "path": "tests/test_repository_text_integrity.py",
+      "original_git_blob_sha": "6df27bd4f720ade844e06c5afd0998af853bd1cf",
+      "current_git_blob_sha": "1f92f52978b4822e2aaa053f778cdf7379727c0c",
+      "disposition": "exact_historical_locator_compatibility_with_tests"
+    },
+    {
+      "path": "tools/check_repository_text_integrity.py",
+      "original_git_blob_sha": "93be69d964d385b5015aed72576ee3e45d9af5c9",
+      "current_git_blob_sha": "985d8f9934c7795f5f23e9819d8b1e1f15733275",
+      "disposition": "exact_historical_locator_compatibility_with_tests"
+    }
+  ],
+  "historical_locator_policy": {
+    "original_source_paths": "Historical source paths and bytes resolve via source_main or exact old_path/new_path mappings. No backdating or scientific reclassification.",
+    "exact_preserved_original_report": {
+      "path": "studies/osf-vshwk/capture-gaps/2026-11-26-pst-01/original-report.md",
+      "git_blob_sha": "c8db689eb3dceade411f2f4ae305580e5f0747e5",
+      "legacy_target": "studies/startup-gate-review-2026-11-26.json",
+      "current_target": "studies/governance/startup-gate-review-2026-11-26.json",
+      "target_git_blob_sha": "dae4d3395ec63e63b8b7e7cdb2e29fc44c3a03b4"
+    },
+    "authority_display_correction": {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/README.md",
+      "old": "6afdcc7108de91a0f0cefdc6",
+      "correct": "6afdcc7108de91a0f0cefd6c",
+      "authority_source_path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/precollection-intent.json",
+      "authority_source_blob": "533ea2ff8f5ab6010e68d8bf015fdefd41463379"
+    }
+  },
+  "new_source_acquisition": false,
+  "new_cycles": 0,
+  "new_prospective_cells": 0,
+  "scientific_reclassification": false,
+  "external_writes": false,
+  "source_repository_writes": false,
+  "validation_boundary": "Tree/reference preflight and subsequent PR/main CI; no local Python checker execution. The index and this ledger are excluded from the pre-index tree comparison.",
+  "custody_recovery": {
+    "recorded_at_utc": "2026-12-07T02:33:41.530Z",
+    "first_pr_ci_run_id": 47736076483,
+    "first_pr_ci_job_id": 146356326320,
+    "custody_status": "PARTIAL_UNAVAILABLE_PIN",
+    "reference_counts": {
+      "verified_current": 1560,
+      "verified_pinned": 191,
+      "unavailable": 2,
+      "errors": 0
+    },
+    "unavailable_original_refs_reverified": [
+      {
+        "commit": "55c8b7c6b752e9f7e990ab517c3fafccd2244c55",
+        "path": "studies/osf-wa5v8/day12/evidence/2026-12-05/02-independent-periodic-recheck/README.md",
+        "git_blob_sha": "b13e651f46ed647bd88e184ade8e5267d5b57022"
+      },
+      {
+        "commit": "cb75e47dea33469ea4263005f3c95267f0b14ab9",
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-05-pst-02/evidence/README.md",
+        "git_blob_sha": "6c4471590ce884c0a7e17c1677641a520c07f676"
+      }
+    ],
+    "prior_custody_branch_queries": [
+      {
+        "branch": "evidence-custody-day12-review02-dd44c7a",
+        "result": "HTTP_404_ON_BRANCH_AND_REF_READ"
+      },
+      {
+        "branch": "evidence-custody-day13-review01-33230ea",
+        "result": "HTTP_404_ON_BRANCH_AND_REF_READ"
+      }
+    ],
+    "cause_of_missing_refs": "UNKNOWN; do not infer deletion actor or policy",
+    "retention_strategy": "Preserve original source-head ancestry via explicit additional parents; require normal merge for this governance-only PR rather than squash. Candidate file tree changes only this recovery note and ledger entry relative to prior candidate. No source pin substitutions, validator weakening, raw acquisition change or scientific reclassification.",
+    "original_source_heads": [
+      "dd44c7a22106dcf131b7bdd3a0183105da1fc65b",
+      "33230ea03fad1743368208d237314040d23b789f"
+    ],
+    "final_ci_and_merge_status": "Verify through subsequent actual PR and main CI records; not preclaimed."
+  }
+}

@@ -2,7 +2,7 @@
 
 Both studies formally began research observation on Pacific Day 0 (2026-11-23). The preregistered prospective path is intended best-case alignment, not a prerequisite for formal research observation; actual evidence classes and inclusion rules remain distinct. Retain the fixed Day 0 start in daily presentations, but never treat it as a later cycle's acquisition clock or a schedule declaration. See [shared chronology](../../README.md#independent-study-runtime-and-prospective-eligibility).
 
-**OSF Project / Study Registration pair:** [AUHJF](https://osf.io/auhjf/) / [VSHWK](https://osf.io/vshwk/) · [2026-11-26 pair crosswalk](../../osf-object-pairing-crosswalk-2026-11-26.md)
+**OSF Project / Study Registration pair:** [AUHJF](https://osf.io/auhjf/) / [VSHWK](https://osf.io/vshwk/) · [2026-11-26 pair crosswalk](../../governance/osf-object-pairing-crosswalk-2026-11-26.md)
 
 > **Template only.** This file is not a cycle, observation, endpoint attempt, or research result. Copy the structure into a new cycle directory only after a real precollection decision.
 

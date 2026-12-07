@@ -41,7 +41,7 @@
         "git_blob_sha": "e34655c641caa156fd2efe4643b6a183f3429c26"
       },
       {
-        "path": "studies/startup-gate-review-2026-11-26.json",
+        "path": "studies/governance/startup-gate-review-2026-11-26.json",
         "git_blob_sha": "dae4d3395ec63e63b8b7e7cdb2e29fc44c3a03b4"
       },
       {
@@ -96,7 +96,7 @@
       },
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/README.md",
-        "git_blob_sha": "13191fb47125b7298935c120b13d469103718e09"
+        "git_blob_sha": "88e3985540869549fac77b1b5a737a9849f6f1a5"
       },
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/cycle-summary.json",
@@ -171,12 +171,12 @@
         "git_blob_sha": "09e5cab40eaa76dbb5bd36d11d803ce7d51c9837"
       },
       {
-        "path": "studies/startup-gate-review-2026-11-26.json",
+        "path": "studies/governance/startup-gate-review-2026-11-26.json",
         "git_blob_sha": "dae4d3395ec63e63b8b7e7cdb2e29fc44c3a03b4"
       },
       {
         "path": "studies/osf-vshwk/capture-gaps/2026-11-26-pst-01/README.md",
-        "git_blob_sha": "d3be881877968878a383eb41345eaf3a11245143"
+        "git_blob_sha": "09d53d7c0f790c6f74cd22d2a85a3b2f041f73f3"
       },
       {
         "path": "studies/osf-vshwk/capture-gaps/2026-11-26-pst-01/custody-gap.json",
@@ -221,9 +221,24 @@
         "path": "studies/osf-vshwk/day3/README.md",
         "git_blob_sha": "59ca3ade3059a3d40fd06f576dbb66e3114a21e4",
         "commit": "bb726f1c636f635a7de2eed2394baa16d92e3d11"
+      },
+      {
+        "path": "studies/osf-vshwk/day3/README.md",
+        "git_blob_sha": "38e8c3eb4a5d454ca9535e5ef9a61a4a001d62d6",
+        "commit": "27b8df623d3f66d81b52d3d4bcadff96bcb00ce1"
+      },
+      {
+        "path": "studies/osf-vshwk/day3/summary.json",
+        "git_blob_sha": "e5af7ee13218d297d028105c3d1af1a98f36ae5c",
+        "commit": "27b8df623d3f66d81b52d3d4bcadff96bcb00ce1"
+      },
+      {
+        "path": "studies/osf-vshwk/day3/evidence/README.md",
+        "git_blob_sha": "18c0d6d07350555cc17648f69997facbbf175003",
+        "commit": "27b8df623d3f66d81b52d3d4bcadff96bcb00ce1"
       }
     ],
-    "aligned_at_utc": "2026-12-04T09:45:42.793Z",
+    "aligned_at_utc": "2026-12-07T02:27:41.226Z",
     "source_commit": "a09fc04990c1ef01ef6229c9db05e56646544d77"
   },
   "project_case_count": 1,
@@ -262,7 +277,7 @@
       },
       "report": {
         "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/README.md",
-        "git_blob_sha": "13191fb47125b7298935c120b13d469103718e09"
+        "git_blob_sha": "88e3985540869549fac77b1b5a737a9849f6f1a5"
       },
       "evidence_index": {
         "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/evidence/README.md",
@@ -883,14 +898,14 @@
     }
   ],
   "scoped_gate": {
-    "path": "studies/startup-gate-review-2026-11-26.json",
+    "path": "studies/governance/startup-gate-review-2026-11-26.json",
     "git_blob_sha": "dae4d3395ec63e63b8b7e7cdb2e29fc44c3a03b4"
   },
   "day_interpretation": "Two independent attempt-closed cycles (22/22 each) plus a distinct blocked capture attempt 01 with unknown attempts. Cycle 02: 4 complete, 14 partial, 4 error; 13 direct, 2 found-unverified, 7 unresolved. Cycle 03: 2 complete, 16 partial, 4 error; 9 direct, 5 found-unverified, 8 unresolved. Separate follow-up verifies two known November 25 run IDs, four jobs and two artifact metadata records, plus two exact DataCite DOI representations.",
   "source_inventory": [
     {
       "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/README.md",
-      "git_blob_sha": "13191fb47125b7298935c120b13d469103718e09"
+      "git_blob_sha": "88e3985540869549fac77b1b5a737a9849f6f1a5"
     },
     {
       "path": "studies/osf-vshwk/cycles/cycle-2026-11-26-pst-02/cycle-summary.json",
@@ -1003,12 +1018,12 @@
       "git_blob_sha": "e0570e2e8272f3cc67a45cf09e7798c3b9f583b3"
     },
     {
-      "path": "studies/startup-gate-review-2026-11-26.json",
+      "path": "studies/governance/startup-gate-review-2026-11-26.json",
       "git_blob_sha": "dae4d3395ec63e63b8b7e7cdb2e29fc44c3a03b4"
     },
     {
       "path": "studies/osf-vshwk/capture-gaps/2026-11-26-pst-01/README.md",
-      "git_blob_sha": "d3be881877968878a383eb41345eaf3a11245143"
+      "git_blob_sha": "09d53d7c0f790c6f74cd22d2a85a3b2f041f73f3"
     },
     {
       "path": "studies/osf-vshwk/capture-gaps/2026-11-26-pst-01/custody-gap.json",

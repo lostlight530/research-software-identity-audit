@@ -4,7 +4,7 @@
 
 > Shared research-control, evidence, provenance, and reproducibility infrastructure for two independent OSF-registered prospective longitudinal observational studies.
 
-This repository is the shared operational, evidence, provenance, and reproducibility workspace for two separately governed OSF studies. Each study has one public OSF Project and one separate Study Registration: **two Project records paired with two Study Registration records (2:2)**. Their registrations, research objects, observation contracts, evidence streams, and denominators remain independent. See the [dated OSF Project–Registration pair crosswalk](studies/osf-object-pairing-crosswalk-2026-11-26.md).
+This repository is the shared operational, evidence, provenance, and reproducibility workspace for two separately governed OSF studies. Each study has one public OSF Project and one separate Study Registration: **two Project records paired with two Study Registration records (2:2)**. Their registrations, research objects, observation contracts, evidence streams, and denominators remain independent. See the [dated OSF Project–Registration pair crosswalk](studies/governance/osf-object-pairing-crosswalk-2026-11-26.md).
 
 **Formal research observation start / 正式研究观察启动：Pacific Day 0 — 2026-11-23 (America/Los_Angeles).** Both independent studies formally began observation on this reporting day and remain active. Study 1 began diagnostic observations; Study 2 began its first formal prospective Cycle. The preregistered prospective path is the intended best-case methodological alignment, not a prerequisite for conducting formal research or observations. Eligibility governs inclusion in the original prospective dataset only. Actual diagnostic, partial, failed and unresolved observations remain research records within their evidenced classes; do not retrospectively promote them or invent a schedule. See the [source-linked start and daily calendar](studies/README.md#independent-study-runtime-and-prospective-eligibility).
 
@@ -39,7 +39,7 @@ This is the architecture entrypoint for the shared CONTROL repository. The [docu
 | Check fixed samples and counting rules | [RS01–RS10 manifest](corpus/object-manifest.csv) and [six-layer counting contract](schema/counting-rules.md) |
 | Understand historical versus prospective status | [Initial baseline](baseline/README.md), [operational schedule](schedule/README.md), [prospective raw observation area](observations/raw/README.md) |
 | Review the separate OSF workflow study | [Two-study index](studies/README.md), [Study 2 current contract and cycle ledger](studies/osf-vshwk/README.md) |
-| Distinguish the four OSF scholarly objects | [Two Project / two Study Registration pair crosswalk](studies/osf-object-pairing-crosswalk-2026-11-26.md) |
+| Distinguish the four OSF scholarly objects | [Two Project / two Study Registration pair crosswalk](studies/governance/osf-object-pairing-crosswalk-2026-11-26.md) |
 | Review wa5v8 daily operational materials | [wa5v8 runtime](studies/osf-wa5v8/README.md) |
 | Review historical diagnostic measurements and retained evidence | [Historical diagnostics index](history/diagnostics/README.md), [evidence inventory](history/evidence/README.md), [provenance discipline](provenance/README.md) |
 | Reproduce or review a contribution | [Tools and advisory checks](tools/README.md), [contributing instructions](CONTRIBUTING.md), [open research method](OPEN_RESEARCH.md) |
@@ -82,7 +82,7 @@ For Study 1, a full end-to-end review is the preferred operational path, not an 
 
 ## Research registration
 
-This section documents **Study 1 (Project wa5v8 / Registration 5b329) only**. Study 2 has its own Project AUHJF / Registration VSHWK pair and separate protocol namespace; see the [two-study index](studies/README.md), [OSF pair crosswalk](studies/osf-object-pairing-crosswalk-2026-11-26.md), and [VSHWK current contract](studies/osf-vshwk/README.md).
+This section documents **Study 1 (Project wa5v8 / Registration 5b329) only**. Study 2 has its own Project AUHJF / Registration VSHWK pair and separate protocol namespace; see the [two-study index](studies/README.md), [OSF pair crosswalk](studies/governance/osf-object-pairing-crosswalk-2026-11-26.md), and [VSHWK current contract](studies/osf-vshwk/README.md).
 
 **OSF Preregistration**
 
@@ -981,4 +981,4 @@ The [superseded expanded historical navigation](https://github.com/lostlight530/
 
 ## Second independently preregistered workflow study (separate contract)
 
-The same shared CONTROL repository also holds the separate **Study 2 pair — OSF Project AUHJF / Study Registration VSHWK** — and its [WorkflowHub Project 490 study custody](studies/osf-vshwk/README.md) in the `studies/osf-vshwk/` namespace. See the [2 × 2 OSF object crosswalk](studies/osf-object-pairing-crosswalk-2026-11-26.md). Its approved amended case (2332/2334; eight project-level and sixteen nested lineage-level bundles per complete cycle) is **not part of the fixed RS01–RS10 / six-layer / 60-unit 5b329 design**. All other ten source repositories are read-only research subjects; see the [two-study boundary](studies/README.md).
+The same shared CONTROL repository also holds the separate **Study 2 pair — OSF Project AUHJF / Study Registration VSHWK** — and its [WorkflowHub Project 490 study custody](studies/osf-vshwk/README.md) in the `studies/osf-vshwk/` namespace. See the [2 × 2 OSF object crosswalk](studies/governance/osf-object-pairing-crosswalk-2026-11-26.md). Its approved amended case (2332/2334; eight project-level and sixteen nested lineage-level bundles per complete cycle) is **not part of the fixed RS01–RS10 / six-layer / 60-unit 5b329 design**. All other ten source repositories are read-only research subjects; see the [two-study boundary](studies/README.md).

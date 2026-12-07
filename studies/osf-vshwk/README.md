@@ -2,13 +2,13 @@
 
 ## Project and registration identity
 
-This is **Pair 2** in the [2026-11-26 OSF Project–Registration crosswalk](../osf-object-pairing-crosswalk-2026-11-26.md): one public Project and one distinct Study Registration, not two study units. **Daily research template:** [daily-research-template.md](daily-research-template.md), which separates minimal trigger surveillance from initiating a full 22-endpoint cycle.
+This is **Pair 2** in the [2026-11-26 OSF Project–Registration crosswalk](../governance/osf-object-pairing-crosswalk-2026-11-26.md): one public Project and one distinct Study Registration, not two study units. **Daily research template:** [daily-research-template.md](daily-research-template.md), which separates minimal trigger surveillance from initiating a full 22-endpoint cycle.
 
 - **Public Project:** [OSF AUHJF](https://osf.io/auhjf/overview) · Project DOI [10.17605/OSF.IO/AUHJF](https://doi.org/10.17605/OSF.IO/AUHJF) · DataCite Work type `Project` (DOI registered 2026-11-12 in the supplied Works listing)
 - **Study Registration:** [OSF VSHWK](https://osf.io/vshwk/overview) · Registration DOI [10.17605/OSF.IO/VSHWK](https://doi.org/10.17605/OSF.IO/VSHWK) · DataCite Work type `Study Registration` (DOI registered 2026-11-12 in the supplied Works listing)
 - AUHJF is an entry point only; the OSF overview states that it holds no data or files
 - The owner-confirmed AUHJF Project Description is mirrored **verbatim** in [public-project-description.md](public-project-description.md)
-- That preserved OSF Project Description snapshot retains its stated historical focal case (WorkflowHub 2347 v2) and three-wave wording. It is project-level text, **not** the current VSHWK protocol authority. The supplied DataCite Commons Work listing separately presents an AUHJF Project DOI description naming Project 490 and lineages 2332 v9 / 2334 v9 while retaining the three-wave phrase. The two descriptions are distinct source representations; their field-level relationship and synchronization time are unknown. Preserve the original OSF text and see the [dated pair/metadata crosswalk](../osf-object-pairing-crosswalk-2026-11-26.md).
+- That preserved OSF Project Description snapshot retains its stated historical focal case (WorkflowHub 2347 v2) and three-wave wording. It is project-level text, **not** the current VSHWK protocol authority. The supplied DataCite Commons Work listing separately presents an AUHJF Project DOI description naming Project 490 and lineages 2332 v9 / 2334 v9 while retaining the three-wave phrase. The two descriptions are distinct source representations; their field-level relationship and synchronization time are unknown. Preserve the original OSF text and see the [dated pair/metadata crosswalk](../governance/osf-object-pairing-crosswalk-2026-11-26.md).
 - **Current protocol authority:** VSHWK approved amendment [Schema Response 6afdcc7108de91a0f0cefd6c](https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/), submitted 2026-11-18T18:58:20.050020Z, `reviews_state=approved`
 - **Retained November 24 registration-page metadata update:** OSF API `date_modified=2026-11-24T12:00:17.626133Z` (2026-11-24 20:00:17.626 Asia/Shanghai); this descriptive metadata update does not replace or amend the approved Schema Response
 - Original VSHWK response `6af56f49221ba1b47e9f7490` and its 2347 v2 framing remain registration history; the approved amendment governs current prospective collection
@@ -94,7 +94,7 @@ The [Day 0–11 retained-record review](#day-0-11-retained-record-review) below 
 
 - [Contract and authority](contract/README.md), [eight-layer scope](contract/endpoint-scope-crosswalk.md), [immutable endpoint manifest v1](contract/endpoints-v1.json).
 - [Canonical cycle ledger](cycles/README.md), [cycle template](cycles/record-template.md), [daily research template](daily-research-template.md), [capture-gap procedure](capture-gaps/README.md).
-- [Historical calendar reconciliation](../operational-day-reconciliation-2026-12-01.json) and [path migration](../day-package-path-migration-2026-12-01.json) preserve original labels and canonical cycle identities. Day 1 remains a custody gap; Day 2 does not replace it. Supplementary attempts are not primary outcomes.
+- [Historical calendar reconciliation](../governance/operational-day-reconciliation-2026-12-01.json) and [path migration](../governance/day-package-path-migration-2026-12-01.json) preserve original labels and canonical cycle identities. Day 1 remains a custody gap; Day 2 does not replace it. Supplementary attempts are not primary outcomes.
 
 <a id="day-0-11-retained-record-review"></a>
 

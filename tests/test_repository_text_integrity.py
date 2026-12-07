@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from tools.check_repository_text_integrity import audit, markdown_targets
+from tools.check_repository_text_integrity import audit, markdown_targets, local_target_exists
 
 
 class RepositoryTextIntegrityTests(unittest.TestCase):
@@ -132,6 +132,17 @@ class RepositoryTextIntegrityTests(unittest.TestCase):
                    "[old map](../provenance/candidate-path-map-2026-10-15.csv)\n")
         result = audit(self.root, [archive + "infrastructure-review-2026-10-10.md", "docs/source.md"])
         self.assertEqual(result["error_count"], 0)
+
+
+    def test_exact_day3_historical_gate_locator(self):
+        source = Path("studies/osf-vshwk/capture-gaps/2026-11-26-pst-01/original-report.md")
+        target = "../../../startup-gate-review-2026-11-26.json"
+        actual_root = Path(__file__).resolve().parents[1]
+        self.assertTrue(local_target_exists(actual_root, source, target))
+        self.write(source.as_posix(), "modified report")
+        self.write("studies/governance/startup-gate-review-2026-11-26.json", "{}")
+        self.assertFalse(local_target_exists(self.root, source, target))
+        self.assertFalse(local_target_exists(actual_root, source.with_name("unrelated.md"), target))
 
 
 if __name__ == "__main__":

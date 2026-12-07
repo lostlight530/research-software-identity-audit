@@ -2,7 +2,7 @@
 
 [OSF Project wa5v8](https://osf.io/wa5v8/) · [Project DOI 10.17605/OSF.IO/WA5V8](https://doi.org/10.17605/OSF.IO/WA5V8) · [Study Registration 5b329](https://osf.io/5b329/) · [Registration DOI 10.17605/OSF.IO/5B329](https://doi.org/10.17605/OSF.IO/5B329)
 
-This is **Pair 1** in the [2026-11-26 OSF Project–Registration crosswalk](../osf-object-pairing-crosswalk-2026-11-26.md). The Project DOI and Registration DOI identify distinct OSF/DataCite records; the registration is the frozen protocol object. **Daily research template:** [daily-research-template.md](daily-research-template.md), which separates release-event eligibility monitoring from a formally eligible 60-unit scheduled observation.
+This is **Pair 1** in the [2026-11-26 OSF Project–Registration crosswalk](../governance/osf-object-pairing-crosswalk-2026-11-26.md). The Project DOI and Registration DOI identify distinct OSF/DataCite records; the registration is the frozen protocol object. **Daily research template:** [daily-research-template.md](daily-research-template.md), which separates release-event eligibility monitoring from a formally eligible 60-unit scheduled observation.
 
 **Formal research observation start: Pacific Day 0 (2026-11-23); active.** The first retained observation is the Day 0 diagnostic; its later relocation is not a new research start. The [source-linked runtime chronology](../README.md#independent-study-runtime-and-prospective-eligibility) distinguishes active research from prospective enrollment. Through the retained Day 0–13 records, zero eligible scheduled prospective cells have been added; first eligible release adjudication and applicable predeclared schedule remain unresolved. This does not downgrade the formal study or reclassify monitoring. The registered path is the intended best-case execution of the original design, not permission to conduct research. Prospective inclusion is a data-classification decision; unresolved timing or a departure from the planned path does not stop diagnostic research, diminish its evidentiary value by definition, or require an artificial trigger selection. Retain actual evidence and classify any methodological departure transparently. Follow the unchanged [schedule boundary](../../schedule/README.md) and daily gate.
 
@@ -16,7 +16,7 @@ First primary acquisition: `2026-11-23T16:13:17.652Z` to `2026-11-23T16:24:26.42
 
 - [Approved November 18 authority crosswalk](day1/contract/osf-approved-revision-2026-11-18.md), [original registration mapping](../../contract/preregistration.md), [fixed corpus](../../corpus/object-manifest.csv), [schedule boundary](../../schedule/README.md) and [frozen baseline](../../baseline/README.md).
 - [Shared operational calendar](../README.md#shared-daily-workspace-calendar) and [daily package format](../../docs/record-path-conventions.md#daily-package-presentation-format-day-0-onward).
-- [Historical monitoring](../../history/diagnostics/README.md) and [evidence](../../history/evidence/README.md); [Day 0 source-era relocation map](path-migration-2026-11-25.json) and [later path migration](../day-package-path-migration-2026-12-01.json) preserve original paths and blobs.
+- [Historical monitoring](../../history/diagnostics/README.md) and [evidence](../../history/evidence/README.md); [Day 0 source-era relocation map](path-migration-2026-11-25.json) and [later path migration](../governance/day-package-path-migration-2026-12-01.json) preserve original paths and blobs.
 
 ## Daily workspace index
 

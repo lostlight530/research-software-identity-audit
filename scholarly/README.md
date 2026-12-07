@@ -19,7 +19,7 @@ Historical dated reviews are now in the [scholarly review archive](../history/do
 - **Study 1 OSF Registration:** https://osf.io/5b329/overview · Registration DOI https://doi.org/10.17605/OSF.IO/5B329
 - **Study 2 OSF Project:** https://osf.io/auhjf/ · Project DOI https://doi.org/10.17605/OSF.IO/AUHJF
 - **Study 2 OSF Registration:** https://osf.io/vshwk/overview · Registration DOI https://doi.org/10.17605/OSF.IO/VSHWK
-- **Two-pair crosswalk:** [OSF Project–Registration mapping and DataCite Commons reconciliation](../studies/osf-object-pairing-crosswalk-2026-11-26.md)
+- **Two-pair crosswalk:** [OSF Project–Registration mapping and DataCite Commons reconciliation](../studies/governance/osf-object-pairing-crosswalk-2026-11-26.md)
 - **Author ORCID:** https://orcid.org/0009-0001-3617-0832
 
 Machine-readable identifier roles and dated representations are recorded in [identifiers.yaml](identifiers.yaml), including the later November 26 release reconciliation recorded as a derived index entry on December 1. Its original October 7 fields remain dated, not current pointers. Human citation guidance is in [CITATION.md](CITATION.md).
@@ -48,7 +48,7 @@ Future releases must preserve this concept/version distinction.
 
 There are **two independent Project–Registration pairs**: wa5v8 / 5b329 for Study 1, and AUHJF / VSHWK for Study 2. Each Project DOI identifies a project-level metadata/materials surface; each Registration DOI identifies the corresponding preregistered study plan and its revision history. The Project and Registration DOIs are not interchangeable.
 
-Project descriptions and DataCite Work descriptions are descriptive metadata, not protocol amendments. For Study 2, the supplied DataCite Commons AUHJF Work description differs from the verbatim OSF Project Description snapshot retained in `studies/osf-vshwk/public-project-description.md`; the field-level relationship and synchronization clock are unknown. The approved VSHWK Schema Response remains protocol authority. See the [dated pair crosswalk](../studies/osf-object-pairing-crosswalk-2026-11-26.md).
+Project descriptions and DataCite Work descriptions are descriptive metadata, not protocol amendments. For Study 2, the supplied DataCite Commons AUHJF Work description differs from the verbatim OSF Project Description snapshot retained in `studies/osf-vshwk/public-project-description.md`; the field-level relationship and synchronization clock are unknown. The approved VSHWK Schema Response remains protocol authority. See the [dated pair crosswalk](../studies/governance/osf-object-pairing-crosswalk-2026-11-26.md).
 
 **External platform lifecycle notice (not an OSF contract update):** [OSF's Projects-transition guidance](https://help.osf.io/article/727-osf-projects-transition) announces that existing OSF Projects will become read-only on **2027-02-19**; its [registration-specific guidance](https://help.osf.io/article/770-registrations) explicitly states that registrations/preregistrations continue unaffected. This is future provider policy, **not** a witnessed change to this project's October 2026 status. The GitHub research runtime and Zenodo archives remain separate operating and citation surfaces. Verify provider policy again before future workflow changes.
 
