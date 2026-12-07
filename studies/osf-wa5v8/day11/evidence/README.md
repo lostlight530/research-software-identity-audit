@@ -18,8 +18,8 @@
 - [studies/osf-wa5v8/day11/monitoring/2026-12-05/02-independent-periodic-recheck/README.md](../monitoring/2026-12-05/02-independent-periodic-recheck/README.md)
 - [studies/osf-wa5v8/day11/monitoring/2026-12-05/02-independent-periodic-recheck/record.json](../monitoring/2026-12-05/02-independent-periodic-recheck/record.json)
 
-- [studies/day11-execution-reconciliation-2026-12-05.md](../../../day11-execution-reconciliation-2026-12-05.md)
-- [studies/day11-execution-reconciliation-2026-12-05.json](../../../day11-execution-reconciliation-2026-12-05.json)
+- [studies/governance/day11-execution-reconciliation-2026-12-05.md](../../../governance/day11-execution-reconciliation-2026-12-05.md)
+- [studies/governance/day11-execution-reconciliation-2026-12-05.json](../../../governance/day11-execution-reconciliation-2026-12-05.json)
 
 ## Scope and limitations
 

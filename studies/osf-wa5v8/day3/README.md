@@ -19,7 +19,7 @@ Independent [Day 3 diagnostic](monitoring/2026-11-26/01-periodic-identity-infras
 
 ### Earlier same-date gate
 
-The [November 26 startup gate](../../startup-gate-review-2026-11-26.json) belongs to Day 3 navigation under the [shared calendar](../../README.md#shared-daily-workspace-calendar). Its original classification is retained; it is not a second full diagnostic or a scheduled observation.
+The [November 26 startup gate](../../governance/startup-gate-review-2026-11-26.json) belongs to Day 3 navigation under the [shared calendar](../../README.md#shared-daily-workspace-calendar). Its original classification is retained; it is not a second full diagnostic or a scheduled observation.
 
 ## Evidence and provenance
 

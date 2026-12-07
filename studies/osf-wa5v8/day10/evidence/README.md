@@ -2,7 +2,7 @@
 
 ## Retained records
 
-- [studies/day10-custody-reconciliation-2026-12-04.md](../../../day10-custody-reconciliation-2026-12-04.md) — blob `fbccfef7752773f5f1e5747a2afb563efb476491`
+- [studies/governance/day10-custody-reconciliation-2026-12-04.md](../../../governance/day10-custody-reconciliation-2026-12-04.md) — blob `1c3b33ed28fc7256cd7045eddf3c37a11ba001b1`
 - [studies/osf-wa5v8/day8/summary.json](../../day8/summary.json) — blob `0fd63e7889d00d51f42bca3a17b113c3b661d772`
 - [studies/osf-wa5v8/day11/summary.json](../../day11/summary.json) — blob `47e051e292a7b136cafcb064479ba8fd2aeea918`
 

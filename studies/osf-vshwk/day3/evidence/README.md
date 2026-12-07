@@ -30,7 +30,7 @@
 - [osf-vshwk/cycles/cycle-2026-11-26-pst-03/evidence/registry-archive-attempts.jsonl](../../cycles/cycle-2026-11-26-pst-03/evidence/registry-archive-attempts.jsonl)
 - [osf-vshwk/cycles/cycle-2026-11-26-pst-03/evidence/workflow-followup.jsonl](../../cycles/cycle-2026-11-26-pst-03/evidence/workflow-followup.jsonl)
 - [osf-vshwk/cycles/cycle-2026-11-26-pst-03/precollection-intent.json](../../cycles/cycle-2026-11-26-pst-03/precollection-intent.json)
-- [startup-gate-review-2026-11-26.json](../../../startup-gate-review-2026-11-26.json)
+- [startup-gate-review-2026-11-26.json](../../../governance/startup-gate-review-2026-11-26.json)
 - [osf-vshwk/capture-gaps/2026-11-26-pst-01/README.md](../../capture-gaps/2026-11-26-pst-01/README.md)
 - [osf-vshwk/capture-gaps/2026-11-26-pst-01/custody-gap.json](../../capture-gaps/2026-11-26-pst-01/custody-gap.json)
 - [osf-vshwk/capture-gaps/2026-11-26-pst-01/original-report.md](../../capture-gaps/2026-11-26-pst-01/original-report.md)

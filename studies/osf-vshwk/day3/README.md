@@ -19,7 +19,7 @@ Owner-requested independent [cycle 03](../cycles/cycle-2026-11-26-pst-03/README.
 
 ### Earlier same-date records
 
-The [startup gate](../../startup-gate-review-2026-11-26.json), [capture gap 01](../capture-gaps/2026-11-26-pst-01/README.md) (unknown attempts; not a validated cycle), and [independent cycle 02](../cycles/cycle-2026-11-26-pst-02/README.md) share the Day 3 Pacific reporting date. The [shared calendar](../../README.md#shared-daily-workspace-calendar) indexes them here without changing their original labels, clocks or dispositions. Cycle 03 remains independent.
+The [startup gate](../../governance/startup-gate-review-2026-11-26.json), [capture gap 01](../capture-gaps/2026-11-26-pst-01/README.md) (unknown attempts; not a validated cycle), and [independent cycle 02](../cycles/cycle-2026-11-26-pst-02/README.md) share the Day 3 Pacific reporting date. The [shared calendar](../../README.md#shared-daily-workspace-calendar) indexes them here without changing their original labels, clocks or dispositions. Cycle 03 remains independent.
 
 ### Primary endpoint accounting (retained source clocks)
 

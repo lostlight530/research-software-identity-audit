@@ -2,7 +2,7 @@
 
 **Disposition:** `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS`.
 
-This is a separately initiated review, not a repair of [attempt 01](../../capture-gaps/2026-11-26-pst-01/README.md). The original attempt count remains unknown. See [precollection intent](precollection-intent.json), [startup gate review](../../../startup-gate-review-2026-11-26.json), and the immutable manifest v1. The last documented approved VSHWK response is `6afdcc7108de91a0f0cefdc6`; a fresh exhaustive revision-list check is unavailable. No operational task-day number is assigned.
+This is a separately initiated review, not a repair of [attempt 01](../../capture-gaps/2026-11-26-pst-01/README.md). The original attempt count remains unknown. See [precollection intent](precollection-intent.json), [startup gate review](../../../governance/startup-gate-review-2026-11-26.json), and the immutable manifest v1. The last documented approved VSHWK response is `6afdcc7108de91a0f0cefdc6`; a fresh exhaustive revision-list check is unavailable. No operational task-day number is assigned.
 
 ## Acquisition and counting
 
