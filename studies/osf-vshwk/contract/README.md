@@ -1,6 +1,6 @@
 # Study 2 contract — OSF Project AUHJF / Study Registration VSHWK
 
-**OSF object pair:** Project [AUHJF](https://osf.io/auhjf/) · Project DOI [10.17605/OSF.IO/AUHJF](https://doi.org/10.17605/OSF.IO/AUHJF) ↔ Study Registration [VSHWK](https://osf.io/vshwk/) · Registration DOI [10.17605/OSF.IO/VSHWK](https://doi.org/10.17605/OSF.IO/VSHWK). See the [2026-11-26 pair and DataCite metadata crosswalk](../../osf-object-pairing-crosswalk-2026-11-26.md). These are two distinct OSF/DataCite records for one study; the registration's approved Schema Response remains protocol authority.
+**OSF object pair:** Project [AUHJF](https://osf.io/auhjf/) · Project DOI [10.17605/OSF.IO/AUHJF](https://doi.org/10.17605/OSF.IO/AUHJF) ↔ Study Registration [VSHWK](https://osf.io/vshwk/) · Registration DOI [10.17605/OSF.IO/VSHWK](https://doi.org/10.17605/OSF.IO/VSHWK). See the [2026-11-26 pair and DataCite metadata crosswalk](../../governance/osf-object-pairing-crosswalk-2026-11-26.md). These are two distinct OSF/DataCite records for one study; the registration's approved Schema Response remains protocol authority.
 
 ## Authority precedence
 

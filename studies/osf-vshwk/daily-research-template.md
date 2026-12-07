@@ -7,7 +7,7 @@
 - **OSF Project:** [AUHJF](https://osf.io/auhjf/) · Project DOI [10.17605/OSF.IO/AUHJF](https://doi.org/10.17605/OSF.IO/AUHJF)
 - **OSF Study Registration:** [VSHWK](https://osf.io/vshwk/) · Registration DOI [10.17605/OSF.IO/VSHWK](https://doi.org/10.17605/OSF.IO/VSHWK)
 - **Current approved authority:** Schema Response [6afdcc7108de91a0f0cefd6c](https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/)
-- **Project / Registration pair:** [2026-11-26 OSF object crosswalk](../osf-object-pairing-crosswalk-2026-11-26.md)
+- **Project / Registration pair:** [2026-11-26 OSF object crosswalk](../governance/osf-object-pairing-crosswalk-2026-11-26.md)
 - **Study contract:** [contract/README.md](contract/README.md)
 - **Immutable endpoint manifest:** [contract/endpoints-v1.json](contract/endpoints-v1.json)
 - **Cycle record template:** [cycles/record-template.md](cycles/record-template.md)

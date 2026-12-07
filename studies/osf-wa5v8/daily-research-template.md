@@ -11,7 +11,7 @@
 - **Schedule authority and current representation:** [schedule/README.md](../../schedule/README.md)
 - **Fixed corpus:** [corpus/object-manifest.csv](../../corpus/object-manifest.csv)
 - **Layer / platform mapping:** [schema/infrastructure-layers.yaml](../../schema/infrastructure-layers.yaml) and [schema/platforms.yaml](../../schema/platforms.yaml)
-- **Object-pair register:** [2026-11-26 OSF Project–Registration crosswalk](../osf-object-pairing-crosswalk-2026-11-26.md)
+- **Object-pair register:** [2026-11-26 OSF Project–Registration crosswalk](../governance/osf-object-pairing-crosswalk-2026-11-26.md)
 
 ## 2. Daily gate — monitoring is not a prospective timepoint
 

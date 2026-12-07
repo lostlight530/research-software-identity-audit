@@ -10,7 +10,7 @@ Jiang, X. (2026). _Longitudinal Audit of Research Software Identity Propagation 
 **Study 2 — Open research workflow identity**  
 Jiang, X. (2026). _Longitudinal Audit of an Open Research Workflow Across Scholarly Infrastructures_. OSF Study Registration. https://doi.org/10.17605/OSF.IO/VSHWK
 
-Each Registration DOI identifies its own **preregistered study contract**, not the GitHub software runtime or its associated Project DOI. The current approved protocol authorities remain the respective OSF Schema Responses. The two Project–Registration pairs are indexed in the [2026-11-26 crosswalk](../studies/osf-object-pairing-crosswalk-2026-11-26.md).
+Each Registration DOI identifies its own **preregistered study contract**, not the GitHub software runtime or its associated Project DOI. The current approved protocol authorities remain the respective OSF Schema Responses. The two Project–Registration pairs are indexed in the [2026-11-26 crosswalk](../studies/governance/osf-object-pairing-crosswalk-2026-11-26.md).
 
 ## Associated OSF Project records — distinct from Study Registrations
 
@@ -91,7 +91,7 @@ The OSF preregistration DOI still refers to the frozen study design; no RS11, qu
 
 The live main-branch `CITATION.cff` and `codemeta.json` describe the shared CONTROL repository as supporting both OSF study pairs. As inspected on December 1, CFF explicitly lists both Study Registration DOIs, while CodeMeta uses the software concept DOI as its identifier and describes the two studies in prose. The two formats need not carry identical fields. This is a **current-main metadata clarification after the October 31, 2026 archived release**. It does not rewrite the October 31 Git tag or its Zenodo version archive; that immutable archived package is not retroactively claimed to contain the later VSHWK registration DOI or this two-pair description.
 
-No new GitHub Release or Zenodo version DOI is created by this update. Cite the exact archive when referring to the October 31 software version, and cite the OSF Project / Study Registration DOI appropriate to the scholarly object being discussed. The four-object mapping and DataCite source-fidelity limits are recorded in the [2026-11-26 OSF pair crosswalk](../studies/osf-object-pairing-crosswalk-2026-11-26.md).
+No new GitHub Release or Zenodo version DOI is created by this update. Cite the exact archive when referring to the October 31 software version, and cite the OSF Project / Study Registration DOI appropriate to the scholarly object being discussed. The four-object mapping and DataCite source-fidelity limits are recorded in the [2026-11-26 OSF pair crosswalk](../studies/governance/osf-object-pairing-crosswalk-2026-11-26.md).
 
 ## 2026-11-26 — sixth CONTROL release identity reconciliation (Day 3)
 

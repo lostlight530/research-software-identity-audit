@@ -2,7 +2,7 @@
 
 **Formal research observation start: Pacific Day 0 (2026-11-23).** The first retained primary Cycle began on that reporting date at `2026-11-24T07:07:37.297Z` UTC. The prescribed prospective cycle path is intended methodological alignment, not a prerequisite for formal research. Later cycles and their actual clocks remain independent.
 
-**OSF Project / Study Registration pair:** [AUHJF](https://osf.io/auhjf/) / [VSHWK](https://osf.io/vshwk/) · [2026-11-26 pair crosswalk](../../osf-object-pairing-crosswalk-2026-11-26.md)
+**OSF Project / Study Registration pair:** [AUHJF](https://osf.io/auhjf/) / [VSHWK](https://osf.io/vshwk/) · [2026-11-26 pair crosswalk](../../governance/osf-object-pairing-crosswalk-2026-11-26.md)
 
 **Study:** OSF VSHWK  
 **Current case:** WorkflowHub Project 490  
@@ -13,7 +13,7 @@
 
 The approved protocol does **not** prescribe a fixed daily schedule, calendar interval, predetermined wave count, or fixed end date. Each cycle is initiated by a relevant public-infrastructure event or a documented full-scope research review. Its reason and manifest version must be recorded before acquisition begins.
 
-A reporting-day label is not an acquisition timestamp. The [shared operational calendar](../../README.md#shared-daily-workspace-calendar) derives Day N automatically from the declared Pacific reporting date, without daily owner reassignment. The date label is navigation only; the daily workspaces contain substantive derived comparisons and evidence references. The [2026-12-01 reconciliation](../../operational-day-reconciliation-2026-12-01.json) maps original unassigned records to their reporting-day indexes without rewriting cycle evidence. Retain actual source clocks in UTC and Asia/Shanghai; use America/Los_Angeles only as a reporting-day label. Never backdate a cycle or inherit a previous run's source state.
+A reporting-day label is not an acquisition timestamp. The [shared operational calendar](../../README.md#shared-daily-workspace-calendar) derives Day N automatically from the declared Pacific reporting date, without daily owner reassignment. The date label is navigation only; the daily workspaces contain substantive derived comparisons and evidence references. The [2026-12-01 reconciliation](../../governance/operational-day-reconciliation-2026-12-01.json) maps original unassigned records to their reporting-day indexes without rewriting cycle evidence. Retain actual source clocks in UTC and Asia/Shanghai; use America/Los_Angeles only as a reporting-day label. Never backdate a cycle or inherit a previous run's source state.
 
 ## Cycle accounting
 
@@ -58,12 +58,12 @@ The November 23 Pacific cycle was acquired on November 24 UTC/Asia-Shanghai. The
 
 ## Historical task-day label correction — 2026-11-25
 
-The owner-confirmed recovery review and PR #148 remained part of the earlier Day 1 task, despite the November 25 Pacific date. The [original append-only correction](corrections/task-day-label-correction-2026-11-25.json) preserves the original owner clarification and access limitation; the [later calendar reconciliation](../../operational-day-reconciliation-2026-12-01.json) supersedes only folder attribution, not source labels, unknown acquisition clocks or original history.
+The owner-confirmed recovery review and PR #148 remained part of the earlier Day 1 task, despite the November 25 Pacific date. The [original append-only correction](corrections/task-day-label-correction-2026-11-25.json) preserves the original owner clarification and access limitation; the [later calendar reconciliation](../../governance/operational-day-reconciliation-2026-12-01.json) supersedes only folder attribution, not source labels, unknown acquisition clocks or original history.
 
 ## Separate scoped gates and capture gaps
 
-- [November 26 startup gate](../../startup-gate-review-2026-11-26.json) and [blocked capture attempt 01](../capture-gaps/2026-11-26-pst-01/README.md): unknown attempt count; not a validated cycle. Separately initiated cycles 02 and 03 retain their own attempts.
-- [November 29 continuation gate](../day6/gate-review-2026-11-29-pst-02.json): no new cycle initiated. [Path migration](../../day-package-path-migration-2026-12-01.json) preserves original receipt bytes.
+- [November 26 startup gate](../../governance/startup-gate-review-2026-11-26.json) and [blocked capture attempt 01](../capture-gaps/2026-11-26-pst-01/README.md): unknown attempt count; not a validated cycle. Separately initiated cycles 02 and 03 retain their own attempts.
+- [November 29 continuation gate](../day6/gate-review-2026-11-29-pst-02.json): no new cycle initiated. [Path migration](../../governance/day-package-path-migration-2026-12-01.json) preserves original receipt bytes.
 - [Capture-gap procedure](../capture-gaps/README.md) governs any future interrupted custody; preserve known and unknown attempt accounting.
 
 ## Derived reference correction — 2026-12-03
