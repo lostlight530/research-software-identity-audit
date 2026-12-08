@@ -28,7 +28,7 @@
         }
       ]
     },
-    "limitations": "Changed transport visibility relative to Day 14 does not establish provider-side change; no supplementary artifact replay or independent relationship beyond current repository links",
+    "limitations": "The two version-specific DOI joins do not reclassify the primary endpoint rows. OpenAlex confirms the DOI field, not the version locator. Changed retrieval relative to Day 14 does not establish a provider-side change. Registered-source equivalence, archive equivalence and artifact replay remain unverified",
     "acquisition": {
       "original_review_count": 1,
       "new_acquisition_by_alignment": false,
@@ -55,7 +55,7 @@
     "source_inventory": [
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-08-pst-01/README.md",
-        "git_blob_sha": "e17d435397dcbe7b500f34ef40362843ccccac77"
+        "git_blob_sha": "4d10ac46704afaef3c560f49a43b38a247f52944"
       },
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-08-pst-01/cycle-summary.json",
@@ -105,7 +105,7 @@
   "source_inventory": [
     {
       "path": "studies/osf-vshwk/cycles/cycle-2026-12-08-pst-01/README.md",
-      "git_blob_sha": "e17d435397dcbe7b500f34ef40362843ccccac77"
+      "git_blob_sha": "4d10ac46704afaef3c560f49a43b38a247f52944"
     },
     {
       "path": "studies/osf-vshwk/cycles/cycle-2026-12-08-pst-01/cycle-summary.json",

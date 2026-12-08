@@ -20,6 +20,6 @@ UTC 2026-12-08T23:24:26.187Z–2026-12-08T23:25:19.151Z; Asia/Shanghai 2026-12-0
 
 ## Limitations and disposition
 
-Changed transport visibility relative to Day 14 does not establish provider-side change; no supplementary artifact replay or independent relationship beyond current repository links
+The two version-specific DOI joins do not reclassify the primary endpoint rows. OpenAlex confirms the DOI field, not the version locator. Changed retrieval relative to Day 14 does not establish a provider-side change. Registered-source equivalence, archive equivalence and artifact replay remain unverified See the [canonical cycle](../cycles/cycle-2026-12-08-pst-01/README.md) for the exact comparisons
 
 CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS

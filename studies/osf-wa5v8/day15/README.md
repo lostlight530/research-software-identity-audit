@@ -14,6 +14,8 @@ RS01–RS10 only. CONTROL is not RS11. Separate diagnostic and infrastructure sc
 
 Diagnostic is compared on exact release fields. The separate infrastructure review attempted 34 supplementary locators and four institutional threads
 
+[Separate infrastructure check](evidence/2026-12-08/01-periodic-recheck/README.md): 76 initial requests and 24 GitHub follow-ups. The follow-ups recovered 18 repository projections and four institutional threads; two supplementary locators remained unresolved. These outcomes are not added to either study
+
 ## Evidence and provenance
 
 UTC 2026-12-08T23:25:33.720Z–2026-12-08T23:27:21.511Z; Asia/Shanghai 2026-12-09T07:25:33.720+08:00–2026-12-09T07:27:21.511+08:00

@@ -6,7 +6,7 @@ Explicit independent review of Project 490 and its two v9 lineages. UTC 2026-12-
 
 22 primary attempts: RESPONSE_PARTIAL 20, ENDPOINT_ERROR 2; relationships: VERIFIED_DIRECT_LINK 2, UNRESOLVED 20. The two current commit links are not registered-v9 equivalence. HTTP or parsing failure is not global absence
 
-Separate derived check: both v9 records agree across WorkflowHub, DataCite, DOI resolution and OpenAlex on their exact DOI and version locator. The two most recent named Actions runs use different heads from the frozen registered revisions; the run readback verifies neither release equivalence nor artifact contents
+WorkflowHub and DOI resolution returned each exact v9 record; DataCite returned the matching DOI and version-specific WorkflowHub URL. OpenAlex agreed on the DOI and returned a separate work ID, not a version URL. An independent replay against the retained rows accepted both exact joins and rejected both swapped OpenAlex records. These scoped joins do not reclassify primary endpoint outcomes or establish registered-commit, archive or artifact equivalence. The two named Actions runs used different heads from the registered revisions
 
 20 canonical cycles / 440 known rows; retrieval: RESPONSE_COMPLETE 36, RESPONSE_PARTIAL 317, ENDPOINT_ERROR 87; relationships: VERIFIED_DIRECT_LINK 87, RECORD_FOUND_LINK_UNVERIFIED 74, NOT_ASSESSED 13, UNRESOLVED 266. Historical custody gaps remain unknown
 
