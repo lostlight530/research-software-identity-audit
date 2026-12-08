@@ -1,0 +1,319 @@
+{
+  "record_class": "BOUNDED_INFRASTRUCTURE_MONITORING",
+  "study": "OSF_5B329",
+  "task_day": "DAY_15",
+  "counts_are_not_study_units": true,
+  "capture_window_utc": [
+    "2026-12-08T23:25:33.720Z",
+    "2026-12-08T23:27:21.511Z"
+  ],
+  "primary_partitions": {
+    "CORE_REPRESENTATIVE": {
+      "attempts": 6,
+      "status": {
+        "RESPONSE_PARTIAL": 6
+      }
+    },
+    "INSTITUTIONAL_INTERACTION": {
+      "attempts": 4,
+      "status": {
+        "ACCESS_BLOCKED": 4
+      }
+    },
+    "OPEN_PR_INDEX": {
+      "attempts": 11,
+      "status": {
+        "RESPONSE_PARTIAL": 5,
+        "ACCESS_BLOCKED": 6
+      }
+    },
+    "RELEASE_GATE": {
+      "attempts": 10,
+      "status": {
+        "RESPONSE_PARTIAL": 4,
+        "ACCESS_BLOCKED": 6
+      }
+    },
+    "REPOSITORY_HEAD": {
+      "attempts": 11,
+      "status": {
+        "RESPONSE_PARTIAL": 5,
+        "ACCESS_BLOCKED": 6
+      }
+    },
+    "SUPPLEMENTARY_SURFACE": {
+      "attempts": 34,
+      "status": {
+        "RESPONSE_PARTIAL": 26,
+        "ACCESS_BLOCKED": 5,
+        "ENDPOINT_ERROR": 1,
+        "NOT_FOUND_AT_QUERIED_ENDPOINT": 2
+      }
+    }
+  },
+  "connector_followup_count": 24,
+  "institutional_threads": [
+    {
+      "url": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1870",
+      "status": "CONNECTOR_CONTENT_RETURNED",
+      "common_fields": [
+        "closed_at",
+        "html_url",
+        "number",
+        "state",
+        "state_reason",
+        "title",
+        "updated_at"
+      ],
+      "changes": {}
+    },
+    {
+      "url": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1871",
+      "status": "CONNECTOR_CONTENT_RETURNED",
+      "common_fields": [
+        "closed_at",
+        "html_url",
+        "number",
+        "state",
+        "state_reason",
+        "title",
+        "updated_at"
+      ],
+      "changes": {}
+    },
+    {
+      "url": "https://api.github.com/repos/rseng/software/pulls/498",
+      "status": "CONNECTOR_CONTENT_RETURNED",
+      "common_fields": [
+        "closed_at",
+        "html_url",
+        "merged",
+        "merged_at",
+        "number",
+        "state",
+        "title",
+        "updated_at"
+      ],
+      "changes": {}
+    },
+    {
+      "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/pulls/261",
+      "status": "CONNECTOR_CONTENT_RETURNED",
+      "common_fields": [
+        "closed_at",
+        "html_url",
+        "merged",
+        "merged_at",
+        "number",
+        "state",
+        "title",
+        "updated_at"
+      ],
+      "changes": {}
+    }
+  ],
+  "evidence_ledgers": [
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-01.jsonl",
+      "git_blob_sha": "b4030c35346e8271a2f46c9c6c14f1d18caef660",
+      "rows": 10,
+      "reachable_checkpoint_commit": "b57d499d0f5d2431d9ebc79c30da2dfeaa47cd37"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-02.jsonl",
+      "git_blob_sha": "135b0e9002bff1861d4c26f3c99779a79051928d",
+      "rows": 10,
+      "reachable_checkpoint_commit": "73ef5704ad9f6be810f6f3c17f6ac35ba387fe3d"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-03.jsonl",
+      "git_blob_sha": "6a7692e78a79cb35f78cc338c2a2db25d17cee06",
+      "rows": 10,
+      "reachable_checkpoint_commit": "b6d592172363fe3c279b3bf5d1688df3b283515e"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-04.jsonl",
+      "git_blob_sha": "d1f1b94e5890836dd68c0c384b6dc160d81d0e3b",
+      "rows": 10,
+      "reachable_checkpoint_commit": "dabbc8134c13dce701fd4662ab521ed08caecd89"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-05.jsonl",
+      "git_blob_sha": "1e51c6804187bbfd3e2a690d355820c1d282f3ed",
+      "rows": 10,
+      "reachable_checkpoint_commit": "6b8aeb8ef4b1aaea9594c878e461257a47f528e6"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-06.jsonl",
+      "git_blob_sha": "90d27a7ec1e856dbee0d31f16cecaa0bd8d7d49c",
+      "rows": 10,
+      "reachable_checkpoint_commit": "9a76cd7da9ae358a274a3eda5c5f4148442375ce"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-07.jsonl",
+      "git_blob_sha": "633749eacd5e68f598b29b22b687a13d7a157e7b",
+      "rows": 10,
+      "reachable_checkpoint_commit": "64444eea9f330ea94047a361cedfe43e74c0e426"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-08.jsonl",
+      "git_blob_sha": "be6ca771d31dbd9d7717693068e6b794fbe806dc",
+      "rows": 6,
+      "reachable_checkpoint_commit": "ce78b6a3fd902f2a1383973473f5c3f93570fb0a"
+    }
+  ],
+  "authority_revision_readback": [
+    {
+      "path": "registrations/5b329",
+      "url": "https://api.osf.io/v2/registrations/5b329/",
+      "started_at_utc": "2026-12-08T23:26:37.902720+00:00",
+      "ended_at_utc": "2026-12-08T23:26:40.272652+00:00",
+      "http_status": 200,
+      "content_type": "application/vnd.api+json; charset=utf-8",
+      "sha256": "0927624238c5f9a9002a2fae0a0f34eb3666eb07d91ad1db5a20244aabdff508",
+      "rows": [
+        {
+          "reviews_state": "accepted",
+          "date_created": "2026-10-05T14:04:13.825314",
+          "date_modified": "2026-11-12T08:40:35.481826",
+          "date_submitted": null,
+          "id": "5b329",
+          "latest_response": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/"
+        }
+      ],
+      "links_next": null
+    },
+    {
+      "path": "registrations/vshwk",
+      "url": "https://api.osf.io/v2/registrations/vshwk/",
+      "started_at_utc": "2026-12-08T23:26:37.903249+00:00",
+      "ended_at_utc": "2026-12-08T23:26:40.045745+00:00",
+      "http_status": 200,
+      "content_type": "application/vnd.api+json; charset=utf-8",
+      "sha256": "0faaa8d1ae1ba1a6b3ccfc15c5553e6a0c1703aafdbd41954226c49de7a26d14",
+      "rows": [
+        {
+          "reviews_state": "accepted",
+          "date_created": "2026-11-12T07:48:24.405651",
+          "date_modified": "2026-11-24T12:00:17.626133",
+          "date_submitted": null,
+          "id": "vshwk",
+          "latest_response": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/"
+        }
+      ],
+      "links_next": null
+    },
+    {
+      "path": "registrations/5b329/schema_responses",
+      "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+      "started_at_utc": "2026-12-08T23:26:37.903701+00:00",
+      "ended_at_utc": "2026-12-08T23:26:40.306039+00:00",
+      "http_status": 200,
+      "content_type": "application/vnd.api+json; charset=utf-8",
+      "sha256": "f02947ea6d897bc0aa41c00610270be21b9d87e474363142f20c5938c2c8dd26",
+      "rows": [
+        {
+          "reviews_state": "approved",
+          "date_created": "2026-11-18T16:03:06.533991",
+          "date_modified": "2026-11-18T18:58:29.183773",
+          "date_submitted": "2026-11-18T18:58:21.950303",
+          "id": "6afdcc3a7fb0a89b0e3dd7e4",
+          "latest_response": null
+        },
+        {
+          "reviews_state": "approved",
+          "date_created": "2026-11-12T08:44:00.609632",
+          "date_modified": "2026-11-12T08:58:57.107915",
+          "date_submitted": "2026-11-12T08:58:50.391026",
+          "id": "6af57c509950cc35b3fe0538",
+          "latest_response": null
+        },
+        {
+          "reviews_state": "approved",
+          "date_created": "2026-10-06T09:36:47.653316",
+          "date_modified": "2026-10-06T09:59:27.955055",
+          "date_submitted": "2026-10-06T09:58:52.719704",
+          "id": "6ac4c12fed97b8b77ce88a9c",
+          "latest_response": null
+        },
+        {
+          "reviews_state": "approved",
+          "date_created": "2026-10-05T14:04:14.757212",
+          "date_modified": "2026-10-05T14:06:00.148012",
+          "date_submitted": null,
+          "id": "6ac3ae5e6da32e3d0576ed72",
+          "latest_response": null
+        }
+      ],
+      "links_next": null
+    },
+    {
+      "path": "registrations/vshwk/schema_responses",
+      "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+      "started_at_utc": "2026-12-08T23:26:40.046010+00:00",
+      "ended_at_utc": "2026-12-08T23:26:42.058798+00:00",
+      "http_status": 200,
+      "content_type": "application/vnd.api+json; charset=utf-8",
+      "sha256": "9181fe93c87fa8229daf1dc4ddeb3be5d5b3f9c907cf0fb81f29393dadb4d35f",
+      "rows": [
+        {
+          "reviews_state": "approved",
+          "date_created": "2026-11-18T16:04:01.534701",
+          "date_modified": "2026-11-18T18:58:27.281343",
+          "date_submitted": "2026-11-18T18:58:20.050020",
+          "id": "6afdcc7108de91a0f0cefd6c",
+          "latest_response": null
+        },
+        {
+          "reviews_state": "approved",
+          "date_created": "2026-11-12T07:48:25.060708",
+          "date_modified": "2026-11-12T07:50:13.564685",
+          "date_submitted": null,
+          "id": "6af56f49221ba1b47e9f7490",
+          "latest_response": null
+        }
+      ],
+      "links_next": null
+    },
+    {
+      "path": "schema_responses/6afdcc3a7fb0a89b0e3dd7e4",
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/",
+      "started_at_utc": "2026-12-08T23:26:40.272759+00:00",
+      "ended_at_utc": "2026-12-08T23:26:41.835585+00:00",
+      "http_status": 200,
+      "content_type": "application/vnd.api+json; charset=utf-8",
+      "sha256": "c7964b5b39c23cd1bfc9fc60babb7668d0b7d1990f9cf74f185623684b28138e",
+      "rows": [
+        {
+          "reviews_state": "approved",
+          "date_created": "2026-11-18T16:03:06.533991",
+          "date_modified": "2026-11-18T18:58:29.183773",
+          "date_submitted": "2026-11-18T18:58:21.950303",
+          "id": "6afdcc3a7fb0a89b0e3dd7e4",
+          "latest_response": null
+        }
+      ],
+      "links_next": null
+    },
+    {
+      "path": "schema_responses/6afdcc7108de91a0f0cefd6c",
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+      "started_at_utc": "2026-12-08T23:26:40.306169+00:00",
+      "ended_at_utc": "2026-12-08T23:26:41.934822+00:00",
+      "http_status": 200,
+      "content_type": "application/vnd.api+json; charset=utf-8",
+      "sha256": "33508ceed9174e0de5ab93ad8cd21208b0b048c175555adf3c95ed6738c7ea40",
+      "rows": [
+        {
+          "reviews_state": "approved",
+          "date_created": "2026-11-18T16:04:01.534701",
+          "date_modified": "2026-11-18T18:58:27.281343",
+          "date_submitted": "2026-11-18T18:58:20.050020",
+          "id": "6afdcc7108de91a0f0cefd6c",
+          "latest_response": null
+        }
+      ],
+      "links_next": null
+    }
+  ]
+}

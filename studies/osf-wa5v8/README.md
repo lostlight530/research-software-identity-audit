@@ -4,7 +4,7 @@
 
 This is **Pair 1** in the [2026-11-26 OSF Project–Registration crosswalk](../governance/osf-object-pairing-crosswalk-2026-11-26.md). The Project DOI and Registration DOI identify distinct OSF/DataCite records; the registration is the frozen protocol object. **Daily research template:** [daily-research-template.md](daily-research-template.md), which separates release-event eligibility monitoring from a formally eligible 60-unit scheduled observation.
 
-**Formal research observation start: Pacific Day 0 (2026-11-23); active.** The first retained observation is the Day 0 diagnostic; its later relocation is not a new research start. The [source-linked runtime chronology](../README.md#independent-study-runtime-and-prospective-eligibility) distinguishes active research from prospective enrollment. The retained Day 0–14 records document active longitudinal diagnostic and cross-infrastructure observations, including the release and archive-identity evidence retained on Day 7. Report research progress by actual work, evidence and supported findings. Original prospective dataset accounting is a separate inclusion dimension, not a status or completion rating. The registered path is the intended best-case execution of the original design, not permission to conduct research. Prospective inclusion is a data-classification decision; unresolved timing or a departure from the planned path does not stop diagnostic research, diminish its evidentiary value by definition, or require an artificial trigger selection. Retain actual evidence and classify any methodological departure transparently. Follow the unchanged [schedule boundary](../../schedule/README.md) and daily gate.
+**Formal research observation start: Pacific Day 0 (2026-11-23); active.** The first retained observation is the Day 0 diagnostic; its later relocation is not a new research start. The [source-linked runtime chronology](../README.md#independent-study-runtime-and-prospective-eligibility) distinguishes active research from prospective enrollment. The retained Day 0–15 records document active longitudinal diagnostic and cross-infrastructure observations, including the release and archive-identity evidence retained on Day 7. Report research progress by actual work, evidence and supported findings. Original prospective dataset accounting is a separate inclusion dimension, not a status or completion rating. The registered path is the intended best-case execution of the original design, not permission to conduct research. Prospective inclusion is a data-classification decision; unresolved timing or a departure from the planned path does not stop diagnostic research, diminish its evidentiary value by definition, or require an artificial trigger selection. Retain actual evidence and classify any methodological departure transparently. Follow the unchanged [schedule boundary](../../schedule/README.md) and daily gate.
 
 First primary acquisition: `2026-11-23T16:13:17.652Z` to `2026-11-23T16:24:26.422Z` UTC, Nov 23 Pacific / Nov 24 Asia/Shanghai. See [Day 0](day0/README.md). Prospective enrollment is the intended best-case path, not a prerequisite for formal research observation.
 
@@ -37,8 +37,9 @@ First primary acquisition: `2026-11-23T16:13:17.652Z` to `2026-11-23T16:24:26.42
 | 12 | 2026-12-05 | [Report](day12/README.md) · [Summary](day12/summary.json) | Two independent diagnostics; eligibility unresolved; zero prospective cells |
 | 13 | 2026-12-06 | [Report](day13/README.md) · [Summary](day13/summary.json) | Independent diagnostic; eligibility/schedule unresolved; zero prospective cells |
 | 14 | 2026-12-07 | [Report](day14/README.md) · [Summary](day14/summary.json) | Bounded release-list diagnostic; ten ordered projections compared with Day 13 |
+| 15 | 2026-12-08 | [Report](day15/README.md) · [Summary](day15/summary.json) | Release gate and separate broad infrastructure review; zero prospective cells |
 
-**Separate original prospective dataset accounting (Day 0–14):** zero eligible scheduled prospective cells; first eligible release adjudication and applicable predeclared schedule remain unresolved. This describes inclusion in that dataset only, not the status, completion or validity of the ongoing formal study. Ten fixed objects, six layers, seven operational platforms and 60 analytical units per eligible scheduled point remain distinct. CONTROL is not RS11. No day label or navigation change establishes a new observation.
+**Separate original prospective dataset accounting (Day 0–15):** zero eligible scheduled prospective cells; first eligible release adjudication and applicable predeclared schedule remain unresolved. This describes inclusion in that dataset only, not the status, completion or validity of the ongoing formal study. Ten fixed objects, six layers, seven operational platforms and 60 analytical units per eligible scheduled point remain distinct. CONTROL is not RS11. No day label or navigation change establishes a new observation.
 
 <a id="independent-day-2-material"></a>
 <a id="day-3-independent-material"></a>
@@ -98,3 +99,7 @@ Daily summaries, the [daily workspace index](#daily-workspace-index) and the [sh
 ## Day 14 — bounded diagnostic
 
 [Day 14](day14/README.md) retains ten release-list projections and zero prospective cells.
+
+## Day 15 — release gate and infrastructure checks
+
+[Day 15](day15/README.md) retains the diagnostic, zero prospective cells and the separately scoped infrastructure counts

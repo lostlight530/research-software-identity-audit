@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "task_day": "DAY_15",
+  "reporting_day": "2026-12-08",
+  "reporting_timezone": "America/Los_Angeles",
+  "actual_acquisition_window_utc": [
+    "2026-12-08T23:25:33.721Z",
+    "2026-12-08T23:27:20.537Z"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-09T07:25:33.721+08:00",
+    "2026-12-09T07:27:20.537+08:00"
+  ],
+  "base_commit": "a0a4fcb16c4cbb8f923e99dc348f3e678cb7c720",
+  "precollection_declaration_commit": "ced232c8ceeb3bf608dd4f3cf3f183fdb64d3eb0",
+  "compiled_at_utc": "2026-12-08T23:27:47.665Z",
+  "disposition": "PARTIAL_OR_UNRESOLVED",
+  "authority": [
+    {
+      "id": "5b329",
+      "sha256": "0927624238c5f9a9002a2fae0a0f34eb3666eb07d91ad1db5a20244aabdff508",
+      "reviews_state": "accepted",
+      "latest_response": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/",
+      "url": "https://api.osf.io/v2/registrations/5b329/"
+    },
+    {
+      "id": "6afdcc3a7fb0a89b0e3dd7e4",
+      "sha256": "f378e296c7a3b4105974a308bb751979c796be292780f355f46dd22a6e38ba69",
+      "reviews_state": "approved",
+      "latest_response": null,
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/"
+    }
+  ],
+  "eligibility": {
+    "fixed_corpus_count": 10,
+    "control_in_corpus": false,
+    "preregistered_layers": 6,
+    "operational_platforms": 7,
+    "units_per_eligible_timepoint": 60,
+    "possible_platform_checks_per_eligible_timepoint": 70,
+    "retained_release_ids": 80,
+    "post_registration_date_candidates": 50,
+    "earliest_visible_candidate": {
+      "id": 412628982,
+      "tag_name": "v2026.10-fourteen-day-evidence-checkpoint",
+      "published_at": "2026-10-14T11:14:44Z",
+      "draft": false,
+      "prerelease": false,
+      "target_commitish": "main",
+      "html_url": "https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.10-fourteen-day-evidence-checkpoint",
+      "object_id": "RS01"
+    },
+    "date_filter": "Non-draft, non-prerelease rows with published_at >= 2026-10-06T00:00:00Z; date-only review comparison, not eligibility",
+    "first_eligible_event": "UNRESOLVED",
+    "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT",
+    "schedule_blob": "a6f0c96df6ed70e1e2e0aeba63de1264b6fdad88"
+  },
+  "prospective_dataset_member": false,
+  "prospective_cells_added": 0,
+  "github": {
+    "comparable_ordered_projections_equal": 10,
+    "release_lists_returned": 10
+  },
+  "evidence": [
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-01.jsonl",
+      "git_blob_sha": "b4030c35346e8271a2f46c9c6c14f1d18caef660",
+      "rows": 10,
+      "reachable_checkpoint_commit": "b57d499d0f5d2431d9ebc79c30da2dfeaa47cd37"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-02.jsonl",
+      "git_blob_sha": "135b0e9002bff1861d4c26f3c99779a79051928d",
+      "rows": 10,
+      "reachable_checkpoint_commit": "73ef5704ad9f6be810f6f3c17f6ac35ba387fe3d"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-03.jsonl",
+      "git_blob_sha": "6a7692e78a79cb35f78cc338c2a2db25d17cee06",
+      "rows": 10,
+      "reachable_checkpoint_commit": "b6d592172363fe3c279b3bf5d1688df3b283515e"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-04.jsonl",
+      "git_blob_sha": "d1f1b94e5890836dd68c0c384b6dc160d81d0e3b",
+      "rows": 10,
+      "reachable_checkpoint_commit": "dabbc8134c13dce701fd4662ab521ed08caecd89"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-05.jsonl",
+      "git_blob_sha": "1e51c6804187bbfd3e2a690d355820c1d282f3ed",
+      "rows": 10,
+      "reachable_checkpoint_commit": "6b8aeb8ef4b1aaea9594c878e461257a47f528e6"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-06.jsonl",
+      "git_blob_sha": "90d27a7ec1e856dbee0d31f16cecaa0bd8d7d49c",
+      "rows": 10,
+      "reachable_checkpoint_commit": "9a76cd7da9ae358a274a3eda5c5f4148442375ce"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-07.jsonl",
+      "git_blob_sha": "633749eacd5e68f598b29b22b687a13d7a157e7b",
+      "rows": 10,
+      "reachable_checkpoint_commit": "64444eea9f330ea94047a361cedfe43e74c0e426"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-08.jsonl",
+      "git_blob_sha": "be6ca771d31dbd9d7717693068e6b794fbe806dc",
+      "rows": 6,
+      "reachable_checkpoint_commit": "ce78b6a3fd902f2a1383973473f5c3f93570fb0a"
+    }
+  ],
+  "comparison": {
+    "prior": {
+      "path": "studies/osf-wa5v8/day14/summary.json",
+      "git_blob_sha": "a482965d036248232605826c46a0c2497f60726e"
+    }
+  },
+  "limitations": [
+    "Date filter is diagnostic only, GitHub first-page responses do not establish first eligible release or historical absence"
+  ]
+}
