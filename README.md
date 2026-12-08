@@ -6,7 +6,7 @@
 
 This repository is the shared operational, evidence, provenance, and reproducibility workspace for two separately governed OSF studies. Each study has one public OSF Project and one separate Study Registration: **two Project records paired with two Study Registration records (2:2)**. Their registrations, research objects, observation contracts, evidence streams, and denominators remain independent. See the [dated OSF Project–Registration pair crosswalk](studies/governance/osf-object-pairing-crosswalk-2026-11-26.md).
 
-**Formal research observation start / 正式研究观察启动：Pacific Day 0 — 2026-11-23 (America/Los_Angeles).** Both independent studies formally began observation on this reporting day and remain active. Study 1 began diagnostic observations; Study 2 began its first formal prospective Cycle. The preregistered prospective path is the intended best-case methodological alignment, not a prerequisite for conducting formal research or observations. Eligibility governs inclusion in the original prospective dataset only. Actual diagnostic, partial, failed and unresolved observations remain research records within their evidenced classes; do not retrospectively promote them or invent a schedule. See the [source-linked start and daily calendar](studies/README.md#independent-study-runtime-and-prospective-eligibility).
+**Formal research observation start / 正式研究观察启动：Pacific Day 0 — 2026-11-23 (America/Los_Angeles).** Both independent studies formally began observation on this reporting day and remain active, with equal formal research status. Study 1 began its longitudinal diagnostic and cross-infrastructure observations; Study 2 began its first formal prospective Cycle. These are different evidence-production methods, not different levels of research status. The preregistered prospective path is the intended best-case methodological alignment, not a prerequisite for conducting formal research or observations. Eligibility governs inclusion in the original prospective dataset only. Actual diagnostic, partial, failed and unresolved observations remain research records within their evidenced classes; do not retrospectively promote them or invent a schedule. See the [source-linked start and daily calendar](studies/README.md#independent-study-runtime-and-prospective-eligibility).
 
 - **Study 1 — Research software identity propagation:** public Project [wa5v8](https://osf.io/wa5v8/) ([Project DOI](https://doi.org/10.17605/OSF.IO/WA5V8)) paired with Study Registration [5b329](https://osf.io/5b329/) ([Registration DOI](https://doi.org/10.17605/OSF.IO/5B329)); fixed corpus RS01–RS10 and six-layer / 60 object-layer-unit contract
 - **Study 2 — Open research workflow identity:** public Project [AUHJF](https://osf.io/auhjf/) ([Project DOI](https://doi.org/10.17605/OSF.IO/AUHJF)) paired with Study Registration [VSHWK](https://osf.io/vshwk/) ([Registration DOI](https://doi.org/10.17605/OSF.IO/VSHWK)); amended WorkflowHub Project 490 case and paired lineages 2332 v9 / 2334 v9
@@ -66,7 +66,7 @@ Both studies have formal OSF preregistrations and approved current schema-respon
 - **VSHWK registration-page metadata:** OSF API date_modified is 2026-11-24T12:00:17.626133Z (2026-11-24 20:00:17.626 Asia/Shanghai). Its Description names Project 490 and both current lineages but still contains the phrase “three prospective observation waves”; the approved Schema Response, not that descriptive metadata sentence, governs the protocol.
 - **AUHJF Project metadata:** the owner-confirmed OSF Project Description snapshot remains preserved verbatim at [public-project-description.md](studies/osf-vshwk/public-project-description.md) and describes the earlier 2347 v2 / three-wave framing. The supplied 2026-11-26 DataCite Commons Work listing shows a separate AUHJF DOI-record description naming Project 490 and lineages 2332/2334 while also retaining the three-wave phrase. These are distinct metadata representations with no captured source-field synchronization clock; neither supersedes the approved VSHWK Schema Response.
 
-**Status rule:** both formal prospective research contracts are in force and both independent study observation programs formally started on Pacific Day 0 (2026-11-23) and remain active; see the [independent runtime and prospective eligibility record](studies/README.md#independent-study-runtime-and-prospective-eligibility). Study 1's eligible-release adjudication and applicable schedule remain unresolved operational prerequisites for prospective enrollment, not prerequisites for the existence of its active research workflow. Study 2 has retained formal cycles since Pacific Day 0. Diagnostic monitoring, pre-eligibility checks, eligible prospective records and evidence quality remain distinct; neither zero eligible cells nor unresolved retrievals imply an unstarted study, and monitoring is never silently promoted. The preregistered execution path is the intended best-case methodological alignment, not a research permit; `eligible` refers only to inclusion in the originally specified prospective dataset. Actual deviations, incomplete retrievals and unresolved outcomes remain research evidence with explicit classification and limits.
+**Status rule:** both formal prospective research contracts are in force and both independent study observation programs formally started on Pacific Day 0 (2026-11-23) and remain active; see the [independent runtime and prospective eligibility record](studies/README.md#independent-study-runtime-and-prospective-eligibility). Study 1 conducts longitudinal diagnostic and cross-infrastructure research; Study 2 conducts longitudinal workflow-identity cycles. Report actual research scope, observations and supported findings for both on equal terms. Study 1 release adjudication and schedule status belong only to the original prospective dataset inclusion accounting, not the research-status or progress summary. Diagnostic monitoring, pre-eligibility checks, eligible prospective records and evidence quality remain distinct; neither zero eligible cells nor unresolved retrievals imply an unstarted study, and monitoring is never silently promoted. The preregistered execution path is the intended best-case methodological alignment, not a research permit; `eligible` refers only to inclusion in the originally specified prospective dataset. Actual deviations, incomplete retrievals and unresolved outcomes remain research evidence with explicit classification and limits.
 
 For Study 1, a full end-to-end review is the preferred operational path, not an evaluation standard for the study, researcher or agent, nor a condition of research validity. Preserve partial work and judge claims by their supporting evidence and scope; provider outcomes, prospective inclusion and internal human–agent follow-through are distinct. See the [Study 1 closure distinction](studies/osf-wa5v8/README.md#review-closure).
 
@@ -517,7 +517,7 @@ The research question concerns observable infrastructure behavior, not statistic
 
 # Historical baseline and prospective evidence
 
-The project distinguishes two evidence periods.
+Study 1 distinguishes the frozen historical baseline, actual diagnostic research observations, and records eligible for the originally specified prospective dataset. The latter is an evidence-inclusion class, not the start or measure of formal research.
 
 ## Historical baseline
 
@@ -531,9 +531,13 @@ That package lives under `baseline/2026-10-05/`.
 
 The collection clock is not backdated to the baseline cutoff. In particular, Zenodo counters observed on 2026-10-06 remain 2026-10-06 observations even when they describe releases published on 2026-10-04.
 
-## Prospective observation window
+## Diagnostic research observations
 
-The new dataset begins only after registration and the first eligible new release event.
+Study 1 formally began its longitudinal diagnostic observations on Pacific Day 0 (2026-11-23). Retain and interpret actual observations, including partial, failed and unresolved results, within their evidenced scope. The [Study 1 workspace](studies/osf-wa5v8/README.md) owns these records and findings.
+
+## Original prospective dataset window
+
+The originally specified prospective dataset begins only after registration and the first eligible new release event.
 
 The prospective dataset is recorded independently from the historical baseline.
 
