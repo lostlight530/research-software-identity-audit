@@ -125,3 +125,14 @@ Use the [cycle record template](record-template.md) and [daily workflow template
 | Day 0–13 cumulative | 18 | 396 | 36 / 279 / 81 | 83 / 74 / 226 / 13 |
 
 12 of 14 reporting days retain a formal cycle. Day 1/10 lack verified formal cycles; Day 3 blocked attempt remains separate; unknown counts excluded, not zero. Zenodo L3 A/B each 18/18 errors, Actions L6 A/B each 16/18, workflow L1 A/B each 4/18. Day 13 workflow text parsing no longer introduces errors; four remaining errors are extractor-reported HTTP 500 or connector refusals, not verified provider failure. [Day 13 report](../day13/README.md), [summary](../day13/summary.json). [Pre-update presentation](https://github.com/lostlight530/research-software-identity-audit/blob/3525fcf749a76b3675f870943294a360ed3740dc/studies/osf-vshwk/cycles/README.md) (Git blob `c8b08b4e7f390920afe767d36e1680c4789ddb07`).
+
+## Day 14 retained index replay
+
+[Day 14 cycle](cycle-2026-12-07-pst-01/README.md) adds 22 attempts (0 complete / 18 partial / 4 error).
+
+| Scope | Retained cycles | Known primary rows | Complete / Partial / Error | Direct / Found unverified / Unresolved / Not assessed |
+|---|---:|---:|---|---|
+| Day 14 increment | 1 | 22 | 0 / 18 / 4 | 2 / 0 / 20 / 0 |
+| Cumulative retained | 19 | 418 | 36 / 297 / 85 | 85 / 74 / 246 / 13 |
+
+Replayed all 18 earlier canonical endpoint indexes. Unknown custody gaps remain outside known totals; these rows are not independent samples or evidence of synchronized provider state.
