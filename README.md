@@ -535,7 +535,7 @@ The collection clock is not backdated to the baseline cutoff. In particular, Zen
 
 Study 1 formally began its longitudinal diagnostic observations on Pacific Day 0 (2026-11-23). Retain and interpret actual observations, including partial, failed and unresolved results, within their evidenced scope. The [Study 1 workspace](studies/osf-wa5v8/README.md) owns these records and findings.
 
-## Original prospective dataset window
+## Prospective observation window
 
 The originally specified prospective dataset begins only after registration and the first eligible new release event.
 
