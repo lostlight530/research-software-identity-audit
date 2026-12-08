@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "record_class": "bounded_independent_diagnostic_review",
+  "study": "OSF_5B329",
+  "task_day": "DAY_14",
+  "reporting_day": "2026-12-07",
+  "reporting_timezone": "America/Los_Angeles",
+  "actual_acquisition_window_utc": [
+    "2026-12-08T04:48:02.478Z",
+    "2026-12-08T04:48:07.871Z"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-08T12:48:02.478+08:00",
+    "2026-12-08T12:48:07.871+08:00"
+  ],
+  "base_commit": "b063fd0d082a8c32168e244ab3f79875e612af89",
+  "precollection_declaration_commit": "3e130c84df0aa42c5985987500197c3f99d46965",
+  "compiled_at_utc": "2026-12-08T04:49:25.750Z",
+  "disposition": "PARTIAL_OR_UNRESOLVED",
+  "authority": {
+    "approved_schema_response": "6afdcc3a7fb0a89b0e3dd7e4",
+    "readback_path": "studies/governance/day14-authority-readback-2026-12-08.json",
+    "fresh_live_revision_census": false
+  },
+  "eligibility": {
+    "fixed_corpus_count": 10,
+    "control_in_corpus": false,
+    "preregistered_layers": 6,
+    "operational_platforms": 7,
+    "units_per_eligible_timepoint": 60,
+    "possible_platform_checks_per_eligible_timepoint": 70,
+    "retained_release_ids": 80,
+    "post_registration_date_candidates": 50,
+    "earliest_visible_candidate": {
+      "id": 412628982,
+      "tag_name": "v2026.10-fourteen-day-evidence-checkpoint",
+      "published_at": "2026-10-14T11:14:44Z",
+      "draft": false,
+      "prerelease": false,
+      "target_commitish": "main",
+      "html_url": "https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.10-fourteen-day-evidence-checkpoint",
+      "object_id": "RS01"
+    },
+    "date_filter": "Non-draft, non-prerelease rows with published_at >= 2026-10-06T00:00:00Z; date-only review comparison, not eligibility",
+    "first_eligible_event": "UNRESOLVED",
+    "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT",
+    "schedule_blob": "a6f0c96df6ed70e1e2e0aeba63de1264b6fdad88"
+  },
+  "prospective_dataset_member": false,
+  "prospective_cells_added": 0,
+  "github": {
+    "release_list_attempts": 10,
+    "readable_release_pages": 10,
+    "ordered_repo_projection_equal": 10,
+    "pagination": "First page per_page=100; no response headers or historical exhaustive census"
+  },
+  "evidence": [
+    {
+      "path": "studies/osf-wa5v8/day14/evidence/2026-12-07/01-bounded-eligibility-review/github-releases-1.jsonl",
+      "git_blob_sha": "bb11d83269735b5f8f20effad369f5d38a152688"
+    },
+    {
+      "path": "studies/osf-wa5v8/day14/evidence/2026-12-07/01-bounded-eligibility-review/github-releases-2.jsonl",
+      "git_blob_sha": "080e6d4c6026c8dcaf97a46d989613de40de5a8a"
+    }
+  ],
+  "comparison": {
+    "prior_source_path": "studies/osf-wa5v8/day13/evidence/2026-12-06/01-independent-periodic-recheck/github-releases.jsonl",
+    "prior_source_blob": "bdddb6bb5f1535b7986f9d1bccd7f6bed2113378"
+  },
+  "limitations": "Release-list diagnostic only. No new prospective observations or seven-platform/supplementary survey. Retained approved authority with dated extractor views, not a live complete revision census."
+}

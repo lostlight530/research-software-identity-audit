@@ -1,0 +1,48 @@
+{
+  "record_class": "authority_extractor_readback_not_cycle_evidence",
+  "invocation_window_utc": [
+    "2026-12-08T04:47:14.840Z",
+    "2026-12-08T04:47:16.189Z"
+  ],
+  "extract_id": "extract_870b71c63f9b59812b15ee3180695532",
+  "provider_origin_http_bytes_retained": false,
+  "fresh_complete_revision_census": false,
+  "results": [
+    {
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/",
+      "extractor_acquired_at": "2026-11-22T00:00:00Z",
+      "selected_literals": [
+        "6afdcc3a7fb0a89b0e3dd7e4",
+        "No changes are made to the five research questions, fixed RS01–RS10 corpus, six infrastructure layers, seven operational platforms, 60 object-layer analytical units per observation point, sampling strategy, observation schedule, measured variables, derived-variable definitions, primary descriptive analyses, inference criteria, missing-data handling, or non-causal interpretation.",
+        "\"reviews_state\" : \"approved\""
+      ]
+    },
+    {
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+      "extractor_acquired_at": "2026-12-03T00:00:00Z",
+      "selected_literals": [
+        "6afdcc7108de91a0f0cefd6c",
+        "\"reviews_state\" : \"approved\""
+      ]
+    },
+    {
+      "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+      "extractor_acquired_at": "2026-11-26T00:00:00Z",
+      "selected_literals": [
+        "6afdcc3a7fb0a89b0e3dd7e4",
+        "\"reviews_state\" : \"approved\"",
+        "No changes are made to the five research questions, fixed RS01–RS10 corpus, six predefined scholarly-infrastructure layers, 60 object-layer units per scheduled observation point, sampling strategy, observation schedule, primary measured variables, derived-variable definitions, primary descriptive analyses, inference criteria, missing-data handling, or non-causal interpretation."
+      ]
+    },
+    {
+      "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+      "extractor_acquired_at": "2026-12-03T00:00:00Z",
+      "selected_literals": [
+        "6afdcc7108de91a0f0cefd6c",
+        "\"reviews_state\" : \"approved\""
+      ]
+    }
+  ],
+  "errors": [],
+  "limitation": "Extractor snapshots predate collection. VSHWK full-scope review permission retained from the pinned approved authority crosswalk and study contract."
+}
