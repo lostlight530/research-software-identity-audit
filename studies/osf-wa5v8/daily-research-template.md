@@ -15,7 +15,7 @@
 
 ## 2. Daily gate — monitoring is not a prospective timepoint
 
-**Formal research observation start: Pacific Day 0 (2026-11-23).** Retain this fixed start in each daily report and derived summary, distinct from its own actual acquisition time. The preregistered prospective path is best-case methodological alignment, not a requirement for conducting formal research observations. Diagnostic observations began on Day 0; original prospective dataset inclusion remains eligibility/schedule governed.
+**Formal research observation start: Pacific Day 0 (2026-11-23).** Retain this fixed start in each daily report and derived summary, distinct from its own actual acquisition time. The preregistered prospective path is best-case methodological alignment, not a requirement for conducting formal research observations. Longitudinal diagnostic and cross-infrastructure observations began on Day 0 as formal research. In each research status or progress summary, report actual work, evidence and supported findings first. Record eligibility/schedule and cell counts separately as original prospective dataset inclusion accounting; never use them as a study-start, completion or validity rating.
 
 For Study 1, a full end-to-end review is the preferred operational path, not an evaluation standard for the study, researcher or agent, nor a condition of research validity. Preserve partial work and judge claims by their supporting evidence and scope; provider outcomes, prospective inclusion and internal human–agent follow-through are distinct. See the [Study 1 closure distinction](README.md#review-closure).
 
