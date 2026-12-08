@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "task_day": "DAY_14",
+  "reporting_day": {
+    "date": "2026-12-07",
+    "timezone": "America/Los_Angeles",
+    "utc_offset_at_event": "-08:00"
+  },
+  "precollection_repo_base_commit": "b063fd0d082a8c32168e244ab3f79875e612af89",
+  "authority_freshness": "Dated OSF extractor excerpts returned again; no provider-origin bytes or fresh complete revision census. Last retained approved authority used with freshness limitation.",
+  "source_repositories_read_only": true,
+  "all_external_platforms_read_only": true,
+  "prior_data_reused": false,
+  "declared_at_utc": "2026-12-08T04:47:49.196Z",
+  "declared_at_shanghai": "2026-12-08T12:47:49.196+08:00",
+  "study": "OSF_5B329",
+  "reason": "Owner-directed bounded Day 14 eligibility diagnostic; monitor current public release rows, not a prospective scheduled observation.",
+  "fixed_corpus": "RS01-RS10",
+  "control_excluded": true,
+  "authority": "6afdcc3a7fb0a89b0e3dd7e4",
+  "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT",
+  "prospective_cells_planned": 0,
+  "plan": "GET one 100-row release page for each fixed sample; in two groups of five and retain selected exact fields and clocks. Compare ordered public projections to Day 13. No broad infrastructure survey or prospective intake.",
+  "affected_paths": [
+    "studies/osf-wa5v8/day14/monitoring/2026-12-07/01-bounded-eligibility-review/",
+    "studies/osf-wa5v8/day14/evidence/2026-12-07/01-bounded-eligibility-review/",
+    "studies/osf-wa5v8/day14/README.md",
+    "studies/osf-wa5v8/day14/summary.json",
+    "studies/osf-wa5v8/day14/evidence/README.md",
+    "studies/osf-wa5v8/day14/monitoring/README.md",
+    "studies/osf-wa5v8/README.md",
+    "studies/README.md"
+  ],
+  "authority_readback": "studies/governance/day14-authority-readback-2026-12-08.json"
+}
