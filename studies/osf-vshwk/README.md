@@ -86,6 +86,7 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 12 | 2026-12-05 | [Report](day12/README.md) · [Summary](day12/summary.json) | Two independent cycles; 44 primary attempts, unresolved results; separate supplementary execution |
 | 13 | 2026-12-06 | [Report](day13/README.md) · [Summary](day13/summary.json) | One independent cycle; 22 primary attempts, unresolved results |
 | 14 | 2026-12-07 | [Report](day14/README.md) · [Summary](day14/summary.json) | One independent cycle; 22 primary attempts, unresolved results |
+| 15 | 2026-12-08 | [Report](day15/README.md) · [Summary](day15/summary.json) | One manifest v1 Cycle; 22 attempted |
 
 The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
 
@@ -158,3 +159,7 @@ Manifest v1 stays immutable. Any transport change for L3/L6 (e.g. a collector th
 ## Day 14 — independent full-scope review
 
 [Day 14](day14/README.md) retains [Cycle cycle-2026-12-07-pst-01](cycles/cycle-2026-12-07-pst-01/README.md) with 22 attempts and separately reported cumulative counters.
+
+## Day 15 — independent Project 490 review
+
+[Day 15](day15/README.md) retains one [manifest v1 cycle](cycles/cycle-2026-12-08-pst-01/README.md). 20 canonical cycles / 440 known rows; retrieval: RESPONSE_COMPLETE 36, RESPONSE_PARTIAL 317, ENDPOINT_ERROR 87; relationships: VERIFIED_DIRECT_LINK 87, RECORD_FOUND_LINK_UNVERIFIED 74, NOT_ASSESSED 13, UNRESOLVED 266. Historical custody gaps remain unknown

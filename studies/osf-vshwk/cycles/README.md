@@ -136,3 +136,9 @@ Use the [cycle record template](record-template.md) and [daily workflow template
 | Cumulative retained | 19 | 418 | 36 / 297 / 85 | 85 / 74 / 246 / 13 |
 
 Replayed all 18 earlier canonical endpoint indexes. Unknown custody gaps remain outside known totals; these rows are not independent samples or evidence of synchronized provider state.
+
+## Day 15 retained index replay
+
+[Day 15 cycle](cycle-2026-12-08-pst-01/README.md): 22 primary attempts: RESPONSE_PARTIAL 20, ENDPOINT_ERROR 2; relationships: VERIFIED_DIRECT_LINK 2, UNRESOLVED 20
+
+20 canonical cycles / 440 known rows; retrieval: RESPONSE_COMPLETE 36, RESPONSE_PARTIAL 317, ENDPOINT_ERROR 87; relationships: VERIFIED_DIRECT_LINK 87, RECORD_FOUND_LINK_UNVERIFIED 74, NOT_ASSESSED 13, UNRESOLVED 266. Historical custody gaps remain unknown

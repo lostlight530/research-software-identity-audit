@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0",
+  "record_class": "bounded_independent_diagnostic_review",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_15",
+  "reporting_day": "2026-12-08",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-08T23:27:47.665Z",
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "diagnostic_observation",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  },
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "PARTIAL_OR_UNRESOLVED",
+    "work_scope": "independent diagnostic and separate infrastructure review",
+    "results": "10/10 fixed-corpus release pages returned, 80 visible release rows and 50 date-filter candidates, with 10/10 ordered projections equal to Day 14. First eligible event remains unresolved; no applicable predeclared timepoint and zero prospective cells",
+    "comparison": {
+      "interpretation": "Diagnostic is compared on exact release fields. The separate infrastructure review attempted 34 supplementary locators and four institutional threads",
+      "source_records": [
+        {
+          "path": "studies/osf-wa5v8/day14/summary.json",
+          "git_blob_sha": "a482965d036248232605826c46a0c2497f60726e"
+        }
+      ]
+    },
+    "limitations": "No retrospective schedule, no prospective enrollment, no global-absence inference. Raw provider bodies are not included",
+    "acquisition": {
+      "original_review_count": 1,
+      "new_acquisition_by_alignment": false,
+      "window_note": "Actual bounded GET invocation windows, not a synchronized acquisition",
+      "actual_acquisition_window_utc": [
+        "2026-12-08T23:25:33.720Z",
+        "2026-12-08T23:27:21.511Z"
+      ],
+      "actual_acquisition_window_shanghai": [
+        "2026-12-09T07:25:33.720+08:00",
+        "2026-12-09T07:27:21.511+08:00"
+      ]
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day15/monitoring/2026-12-08/01-bounded-eligibility-review/record.json",
+        "git_blob_sha": "7b62e69010261fba03acb780b08606d60b22b623"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/README.md",
+        "git_blob_sha": "9e41da8291b8cb8963517cc2d0f9d701a2cb99f7"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/README.md",
+        "git_blob_sha": "9e41da8291b8cb8963517cc2d0f9d701a2cb99f7"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-01.jsonl",
+        "git_blob_sha": "b4030c35346e8271a2f46c9c6c14f1d18caef660"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-02.jsonl",
+        "git_blob_sha": "135b0e9002bff1861d4c26f3c99779a79051928d"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-03.jsonl",
+        "git_blob_sha": "6a7692e78a79cb35f78cc338c2a2db25d17cee06"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-04.jsonl",
+        "git_blob_sha": "d1f1b94e5890836dd68c0c384b6dc160d81d0e3b"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-05.jsonl",
+        "git_blob_sha": "1e51c6804187bbfd3e2a690d355820c1d282f3ed"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-06.jsonl",
+        "git_blob_sha": "90d27a7ec1e856dbee0d31f16cecaa0bd8d7d49c"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-07.jsonl",
+        "git_blob_sha": "633749eacd5e68f598b29b22b687a13d7a157e7b"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-08.jsonl",
+        "git_blob_sha": "be6ca771d31dbd9d7717693068e6b794fbe806dc"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/github-connector-followup.jsonl",
+        "git_blob_sha": "2c5aa1d29969bcdf4e11ee1c941d1b24a624b190"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/monitoring/2026-12-08/01-bounded-eligibility-review/README.md",
+        "git_blob_sha": "bc446c823aaa94b4b376e9328584ed17864734d1"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/monitoring/2026-12-08/01-bounded-eligibility-review/precollection-declaration.json",
+        "git_blob_sha": "bbe0e41191b21e324b9b899f8d954cd980cb098f"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/monitoring/2026-12-08/01-bounded-eligibility-review/record.json",
+        "git_blob_sha": "7b62e69010261fba03acb780b08606d60b22b623"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/monitoring/2026-12-08/01-periodic-recheck/README.md",
+        "git_blob_sha": "74d8175442dd1a5831f34afe21a2f191340df92c"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/monitoring/2026-12-08/01-periodic-recheck/record.json",
+        "git_blob_sha": "4922267246dcc41a7ae9cbb4ee5eb7f3961b59c0"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/monitoring/README.md",
+        "git_blob_sha": "1402f25a785fc58782dc37b2f70fdde6b443a7c5"
+      }
+    ],
+    "original_presentation": [],
+    "aligned_at_utc": null,
+    "source_commit": "a0a4fcb16c4cbb8f923e99dc348f3e678cb7c720"
+  },
+  "source_inventory": [
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/README.md",
+      "git_blob_sha": "9e41da8291b8cb8963517cc2d0f9d701a2cb99f7"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-01.jsonl",
+      "git_blob_sha": "b4030c35346e8271a2f46c9c6c14f1d18caef660"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-02.jsonl",
+      "git_blob_sha": "135b0e9002bff1861d4c26f3c99779a79051928d"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-03.jsonl",
+      "git_blob_sha": "6a7692e78a79cb35f78cc338c2a2db25d17cee06"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-04.jsonl",
+      "git_blob_sha": "d1f1b94e5890836dd68c0c384b6dc160d81d0e3b"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-05.jsonl",
+      "git_blob_sha": "1e51c6804187bbfd3e2a690d355820c1d282f3ed"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-06.jsonl",
+      "git_blob_sha": "90d27a7ec1e856dbee0d31f16cecaa0bd8d7d49c"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-07.jsonl",
+      "git_blob_sha": "633749eacd5e68f598b29b22b687a13d7a157e7b"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-08.jsonl",
+      "git_blob_sha": "be6ca771d31dbd9d7717693068e6b794fbe806dc"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/github-connector-followup.jsonl",
+      "git_blob_sha": "2c5aa1d29969bcdf4e11ee1c941d1b24a624b190"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/monitoring/2026-12-08/01-bounded-eligibility-review/README.md",
+      "git_blob_sha": "bc446c823aaa94b4b376e9328584ed17864734d1"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/monitoring/2026-12-08/01-bounded-eligibility-review/precollection-declaration.json",
+      "git_blob_sha": "bbe0e41191b21e324b9b899f8d954cd980cb098f"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/monitoring/2026-12-08/01-bounded-eligibility-review/record.json",
+      "git_blob_sha": "7b62e69010261fba03acb780b08606d60b22b623"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/monitoring/2026-12-08/01-periodic-recheck/README.md",
+      "git_blob_sha": "74d8175442dd1a5831f34afe21a2f191340df92c"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/monitoring/2026-12-08/01-periodic-recheck/record.json",
+      "git_blob_sha": "4922267246dcc41a7ae9cbb4ee5eb7f3961b59c0"
+    },
+    {
+      "path": "studies/osf-wa5v8/day15/monitoring/README.md",
+      "git_blob_sha": "1402f25a785fc58782dc37b2f70fdde6b443a7c5"
+    }
+  ],
+  "prospective_cells_added": 0,
+  "new_formal_prospective_acquisition": false,
+  "gate": "POST_REGISTRATION_RELEASE_CANDIDATES_ELIGIBILITY_NOT_ADJUDICATED",
+  "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT",
+  "independent_diagnostics": [
+    {
+      "path": "studies/osf-wa5v8/day15/monitoring/2026-12-08/01-bounded-eligibility-review/record.json",
+      "git_blob_sha": "7b62e69010261fba03acb780b08606d60b22b623"
+    }
+  ],
+  "infrastructure_counts": {
+    "CORE_REPRESENTATIVE": {
+      "attempts": 6,
+      "status": {
+        "RESPONSE_PARTIAL": 6
+      }
+    },
+    "INSTITUTIONAL_INTERACTION": {
+      "attempts": 4,
+      "status": {
+        "ACCESS_BLOCKED": 4
+      }
+    },
+    "OPEN_PR_INDEX": {
+      "attempts": 11,
+      "status": {
+        "RESPONSE_PARTIAL": 5,
+        "ACCESS_BLOCKED": 6
+      }
+    },
+    "RELEASE_GATE": {
+      "attempts": 10,
+      "status": {
+        "RESPONSE_PARTIAL": 4,
+        "ACCESS_BLOCKED": 6
+      }
+    },
+    "REPOSITORY_HEAD": {
+      "attempts": 11,
+      "status": {
+        "RESPONSE_PARTIAL": 5,
+        "ACCESS_BLOCKED": 6
+      }
+    },
+    "SUPPLEMENTARY_SURFACE": {
+      "attempts": 34,
+      "status": {
+        "RESPONSE_PARTIAL": 26,
+        "ACCESS_BLOCKED": 5,
+        "ENDPOINT_ERROR": 1,
+        "NOT_FOUND_AT_QUERIED_ENDPOINT": 2
+      }
+    }
+  },
+  "institutional_readback": [
+    {
+      "url": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1870",
+      "status": "CONNECTOR_CONTENT_RETURNED",
+      "common_fields": [
+        "closed_at",
+        "html_url",
+        "number",
+        "state",
+        "state_reason",
+        "title",
+        "updated_at"
+      ],
+      "changes": {}
+    },
+    {
+      "url": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1871",
+      "status": "CONNECTOR_CONTENT_RETURNED",
+      "common_fields": [
+        "closed_at",
+        "html_url",
+        "number",
+        "state",
+        "state_reason",
+        "title",
+        "updated_at"
+      ],
+      "changes": {}
+    },
+    {
+      "url": "https://api.github.com/repos/rseng/software/pulls/498",
+      "status": "CONNECTOR_CONTENT_RETURNED",
+      "common_fields": [
+        "closed_at",
+        "html_url",
+        "merged",
+        "merged_at",
+        "number",
+        "state",
+        "title",
+        "updated_at"
+      ],
+      "changes": {}
+    },
+    {
+      "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/pulls/261",
+      "status": "CONNECTOR_CONTENT_RETURNED",
+      "common_fields": [
+        "closed_at",
+        "html_url",
+        "merged",
+        "merged_at",
+        "number",
+        "state",
+        "title",
+        "updated_at"
+      ],
+      "changes": {}
+    }
+  ],
+  "connector_followup_count": 24
+}
