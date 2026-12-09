@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "record_class": "bounded_independent_diagnostic_review",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_16",
+  "reporting_day": "2026-12-09",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-09T15:02:25.303Z",
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "diagnostic_observation",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  },
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "PARTIAL_OR_UNRESOLVED",
+    "work_scope": "Independent bounded release eligibility diagnostic only",
+    "results": "10/10 fixed-corpus release lists, 80 visible release rows, 50 date-filter candidates; all 10 ordered projections equal Day 15. First eligible release unresolved; no applicable predeclared timepoint; zero prospective cells.",
+    "comparison": {
+      "interpretation": "Exact ordered release-field projections compared to retained Day 15 primary/connector follow-up receipts. No global absence inference.",
+      "source_records": [
+        {
+          "path": "studies/osf-wa5v8/day15/summary.json",
+          "git_blob_sha": "e694f878423e9a26a0dcd71322f61c231cb77343"
+        }
+      ]
+    },
+    "limitations": "GitHub connector representations only, no provider-origin HTTP bytes/status, pagination headers or complete history. OSF direct authority read unavailable; dated extractor excerpts agree with pinned authority but cannot establish latest revision census. No broad infrastructure or Study 2 acquisition in this bounded diagnostic.",
+    "acquisition": {
+      "original_review_count": 1,
+      "new_acquisition_by_alignment": false,
+      "window_note": "Actual bounded connector invocation windows, not provider-origin acquisition clocks or a synchronized census",
+      "actual_acquisition_window_utc": [
+        "2026-12-09T15:00:03.304Z",
+        "2026-12-09T15:00:24.976Z"
+      ],
+      "actual_acquisition_window_shanghai": [
+        "2026-12-09T23:00:03.304+08:00",
+        "2026-12-09T23:00:24.976+08:00"
+      ]
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/precollection-declaration.json",
+        "git_blob_sha": "c5365c0fe86281cd8963aa9e8d3802d86b14edaf"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/record.json",
+        "git_blob_sha": "80f2d3d691c8b361b1c5514ae05707ced3721eb5"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/README.md",
+        "git_blob_sha": "34ad12ffc2afe2a9b3b1538d3d3c966cb4bdceca"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/batch-01.jsonl",
+        "git_blob_sha": "34739c1e01af90567384dd5c0841766fcd31482e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/batch-02.jsonl",
+        "git_blob_sha": "a742befe82f6e4ee0b6a1d570e577783deffae08"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/README.md",
+        "git_blob_sha": "ec6521020023139fbb1e99a16f953c1d7ae93f47"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/precollection-declaration.json",
+        "git_blob_sha": "c5365c0fe86281cd8963aa9e8d3802d86b14edaf"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/record.json",
+        "git_blob_sha": "80f2d3d691c8b361b1c5514ae05707ced3721eb5"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/monitoring/README.md",
+        "git_blob_sha": "72fa3e83031e236801ddccd8d155146cb4706859"
+      }
+    ],
+    "original_presentation": [],
+    "aligned_at_utc": null,
+    "source_commit": "c4ea5ce2618ad27f52c6ff57ce47b2178c76e481"
+  },
+  "source_inventory": [
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/README.md",
+      "git_blob_sha": "34ad12ffc2afe2a9b3b1538d3d3c966cb4bdceca"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/batch-01.jsonl",
+      "git_blob_sha": "34739c1e01af90567384dd5c0841766fcd31482e"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/batch-02.jsonl",
+      "git_blob_sha": "a742befe82f6e4ee0b6a1d570e577783deffae08"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/README.md",
+      "git_blob_sha": "ec6521020023139fbb1e99a16f953c1d7ae93f47"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/precollection-declaration.json",
+      "git_blob_sha": "c5365c0fe86281cd8963aa9e8d3802d86b14edaf"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/record.json",
+      "git_blob_sha": "80f2d3d691c8b361b1c5514ae05707ced3721eb5"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/monitoring/README.md",
+      "git_blob_sha": "72fa3e83031e236801ddccd8d155146cb4706859"
+    }
+  ],
+  "prospective_cells_added": 0,
+  "new_formal_prospective_acquisition": false,
+  "gate": "POST_REGISTRATION_RELEASE_CANDIDATES_ELIGIBILITY_NOT_ADJUDICATED",
+  "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT",
+  "independent_diagnostics": [
+    {
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/record.json",
+      "git_blob_sha": "80f2d3d691c8b361b1c5514ae05707ced3721eb5"
+    }
+  ]
+}

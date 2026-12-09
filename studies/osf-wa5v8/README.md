@@ -38,6 +38,7 @@ First primary acquisition: `2026-11-23T16:13:17.652Z` to `2026-11-23T16:24:26.42
 | 13 | 2026-12-06 | [Report](day13/README.md) · [Summary](day13/summary.json) | Independent diagnostic; eligibility/schedule unresolved; zero prospective cells |
 | 14 | 2026-12-07 | [Report](day14/README.md) · [Summary](day14/summary.json) | Bounded release-list diagnostic; ten ordered projections compared with Day 13 |
 | 15 | 2026-12-08 | [Report](day15/README.md) · [Summary](day15/summary.json) | Release gate and separate broad infrastructure review; zero prospective cells |
+| 16 | 2026-12-09 | [Report](day16/README.md) · [Summary](day16/summary.json) | Bounded release eligibility diagnostic; zero prospective cells; broad review not executed |
 
 **Separate original prospective dataset accounting (Day 0–15):** zero eligible scheduled prospective cells; first eligible release adjudication and applicable predeclared schedule remain unresolved. This describes inclusion in that dataset only, not the status, completion or validity of the ongoing formal study. Ten fixed objects, six layers, seven operational platforms and 60 analytical units per eligible scheduled point remain distinct. CONTROL is not RS11. No day label or navigation change establishes a new observation.
 
@@ -103,3 +104,5 @@ Daily summaries, the [daily workspace index](#daily-workspace-index) and the [sh
 ## Day 15 — release gate and infrastructure checks
 
 [Day 15](day15/README.md) retains the diagnostic, zero prospective cells and the separately scoped infrastructure counts
+
+**Day 16 bounded diagnostic:** [report](day16/README.md) and [summary](day16/summary.json) retain 80 visible release rows / 50 date candidates, all ten ordered projections equal Day 15. First eligible event remains unresolved; no applicable declared schedule; zero prospective cells. Broad infrastructure review not executed in this package. Prior presentation [pinned at base](https://github.com/lostlight530/research-software-identity-audit/blob/a55070b03a82ea28ede51f750454acefa9c810e8/studies/osf-wa5v8/README.md) (`61ee87fdc35fd4b536f15191ef6a2d276f906d9d`).

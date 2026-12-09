@@ -1,0 +1,152 @@
+{
+  "schema_version": "1.0",
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "task_day": "DAY_16",
+  "reporting_day": "2026-12-09",
+  "reporting_timezone": "America/Los_Angeles",
+  "actual_acquisition_window_utc": [
+    "2026-12-09T15:00:03.304Z",
+    "2026-12-09T15:00:24.976Z"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-09T23:00:03.304+08:00",
+    "2026-12-09T23:00:24.976+08:00"
+  ],
+  "base_commit": "a55070b03a82ea28ede51f750454acefa9c810e8",
+  "precollection_declaration_commit": "e5fcf2a7427798b146f651573fbb9f524584f6a0",
+  "compiled_at_utc": "2026-12-09T15:01:27.057Z",
+  "disposition": "PARTIAL_OR_UNRESOLVED",
+  "authority": {
+    "id": "6afdcc3a7fb0a89b0e3dd7e4",
+    "source_freshness": "pinned approved CONTROL authority; no fresh direct OSF census"
+  },
+  "eligibility": {
+    "fixed_corpus_count": 10,
+    "control_in_corpus": false,
+    "preregistered_layers": 6,
+    "operational_platforms": 7,
+    "units_per_eligible_timepoint": 60,
+    "possible_platform_checks_per_eligible_timepoint": 70,
+    "retained_release_ids": 80,
+    "post_registration_date_candidates": 50,
+    "earliest_visible_candidate": {
+      "id": 412628982,
+      "tag_name": "v2026.10-fourteen-day-evidence-checkpoint",
+      "published_at": "2026-10-14T11:14:44Z",
+      "draft": false,
+      "prerelease": false,
+      "target_commitish": "main",
+      "html_url": "https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.10-fourteen-day-evidence-checkpoint",
+      "object_id": "RS01"
+    },
+    "date_filter": "Non-draft, non-prerelease published_at >= 2026-10-06T00:00:00Z; date-only, not adjudicated eligibility",
+    "first_eligible_event": "UNRESOLVED",
+    "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT",
+    "schedule_blob": "a6f0c96df6ed70e1e2e0aeba63de1264b6fdad88"
+  },
+  "prospective_dataset_member": false,
+  "prospective_cells_added": 0,
+  "github": {
+    "release_lists_returned": 10,
+    "comparable_ordered_projections_equal": 10
+  },
+  "comparison": {
+    "previous": "Day 15",
+    "ordered_projection_comparison": [
+      {
+        "object_id": "RS01",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS02",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS03",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS04",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS05",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS06",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS07",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS08",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS09",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS10",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      }
+    ],
+    "prior_source_blobs": [
+      {
+        "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-01.jsonl",
+        "git_blob_sha": "b4030c35346e8271a2f46c9c6c14f1d18caef660"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-02.jsonl",
+        "git_blob_sha": "135b0e9002bff1861d4c26f3c99779a79051928d"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/batch-03.jsonl",
+        "git_blob_sha": "6a7692e78a79cb35f78cc338c2a2db25d17cee06"
+      },
+      {
+        "path": "studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/github-connector-followup.jsonl",
+        "git_blob_sha": "2c5aa1d29969bcdf4e11ee1c941d1b24a624b190"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/batch-01.jsonl",
+      "git_blob_sha": "34739c1e01af90567384dd5c0841766fcd31482e",
+      "rows": 5,
+      "reachable_checkpoint_commit": "dc52ea1335095030a318f16838ca73c4d737c512"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/batch-02.jsonl",
+      "git_blob_sha": "a742befe82f6e4ee0b6a1d570e577783deffae08",
+      "rows": 5,
+      "reachable_checkpoint_commit": "a33b97a1970f9001cf63ba49d4071d460388b3d8"
+    }
+  ],
+  "limitations": "Connector JSON projection only; provider HTTP headers/status/origin bytes and complete historical release census unavailable. No eligibility adjudication, no new scheduled timepoint, no external platform/institutional acquisition in this diagnostic."
+}

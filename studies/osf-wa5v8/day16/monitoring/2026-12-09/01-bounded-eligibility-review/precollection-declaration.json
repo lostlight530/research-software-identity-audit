@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "study": "OSF_5B329",
+  "task_day": "DAY_16",
+  "status": "DECLARED_BEFORE_COLLECTION",
+  "reporting_day": {
+    "date": "2026-12-09",
+    "timezone": "America/Los_Angeles"
+  },
+  "declared_at_utc": "2026-12-09T14:59:45.130Z",
+  "precollection_repo_base_commit": "a55070b03a82ea28ede51f750454acefa9c810e8",
+  "authority": "6afdcc3a7fb0a89b0e3dd7e4",
+  "authority_freshness": "Pinned current CONTROL authority; direct OSF access unavailable; extractor returned dated 2026-11-22 and 2026-11-26 representations, no fresh complete revision census.",
+  "scope": "Independent bounded RS01–RS10 release-list eligibility diagnostic only; no prospective acquisition, no schedule declaration, no retrospective inclusion. Earlier repository head/PR checks are separate engineering preflight and not included.",
+  "collection_started": false,
+  "dataset_admission": false,
+  "source_repositories_read_only": true,
+  "transport": "GitHub connector GET representation only, same releases?per_page=100&page=1 locators as prior review, no origin HTTP bytes or status claimed; no retry; bounded to first page",
+  "checkpoint_plan": "Two batches of five, persist minimized exact selected release fields and verify Git checkpoint before next batch",
+  "affected_paths": [
+    "studies/osf-wa5v8/day16/",
+    "studies/osf-wa5v8/README.md",
+    "studies/README.md"
+  ]
+}
