@@ -142,3 +142,7 @@ Replayed all 18 earlier canonical endpoint indexes. Unknown custody gaps remain 
 [Day 15 cycle](cycle-2026-12-08-pst-01/README.md): 22 primary attempts: RESPONSE_PARTIAL 20, ENDPOINT_ERROR 2; relationships: VERIFIED_DIRECT_LINK 2, UNRESOLVED 20
 
 20 canonical cycles / 440 known rows; retrieval: RESPONSE_COMPLETE 36, RESPONSE_PARTIAL 317, ENDPOINT_ERROR 87; relationships: VERIFIED_DIRECT_LINK 87, RECORD_FOUND_LINK_UNVERIFIED 74, NOT_ASSESSED 13, UNRESOLVED 266. Historical custody gaps remain unknown
+
+## Day 16 — 2026-12-09 Pacific independent review
+
+[Day 16 report](../day16/README.md) retains one independently declared [canonical Cycle](cycle-2026-12-09-pst-01/README.md): 22 attempts, 0 complete / 18 partial / 4 errors; 2 direct / 20 unresolved. Day 0–16 retained accounting: 21 cycles, 462 known rows, 36 complete / 335 partial / 91 error; 89 direct / 74 found-unverified / 286 unresolved / 13 not assessed. Historical custody gaps remain unknown and excluded; endpoint rows are not independent samples. Day 15 and earlier dated summaries remain unchanged. Transport change predeclared; no provider-side change inferred. [Prior presentation](https://github.com/lostlight530/research-software-identity-audit/blob/a4c1acb0519777bc5beeeddaa44186c923eae5bc/studies/osf-vshwk/cycles/README.md) (blob `0ff645222fa204879a2f46682ef88cf4aac0dbb8`).
