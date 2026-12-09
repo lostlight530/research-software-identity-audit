@@ -87,6 +87,7 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 13 | 2026-12-06 | [Report](day13/README.md) · [Summary](day13/summary.json) | One independent cycle; 22 primary attempts, unresolved results |
 | 14 | 2026-12-07 | [Report](day14/README.md) · [Summary](day14/summary.json) | One independent cycle; 22 primary attempts, unresolved results |
 | 15 | 2026-12-08 | [Report](day15/README.md) · [Summary](day15/summary.json) | One manifest v1 Cycle; 22 attempted |
+| 16 | 2026-12-09 | [Report](day16/README.md) · [Summary](day16/summary.json) | One independently declared manifest v1 Cycle; 22 attempted, unresolved results |
 
 The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
 
@@ -163,3 +164,7 @@ Manifest v1 stays immutable. Any transport change for L3/L6 (e.g. a collector th
 ## Day 15 — independent Project 490 review
 
 [Day 15](day15/README.md) retains one [manifest v1 cycle](cycles/cycle-2026-12-08-pst-01/README.md). 20 canonical cycles / 440 known rows; retrieval: RESPONSE_COMPLETE 36, RESPONSE_PARTIAL 317, ENDPOINT_ERROR 87; relationships: VERIFIED_DIRECT_LINK 87, RECORD_FOUND_LINK_UNVERIFIED 74, NOT_ASSESSED 13, UNRESOLVED 266. Historical custody gaps remain unknown
+
+## Day 16 — 2026-12-09 Pacific independent review
+
+[Day 16 report](day16/README.md) retains one independently declared [canonical Cycle](cycles/cycle-2026-12-09-pst-01/README.md): 22 attempts, 0 complete / 18 partial / 4 errors; 2 direct / 20 unresolved. Day 0–16 retained accounting: 21 cycles, 462 known rows, 36 complete / 335 partial / 91 error; 89 direct / 74 found-unverified / 286 unresolved / 13 not assessed. Historical custody gaps remain unknown and excluded; endpoint rows are not independent samples. Day 15 and earlier dated summaries remain unchanged. Transport change predeclared; no provider-side change inferred. [Prior presentation](https://github.com/lostlight530/research-software-identity-audit/blob/a4c1acb0519777bc5beeeddaa44186c923eae5bc/studies/osf-vshwk/README.md) (blob `1db5d34d5dd0e2f89abbd2beb4ddec8f6a6b2a67`).

@@ -6,7 +6,7 @@
 
 - **OSF Project:** [AUHJF](https://osf.io/auhjf/) · Project DOI [10.17605/OSF.IO/AUHJF](https://doi.org/10.17605/OSF.IO/AUHJF)
 - **OSF Study Registration:** [VSHWK](https://osf.io/vshwk/) · Registration DOI [10.17605/OSF.IO/VSHWK](https://doi.org/10.17605/OSF.IO/VSHWK)
-- **Current approved authority:** Schema Response [6afdcc7108de91a0f0cefd6c](https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/)
+- **Retained approved authority (verify current revision history separately):** Schema Response [6afdcc7108de91a0f0cefd6c](https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/)
 - **Project / Registration pair:** [2026-11-26 OSF object crosswalk](../governance/osf-object-pairing-crosswalk-2026-11-26.md)
 - **Study contract:** [contract/README.md](contract/README.md)
 - **Immutable endpoint manifest:** [contract/endpoints-v1.json](contract/endpoints-v1.json)
@@ -25,11 +25,11 @@ The approved VSHWK protocol allows a cycle to be initiated by either:
 
 It does **not** prescribe a fixed daily interval, fixed maximum cycle count, predetermined wave count, or fixed calendar end date. Do not create a new cycle merely because the calendar advanced or a Day folder is expected.
 
-1. Read fresh main, open PRs, the latest approved VSHWK Schema Response, the active immutable endpoint manifest, the current cycle ledger, and relevant source state.
+1. Read fresh main, open PRs, the latest approved VSHWK Schema Response, the active immutable endpoint manifest, the current cycle ledger, and relevant source state. Retain the authority retrieval result; an unavailable revision census does not establish that no later approved revision exists. Review already retained same-day cycles and any separate gate before deciding the scope of another review.
 2. Review only the trigger signals needed to decide whether a relevant public-infrastructure event has occurred. If a trigger check is made, preserve its exact source, locator, retrieval clock, and evidence separately. This minimal trigger surveillance is not a full cycle and is never retroactively counted as one of the 22 manifest endpoint attempts. If the same locator is queried again after a cycle's precollection intent is committed, preserve that later request as a distinct cycle attempt.
 3. Record the reason a cycle is being considered. If neither a relevant event nor a documented full-scope review exists, record the daily gate as NO_CYCLE_INITIATED and do not execute the full 22-endpoint manifest.
 4. Before the first full-cycle source request, create and commit an immutable precollection intent containing the trigger/review reason, reporting-day label, actual declaration time, manifest version, authority ID, Project 490, and both lineage identities.
-5. If a scope or endpoint change is needed, declare a new versioned manifest and rationale **before** collection. Never edit manifest v1 or silently add fallback endpoints.
+5. If a scope or endpoint change is needed, declare a new versioned manifest and rationale **before** collection. Never edit manifest v1 or silently add fallback endpoints. A transport-only change at the same exact manifest locator is separately declared in the intent before acquisition, including response-type and fidelity limits; it does not silently change endpoint identity, scope or scientific classification.
 6. A reporting-day label uses America/Los_Angeles only. Preserve actual acquisition timestamps in UTC and Asia/Shanghai.
 
 The daily gate disposition is workflow bookkeeping, not a new research-state taxonomy.
@@ -85,6 +85,7 @@ Capture shared Project 490 (`shared`) and shared ORCID (`shared_candidate`) evid
 - Reporting-day label (Pacific):
 - No prior-day source state reused: YES / NO
 - Planned bounded acquisition batches and checkpoint locations:
+- Declared transport, any change from the comparator, and source-fidelity limits:
 - Source authority freshness / unavailable revision-list evidence:
 
 ### Acquisition window and endpoint accounting
