@@ -6,22 +6,24 @@ Formal research observation start: Pacific Day 0 (2026-11-23)
 
 ## Research status and scope
 
-RS01–RS10 only; CONTROL not sampled. Independent release eligibility diagnostic and separate infrastructure monitoring, not prospective scheduled observations.
+Two separately declared release eligibility diagnostics on RS01–RS10 only; CONTROL is not RS11. Separately retained infrastructure monitoring is not a prospective observation or Study 2 cycle.
 
 ## Results and comparison
 
-10/10 fixed-corpus release lists, 80 visible release rows, 50 date-filter candidates; all 10 ordered projections equal Day 15. First eligible release unresolved; no applicable predeclared timepoint; zero prospective cells. Earliest visible date-filter candidate remains RS01 release 412628982, published 2026-10-14T11:14:44Z. This is not an adjudicated trigger. See [record](monitoring/2026-12-09/01-bounded-eligibility-review/record.json).
+Both eligibility diagnostics returned ten release lists, 80 visible release rows and 50 date-filter candidates per review. Second review: all ten exact ordered projections equal the first Day 16 review; repeated representations do not add unique releases. Earliest visible candidate remains RS01 release 412628982, published 2026-10-14T11:14:44Z; eligibility not adjudicated. No applicable predeclared timepoint, zero prospective cells.
 
- Separate bounded infrastructure monitoring: 44 attempts (6 non-GitHub core representatives, 34 supplementary, 4 institutional); 37 partial, 7 errors; four institutional common-field comparisons unchanged. Not study units. [Monitoring record](monitoring/2026-12-09/02-bounded-infrastructure-review/README.md).
+Earlier separate infrastructure monitoring retained 44 attempts (six representative non-GitHub core, 34 supplementary, four institutional); 37 partial / seven errors; four institutional common-field comparisons unchanged. No repeat of that scope in the second diagnostic.
 
 ## Evidence and provenance
 
-UTC 2026-12-09T15:00:03.304Z–2026-12-09T15:00:24.976Z; Asia/Shanghai 2026-12-09T23:00:03.304+08:00–2026-12-09T23:00:24.976+08:00. Two separately committed and read-back verified receipt batches. Source checkpoint `c4ea5ce2618ad27f52c6ff57ce47b2178c76e481`.
+- [First eligibility diagnostic](monitoring/2026-12-09/01-bounded-eligibility-review/README.md), UTC 2026-12-09T15:00:03.304Z–15:00:24.976Z.
+- [Independent infrastructure monitoring](monitoring/2026-12-09/02-bounded-infrastructure-review/README.md), UTC 2026-12-09T15:13:57.432Z–15:15:28.456Z.
+- [Second eligibility diagnostic](monitoring/2026-12-09/03-independent-eligibility-recheck/README.md), UTC 2026-12-09T15:29:06.764Z — 2026-12-09T15:29:28.022Z; Asia/Shanghai 2026-12-09T23:29:06.764+08:00 — 2026-12-09T23:29:28.022+08:00.
 
-Separate monitoring UTC 2026-12-09T15:13:57.432Z — 2026-12-09T15:15:28.456Z; Shanghai 2026-12-09T23:13:57.432+08:00 — 2026-12-09T23:15:28.456+08:00. Four read-back verified batches.
+Distinct windows, not a synchronized census. Original Day 16 presentation pinned at `1e9794404f0295da8443849cf5ee944f863ce015`.
 
 ## Limitations and disposition
 
-GitHub connector representations only, no provider-origin HTTP bytes/status, pagination headers or complete history. OSF direct authority read unavailable; dated extractor excerpts agree with pinned authority but cannot establish latest revision census. Release diagnostic and infrastructure monitoring remain separate. No current complete OSF revision census or full usage-metric census. Extractor acquisition dates vary; not synchronized live state; provider-origin bytes/status unavailable. No new scientific inclusion.
+Separate bounded acquisition windows; current OSF revision census unverified; no provider-origin HTTP bytes/status, full pagination or full usage-metric census. No new prospective inclusion, no new broad infrastructure acquisition in the second diagnostic.
 
 PARTIAL_OR_UNRESOLVED
