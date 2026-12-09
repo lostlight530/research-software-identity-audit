@@ -6,4 +6,4 @@
 - [Batch 04](batch-04.jsonl) — 2 rows, blob `6b387ca7e0dec67000649138dc9446fea4686a7a`, verified checkpoint `3b16605389ca188a5ba4b1d97fe93513f70bb19b`
 - [Batch 05](batch-05.jsonl) — 5 rows, blob `52337a503c176b92b22ed19ad31f70817ac38074`, verified checkpoint `528e4aa96c033dcc5c58e37f06c2cbe9ff10dc61`
 
-Actual connector/extractor invocation windows and dated source acquisitions are separate. Retained bounded excerpts and exact selected fields; no origin HTTP status or bytes. No silent fallback or retry. Read-back verified before next batch.
+Actual connector/extractor invocation windows and dated source acquisitions are separate. Retained bounded excerpts and exact selected fields; no provider-origin HTTP status or bytes. No silent fallback or retry. Read-back verified before next batch.
