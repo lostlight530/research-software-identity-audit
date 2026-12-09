@@ -6,7 +6,7 @@
 
 - **OSF Project:** [wa5v8](https://osf.io/wa5v8/) · Project DOI [10.17605/OSF.IO/WA5V8](https://doi.org/10.17605/OSF.IO/WA5V8)
 - **OSF Study Registration:** [5b329](https://osf.io/5b329/) · Registration DOI [10.17605/OSF.IO/5B329](https://doi.org/10.17605/OSF.IO/5B329)
-- **Current approved authority:** Schema Response [6afdcc3a7fb0a89b0e3dd7e4](https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/)
+- **Retained approved authority (verify current revision history separately):** Schema Response [6afdcc3a7fb0a89b0e3dd7e4](https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/)
 - **Frozen contract:** [contract/preregistration.md](../../contract/preregistration.md)
 - **Schedule authority and current representation:** [schedule/README.md](../../schedule/README.md)
 - **Fixed corpus:** [corpus/object-manifest.csv](../../corpus/object-manifest.csv)
@@ -23,8 +23,8 @@ Derive operational Day N from the [shared Pacific reporting calendar](../README.
 
 The daily eligibility check is a **prospective inclusion gate**, not a research-start or institutional approval gate and not a 60-unit prospective observation. The registered execution path describes the intended best-case methodological alignment. Continue bounded diagnostic research and retain actual evidence, even if that path is not achieved. Do not collect or label a prospective timepoint merely because a day folder exists, invent a release decision or backdate a schedule.
 
-1. Read fresh main, open PRs, the frozen contract, the current approved Schema Response, the operational schedule declaration (if any), the fixed corpus, schemas, and latest relevant records.
-2. Check whether the **first eligible new release event after registration** has been verified for any object in the fixed RS01–RS10 corpus. Preserve the exact repository/object ID, release tag or version, source timestamp, and evidence locator. Keep surviving public release candidates distinct from adjudicated eligibility; record list scope, filtering, pagination limits and the actual retrieval clock. A current release list does not establish complete historical release history.
+1. Read fresh main, open PRs, the frozen contract, the current approved Schema Response, the operational schedule declaration (if any), the fixed corpus, schemas, and latest relevant records. Retain the authority retrieval result and distinguish the latest confirmed approved response from an unavailable live revision census. Check existing same-day diagnostic and wider infrastructure scopes independently; retain the last comparable review, not just the latest day label.
+2. Before a new bounded diagnostic acquisition, commit and read back its scope, source locators, transport, authority freshness and checkpoint plan; record preliminary engineering or authority checks separately. Check whether the **first eligible new release event after registration** has been verified for any object in the fixed RS01–RS10 corpus. Preserve the exact repository/object ID, release tag or version, source timestamp, and evidence locator. Keep surviving public release candidates distinct from adjudicated eligibility; record list scope, filtering, pagination limits and the actual retrieval clock. A current release list does not establish complete historical release history.
 3. If no eligible event is verified, or the source evidence is insufficient, retain the actual monitoring / unresolved result and any separately performed diagnostic work. Create **zero** cells in the original prospective dataset; this is not a stop condition for research.
 4. If an eligible release event is verified, check for a concrete follow-up schedule declaration committed **before** the observations it governs.
 5. The current approved OSF response requires predefined/scheduled follow-up points but does not enumerate numerical offsets. The repository schedule currently records that no numerical offset table is declared. **Do not invent offsets or create a timepoint until an applicable schedule declaration exists.**
@@ -51,7 +51,9 @@ Use the existing [observation batch template](../../templates/observation-batch.
 - Reporting date:
 - Reporting timezone (America/Los_Angeles):
 - Reviewer / collector:
-- Precollection declaration commit (if acquisition is eligible):
+- Precollection declaration commit and scope (diagnostic or eligible prospective acquisition):
+- Retained authority ID, revision-history retrieval and freshness limitation:
+- Wider infrastructure coverage, if separately executed (not prospective units):
 - Actual source acquisition window (UTC):
 - Asia/Shanghai equivalent:
 - Daily record path:

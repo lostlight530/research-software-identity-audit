@@ -106,7 +106,7 @@ For Study 1, a full end-to-end review is the preferred operational path, not an 
 
 ## Evidence discipline
 
-Prefer the smallest evidence artifact that verifies the claim.
+Prefer the smallest evidence artifact that verifies the claim. Distinguish provider-origin response bytes from connector representations, dated extractor excerpts and minimized field projections. Retain the literal fields necessary to support a positive identity or relationship claim; a collector boolean without those fields is not independently replayable source evidence. Record the observed transport and actual response type before parsing. Distinguish provider outcomes from connector refusals, extractor errors, collector/parser failures and interrupted evidence custody; an opaque intermediary's status is not a verified origin status.
 
 For each material observation preserve, where applicable:
 
@@ -123,7 +123,7 @@ For each material observation preserve, where applicable:
 
 Do not interpret HTTP `404`, an empty search result, `429`, timeout, or access
 failure as global non-existence unless the platform's observable contract
-supports that inference.
+supports that inference. Separate service existence, record discovery, verified relationship, actual execution and institutional acceptance; a public service page or open contribution does not establish adoption or endorsement. Missing receipts establish neither zero attempts nor provider absence.
 
 ## Public data and privacy
 

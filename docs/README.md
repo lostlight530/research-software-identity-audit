@@ -47,13 +47,14 @@ For the scientific background start with the [main README](../README.md); for th
 | Surface | Authority and purpose | What it does **not** imply |
 | --- | --- | --- |
 | [OSF Registration](https://osf.io/5b329/overview) | Time-stamped research contract, with any transparent OSF update history distinguished | Later GitHub text is not retrospectively preregistered |
-| [Associated OSF Project](https://osf.io/wa5v8) | Related project/materials surface, distinct from the registration | Project files or project status cannot amend the frozen registration |
+| [Associated OSF Project](https://osf.io/wa5v8) | Study 1 related project/materials surface, distinct from the registration | Project files or project status cannot amend the frozen registration |
+| [Study 2 Registration](https://osf.io/vshwk/) and [Project](https://osf.io/auhjf/) | Independent registered workflow-identity case and related project, with its own [approved authority and manifest](../studies/osf-vshwk/contract/README.md) | Neither Study 1's corpus nor its six-layer denominator governs Study 2 |
 | [GitHub `main`](../README.md) | Current executable/documentary research-control runtime | Current `main` is not an earlier release tag or historical observation |
 | [Zenodo concept DOI](https://doi.org/10.5281/zenodo.23166490) | Citation identity for the control repository **family** | Not the DOI of an individual immutable archived release |
 | [Zenodo version DOI](https://doi.org/10.5281/zenodo.23284570) | Dated, immutable archive of the **2026-10-10** control software release | Does not contain later commits made to GitHub `main` |
 | [Corpus manifest](../corpus/object-manifest.csv) | The **ten** preregistered study software objects `RS01`–`RS10` | The separately reported audit/control repo is **not RS11** |
 
-Six preregistered infrastructure **layers** yield `10 × 6 = 60` object-layer units **per eligible scheduled timepoint**. Seven operational **platforms** are GitHub, Zenodo, DataCite, ORCID, Software Heritage, OpenAIRE, and OpenAlex. The last two are independent checks mapped to the **same** `discovery_graph` layer: `10 × 7 = 70` possible platform checks is **not** the preregistered analysis denominator. See [the counting contract](../schema/counting-rules.md) and [platform mapping](../schema/platforms.yaml).
+Six preregistered infrastructure **layers** yield `10 × 6 = 60` object-layer units **per eligible scheduled timepoint**. Seven operational **platforms** are GitHub, Zenodo, DataCite, ORCID, Software Heritage, OpenAIRE, and OpenAlex. The last two are independent checks mapped to the **same** `discovery_graph` layer: `10 × 7 = 70` possible platform checks is **not** the preregistered analysis denominator. See [the counting contract](../schema/counting-rules.md) and [platform mapping](../schema/platforms.yaml). Study 2 instead follows its [independent manifest and cycle ledger](../studies/osf-vshwk/cycles/README.md): one project case, eight project-layer bundles, sixteen nested lineage-layer bundles, and 22 primary endpoint locators under manifest v1.
 
 ## 2. Directory map: where to read and where a future contribution belongs
 
@@ -88,6 +89,10 @@ Read the repository by **ownership and evidence role**, not by assuming every to
 | `RELEASE_POLICY.md` and root governance files | [Immutable release policy](../RELEASE_POLICY.md), amendments, deviations, data handling and open-research guidance | Repository governance and release history; not a substitute for either OSF registration |
 
 **Archive boundary:** former root-level diagnostic/evidence packages, historical repository documentation and pinned inventories are consolidated under `history/`. Do not add new acquisitions to these archive paths. `baseline/` remains the canonical frozen Study 1 baseline; `provenance/` remains active cross-cutting policy; current Study 1 and Study 2 records stay in their independent `studies/` namespaces. Study 2 daily reports and summaries derive from its canonical cycle and custody records without duplicating the source ledgers. Study 1 places actual dated monitoring and evidence under the matching day workspace. The [2026-12-01 path migration](../studies/governance/day-package-path-migration-2026-12-01.json) preserves original blob identities and historical path references.
+### Broader infrastructure diagnostics
+
+The [retained 34-locator inventory](../history/evidence/2026-11-20/01-firstday-to-current-infrastructure-diagnostic/surface-source-attempts.jsonl) is the reference for the supplementary institutional, service and standards scope; it overlaps some of the seven core platforms and is not 34 additional independent research units. Distinguish ten source repositories from CONTROL, representative platform checks from full object-by-platform coverage, primary locator attempts from follow-ups, and project-specific institutional interactions from service existence. The [Day 15 infrastructure evidence](../studies/osf-wa5v8/day15/evidence/2026-12-08/01-periodic-recheck/README.md) is an example of these separate scopes, not a prospective timepoint, Study 2 cycle or current provider census. Retain exact comparable entity, version, counter field and retrieval scope when reporting changes.
+
 ## 3. Read a result without mixing evidence levels
 
 Follow the narrowest source that actually supports the claim:

@@ -45,6 +45,9 @@ All retained canonical cycle summaries are enumerated below, separate from the b
 | 12 | 2026-12-05 | [cycle-2026-12-05-pst-01](cycle-2026-12-05-pst-01/README.md) | v1 | 22/22 | 0 / 16 / 6 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 | 12 | 2026-12-05 | [cycle-2026-12-05-pst-02](cycle-2026-12-05-pst-02/README.md) | v1 | 22/22 | 0 / 16 / 6 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 | 13 | 2026-12-06 | [cycle-2026-12-06-pst-01](cycle-2026-12-06-pst-01/README.md) | v1 | 22/22 | 0 / 18 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
+| 14 | 2026-12-07 | [cycle-2026-12-07-pst-01](cycle-2026-12-07-pst-01/README.md) | v1 | 22/22 | 0 / 18 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
+| 15 | 2026-12-08 | [cycle-2026-12-08-pst-01](cycle-2026-12-08-pst-01/README.md) | v1 | 22/22 | 0 / 20 / 2 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
+| 16 | 2026-12-09 | [cycle-2026-12-09-pst-01](cycle-2026-12-09-pst-01/README.md) | v1 | 22/22 | 0 / 18 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 
 **Earlier cumulative known primary rows, Day 0–11 (derived 2026-12-04 from the fourteen endpoint indexes above):** 308 rows = 34 complete / 213 partial / 61 endpoint error; relationship 75 direct / 66 found-unverified / 154 unresolved / 13 not assessed. Day 0–8 subtotal 264 = 28 / 181 / 55 (10.6% complete); the row count is not a sample size. Systematic errors: L3-A and L3-B Zenodo search 14/14 cycles each; L6-A and L6-B Actions 12/14 cycles each (collector allowlist refusal). Day 1 custody gap and Day 3 blocked capture keep unknown attempt counts and are excluded, not counted as zero. Failure table and inference boundary: [Study 2 Day 0–11 review](../README.md#day-0-11-retained-record-review).
 
