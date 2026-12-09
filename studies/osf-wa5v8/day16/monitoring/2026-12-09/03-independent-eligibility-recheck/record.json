@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "task_day": "DAY_16",
+  "reporting_day": "2026-12-09",
+  "reporting_timezone": "America/Los_Angeles",
+  "actual_acquisition_window_utc": [
+    "2026-12-09T15:29:06.764Z",
+    "2026-12-09T15:29:28.022Z"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-09T23:29:06.764+08:00",
+    "2026-12-09T23:29:28.022+08:00"
+  ],
+  "base_commit": "1e9794404f0295da8443849cf5ee944f863ce015",
+  "precollection_declaration_commit": "a7f492b044b9cb085bf13d2649c5de8830ec6cf0",
+  "compiled_at_utc": "2026-12-09T15:31:55.187Z",
+  "disposition": "PARTIAL_OR_UNRESOLVED",
+  "authority": {
+    "id": "6afdcc3a7fb0a89b0e3dd7e4",
+    "source_freshness": "Retained authority and dated extractor preflight, current live revision census unverified; exact excerpts in declaration"
+  },
+  "eligibility": {
+    "fixed_corpus_count": 10,
+    "control_in_corpus": false,
+    "preregistered_layers": 6,
+    "operational_platforms": 7,
+    "units_per_eligible_timepoint": 60,
+    "possible_platform_checks_per_eligible_timepoint": 70,
+    "retained_release_ids": 80,
+    "post_registration_date_candidates": 50,
+    "earliest_visible_candidate": {
+      "id": 412628982,
+      "tag_name": "v2026.10-fourteen-day-evidence-checkpoint",
+      "published_at": "2026-10-14T11:14:44Z",
+      "draft": false,
+      "prerelease": false,
+      "target_commitish": "main",
+      "html_url": "https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.10-fourteen-day-evidence-checkpoint",
+      "object_id": "RS01"
+    },
+    "date_filter": "Non-draft, non-prerelease published_at >= 2026-10-06T00:00:00Z; date-only, not adjudicated eligibility",
+    "first_eligible_event": "UNRESOLVED",
+    "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT",
+    "schedule_blob": "a6f0c96df6ed70e1e2e0aeba63de1264b6fdad88"
+  },
+  "prospective_dataset_member": false,
+  "prospective_cells_added": 0,
+  "github": {
+    "release_lists_returned": 10,
+    "comparable_ordered_projections_equal": 10
+  },
+  "comparison": {
+    "previous": "Pacific Day 16 first eligibility diagnostic, not intervening infrastructure review",
+    "ordered_projection_comparison": [
+      {
+        "object_id": "RS01",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS02",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS03",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS04",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS05",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS06",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS07",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS08",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS09",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS10",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      }
+    ],
+    "prior_source_blobs": [
+      {
+        "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/batch-01.jsonl",
+        "git_blob_sha": "34739c1e01af90567384dd5c0841766fcd31482e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/batch-02.jsonl",
+        "git_blob_sha": "a742befe82f6e4ee0b6a1d570e577783deffae08"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/03-independent-eligibility-recheck/batch-01.jsonl",
+      "git_blob_sha": "b2a7dcfe465a4bf32025e023f4e4b02f24b8e525",
+      "rows": 5,
+      "reachable_checkpoint_commit": "cc568484e01ae81511f7a752187659aa49550838"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/03-independent-eligibility-recheck/batch-02.jsonl",
+      "git_blob_sha": "7512924765a7dde3c12eb4dfe801f615c6b86c34",
+      "rows": 5,
+      "reachable_checkpoint_commit": "e27b6608bf1ccbd8bff39547761ac29003c5fff8"
+    }
+  ],
+  "limitations": "Bounded first-page connector representations only; origin HTTP bytes/status, pagination headers and complete release history unavailable. Dated OSF authority representations not current revision census. No eligible-event adjudication or schedule declaration, no prospective admission; independent infrastructure review not repeated."
+}
