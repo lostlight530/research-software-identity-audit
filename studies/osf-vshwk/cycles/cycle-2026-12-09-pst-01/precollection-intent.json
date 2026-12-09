@@ -1,0 +1,31 @@
+{
+  "study": "OSF_VSHWK",
+  "cycle_id": "cycle-2026-12-09-pst-01",
+  "status": "INITIATED_PENDING_COLLECTION",
+  "collection_started": false,
+  "observation_records_at_intent_time": 0,
+  "declared_at_utc": "2026-12-09T15:07:12.203Z",
+  "reporting_day": {
+    "date": "2026-12-09",
+    "timezone": "America/Los_Angeles"
+  },
+  "protocol_clock_zones": [
+    "UTC",
+    "Asia/Shanghai"
+  ],
+  "latest_approved_schema_response": "6afdcc7108de91a0f0cefd6c",
+  "authority_limit": "Latest known approved response from CONTROL and dated OSF extracts; fresh revision census not verified.",
+  "manifest_ref": "studies/osf-vshwk/contract/endpoints-v1.json",
+  "manifest_version": 1,
+  "manifest_git_blob_sha": "d34e53993100b54da870c4808e4cd441bd90c10f",
+  "case_project_id": 490,
+  "lineages": [
+    2332,
+    2334
+  ],
+  "trigger_type": "documented_full_review",
+  "trigger_reason": "Explicit user-directed independent full-scope review of Project 490 and both fixed v9 lineages; not calendar-triggered.",
+  "capture_policy": "Declared before acquisition: direct runtime HTTP unavailable; use GitHub connector and Parallel extractor at exact unchanged manifest URLs, no endpoint substitution. Opaque connector receipts and dated excerpts only; record extractor acquired_at, response-type checks, errors, no origin bytes/status inference. Bounded batches committed and read back before next batch.",
+  "transport_change_control": "Day 15 direct HTTP transport unavailable in this runtime; connector/extractor transport declared here prospectively; no change to manifest or scientific scope.",
+  "base_main": "a4c1acb0519777bc5beeeddaa44186c923eae5bc"
+}
