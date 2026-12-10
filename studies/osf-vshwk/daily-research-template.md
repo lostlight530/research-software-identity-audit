@@ -28,7 +28,7 @@ It does **not** prescribe a fixed daily interval, fixed maximum cycle count, pre
 1. Read fresh main, open PRs, the latest approved VSHWK Schema Response, the active immutable endpoint manifest, the current cycle ledger, and relevant source state. Retain the authority retrieval result; an unavailable revision census does not establish that no later approved revision exists. Review already retained same-day cycles and any separate gate before deciding the scope of another review.
 2. Review only the trigger signals needed to decide whether a relevant public-infrastructure event has occurred. If a trigger check is made, preserve its exact source, locator, retrieval clock, and evidence separately. This minimal trigger surveillance is not a full cycle and is never retroactively counted as one of the 22 manifest endpoint attempts. If the same locator is queried again after a cycle's precollection intent is committed, preserve that later request as a distinct cycle attempt.
 3. Record the reason a cycle is being considered. If neither a relevant event nor a documented full-scope review exists, record the daily gate as NO_CYCLE_INITIATED and do not execute the full 22-endpoint manifest.
-4. Before the first full-cycle source request, create and commit an immutable precollection intent containing the trigger/review reason, reporting-day label, actual declaration time, manifest version, authority ID, Project 490, and both lineage identities.
+4. Before the first full-cycle source request, create, commit and read back an immutable precollection intent containing the trigger/review reason, reporting-day label, actual declaration time, manifest version, authority ID, Project 490, and both lineage identities.
 5. If a scope or endpoint change is needed, declare a new versioned manifest and rationale **before** collection. Never edit manifest v1 or silently add fallback endpoints. A transport-only change at the same exact manifest locator is separately declared in the intent before acquisition, including response-type and fidelity limits; it does not silently change endpoint identity, scope or scientific classification.
 6. A reporting-day label uses America/Los_Angeles only. Preserve actual acquisition timestamps in UTC and Asia/Shanghai.
 
@@ -100,6 +100,7 @@ Capture shared Project 490 (`shared`) and shared ORCID (`shared_candidate`) evid
 - Follow-up attempts (kept separate from primary attempts):
 - Original source-ledger paths and blob SHAs:
 - Batch receipt commit(s), endpoint IDs and verified persistence:
+- Interrupted batch/error and separately declared continuation, if applicable; unknown original attempts:
 - Collector invocation clocks versus provider/extractor acquisition dates:
 - Retained, unavailable or unknown attempt counts (keep distinct):
 - Normalized endpoint outcome index:
@@ -116,6 +117,7 @@ Capture shared Project 490 (`shared`) and shared ORCID (`shared_candidate`) evid
 ### Bounded disposition and next work
 
 - Cycle disposition:
+- Same-day and cumulative known canonical cycle accounting (exclude unknown historical gaps; distinguish replay from incremental arithmetic):
 - Per-layer unresolved results:
 - Lineage A unresolved results:
 - Lineage B unresolved results:
