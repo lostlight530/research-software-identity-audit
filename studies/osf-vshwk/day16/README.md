@@ -1,32 +1,19 @@
-# Day 16 — 2026-12-09 Pacific · Study 2
+# Day 16 — OSF VSHWK
 
-Formal research observation start: Pacific Day 0 (2026-11-23)
-
-[Machine summary](summary.json) · [Evidence inventory](evidence/README.md)
+Formal research observation start: Pacific Day 0 (2026-11-23). Reporting day 2026-12-09 Pacific; third review 2026-12-10 Shanghai.
 
 ## Research status and scope
 
-Independent Project 490, 2332 v9 and 2334 v9. Two separately declared full-scope reviews, not calendar-triggered. Eight project-layer and sixteen nested lineage-layer bundles per cycle; one project case, not independent samples.
+Three independently declared manifest v1 Cycles; Project 490, 2332 v9 and 2334 v9. Eight project-layer and sixteen nested lineage-layer bundles per Cycle, not independent statistical samples.
 
 ## Results and comparison
 
-| Cycle | Primary attempts | Partial / errors | Direct / unresolved |
-| --- | ---: | ---: | ---: |
-| 01 | 22 | 18 / 4 | 2 / 20 |
-| 02 | 22 | 18 / 4 | 2 / 20 |
-| Day 16 | 44 | 36 / 8 | 4 / 40 |
-
-22 canonical cycles / 484 known rows: retrieval complete 36, partial 353, error 95; relationships direct 91, found-unverified 74, unresolved 306, not assessed 13. Cumulative accounting adds only the new 22 manifest rows to the prior independently replayed 462. Historical unknown gaps remain excluded.
+Cycle 03: 22 known retained endpoint rows, 18 partial / 4 errors, 2 direct / 20 unresolved. Classification counts unchanged; two repository HEAD identifiers changed. Day 16: 66 rows, 54 partial / 12 errors, 6 direct / 60 unresolved. Incremental cumulative accounting: 23 Cycles / 506 known rows; 36 complete / 371 partial / 99 errors; 93 direct / 74 found-unverified / 326 unresolved / 13 not assessed. Unknown historical gaps excluded, not zero. Full historical replay not repeated.
 
 ## Evidence and provenance
 
-- [Cycle 01](../cycles/cycle-2026-12-09-pst-01/README.md): UTC 2026-12-09T15:07:28.598Z — 2026-12-09T15:09:14.961Z.
-- [Cycle 02](../cycles/cycle-2026-12-09-pst-02/README.md): UTC 2026-12-09T15:29:45.568Z — 2026-12-09T15:31:03.526Z; Asia/Shanghai 2026-12-09T23:29:45.568+08:00 — 2026-12-09T23:31:03.526+08:00. Five durable receipt checkpoints, distinct from Cycle 01.
-
-Original presentation pinned at `1e9794404f0295da8443849cf5ee944f863ce015`.
+Cycle 03 UTC 2026-12-10T01:38:21.653Z to 2026-12-10T01:42:29.488Z; Shanghai 2026-12-10T09:38:21.653+08:00 to 2026-12-10T09:42:29.488+08:00. [Cycle 03](../cycles/cycle-2026-12-09-pst-03/README.md) · [Cycle ledger](../cycles/README.md) · [Summary](summary.json) · [Evidence inventory](evidence/README.md)
 
 ## Limitations and disposition
 
-Opaque connector and dated extractor representations; current OSF revision census unverified. In each cycle two Zenodo extractor-reported errors and two Actions connector refusals. No origin HTTP bytes, registered-source equivalence or execution artifact verification. No provider-side transition inferred from matching classification counts; no supplementary execution repeated or claimed.
-
-CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS
+CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS. Two Zenodo extractor errors, two Actions connector refusals; collector interruption after checkpoint 03, original unretained attempt count unknown, fresh continuation separately declared. No provider-origin bytes or registered-source equivalence, execution artifact proof, or live OSF revision census. No historical backfill.
