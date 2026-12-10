@@ -42,7 +42,7 @@ This is the architecture entrypoint for the shared CONTROL repository. The [docu
 | Distinguish the four OSF scholarly objects | [Two Project / two Study Registration pair crosswalk](studies/governance/osf-object-pairing-crosswalk-2026-11-26.md) |
 | Review wa5v8 daily operational materials | [wa5v8 runtime](studies/osf-wa5v8/README.md) |
 | Review historical diagnostic measurements and retained evidence | [Historical diagnostics index](history/diagnostics/README.md), [evidence inventory](history/evidence/README.md), [provenance discipline](provenance/README.md) |
-| Reproduce or review a contribution | [Tools and advisory checks](tools/README.md), [contributing instructions](CONTRIBUTING.md), [open research method](OPEN_RESEARCH.md) |
+| Reproduce or review a contribution | [Tools and advisory checks](tools/README.md), [contributing instructions](CONTRIBUTING.md), [open research method](OPEN_RESEARCH.md), [research templates](templates/README.md) |
 | Cite the correct scholarly object | [Citation and identifier guide](scholarly/CITATION.md), [release policy](RELEASE_POLICY.md) |
 
 **Historical operational-status note (as-of 2026-10-17):** At that dated review, the [local schedule record](schedule/README.md) had no declared numerical offsets. The October 14 fixed-ten public release cohort was recorded separately, and diagnostic monitoring packages were not eligible for retrospective promotion into the prospective dataset. This dated note is not a statement that Study 1 lacks a formal OSF prospective registration. The current approved 2026-11-18 OSF authority is documented in the following section. The registered event eligibility and follow-up rules remain in force; numerical offsets must not be invented or backdated.
@@ -50,9 +50,11 @@ This is the architecture entrypoint for the shared CONTROL repository. The [docu
 
 ---
 
-## Current OSF authority — 2026-11-26
+<a id="current-osf-authority--2026-11-26"></a>
 
-Both studies have formal OSF preregistrations and approved current schema-response revisions. “Prospective” describes their registered research designs; it does not mean every future observation cycle has already occurred or every external provider must respond successfully.
+## Retained approved OSF authority — 2026-11-26
+
+Both studies have formal OSF preregistrations and retained approved schema-response revisions. The December 10 research records distinguish those confirmed authorities from an unverified live revision census; see the [current independent daily workspaces](studies/README.md#shared-daily-workspace-calendar). “Prospective” describes their registered research designs; it does not mean every future observation cycle has already occurred or every external provider must respond successfully.
 
 | Study | OSF public Project | OSF Study Registration | Current approved schema response | Current registered frame |
 | --- | --- | --- | --- | --- |
