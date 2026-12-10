@@ -6,7 +6,7 @@
   "task_day": "DAY_16",
   "reporting_day": "2026-12-09",
   "reporting_timezone": "America/Los_Angeles",
-  "compiled_at_utc": "2026-12-09T15:34:01.625Z",
+  "compiled_at_utc": "2026-12-10T01:45:26.201Z",
   "observation_program_start": {
     "task_day": "DAY_0",
     "reporting_day": "2026-11-23",
@@ -17,10 +17,10 @@
   "daily_package": {
     "format_version": "1.0",
     "status": "PARTIAL_OR_UNRESOLVED",
-    "work_scope": "Two independent bounded release eligibility diagnostics and separately scoped infrastructure monitoring",
-    "results": "Both release diagnostics returned ten fixed-corpus lists, 80 visible release rows and 50 date-filter candidates each; all ten ordered projections equal between the two Day 16 reviews. Repeated release representations are not additive unique releases. Eligibility remains unresolved; no applicable predeclared schedule; zero prospective cells. Earlier independent infrastructure monitoring: 44 attempts, 37 partial / 7 errors, four institutional common-field comparisons unchanged; not repeated in this review.",
+    "work_scope": "Three independent bounded release eligibility diagnostics and one earlier separately scoped infrastructure review",
+    "results": "Each release diagnostic returned 10 fixed lists, 80 visible rows and 50 date candidates; latest comparison 10/10 equal. Repeated representations not additive. Eligibility unresolved, no applicable predeclared schedule, zero prospective cells. Earlier separate 44-locator review: 37 partial / 7 errors, four institutional comparisons unchanged; not repeated in morning diagnostic.",
     "comparison": {
-      "interpretation": "Second diagnostic compared with the first same-day diagnostic, not the intervening infrastructure review; ten exact ordered projections equal. Existing earlier infrastructure comparator retained in its own record. No global absence inference.",
+      "interpretation": "Third independent release diagnostic compared with the second: all ten ordered projections equal. Earlier infrastructure review stays separate; no new broad acquisition or institutional comparison in this diagnostic.",
       "source_records": [
         {
           "path": "studies/osf-wa5v8/day15/summary.json",
@@ -37,21 +37,29 @@
         {
           "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/batch-02.jsonl",
           "git_blob_sha": "a742befe82f6e4ee0b6a1d570e577783deffae08"
+        },
+        {
+          "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/03-independent-eligibility-recheck/record.json",
+          "git_blob_sha": "182fd435eab854a7eb4fc60c13242384f062f3d0"
+        },
+        {
+          "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/record.json",
+          "git_blob_sha": "b07b3ea4ae788065bca1ec27ba3c14f4ab922fbc"
         }
       ]
     },
-    "limitations": "Separate bounded acquisition windows; current OSF revision census unverified; no provider-origin HTTP bytes/status, full pagination or full usage-metric census. No new prospective inclusion, no new broad infrastructure acquisition in the second diagnostic.",
+    "limitations": "Separate bounded acquisition windows; current OSF revision census unverified; no provider-origin HTTP bytes/status, full pagination or full usage-metric census. No new prospective inclusion, no new broad infrastructure acquisition in the second diagnostic. Morning collector tool-limit interruption; original unretained attempt count unknown, declared continuation retained; no historic reconstruction.",
     "acquisition": {
-      "original_review_count": 3,
+      "original_review_count": 4,
       "new_acquisition_by_alignment": false,
-      "window_note": "Three independent bounded review windows; envelope is not continuous or synchronized. Each review's exact window retained in its canonical record.",
+      "window_note": "Four independent review windows, latest includes a declared continuation; envelope not continuous.",
       "actual_acquisition_window_utc": [
         "2026-12-09T15:00:03.304Z",
-        "2026-12-09T15:29:28.022Z"
+        "2026-12-10T01:36:47.554Z"
       ],
       "actual_acquisition_window_shanghai": [
         "2026-12-09T23:00:03.304+08:00",
-        "2026-12-09T23:29:28.022+08:00"
+        "2026-12-10T09:36:47.554+08:00"
       ]
     },
     "source_records": [
@@ -78,13 +86,21 @@
       {
         "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/03-independent-eligibility-recheck/record.json",
         "git_blob_sha": "182fd435eab854a7eb4fc60c13242384f062f3d0"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/precollection-declaration.json",
+        "git_blob_sha": "a3fd98651ce11776b3bcd613c1094a680c04ff14"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/continuation-declaration.json",
+        "git_blob_sha": "1ea5bd73271a8dd9b38d7f691db0cbe2d6304eba"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/record.json",
+        "git_blob_sha": "b07b3ea4ae788065bca1ec27ba3c14f4ab922fbc"
       }
     ],
     "source_inventory": [
-      {
-        "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/README.md",
-        "git_blob_sha": "34ad12ffc2afe2a9b3b1538d3d3c966cb4bdceca"
-      },
       {
         "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/batch-01.jsonl",
         "git_blob_sha": "34739c1e01af90567384dd5c0841766fcd31482e"
@@ -94,8 +110,8 @@
         "git_blob_sha": "a742befe82f6e4ee0b6a1d570e577783deffae08"
       },
       {
-        "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/02-bounded-infrastructure-review/README.md",
-        "git_blob_sha": "960e656d1ce9b95054904feb31ca07a60184effa"
+        "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/README.md",
+        "git_blob_sha": "34ad12ffc2afe2a9b3b1538d3d3c966cb4bdceca"
       },
       {
         "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/02-bounded-infrastructure-review/batch-01.jsonl",
@@ -114,8 +130,8 @@
         "git_blob_sha": "46d1f4c603d8cba2a9a13b2c3f9d2e937e8381a7"
       },
       {
-        "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/03-independent-eligibility-recheck/README.md",
-        "git_blob_sha": "0c572dd93cc0a4a87e01405fb44eafb763dd035e"
+        "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/02-bounded-infrastructure-review/README.md",
+        "git_blob_sha": "960e656d1ce9b95054904feb31ca07a60184effa"
       },
       {
         "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/03-independent-eligibility-recheck/batch-01.jsonl",
@@ -126,44 +142,76 @@
         "git_blob_sha": "7512924765a7dde3c12eb4dfe801f615c6b86c34"
       },
       {
-        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/README.md",
-        "git_blob_sha": "ec6521020023139fbb1e99a16f953c1d7ae93f47"
+        "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/03-independent-eligibility-recheck/README.md",
+        "git_blob_sha": "0c572dd93cc0a4a87e01405fb44eafb763dd035e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/04-independent-eligibility-recheck/batch-01.jsonl",
+        "git_blob_sha": "c8903c71cb3e3eb106166ca4a77f006dd66f8bad"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/04-independent-eligibility-recheck/batch-02.jsonl",
+        "git_blob_sha": "a83df0ea60511ac3d9d798f8d31af58af50a50a2"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/04-independent-eligibility-recheck/README.md",
+        "git_blob_sha": "e4f002054936aed5b1aa82096a8ea48eac23dc47"
       },
       {
         "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/precollection-declaration.json",
         "git_blob_sha": "c5365c0fe86281cd8963aa9e8d3802d86b14edaf"
       },
       {
-        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/record.json",
-        "git_blob_sha": "80f2d3d691c8b361b1c5514ae05707ced3721eb5"
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/README.md",
+        "git_blob_sha": "ec6521020023139fbb1e99a16f953c1d7ae93f47"
       },
       {
-        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/02-bounded-infrastructure-review/README.md",
-        "git_blob_sha": "a5b099a5d58f9e708752c97157d1c0067afb1237"
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/record.json",
+        "git_blob_sha": "80f2d3d691c8b361b1c5514ae05707ced3721eb5"
       },
       {
         "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/02-bounded-infrastructure-review/precollection-declaration.json",
         "git_blob_sha": "700d4bfe5e4d41905c0f3a744fa0d5c3ff697a54"
       },
       {
-        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/02-bounded-infrastructure-review/record.json",
-        "git_blob_sha": "fd104370d505ba771bea017f050a37e19f259244"
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/02-bounded-infrastructure-review/README.md",
+        "git_blob_sha": "a5b099a5d58f9e708752c97157d1c0067afb1237"
       },
       {
-        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/03-independent-eligibility-recheck/README.md",
-        "git_blob_sha": "cd15f8e43785e68d33054d68c38ce3e1bc14530d"
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/02-bounded-infrastructure-review/record.json",
+        "git_blob_sha": "fd104370d505ba771bea017f050a37e19f259244"
       },
       {
         "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/03-independent-eligibility-recheck/precollection-declaration.json",
         "git_blob_sha": "2acef132988a71435586af2533040e1682117b45"
       },
       {
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/03-independent-eligibility-recheck/README.md",
+        "git_blob_sha": "cd15f8e43785e68d33054d68c38ce3e1bc14530d"
+      },
+      {
         "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/03-independent-eligibility-recheck/record.json",
         "git_blob_sha": "182fd435eab854a7eb4fc60c13242384f062f3d0"
       },
       {
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/continuation-declaration.json",
+        "git_blob_sha": "1ea5bd73271a8dd9b38d7f691db0cbe2d6304eba"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/precollection-declaration.json",
+        "git_blob_sha": "a3fd98651ce11776b3bcd613c1094a680c04ff14"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/README.md",
+        "git_blob_sha": "4ee7770a948cf5620cc88bd0eddeab6f54500471"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/record.json",
+        "git_blob_sha": "b07b3ea4ae788065bca1ec27ba3c14f4ab922fbc"
+      },
+      {
         "path": "studies/osf-wa5v8/day16/monitoring/README.md",
-        "git_blob_sha": "bc88d350f6221a023f78374f52270415ead34398"
+        "git_blob_sha": "d23ac7cff8da7c4960639f303cf2bacd165d8e7e"
       }
     ],
     "original_presentation": [
@@ -206,16 +254,32 @@
         "path": "studies/osf-wa5v8/day16/monitoring/README.md",
         "git_blob_sha": "451ff78e156e2979ee22a68bff52a74e4c16e5f1",
         "commit": "1e9794404f0295da8443849cf5ee944f863ce015"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/README.md",
+        "git_blob_sha": "413b556387ef15f510e0e9c5acdccee17ab43229",
+        "commit": "039fd956f060dbba603822763a418f9dc560e781"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/summary.json",
+        "git_blob_sha": "f8fc038f3084046675a1bae4f8f9d0bc8c761d64",
+        "commit": "039fd956f060dbba603822763a418f9dc560e781"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/evidence/README.md",
+        "git_blob_sha": "ceedad09ce16ab55e8ed5a3dc0cbe359cfbcda73",
+        "commit": "039fd956f060dbba603822763a418f9dc560e781"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/monitoring/README.md",
+        "git_blob_sha": "bc88d350f6221a023f78374f52270415ead34398",
+        "commit": "039fd956f060dbba603822763a418f9dc560e781"
       }
     ],
-    "aligned_at_utc": "2026-12-09T15:34:01.625Z",
-    "source_commit": "0c9ddd39cba6393feeed791858d336762678ea9b"
+    "aligned_at_utc": "2026-12-10T01:45:26.201Z",
+    "source_commit": "511f59e42146f0451e613b6b381bf2b36e250dcb"
   },
   "source_inventory": [
-    {
-      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/README.md",
-      "git_blob_sha": "34ad12ffc2afe2a9b3b1538d3d3c966cb4bdceca"
-    },
     {
       "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/batch-01.jsonl",
       "git_blob_sha": "34739c1e01af90567384dd5c0841766fcd31482e"
@@ -225,8 +289,8 @@
       "git_blob_sha": "a742befe82f6e4ee0b6a1d570e577783deffae08"
     },
     {
-      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/02-bounded-infrastructure-review/README.md",
-      "git_blob_sha": "960e656d1ce9b95054904feb31ca07a60184effa"
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/01-bounded-eligibility-review/README.md",
+      "git_blob_sha": "34ad12ffc2afe2a9b3b1538d3d3c966cb4bdceca"
     },
     {
       "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/02-bounded-infrastructure-review/batch-01.jsonl",
@@ -245,8 +309,8 @@
       "git_blob_sha": "46d1f4c603d8cba2a9a13b2c3f9d2e937e8381a7"
     },
     {
-      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/03-independent-eligibility-recheck/README.md",
-      "git_blob_sha": "0c572dd93cc0a4a87e01405fb44eafb763dd035e"
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/02-bounded-infrastructure-review/README.md",
+      "git_blob_sha": "960e656d1ce9b95054904feb31ca07a60184effa"
     },
     {
       "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/03-independent-eligibility-recheck/batch-01.jsonl",
@@ -257,44 +321,76 @@
       "git_blob_sha": "7512924765a7dde3c12eb4dfe801f615c6b86c34"
     },
     {
-      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/README.md",
-      "git_blob_sha": "ec6521020023139fbb1e99a16f953c1d7ae93f47"
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/03-independent-eligibility-recheck/README.md",
+      "git_blob_sha": "0c572dd93cc0a4a87e01405fb44eafb763dd035e"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/04-independent-eligibility-recheck/batch-01.jsonl",
+      "git_blob_sha": "c8903c71cb3e3eb106166ca4a77f006dd66f8bad"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/04-independent-eligibility-recheck/batch-02.jsonl",
+      "git_blob_sha": "a83df0ea60511ac3d9d798f8d31af58af50a50a2"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/04-independent-eligibility-recheck/README.md",
+      "git_blob_sha": "e4f002054936aed5b1aa82096a8ea48eac23dc47"
     },
     {
       "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/precollection-declaration.json",
       "git_blob_sha": "c5365c0fe86281cd8963aa9e8d3802d86b14edaf"
     },
     {
-      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/record.json",
-      "git_blob_sha": "80f2d3d691c8b361b1c5514ae05707ced3721eb5"
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/README.md",
+      "git_blob_sha": "ec6521020023139fbb1e99a16f953c1d7ae93f47"
     },
     {
-      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/02-bounded-infrastructure-review/README.md",
-      "git_blob_sha": "a5b099a5d58f9e708752c97157d1c0067afb1237"
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/record.json",
+      "git_blob_sha": "80f2d3d691c8b361b1c5514ae05707ced3721eb5"
     },
     {
       "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/02-bounded-infrastructure-review/precollection-declaration.json",
       "git_blob_sha": "700d4bfe5e4d41905c0f3a744fa0d5c3ff697a54"
     },
     {
-      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/02-bounded-infrastructure-review/record.json",
-      "git_blob_sha": "fd104370d505ba771bea017f050a37e19f259244"
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/02-bounded-infrastructure-review/README.md",
+      "git_blob_sha": "a5b099a5d58f9e708752c97157d1c0067afb1237"
     },
     {
-      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/03-independent-eligibility-recheck/README.md",
-      "git_blob_sha": "cd15f8e43785e68d33054d68c38ce3e1bc14530d"
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/02-bounded-infrastructure-review/record.json",
+      "git_blob_sha": "fd104370d505ba771bea017f050a37e19f259244"
     },
     {
       "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/03-independent-eligibility-recheck/precollection-declaration.json",
       "git_blob_sha": "2acef132988a71435586af2533040e1682117b45"
     },
     {
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/03-independent-eligibility-recheck/README.md",
+      "git_blob_sha": "cd15f8e43785e68d33054d68c38ce3e1bc14530d"
+    },
+    {
       "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/03-independent-eligibility-recheck/record.json",
       "git_blob_sha": "182fd435eab854a7eb4fc60c13242384f062f3d0"
     },
     {
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/continuation-declaration.json",
+      "git_blob_sha": "1ea5bd73271a8dd9b38d7f691db0cbe2d6304eba"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/precollection-declaration.json",
+      "git_blob_sha": "a3fd98651ce11776b3bcd613c1094a680c04ff14"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/README.md",
+      "git_blob_sha": "4ee7770a948cf5620cc88bd0eddeab6f54500471"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/record.json",
+      "git_blob_sha": "b07b3ea4ae788065bca1ec27ba3c14f4ab922fbc"
+    },
+    {
       "path": "studies/osf-wa5v8/day16/monitoring/README.md",
-      "git_blob_sha": "bc88d350f6221a023f78374f52270415ead34398"
+      "git_blob_sha": "d23ac7cff8da7c4960639f303cf2bacd165d8e7e"
     }
   ],
   "prospective_cells_added": 0,
@@ -309,6 +405,10 @@
     {
       "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/03-independent-eligibility-recheck/record.json",
       "git_blob_sha": "182fd435eab854a7eb4fc60c13242384f062f3d0"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/record.json",
+      "git_blob_sha": "b07b3ea4ae788065bca1ec27ba3c14f4ab922fbc"
     }
   ],
   "infrastructure_monitoring": {
