@@ -9,3 +9,5 @@ Independent owner-directed full-scope review; precollection intent committed bef
 - Two Zenodo extractor errors, two Actions connector refusals. Collector exception after batch 03: original unretained attempt count unknown; [continuation declaration](continuation-declaration.json) preceded fresh remaining-locator acquisition. No historical backfill.
 
 [Intent](precollection-intent.json) · [Summary](cycle-summary.json) · [Endpoint index](endpoint-outcome-index.jsonl) · [Evidence](evidence/README.md)
+
+Disposition: `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS`. Endpoint failure is not global absence.
