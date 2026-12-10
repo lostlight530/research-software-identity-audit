@@ -1,4 +1,4 @@
-# Day 16 — OSF VSHWK
+# Day 16 — 2026-12-09 Pacific · Study 2
 
 Formal research observation start: Pacific Day 0 (2026-11-23). Reporting day 2026-12-09 Pacific; third review 2026-12-10 Shanghai.
 
