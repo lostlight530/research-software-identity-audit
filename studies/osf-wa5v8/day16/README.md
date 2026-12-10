@@ -1,4 +1,4 @@
-# Day 16 — OSF 5b329
+# Day 16 — 2026-12-09 Pacific · Study 1
 
 Formal research observation start: Pacific Day 0 (2026-11-23). Reporting day 2026-12-09 Pacific; morning recheck 2026-12-10 Shanghai.
 
