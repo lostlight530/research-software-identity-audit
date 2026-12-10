@@ -1,0 +1,394 @@
+{
+  "record_class": "BOUNDED_INFRASTRUCTURE_MONITORING",
+  "task_day": "DAY_16",
+  "declared_at_utc": "2026-12-10T01:47:05.285Z",
+  "collection_started": false,
+  "counts_are_not_study_units": true,
+  "base_main": "039fd956f060dbba603822763a418f9dc560e781",
+  "scope": "Independent Shanghai morning bounded review of same 44 rows as prior Day 16 broad review; GitHub engineering and formal studies separate.",
+  "transport": "Same exact locators; GitHub connector for GitHub API, Parallel excerpt extractor elsewhere; batches of 8/12/12/12, GitHub requests individually; no substitutions, no origin status inference. Checkpoint readback before next.",
+  "locators": [
+    {
+      "id": 1,
+      "kind": "CORE_REPRESENTATIVE",
+      "surface": "Zenodo",
+      "surface_row": null,
+      "object_id": "RS01",
+      "url": "https://zenodo.org/api/records/24683532"
+    },
+    {
+      "id": 2,
+      "kind": "CORE_REPRESENTATIVE",
+      "surface": "DataCite",
+      "surface_row": null,
+      "object_id": "RS01",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.24683532"
+    },
+    {
+      "id": 3,
+      "kind": "CORE_REPRESENTATIVE",
+      "surface": "OpenAIRE",
+      "surface_row": null,
+      "object_id": "RS01",
+      "url": "https://api.openaire.eu/search/software?doi=10.5281%2Fzenodo.24683532&format=json"
+    },
+    {
+      "id": 4,
+      "kind": "CORE_REPRESENTATIVE",
+      "surface": "OpenAlex",
+      "surface_row": null,
+      "object_id": "RS01",
+      "url": "https://api.openalex.org/works/https://doi.org/10.5281/zenodo.24683532"
+    },
+    {
+      "id": 5,
+      "kind": "CORE_REPRESENTATIVE",
+      "surface": "Software Heritage",
+      "surface_row": null,
+      "object_id": "RS01",
+      "url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/lostlight530/welcome-to-github/visit/latest/"
+    },
+    {
+      "id": 6,
+      "kind": "CORE_REPRESENTATIVE",
+      "surface": "ORCID",
+      "surface_row": null,
+      "object_id": null,
+      "url": "https://pub.orcid.org/v3.0/0009-0001-3617-0832/works"
+    },
+    {
+      "id": 7,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "WorkflowHub",
+      "surface_row": 1,
+      "object_id": null,
+      "url": "https://workflowhub.eu/workflows/2332"
+    },
+    {
+      "id": 8,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "LifeMonitor",
+      "surface_row": 2,
+      "object_id": null,
+      "url": "https://api.lifemonitor.eu/openapi.json"
+    },
+    {
+      "id": 9,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "Helmholtz RSD",
+      "surface_row": 3,
+      "object_id": null,
+      "url": "https://helmholtz.software/"
+    },
+    {
+      "id": 10,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "RSD",
+      "surface_row": 4,
+      "object_id": null,
+      "url": "https://research-software-directory.org/software/research-software-identity-audit"
+    },
+    {
+      "id": 11,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "nfdi.software",
+      "surface_row": 5,
+      "object_id": null,
+      "url": "https://nfdi.software/"
+    },
+    {
+      "id": 12,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "bio.tools",
+      "surface_row": 6,
+      "object_id": null,
+      "url": "https://bio.tools/api/tool/life-science-protein-file-audit/?format=json"
+    },
+    {
+      "id": 13,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "OpenEBench",
+      "surface_row": 7,
+      "object_id": null,
+      "url": "https://openebench.bsc.es/monitor/tool/life-science-protein-file-audit"
+    },
+    {
+      "id": 14,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "RSE Software Encyclopedia",
+      "surface_row": 8,
+      "object_id": null,
+      "url": "https://api.github.com/repos/rseng/software/pulls/498"
+    },
+    {
+      "id": 15,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "SciCrunch",
+      "surface_row": 9,
+      "object_id": null,
+      "url": "https://scicrunch.org/resolver/RRID:SCR_029105.json"
+    },
+    {
+      "id": 16,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "RRID Portal",
+      "surface_row": 10,
+      "object_id": null,
+      "url": "https://rrid.site/resolver/RRID:SCR_029105.json"
+    },
+    {
+      "id": 17,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "ScreenIT ASWG",
+      "surface_row": 11,
+      "object_id": null,
+      "url": "https://aswg.scicrunch.org/resolver/RRID:SCR_029105.json"
+    },
+    {
+      "id": 18,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "NIF",
+      "surface_row": 12,
+      "object_id": null,
+      "url": "https://neuinfo.org/resolver/RRID:SCR_029105.json"
+    },
+    {
+      "id": 19,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "dkNET",
+      "surface_row": 13,
+      "object_id": null,
+      "url": "https://dknet.org/data/source/SCR_029105"
+    },
+    {
+      "id": 20,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "InterLex",
+      "surface_row": 14,
+      "object_id": null,
+      "url": "https://scicrunch.org/interlex/ilx_0381348"
+    },
+    {
+      "id": 21,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "EDAM BioPortal",
+      "surface_row": 15,
+      "object_id": null,
+      "url": "https://edamontology.org/EDAM.owl"
+    },
+    {
+      "id": 22,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "ORCID",
+      "surface_row": 16,
+      "object_id": null,
+      "url": "https://pub.orcid.org/v3.0/0009-0001-3617-0832/works"
+    },
+    {
+      "id": 23,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "Zenodo",
+      "surface_row": 17,
+      "object_id": null,
+      "url": "https://zenodo.org/api/records/23365504/versions/latest"
+    },
+    {
+      "id": 24,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "DataCite",
+      "surface_row": 18,
+      "object_id": null,
+      "url": "https://api.datacite.org/dois/10.17605/osf.io/5b329"
+    },
+    {
+      "id": 25,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "OSF Registries",
+      "surface_row": 19,
+      "object_id": null,
+      "url": "https://api.osf.io/v2/registrations/5b329/"
+    },
+    {
+      "id": 26,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "Internet Archive",
+      "surface_row": 20,
+      "object_id": null,
+      "url": "https://archive.org/metadata/osf-registrations-5b329-v1"
+    },
+    {
+      "id": 27,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "HAL",
+      "surface_row": 21,
+      "object_id": null,
+      "url": "https://hal.science/hal-05780132v1"
+    },
+    {
+      "id": 28,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "OpenAlex",
+      "surface_row": 22,
+      "object_id": null,
+      "url": "https://api.openalex.org/authors/A5151904252"
+    },
+    {
+      "id": 29,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "OpenAIRE",
+      "surface_row": 23,
+      "object_id": null,
+      "url": "https://api.openaire.eu/search/software?doi=10.5281%2Fzenodo.23365504&format=json"
+    },
+    {
+      "id": 30,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "Identifiers.org",
+      "surface_row": 24,
+      "object_id": null,
+      "url": "https://identifiers.org/rrid:SCR_029105"
+    },
+    {
+      "id": 31,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "N2T.net",
+      "surface_row": 25,
+      "object_id": null,
+      "url": "https://n2t.net/rrid:SCR_029105"
+    },
+    {
+      "id": 32,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "Bioregistry",
+      "surface_row": 26,
+      "object_id": null,
+      "url": "https://bioregistry.io/api/registry/rrid"
+    },
+    {
+      "id": 33,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "Handle DOI resolver",
+      "surface_row": 27,
+      "object_id": null,
+      "url": "https://hdl.handle.net/api/handles/10.17605/osf.io/5b329"
+    },
+    {
+      "id": 34,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "Crossref Agency",
+      "surface_row": 28,
+      "object_id": null,
+      "url": "https://api.crossref.org/works/10.17605/osf.io/5b329/agency"
+    },
+    {
+      "id": 35,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "Software Heritage",
+      "surface_row": 29,
+      "object_id": null,
+      "url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/lostlight530/welcome-to-github/visit/latest/"
+    },
+    {
+      "id": 36,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "GitHub",
+      "surface_row": 30,
+      "object_id": null,
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/releases?per_page=100"
+    },
+    {
+      "id": 37,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "CiteAs howfairis",
+      "surface_row": 31,
+      "object_id": null,
+      "url": "https://api.citeas.org/product/https%3A%2F%2Fgithub.com%2Flostlight530%2Fwelcome-to-github"
+    },
+    {
+      "id": 38,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "CWL Standard Viewer",
+      "surface_row": 32,
+      "object_id": null,
+      "url": "https://view.commonwl.org/"
+    },
+    {
+      "id": 39,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "RO-Crate Standard",
+      "surface_row": 33,
+      "object_id": null,
+      "url": "https://w3id.org/ro/crate/1.1"
+    },
+    {
+      "id": 40,
+      "kind": "SUPPLEMENTARY_SURFACE",
+      "surface": "CodeMeta CFF",
+      "surface_row": 34,
+      "object_id": null,
+      "url": "https://citation-file-format.github.io/"
+    },
+    {
+      "id": 41,
+      "kind": "INSTITUTIONAL_INTERACTION",
+      "surface": "GitHub",
+      "surface_row": null,
+      "object_id": null,
+      "url": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1870"
+    },
+    {
+      "id": 42,
+      "kind": "INSTITUTIONAL_INTERACTION",
+      "surface": "GitHub",
+      "surface_row": null,
+      "object_id": null,
+      "url": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1871"
+    },
+    {
+      "id": 43,
+      "kind": "INSTITUTIONAL_INTERACTION",
+      "surface": "GitHub",
+      "surface_row": null,
+      "object_id": null,
+      "url": "https://api.github.com/repos/rseng/software/pulls/498"
+    },
+    {
+      "id": 44,
+      "kind": "INSTITUTIONAL_INTERACTION",
+      "surface": "GitHub",
+      "surface_row": null,
+      "object_id": null,
+      "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/pulls/261"
+    }
+  ],
+  "prior_source_inventory": [
+    {
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/02-bounded-infrastructure-review/record.json",
+      "git_blob_sha": "fd104370d505ba771bea017f050a37e19f259244"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/02-bounded-infrastructure-review/batch-01.jsonl",
+      "git_blob_sha": "097d0583f6e3927cf9ef7845eb5761a201aff51f",
+      "rows": 8,
+      "reachable_checkpoint_commit": "80d0ba027da67b6f1a26873177669ddae3042cb7"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/02-bounded-infrastructure-review/batch-02.jsonl",
+      "git_blob_sha": "bb030f21cd4c82fcf8043dd2e267a7e6c5176983",
+      "rows": 12,
+      "reachable_checkpoint_commit": "c2d0b27012070e238c25b61612786d1ccbc8d657"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/02-bounded-infrastructure-review/batch-03.jsonl",
+      "git_blob_sha": "ba7f8aedf164ca81fbf6c7e18cbc20d294ea3ec1",
+      "rows": 12,
+      "reachable_checkpoint_commit": "ea9ae03fcee4e65d362c73034c503cd614fcfc17"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/02-bounded-infrastructure-review/batch-04.jsonl",
+      "git_blob_sha": "46d1f4c603d8cba2a9a13b2c3f9d2e937e8381a7",
+      "rows": 12,
+      "reachable_checkpoint_commit": "d8c08eb20fa4a4380af52f994ac96e785f6587a1"
+    }
+  ]
+}
