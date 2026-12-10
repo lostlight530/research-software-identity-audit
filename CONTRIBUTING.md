@@ -21,7 +21,7 @@ Before proposing a change, identify what owns it using the [CONTROL asset mainte
 - `history/diagnostics/` and `history/evidence/` — retained historical diagnostic/source packages; `provenance/` — active claim lineage and traceability;
 - `analysis/` — bounded descriptive analysis;
 - `scholarly/` — citation, archive, and identifier metadata;
-- `templates/` — prospective record templates;
+- `templates/` — scoped research and governance record aids; use each study's independent daily template;
 - `tools/`, `tests/` and `.github/` — deterministic validation, regression tests and repository automation.
 - `docs/` and `README.md` — human navigation and documentation-maintenance guidance (see [documentation map](docs/README.md)).
 
@@ -40,7 +40,7 @@ For link/navigation improvements, prose clarification, maintainer guidance, and 
 - A docs-only change must **not** modify observation or counter data, raw evidence, archived packages, schema/contract files, the fixed corpus, an operational schedule, or executable validation/analysis logic.
 - Do not move previously published baseline, monitoring, evidence, or provenance directories to make the repository tree visually tidier. Old evidence locators, Git paths and checksums are part of reproducibility.
 - A dated observation or experimental result belongs in its dated owning record, not as an undated repository status or a rewritten source report.
-- Check relative links against the branch tree, independently inspect the diff, and distinguish **actually executed** validation from planned/not-executed verification.
+- Check relative links against the branch tree, independently inspect the diff, and distinguish **actually executed** validation from planned/not-executed verification. Repair confirmed file/document debt in the owning existing surface; do not classify scientific failures or unknown custody as document debt.
 - Advisory CI protects repository invariants but does not certify an external API observation or scholarly interpretation.
 
 ## Research boundaries
@@ -59,7 +59,7 @@ HTTP 429 != absence
 checker pass != scientific truth
 ```
 
-Do not introduce `RS11`.
+Do not introduce `RS11`. For Study 2, preserve one project case, two registered lineages, eight layers and the independently declared cycle/manifest accounting. Neither study's analytical denominator applies to broader infrastructure reviews.
 
 Do not convert an unresolved, rate-limited, partial, failed, blocked, or
 unqueried state into success merely to complete a matrix.
