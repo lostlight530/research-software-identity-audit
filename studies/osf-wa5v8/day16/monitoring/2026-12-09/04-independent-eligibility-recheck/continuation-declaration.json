@@ -1,0 +1,37 @@
+{
+  "record_class": "BOUNDED_BATCH_CONTINUATION",
+  "declared_at_utc": "2026-12-10T01:36:41.430Z",
+  "original_declaration_commit": "8527a93d7541c07c9c99e87711e9f6b4a23577d5",
+  "verified_first_checkpoint": "f4380213ae39fb6d428f54929d8841279c73c2fd",
+  "failure": "Code Mode exceeded maximum number of tool calls at batch boundary; no second batch persisted; invocation count before interruption cannot be established",
+  "original_unretained_attempt_count": null,
+  "scope": [
+    {
+      "object_id": "RS06",
+      "repository": "lostlight530/auto-doc-engine",
+      "url": "https://api.github.com/repos/lostlight530/auto-doc-engine/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS07",
+      "repository": "lostlight530/epistemic-pipeline",
+      "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS08",
+      "repository": "lostlight530/sci-render-kit",
+      "url": "https://api.github.com/repos/lostlight530/sci-render-kit/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS09",
+      "repository": "lostlight530/china-agentic-observatory",
+      "url": "https://api.github.com/repos/lostlight530/china-agentic-observatory/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS10",
+      "repository": "lostlight530/agentic-frontier-observatory",
+      "url": "https://api.github.com/repos/lostlight530/agentic-frontier-observatory/releases?per_page=100&page=1"
+    }
+  ],
+  "purpose": "Fresh continuation after verified checkpoint; not recovery or backfill of unretained attempts",
+  "collection_started": false
+}
