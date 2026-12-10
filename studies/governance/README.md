@@ -73,7 +73,7 @@ Repository-only maintenance at [pinned main 20725c0](https://github.com/lostligh
 - [Day 16 separate infrastructure review](../osf-wa5v8/day16/monitoring/2026-12-09/02-bounded-infrastructure-review/README.md) retains 44 attempts (six core representatives, 34 supplementary, four institutional), 37 partial / 7 errors; four institutional common-field comparisons unchanged. The [Day 15 review](../osf-wa5v8/day15/README.md) retains 76 initial requests and 24 follow-ups at a different coverage grain. Neither constitutes a complete object-platform census; no aggregate usage delta or institutional adoption inference is supported. Keep these counts outside both studies' scientific denominators.
 - Both Day 16 source branches were read back and their source checkpoints verified as ancestors: Study 1 [source branch](https://github.com/lostlight530/research-software-identity-audit/tree/5ffe2abaee03384ea426ddefe33d6c6c3501898f), checkpoint `c4ea5ce2618ad27f52c6ff57ce47b2178c76e481`; Study 2 [source branch](https://github.com/lostlight530/research-software-identity-audit/tree/906d255bb672d0b4a5047091ede36d29e69ca720), checkpoint `b87cda4c1f49bb9646ec0f2baee86490ee0a4ef9`. The [pinned main CI](https://github.com/lostlight530/research-software-identity-audit/actions/runs/48333411828) reports 1,714 current / 193 pinned references, zero unavailable pins, custody PASS, scientific validity false. The subsequent infrastructure source checkpoint `3cf584cf5454b4584118e3ef6c3f133fde2b3fa3` was also verified as an ancestor of its retained source branch. Retain the source refs while needed.
 
-**Outstanding debt and disposition:**
+**Outstanding evidence and execution limitations (not file/document debt):**
 
 | Existing owner | Actual status | Next admissible action |
 | --- | --- | --- |
@@ -84,4 +84,6 @@ Repository-only maintenance at [pinned main 20725c0](https://github.com/lostligh
 | [Day 13–14 custody recovery](#day-1314-maintenance-readback--2026-12-08-utc) | Two earlier unavailable pins recovered through main ancestry; not an outstanding pin failure at this cutoff | Preserve ancestry and separately check future CI |
 | Day 16 acquisition paths and OSF authority | Persistent Zenodo extractor errors and Actions connector refusals; current revision census unverified | Declare future transport changes before acquisition; verify authority when accessible |
 
-Navigation debt is repaired in the existing study and cycle indexes. Scientific and capture gaps are not closed by this documentation reconciliation. No study contract, canonical record, evidence byte, schedule, validator or historical classification is changed.
+Confirmed navigation defects were repaired in the existing study and cycle indexes. The limitations above are separate from file and documentation debt. Scientific and capture gaps are not closed by this documentation reconciliation. No study contract, canonical record, evidence byte, schedule, validator or historical classification is changed.
+
+[Pre-classification presentation](https://github.com/lostlight530/research-software-identity-audit/blob/5110cf3312a461097653b32dabad620652bf531c/studies/governance/README.md) (Git blob `336197dd2322a47debfed5610f23849dea508350`); terminology clarified without changing historical evidence or its disposition.

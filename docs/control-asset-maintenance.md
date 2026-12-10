@@ -79,6 +79,8 @@ A review may involve several classes, but must state them explicitly. Do not cla
 
 ## 5. Current maintenance decisions
 
+**File and documentation debt:** an existing file, document, directory assignment or dependency that violates its applicable repository conventions is a maintenance defect. Examples include unnecessary or duplicate documents, inconsistent presentation, missing owning-index links and incorrect references. Repair confirmed defects in their existing owning surfaces; do not create a separate debt register or duplicate evidence merely to describe a repair. Preserve historical records valid under their original conventions unless an explicit migration applies. Actual failed or partial acquisition, unresolved scientific results and unknown historical custody are not file debt by themselves; preserve their honest records and distinguish any separate defect in the files that carry them. Report the actual inspection scope rather than inferring repository-wide conformance from CI.
+
 - **Protect by responsibility, not by freezing the whole repository.** Frozen contract authority, fixed corpus, baseline cutoff and historical source bytes remain protected; current navigation, metadata pointers, tools, templates and CI remain maintainable. Schedule and prospective observation changes require their own declared gate. See the [daily presentation format](record-path-conventions.md#daily-package-presentation-format-day-0-onward) and [tool lifecycle map](../tools/README.md).
 
 - **Retain all existing top-level paths.** The archive consolidation already has a [migration ledger](../history/migrations/path-migration-2026-11-26.csv); a cleaner-looking tree is not grounds to move retained files.
