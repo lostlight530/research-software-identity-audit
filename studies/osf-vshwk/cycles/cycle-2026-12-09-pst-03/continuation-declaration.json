@@ -1,0 +1,17 @@
+{
+  "declared_at_utc": "2026-12-10T01:42:10.137Z",
+  "cycle_id": "cycle-2026-12-09-pst-03",
+  "reason": "Collector exception after checkpoint 03: TypeError in error serialization; no batch 04 receipt persisted. Original unretained invocation count unknown; no provider failure or original response inferred. Fresh continuation of remaining manifest endpoints only.",
+  "prior_checkpoint": "4f0d76f7b7ab07108f38db390790deb7690f762e",
+  "remaining_endpoint_ids": [
+    "L6-A-actions",
+    "L6-B-actions",
+    "L7-shared-orcid-works",
+    "L8-A-openaire",
+    "L8-A-openalex",
+    "L8-B-openaire",
+    "L8-B-openalex"
+  ],
+  "transport_unchanged": true,
+  "not_historical_recovery": true
+}

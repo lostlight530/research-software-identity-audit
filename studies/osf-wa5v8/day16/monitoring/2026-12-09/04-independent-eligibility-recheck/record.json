@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "task_day": "DAY_16",
+  "reporting_day": "2026-12-09",
+  "reporting_timezone": "America/Los_Angeles",
+  "actual_acquisition_window_utc": [
+    "2026-12-10T01:35:58.370Z",
+    "2026-12-10T01:36:47.554Z"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-10T09:35:58.370+08:00",
+    "2026-12-10T09:36:47.554+08:00"
+  ],
+  "base_commit": "039fd956f060dbba603822763a418f9dc560e781",
+  "precollection_declaration_commit": "8527a93d7541c07c9c99e87711e9f6b4a23577d5",
+  "continuation_declaration_commit": "ef3a040dc859058265ed07814168bb6ea07f6ed2",
+  "compiled_at_utc": "2026-12-10T01:37:22.919Z",
+  "disposition": "PARTIAL_OR_UNRESOLVED",
+  "authority": {
+    "id": "6afdcc3a7fb0a89b0e3dd7e4",
+    "source_freshness": "Retained authority and dated extractor preflight; current complete revision census unverified"
+  },
+  "eligibility": {
+    "fixed_corpus_count": 10,
+    "control_in_corpus": false,
+    "preregistered_layers": 6,
+    "operational_platforms": 7,
+    "units_per_eligible_timepoint": 60,
+    "possible_platform_checks_per_eligible_timepoint": 70,
+    "retained_release_ids": 80,
+    "post_registration_date_candidates": 50,
+    "earliest_visible_candidate": {
+      "id": 412628982,
+      "tag_name": "v2026.10-fourteen-day-evidence-checkpoint",
+      "published_at": "2026-10-14T11:14:44Z",
+      "draft": false,
+      "prerelease": false,
+      "target_commitish": "main",
+      "html_url": "https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.10-fourteen-day-evidence-checkpoint",
+      "object_id": "RS01"
+    },
+    "date_filter": "Non-draft, non-prerelease published_at >= 2026-10-06T00:00:00Z; date-only, not adjudicated eligibility",
+    "first_eligible_event": "UNRESOLVED",
+    "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT",
+    "schedule_blob": "a6f0c96df6ed70e1e2e0aeba63de1264b6fdad88"
+  },
+  "prospective_dataset_member": false,
+  "prospective_cells_added": 0,
+  "github": {
+    "release_lists_returned": 10,
+    "comparable_ordered_projections_equal": 10
+  },
+  "comparison": {
+    "previous": "Day 16 second eligibility diagnostic",
+    "ordered_projection_comparison": [
+      {
+        "object_id": "RS01",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS02",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS03",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS04",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS05",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS06",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS07",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS08",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS09",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      },
+      {
+        "object_id": "RS10",
+        "current_rows": 8,
+        "previous_rows": 8,
+        "equal": true
+      }
+    ]
+  },
+  "prior_source_blobs": [
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/03-independent-eligibility-recheck/batch-01.jsonl",
+      "git_blob_sha": "b2a7dcfe465a4bf32025e023f4e4b02f24b8e525"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/03-independent-eligibility-recheck/batch-02.jsonl",
+      "git_blob_sha": "7512924765a7dde3c12eb4dfe801f615c6b86c34"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/04-independent-eligibility-recheck/batch-01.jsonl",
+      "git_blob_sha": "c8903c71cb3e3eb106166ca4a77f006dd66f8bad",
+      "rows": 5,
+      "reachable_checkpoint_commit": "f4380213ae39fb6d428f54929d8841279c73c2fd"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/04-independent-eligibility-recheck/batch-02.jsonl",
+      "git_blob_sha": "a83df0ea60511ac3d9d798f8d31af58af50a50a2",
+      "rows": 5,
+      "reachable_checkpoint_commit": "1b6c0f2ac2312c92cf2a5fbb80c1ccd4fcf26334"
+    }
+  ],
+  "interruption": {
+    "known_retained_attempts": 10,
+    "original_unretained_attempt_count": null,
+    "reason": "Executor per-call tool ceiling at second batch boundary; no second-batch receipt from interrupted invocation. New declared continuation has its own clocks and receipts, not recovery or proof of zero prior attempts."
+  },
+  "limitations": "Bounded first-page connector projections, no origin HTTP bytes/status or complete pagination. Separate acquisition windows across interruption; current OSF revision census not verified. No prospective admission or schedule creation."
+}

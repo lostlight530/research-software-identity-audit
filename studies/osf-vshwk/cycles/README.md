@@ -49,6 +49,7 @@ All retained canonical cycle summaries are enumerated below, separate from the b
 | 15 | 2026-12-08 | [cycle-2026-12-08-pst-01](cycle-2026-12-08-pst-01/README.md) | v1 | 22/22 | 0 / 20 / 2 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 | 16 | 2026-12-09 | [cycle-2026-12-09-pst-01](cycle-2026-12-09-pst-01/README.md) | v1 | 22/22 | 0 / 18 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 | 16 | 2026-12-09 | [cycle-2026-12-09-pst-02](cycle-2026-12-09-pst-02/README.md) | v1 | 22/22 | 0 / 18 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
+| 16 | 2026-12-09 | [cycle-2026-12-09-pst-03](cycle-2026-12-09-pst-03/README.md) | v1 | 22/22 | 0 / 18 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 
 **Earlier cumulative known primary rows, Day 0–11 (derived 2026-12-04 from the fourteen endpoint indexes above):** 308 rows = 34 complete / 213 partial / 61 endpoint error; relationship 75 direct / 66 found-unverified / 154 unresolved / 13 not assessed. Day 0–8 subtotal 264 = 28 / 181 / 55 (10.6% complete); the row count is not a sample size. Systematic errors: L3-A and L3-B Zenodo search 14/14 cycles each; L6-A and L6-B Actions 12/14 cycles each (collector allowlist refusal). Day 1 custody gap and Day 3 blocked capture keep unknown attempt counts and are excluded, not counted as zero. Failure table and inference boundary: [Study 2 Day 0–11 review](../README.md#day-0-11-retained-record-review).
 
@@ -156,3 +157,9 @@ Replayed all 18 earlier canonical endpoint indexes. Unknown custody gaps remain 
 [Cycle 02](cycle-2026-12-09-pst-02/README.md) adds 22 manifest v1 rows: 0 complete / 18 partial / 4 errors; 2 direct / 20 unresolved. Day 16 total 44 attempted. Add new rows to independently replayed prior 462: 22 Cycles / 484 known rows; 36 complete / 353 partial / 95 errors; 91 direct / 74 found-unverified / 306 unresolved / 13 not assessed. Unknown historical gaps excluded, endpoint rows not independent samples.
 
 [Previous presentation](https://github.com/lostlight530/research-software-identity-audit/blob/1e9794404f0295da8443849cf5ee944f863ce015/studies/osf-vshwk/cycles/README.md) (blob `92a96d7731d3cf807f556cb7af8d71d042d54238`).
+
+## Day 16 — third independent review (Shanghai morning)
+
+[Cycle 03](cycle-2026-12-09-pst-03/README.md) adds 22 retained manifest rows: 18 partial / 4 errors, 2 direct / 20 unresolved. Day 16 total 66. Incremental accounting from prior retained 484 plus 22 new index rows: 23 Cycles / 506 known rows, 36 complete / 371 partial / 99 errors; 93 direct / 74 found-unverified / 326 unresolved / 13 not assessed. Full historical replay not repeated; unknown gaps and interrupted unretained attempts excluded, not zero. No provider transition or independent sample increment inferred.
+
+[Pre-morning presentation](https://github.com/lostlight530/research-software-identity-audit/blob/039fd956f060dbba603822763a418f9dc560e781/studies/osf-vshwk/cycles/README.md) (blob `d82e22a08f7f61b784b5313ee939cbd9a01cafc9`). Earlier dated snapshots retained.

@@ -87,7 +87,7 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 13 | 2026-12-06 | [Report](day13/README.md) · [Summary](day13/summary.json) | One independent cycle; 22 primary attempts, unresolved results |
 | 14 | 2026-12-07 | [Report](day14/README.md) · [Summary](day14/summary.json) | One independent cycle; 22 primary attempts, unresolved results |
 | 15 | 2026-12-08 | [Report](day15/README.md) · [Summary](day15/summary.json) | One manifest v1 Cycle; 22 attempted |
-| 16 | 2026-12-09 | [Report](day16/README.md) · [Summary](day16/summary.json) | Two independently declared manifest v1 Cycles; 44 attempted, unresolved results |
+| 16 | 2026-12-09 | [Report](day16/README.md) · [Summary](day16/summary.json) | Three independently declared manifest v1 Cycles; 66 known primary rows, unresolved results |
 
 The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
 
@@ -174,3 +174,9 @@ Manifest v1 stays immutable. Any transport change for L3/L6 (e.g. a collector th
 [Cycle 02](cycles/cycle-2026-12-09-pst-02/README.md): 22 attempts, 18 partial / 4 errors, 2 direct / 20 unresolved. Day 16: two independent Cycles, 44 attempts. Cumulative 22 Cycles / 484 known rows; retrieval 36 complete / 353 partial / 95 errors; relationship 91 direct / 74 found-unverified / 306 unresolved / 13 not assessed. Historical unknown gaps excluded; no registered-source or provider-side change inferred.
 
 [Previous presentation](https://github.com/lostlight530/research-software-identity-audit/blob/1e9794404f0295da8443849cf5ee944f863ce015/studies/osf-vshwk/README.md) (blob `8df77a78aea0ff5738ed93d25b54317ca30bade4`).
+
+## Day 16 — third independent review (Shanghai morning)
+
+[Cycle 03](cycles/cycle-2026-12-09-pst-03/README.md): 22 retained rows, 18 partial / 4 errors, 2 direct / 20 unresolved; same classification counts, two HEAD identifiers changed. Day 16 total 66 known rows; [cumulative ledger](cycles/README.md#day-16--third-independent-review-shanghai-morning): 23 Cycles / 506 known rows by incremental reconciliation. Unknown gaps remain excluded.
+
+[Pre-morning presentation](https://github.com/lostlight530/research-software-identity-audit/blob/039fd956f060dbba603822763a418f9dc560e781/studies/osf-vshwk/README.md) (blob `8187c008ee9f3f174f17e55d81dc3ee94e6846b3`). Earlier dated snapshots retained.

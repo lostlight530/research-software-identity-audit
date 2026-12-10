@@ -38,7 +38,7 @@ First primary acquisition: `2026-11-23T16:13:17.652Z` to `2026-11-23T16:24:26.42
 | 13 | 2026-12-06 | [Report](day13/README.md) · [Summary](day13/summary.json) | Independent diagnostic; eligibility/schedule unresolved; zero prospective cells |
 | 14 | 2026-12-07 | [Report](day14/README.md) · [Summary](day14/summary.json) | Bounded release-list diagnostic; ten ordered projections compared with Day 13 |
 | 15 | 2026-12-08 | [Report](day15/README.md) · [Summary](day15/summary.json) | Release gate and separate broad infrastructure review; zero prospective cells |
-| 16 | 2026-12-09 | [Report](day16/README.md) · [Summary](day16/summary.json) | Two independent bounded release eligibility diagnostics; zero prospective cells; separate 44-locator infrastructure monitoring |
+| 16 | 2026-12-09 | [Report](day16/README.md) · [Summary](day16/summary.json) | Three independent bounded release eligibility diagnostics; zero prospective cells; two separate 44-locator infrastructure reviews |
 
 **Separate original prospective dataset accounting (through Day 16):** zero eligible scheduled prospective cells; first eligible release adjudication and applicable predeclared schedule remain unresolved. This describes inclusion in that dataset only, not the status, completion or validity of the ongoing formal study. Ten fixed objects, six layers, seven operational platforms and 60 analytical units per eligible scheduled point remain distinct. CONTROL is not RS11. No day label or navigation change establishes a new observation.
 
@@ -115,3 +115,11 @@ Daily summaries, the [daily workspace index](#daily-workspace-index) and the [sh
 [Second diagnostic](day16/monitoring/2026-12-09/03-independent-eligibility-recheck/README.md): 10/10 release lists, 80 visible rows, 50 candidates, all ten ordered exact projections equal the first same-day review. Eligibility unresolved; no applicable schedule, zero prospective cells. Repeated representations not unique release increments; earlier 44-locator infrastructure review separate and not repeated.
 
 [Previous presentation](https://github.com/lostlight530/research-software-identity-audit/blob/1e9794404f0295da8443849cf5ee944f863ce015/studies/osf-wa5v8/README.md) (blob `d7b952df8cd929e02815f838aee558e5be046397`).
+
+## Day 16 — third independent review (Shanghai morning)
+
+[Third diagnostic](day16/monitoring/2026-12-09/04-independent-eligibility-recheck/README.md): ten lists, 80 visible rows, 50 date candidates, 10/10 ordered projections equal. Eligibility unresolved, no applicable predeclared schedule, zero prospective cells. Collector interruption and continuation retained; earlier broad review not repeated.
+
+[Pre-morning presentation](https://github.com/lostlight530/research-software-identity-audit/blob/039fd956f060dbba603822763a418f9dc560e781/studies/osf-wa5v8/README.md) (blob `70529776168405037a884de94efb2306bbd3d1c5`). Earlier dated snapshots retained.
+
+**Day 16 Shanghai morning separate infrastructure recheck:** [Canonical record](day16/monitoring/2026-12-09/05-bounded-infrastructure-review/README.md) retains 44 rows (6 core representative, 34 supplementary, 4 institutional); 37 partial / 7 errors; four institutional comparisons unchanged. Earlier broad record remains separate; no new study units or current usage-metric delta inferred. [Prior presentation](https://github.com/lostlight530/research-software-identity-audit/blob/8ffa6c03d5dbc506f8e78350c75728b442da1496/studies/osf-wa5v8/README.md) (blob `d2109aaa64e66483751c1cd82e30964db70a7f86`).
