@@ -14,7 +14,7 @@ retrofit historical records. The relevant study's approved protocol and specific
 - Research record ID:
 - Owning study or CONTROL-only scope:
 - Applicable authority / contract revision:
-- Record type: scheduled observation / reconciliation / analysis / special / exploratory
+- Record type: diagnostic / eligibility gate / scheduled observation / independent cycle / broader infrastructure review / reconciliation / analysis / special / exploratory / non-execution
 - Research status: preregistered / amendment-governed / exploratory / post hoc
 - Logical date or period:
 - Operational Day N (if in a daily study workspace; derive from the declared Pacific reporting date using the [shared calendar](studies/README.md#shared-daily-workspace-calendar), not scientific eligibility):
@@ -22,6 +22,8 @@ retrofit historical records. The relevant study's approved protocol and specific
 - Retrieval/execution window:
 - Base Git revision:
 - Related schedule or cycle ID (where applicable):
+- Precollection intent path / commit (if acquisition):
+- Bounded checkpoint plan and retained receipt references:
 - Related amendment/deviation IDs:
 - Prior related record:
 
@@ -60,11 +62,12 @@ For each material source record:
 
 - source locator:
 - publisher/platform:
-- retrieval timestamp:
+- retrieval timestamp (actual UTC / Asia-Shanghai):
+- response type, transport and source freshness:
 - source identity/version:
 - supported proposition:
 - limitation:
-- evidence reference:
+- evidence reference (path / commit / blob or digest as applicable):
 
 Do not count multiple URLs from the same evidence identity as independent
 sources.
@@ -84,7 +87,7 @@ List identities that must remain separate in this record, for example:
 
 Describe exactly what was queried, inspected, parsed, or calculated.
 
-Do not describe an intended procedure as executed.
+Do not describe an intended procedure as executed. Account for retained and unknown attempts separately, and distinguish provider failure, connector refusal, collector/parser error and capture custody failure. Use the [independent daily templates](templates/README.md#study-specific-daily-workflow-templates) for acquisition and the shared presentation format for closure.
 
 ## Raw observations / 原始观测
 
