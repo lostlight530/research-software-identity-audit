@@ -56,7 +56,7 @@ OSF Project DOI, OSF Study Registration DOI, Zenodo concept DOI, Zenodo release 
 
 ## Later verified control-software release — October 18, 2026
 
-The existing archive table above is a **dated earlier view**. A **fourth control GitHub Release** was independently verified after the October 18 morning pre-package review:
+The consolidated archive table above includes later releases. In the historical October 18 review, the **fourth control GitHub Release** was independently verified after the morning pre-package review:
 
 | New GitHub release tag | GitHub published (UTC) | New Zenodo exact-version DOI |
 | --- | --- | --- |
