@@ -27,7 +27,9 @@ No amendments are recorded by the bootstrap commit.
 
 - **Recorded:** ISO-8601 timestamp
 - **Effective:** ISO-8601 timestamp or event condition
-- **Scope:** affected contract/schedule/schema/analysis component
+- **Owner:** Study 1 (5b329) / Study 2 (VSHWK) / shared CONTROL as applicable
+- **Authority:** approved response/revision and required approval or recorded status
+- **Scope:** affected contract/schedule/schema/manifest/analysis component
 - **Reason:** why the change is necessary
 - **Original rule:** prior rule
 - **Amended rule:** new rule
@@ -35,4 +37,4 @@ No amendments are recorded by the bootstrap commit.
 - **Preregistration status:** post-registration amendment
 - **Related evidence/PR/commit:** references
 
-Entries must not rewrite or delete older entries.
+Entries must not rewrite or delete older entries. Use the [amendment template](templates/amendment.template.md); local governance entries do not themselves amend either OSF registration. Preserve the applicable study's independent denominators and approval history.

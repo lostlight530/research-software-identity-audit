@@ -2,14 +2,14 @@
 
 Both studies formally began research observation on Pacific Day 0 (2026-11-23). The preregistered prospective path is intended best-case alignment, not a prerequisite for formal research observation; actual evidence classes and inclusion rules remain distinct. Retain the fixed Day 0 start in daily presentations, but never treat it as a later cycle's acquisition clock or a schedule declaration. See [shared chronology](../studies/README.md#independent-study-runtime-and-prospective-eligibility).
 
-This directory contains existing research-record aids. Several envelopes (observation, batch, schedule and correction) are tied to the established Study 1 contract and are not automatically valid for Study 2. Study 2 uses its own cycle and daily record templates. Shared location does not imply interchangeable schemas.
+This directory contains existing research-record aids. The observation, batch, schedule and correction envelopes, and the research-question fields of the analysis manifest, are tied to the established Study 1 contract and are not automatically valid for Study 2. Study 2 uses its own cycle and daily record templates. Shared location does not imply interchangeable schemas.
 
 Templates are **not observations, evidence, amendments, deviations, or results**. They become study records only after they are copied into the appropriate operational directory, assigned real identifiers/timestamps, and completed with evidence.
 
 ## Study-specific daily workflow templates
 
-- `studies/osf-wa5v8/daily-research-template.md` — Study 1 release-event eligibility gate, predeclared follow-up schedule, and 60 object-layer units per eligible scheduled timepoint
-- `studies/osf-vshwk/daily-research-template.md` — Study 2 trigger surveillance, documented cycle initiation, and the immutable 22-endpoint manifest
+- [`studies/osf-wa5v8/daily-research-template.md`](../studies/osf-wa5v8/daily-research-template.md) — Study 1 release-event eligibility gate, predeclared follow-up schedule, and 60 object-layer units per eligible scheduled timepoint
+- [`studies/osf-vshwk/daily-research-template.md`](../studies/osf-vshwk/daily-research-template.md) — Study 2 trigger surveillance, documented cycle initiation, and the immutable 22-endpoint manifest
 
 These are navigation and workflow templates only. They do not create a schedule, observation, timepoint, cycle, endpoint attempt, or prospective dataset record. The two protocols have different initiation rules and must not share one execution template.
 
@@ -25,6 +25,8 @@ These are navigation and workflow templates only. They do not create a schedule,
 - `amendment.template.md` — substantive post-registration change
 - `deviation.template.md` — execution departure from a declared procedure
 - `release-checklist.template.md` — scholarly/reproducibility release gate
+
+The Study 2 [cycle record template](../studies/osf-vshwk/cycles/record-template.md) owns its package shape. Shared amendment, deviation and release checklists identify the affected study or CONTROL; evidence/provenance aids do not override study-specific record schemas. Copy only the applicable template, replace all example values, and retain actual intent/receipt/source identities in the owning records rather than inventing fields in a frozen schema.
 
 ## Non-data rule
 

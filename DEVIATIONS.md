@@ -26,16 +26,18 @@ No deviations are recorded by the bootstrap commit.
 
 ### DEV-YYYYMMDD-NN — Short title
 
-- **Observed:** ISO-8601 timestamp
+- **Owner:** Study 1 (5b329) / Study 2 (VSHWK) / shared CONTROL
+- **Observed:** actual ISO-8601 timestamp or bounded known clock; unknown if unavailable
+- **Applicable declaration / authority:**
 - **Expected procedure:** what was planned
 - **Actual event:** what happened
 - **Cause:** known cause or unresolved
-- **Affected observations:** IDs/timepoints/layers
+- **Affected records:** observation IDs/timepoints/layers, cycle/endpoint IDs, or repository paths as applicable
 - **Handling:** retained, retried, marked failed, partial, etc.
 - **Interpretive impact:** none / bounded / material / unresolved
 - **Related evidence/PR/commit:** references
 
-A deviation is evidence about execution and should not be hidden merely because it is inconvenient.
+A deviation is evidence about execution, not inherently a file or documentation defect. Use the [deviation template](templates/deviation.template.md) and preserve unknown attempts, scientific impact and repository-maintenance impact independently.
 
 ## Recorded process deviations
 

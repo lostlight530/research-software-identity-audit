@@ -51,9 +51,11 @@ Use the existing [observation batch template](../../templates/observation-batch.
 - Reporting date:
 - Reporting timezone (America/Los_Angeles):
 - Reviewer / collector:
-- Precollection declaration commit and scope (diagnostic or eligible prospective acquisition):
+- Precollection declaration path, verified commit and scope (diagnostic or eligible prospective acquisition):
+- Bounded batch plan, verified checkpoint commits and retained receipt identities:
+- Interrupted batch/error and separately declared continuation, if applicable; unknown original attempts:
 - Retained authority ID, revision-history retrieval and freshness limitation:
-- Wider infrastructure coverage, if separately executed (not prospective units):
+- Wider infrastructure coverage, if separately executed (core representatives / full object-platform checks / supplementary surfaces / institutional interactions; not prospective units):
 - Actual source acquisition window (UTC):
 - Asia/Shanghai equivalent:
 - Daily record path:

@@ -8,8 +8,7 @@ assignees: ""
 
 ## Owning record or surface
 
-Identify the exact observation, evidence record, baseline file, schema,
-analysis, metadata surface, or public claim.
+Identify Study 1 (5b329), Study 2 (VSHWK), or shared CONTROL, then the exact observation, cycle/endpoint, evidence record, baseline file, schema, analysis, metadata surface, or public claim.
 
 ## Prior state
 
@@ -23,7 +22,8 @@ Provide:
 - retrieval timestamp
 - platform
 - object ID where applicable
-- evidence reference
+- evidence reference (path, commit and blob where applicable)
+- response type and source freshness, distinct from retrieval time
 - observed response/state
 
 ## Correction type
@@ -38,12 +38,11 @@ Provide:
 
 ## Historical preservation
 
-Explain how the prior record remains traceable.
+Explain how the prior record remains traceable and whether original bytes or only a derived presentation are being corrected. A fresh capture is not recovery of a missing original.
 
 ## Downstream impact
 
-List any analysis, conclusion, release, or citation surface that may require
-reconciliation.
+List affected daily reports, machine summaries, owning indexes, inventories, analyses, conclusions or citation surfaces. Keep scientific correction and file/document maintenance defects separately classified.
 
 ## Unresolved state
 
