@@ -1,10 +1,12 @@
 # DEV-YYYYMMDD-NN — Short title
 
-- **Observed:** ISO-8601 timestamp
+- **Owner:** Study 1 (5b329) / Study 2 (VSHWK) / shared CONTROL
+- **Observed:** actual ISO-8601 timestamp or bounded known clock; unknown if unavailable
+- **Applicable declaration / authority:**
 - **Expected procedure:** what the declared procedure required
 - **Actual event:** what occurred
 - **Cause:** known cause or unresolved
-- **Affected observations:** IDs / timepoints / layers
+- **Affected records:** observation IDs / timepoints / layers / cycle IDs / endpoint IDs / repository paths, as applicable
 - **Handling:** retained / retried / failed / partial / unresolved / other
 - **Interpretive impact:** none / bounded / material / unresolved
 - **Related evidence:** links or evidence IDs
@@ -12,7 +14,7 @@
 
 ## Denominator handling
 
-State explicitly whether every planned object-layer unit remains represented in the attempted-observation denominator.
+For Study 1, state whether planned object-layer units remain represented under the applicable eligible timepoint. For Study 2, account for affected manifest locators and nested evidence without treating endpoint rows as independent samples. For CONTROL-only deviations, state scientific impact separately. Unknown unretained attempt counts are not zero.
 
 ## Follow-up
 
