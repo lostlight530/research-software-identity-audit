@@ -4,11 +4,11 @@ Formal research observation start: Pacific Day 0 (2026-11-23). Reporting day 202
 
 ## Research status and scope
 
-Three independent bounded eligibility diagnostics and one earlier separate infrastructure review; RS01–RS10 fixed, CONTROL excluded. No prospective timepoint admitted.
+Three independent bounded eligibility diagnostics and two separate infrastructure reviews; RS01–RS10 fixed, CONTROL excluded. No prospective timepoint admitted.
 
 ## Results and comparison
 
-Latest: 10/10 lists, 80 visible rows, 50 date candidates, all 10 ordered projections equal to prior review; first eligible event unresolved, no applicable predeclared schedule, zero prospective cells. Repeated projections are not unique-release increments. Earlier broad review retained 44 attempts (37 partial / 7 errors), four institutional comparisons unchanged; not repeated in this morning diagnostic.
+Latest: 10/10 lists, 80 visible rows, 50 date candidates, all 10 ordered projections equal to prior review; first eligible event unresolved, no applicable predeclared schedule, zero prospective cells. Repeated projections are not unique-release increments. Both broad reviews separately retained 44 rows each (37 partial / 7 errors); four morning institutional common-field comparisons unchanged. Morning broad UTC 2026-12-10T01:47:08.941Z to 2026-12-10T01:48:48.699Z; Shanghai 2026-12-10T09:47:08.941+08:00 to 2026-12-10T09:48:48.699+08:00. [Broad record](monitoring/2026-12-09/05-bounded-infrastructure-review/README.md).
 
 ## Evidence and provenance
 
