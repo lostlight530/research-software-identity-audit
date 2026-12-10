@@ -1,6 +1,10 @@
 # Research Template / 科研记录模板
 
-**Formal research observation start / 正式研究观察启动：Pacific Day 0 — 2026-11-23 (America/Los_Angeles).** Both independent studies formally began observation on this reporting day and remain active. Study 1 began diagnostic observations; Study 2 began its first formal prospective Cycle. The preregistered prospective path is the intended best-case methodological alignment, not a prerequisite for conducting formal research or observations. Eligibility governs inclusion in the original prospective dataset only. Actual diagnostic, partial, failed and unresolved observations remain research records within their evidenced classes; do not retrospectively promote them or invent a schedule. See [study chronology](studies/README.md#independent-study-runtime-and-prospective-eligibility).
+**Study observation start / 研究观测起点：Pacific Day 0 (2026-11-23, America/Los_Angeles)**
+
+Both independent studies have been active since Day 0. Study 1 began longitudinal diagnostics and cross-infrastructure observation; Study 2 began its first Cycle. Report the actual record type, trigger or schedule, and declaration where applicable. Preserve diagnostic, partial, failed and unresolved results as recorded.
+
+两项独立研究均自 Day 0 开展。Study 1 从纵向诊断与跨基础设施观测开始，Study 2 启动首个 Cycle。按实际记录类型说明观测时间点或周期的触发条件及采集前声明，保留诊断、部分结果、失败与未知。参见 [study chronology / 研究时间线](studies/README.md#independent-study-runtime-and-prospective-eligibility)
 
 Status: prospective human-facing research template  
 Scope: new bounded research, reconciliation, special analysis, or exploratory records
@@ -104,6 +108,8 @@ partial != complete
 ## Verification and counterexample / 复核与反例
 
 - Independent verification attempted:
+- Verification role and assessed scope (same-producer readback, separate review or independent reproduction) / 复核角色与范围（执行者回读、另行审阅或独立复现）：
+- Exact reviewed source or artifact revision and publicly inspectable receipt, when available / 准确的来源或产物修订版本及可公开核查的回执（如有）：
 - Counterexample/disconfirming check:
 - Result:
 - Unresolved verification gap:

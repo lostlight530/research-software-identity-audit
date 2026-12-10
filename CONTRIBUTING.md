@@ -1,6 +1,6 @@
 # Contributing
 
-Both studies formally began research observation on Pacific Day 0 (2026-11-23). The preregistered prospective path is intended best-case alignment, not a prerequisite for formal research observation; actual evidence classes and inclusion rules remain distinct. See [shared chronology](studies/README.md#independent-study-runtime-and-prospective-eligibility).
+Both independent studies have been active since Pacific Day 0 (2026-11-23). Use the applicable schedule and declaration for a Study 1 scheduled timepoint, and the event or review trigger and declaration for a Study 2 Cycle. Retain diagnostics and unresolved results under their actual evidence classes. See [shared chronology](studies/README.md#independent-study-runtime-and-prospective-eligibility).
 
 Contributions are welcome when they improve the study runtime, evidence quality,
 reproducibility, validation, documentation, metadata, or developer experience
@@ -107,6 +107,8 @@ python tools/check.py --mode strict
 ```
 
 Report what was actually executed. Do not describe an unrun check as passed.
+
+For research verification, name the assessed claim, exact reviewed revision, the verifier's role and the applicable coverage or denominator. A separate review of public metadata is not an independent re-acquisition or archive-byte check. Do not infer a publication, completed observation, or scientific acceptance from a merge or an advisory check.
 
 ## Pull requests
 
