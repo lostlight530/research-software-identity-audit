@@ -118,8 +118,10 @@ Daily summaries, the [daily workspace index](#daily-workspace-index) and the [sh
 
 ## Day 16 — third independent review (Shanghai morning)
 
-[Third diagnostic](day16/monitoring/2026-12-09/04-independent-eligibility-recheck/README.md): ten lists, 80 visible rows, 50 date candidates, 10/10 ordered projections equal. Eligibility unresolved, no applicable predeclared schedule, zero prospective cells. Collector interruption and continuation retained; earlier broad review not repeated.
+[Third diagnostic](day16/monitoring/2026-12-09/04-independent-eligibility-recheck/README.md): ten lists, 80 visible rows, 50 date candidates, 10/10 ordered projections equal. Eligibility unresolved, no applicable predeclared schedule, zero prospective cells. Collector interruption and continuation retained. This release diagnostic did not repeat the earlier broad review; the separately declared Shanghai morning infrastructure recheck is indexed below.
 
 [Pre-morning presentation](https://github.com/lostlight530/research-software-identity-audit/blob/039fd956f060dbba603822763a418f9dc560e781/studies/osf-wa5v8/README.md) (blob `70529776168405037a884de94efb2306bbd3d1c5`). Earlier dated snapshots retained.
 
 **Day 16 Shanghai morning separate infrastructure recheck:** [Canonical record](day16/monitoring/2026-12-09/05-bounded-infrastructure-review/README.md) retains 44 rows (6 core representative, 34 supplementary, 4 institutional); 37 partial / 7 errors; four institutional comparisons unchanged. Earlier broad record remains separate; no new study units or current usage-metric delta inferred. [Prior presentation](https://github.com/lostlight530/research-software-identity-audit/blob/8ffa6c03d5dbc506f8e78350c75728b442da1496/studies/osf-wa5v8/README.md) (blob `d2109aaa64e66483751c1cd82e30964db70a7f86`).
+
+[Pre-reconciliation presentation](https://github.com/lostlight530/research-software-identity-audit/blob/5110cf3312a461097653b32dabad620652bf531c/studies/osf-wa5v8/README.md) (Git blob `53bbcc52a25fe9592de21c6f050a6c84d9b55d25`). Documentation-only scope clarification; no acquisition or scientific reclassification.
