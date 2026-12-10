@@ -27,18 +27,15 @@ materially help.
 
 ## Research-contract impact
 
-State whether the defect could affect:
+Identify Study 1 (5b329), Study 2 (VSHWK), or shared CONTROL. State whether the defect affects the applicable contract, not both by default:
 
-- fixed corpus membership;
-- six-layer/seven-platform mapping;
-- baseline/prospective separation;
-- observation state or counting;
-- evidence/provenance;
-- release/citation metadata.
+- Study 1: fixed corpus, six-layer/seven-platform mapping, eligibility/schedule, baseline/prospective separation;
+- Study 2: Project 490, paired lineages, eight-layer mapping, manifest/cycle accounting or relationship verification;
+- shared CONTROL: evidence custody, validation, file ownership, or release/citation metadata.
 
 ## Evidence boundary
 
-Separate direct observation from inference or unknown state.
+Separate direct observation from inference or unknown state. Identify provider response, connector refusal, collector/parser error or custody failure where evidence permits; a failed research outcome is not by itself a software or documentation defect.
 
 ## Historical impact
 
