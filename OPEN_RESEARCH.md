@@ -65,6 +65,8 @@ and OpenAlex remain distinct platforms under the single preregistered
 70 preregistered analytical units
 ```
 
+For Study 2, the independent frame is one WorkflowHub Project 490 case, two registered v9 lineages, eight project-layer bundles and sixteen nested lineage-layer evidence bundles per complete cycle. Manifest v1 has 22 endpoint locators, not independent samples. See the [Study 2 daily template](studies/osf-vshwk/daily-research-template.md). Broader infrastructure diagnostics, supplementary surfaces and institutional interactions remain separately scoped, outside both study denominators unless independently admitted by the owning contract.
+
 ## Research-production method
 
 A substantive research unit should make recoverable, where applicable:
@@ -124,6 +126,8 @@ For each material observation preserve, where applicable:
 Do not interpret HTTP `404`, an empty search result, `429`, timeout, or access
 failure as global non-existence unless the platform's observable contract
 supports that inference. Separate service existence, record discovery, verified relationship, actual execution and institutional acceptance; a public service page or open contribution does not establish adoption or endorsement. Missing receipts establish neither zero attempts nor provider absence.
+
+Before applicable acquisition, commit and read back precollection intent, then retain and verify each bounded receipt batch before continuing. Preserve original checkpoint identities and declared continuation clocks; missing original attempts remain unknown. Follow the [repository maintenance closure](docs/record-path-conventions.md#repository-maintenance-closure-and-preflight) without treating file maintenance or CI as scientific acceptance.
 
 ## Public data and privacy
 
