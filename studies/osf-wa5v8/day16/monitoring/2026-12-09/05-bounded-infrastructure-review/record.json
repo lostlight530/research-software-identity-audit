@@ -1,0 +1,242 @@
+{
+  "record_class": "BOUNDED_INFRASTRUCTURE_MONITORING",
+  "study": "OSF_5B329",
+  "task_day": "DAY_16",
+  "counts_are_not_study_units": true,
+  "precollection_commit": "c49770fde2fc242d15bf00948dc7d3094785122c",
+  "capture_window_utc": [
+    "2026-12-10T01:47:08.941Z",
+    "2026-12-10T01:48:48.699Z"
+  ],
+  "capture_window_shanghai": [
+    "2026-12-10T09:47:08.941+08:00",
+    "2026-12-10T09:48:48.699+08:00"
+  ],
+  "primary_partitions": {
+    "CORE_REPRESENTATIVE": {
+      "attempts": 6,
+      "status": {
+        "RESPONSE_PARTIAL": 6
+      }
+    },
+    "SUPPLEMENTARY_SURFACE": {
+      "attempts": 34,
+      "status": {
+        "RESPONSE_PARTIAL": 27,
+        "ENDPOINT_ERROR": 7
+      }
+    },
+    "INSTITUTIONAL_INTERACTION": {
+      "attempts": 4,
+      "status": {
+        "RESPONSE_PARTIAL": 4
+      }
+    }
+  },
+  "institutional_threads": [
+    {
+      "url": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1870",
+      "fields": {
+        "number": 1870,
+        "state": "closed",
+        "state_reason": "completed",
+        "title": "Custom markdown issue",
+        "updated_at": "2026-10-16T12:11:19Z",
+        "closed_at": "2026-10-16T12:11:19Z",
+        "html_url": "https://github.com/research-software-directory/RSD-as-a-service/issues/1870"
+      },
+      "common_fields": [
+        "number",
+        "state",
+        "state_reason",
+        "title",
+        "updated_at",
+        "closed_at",
+        "html_url"
+      ],
+      "changes": {},
+      "comparison": "NO_MATERIAL_CHANGE"
+    },
+    {
+      "url": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1871",
+      "fields": {
+        "number": 1871,
+        "state": "closed",
+        "state_reason": "completed",
+        "title": "ERC classification UX layout",
+        "updated_at": "2026-11-16T14:13:33Z",
+        "closed_at": "2026-11-16T14:13:33Z",
+        "html_url": "https://github.com/research-software-directory/RSD-as-a-service/issues/1871"
+      },
+      "common_fields": [
+        "number",
+        "state",
+        "state_reason",
+        "title",
+        "updated_at",
+        "closed_at",
+        "html_url"
+      ],
+      "changes": {},
+      "comparison": "NO_MATERIAL_CHANGE"
+    },
+    {
+      "url": "https://api.github.com/repos/rseng/software/pulls/498",
+      "fields": {
+        "number": 498,
+        "state": "open",
+        "title": "Add eleven public repositories from lostlight530",
+        "updated_at": "2026-10-07T13:02:55Z",
+        "closed_at": null,
+        "merged": false,
+        "merged_at": null,
+        "html_url": "https://github.com/rseng/software/pull/498"
+      },
+      "common_fields": [
+        "number",
+        "state",
+        "title",
+        "updated_at",
+        "closed_at",
+        "merged",
+        "merged_at",
+        "html_url"
+      ],
+      "changes": {},
+      "comparison": "NO_MATERIAL_CHANGE"
+    },
+    {
+      "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/pulls/261",
+      "fields": {
+        "number": 261,
+        "state": "closed",
+        "title": "fix: reject malformed claim-verification handoff payloads without silent data loss",
+        "updated_at": "2026-11-20T02:22:53Z",
+        "closed_at": "2026-11-20T02:22:51Z",
+        "merged": true,
+        "merged_at": "2026-11-20T02:22:51Z",
+        "html_url": "https://github.com/lostlight530/epistemic-pipeline/pull/261"
+      },
+      "common_fields": [
+        "number",
+        "state",
+        "title",
+        "updated_at",
+        "closed_at",
+        "merged",
+        "merged_at",
+        "html_url"
+      ],
+      "changes": {},
+      "comparison": "NO_MATERIAL_CHANGE"
+    }
+  ],
+  "evidence_ledgers": [
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/05-bounded-infrastructure-review/batch-01.jsonl",
+      "git_blob_sha": "f2e910e6d316f0ad821bd7f436a6006df5a10e33",
+      "rows": 8,
+      "reachable_checkpoint_commit": "21a2b8eaa557875b48eb576770fc7e27af87cf2b"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/05-bounded-infrastructure-review/batch-02.jsonl",
+      "git_blob_sha": "aaba83a8655ec13b80105a57426650039044a7e7",
+      "rows": 12,
+      "reachable_checkpoint_commit": "108618696a00e88cdfb40520454743de9f82ca1c"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/05-bounded-infrastructure-review/batch-03.jsonl",
+      "git_blob_sha": "19de74575a4c425d0f563ed52292c127151fdb26",
+      "rows": 12,
+      "reachable_checkpoint_commit": "2ed0cd6406941a3dd475db691bfa9090d3b6c765"
+    },
+    {
+      "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/05-bounded-infrastructure-review/batch-04.jsonl",
+      "git_blob_sha": "9735f735c5f180cffad96b5af55a5ee47baae630",
+      "rows": 12,
+      "reachable_checkpoint_commit": "5c488ba2c510de1fae86f54e308c31a1b4263c32"
+    }
+  ],
+  "comparison": {
+    "prior": "Day 16 earlier bounded infrastructure review",
+    "prior_record": {
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/02-bounded-infrastructure-review/record.json",
+      "git_blob_sha": "fd104370d505ba771bea017f050a37e19f259244"
+    },
+    "scope": "Same 44 rows and same partition counts; institutional common-field literal comparisons. Other live provider changes and usage metrics not adjudicated from dated excerpts."
+  },
+  "exceptions": [
+    {
+      "id": 17,
+      "surface": "ScreenIT ASWG",
+      "error": {
+        "url": "https://aswg.scicrunch.org/resolver/RRID:SCR_029105.json",
+        "error_type": "connect_error",
+        "http_status_code": null,
+        "content": null
+      }
+    },
+    {
+      "id": 19,
+      "surface": "dkNET",
+      "error": {
+        "url": "https://dknet.org/data/source/SCR_029105",
+        "error_type": "http_error",
+        "http_status_code": 403,
+        "content": null
+      }
+    },
+    {
+      "id": 20,
+      "surface": "InterLex",
+      "error": {
+        "url": "https://scicrunch.org/interlex/ilx_0381348",
+        "error_type": "http_error",
+        "http_status_code": 404,
+        "content": null
+      }
+    },
+    {
+      "id": 21,
+      "surface": "EDAM BioPortal",
+      "error": {
+        "url": "https://edamontology.org/EDAM.owl",
+        "error_type": "fetch_error",
+        "http_status_code": 200,
+        "content": null
+      }
+    },
+    {
+      "id": 27,
+      "surface": "HAL",
+      "error": {
+        "url": "https://hal.science/hal-05780132v1",
+        "error_type": "http_error",
+        "http_status_code": 404,
+        "content": null
+      }
+    },
+    {
+      "id": 30,
+      "surface": "Identifiers.org",
+      "error": {
+        "url": "https://identifiers.org/rrid:SCR_029105",
+        "error_type": "http_error",
+        "http_status_code": 404,
+        "content": null
+      }
+    },
+    {
+      "id": 31,
+      "surface": "N2T.net",
+      "error": {
+        "url": "https://n2t.net/rrid:SCR_029105",
+        "error_type": "http_error",
+        "http_status_code": 403,
+        "content": null
+      }
+    }
+  ],
+  "limitations": "Same six non-GitHub core representatives, 34 supplement and four institutional rows; separate GitHub engineering preflight, Study 1 release and Study 2 cycle. No complete 10x7 census or provider-origin bytes, live usage delta, or adoption inferred.",
+  "disposition": "PARTIAL_OR_UNRESOLVED"
+}
