@@ -27,9 +27,9 @@ Additional original source ledgers may be added under `evidence/`; never overwri
 ## Before acquisition
 
 1. Read the current OSF-approved VSHWK schema response and active immutable endpoint manifest
-2. Read the latest remote state of both source repositories and relevant public services; do not inherit previous cycle state
+2. Review retained source state and only the preliminary engineering/trigger checks needed to select the scope; retain any such new requests separately from manifest attempts. Do not inherit previous cycle results
 3. Record the trigger / full-scope review reason, reporting-day label, UTC declaration time, Asia/Shanghai equivalent, manifest path and version, approved response ID, Project 490 and both lineages
-4. Commit the precollection intent before the first source request
+4. Commit and read back the precollection intent before the first full-cycle source request
 5. If scope or endpoints change, create and declare a new manifest version before collection; do not edit a published manifest
 
 The protocol has no fixed calendar interval, predetermined wave count, or fixed end date.
@@ -39,7 +39,7 @@ The protocol has no fixed calendar interval, predetermined wave count, or fixed 
 - Attempt every endpoint in the declared manifest, or retain an explicit `NOT_QUERIED` / `NOT_APPLICABLE` record with a reason
 - Keep one endpoint row per manifest locator, including failures and unattempted endpoints
 - Preserve exact source URL, collector, actual start/end UTC, Asia/Shanghai clock, reporting-day label, returned identity, retrieval state, relationship-verification state, record-condition flags, source evidence path and source blob SHA where available
-- Preserve original connector/provider errors; do not convert opaque connector errors into provider HTTP status
+- Preserve original provider, connector, collector/parser and custody errors separately; verify response type before parsing and do not convert opaque connector errors into provider HTTP status
 - Use bounded batches with a verified durable checkpoint before the next batch: exact locator IDs, original minimized receipts, source clocks, ledger blob SHA and commit reference. Keep enough execution budget for the persistence steps. Batch sizes are implementation details, not new manifest versions or research units.
 - Record collector invocation times, provider event timestamps, extractor acquisition dates and freshness separately. A cached or undated extract is not a contemporaneous provider observation. A record condition flag needs its own evidence; extraction age alone is not proof of provider metadata staleness.
 - Keep only focal public identifiers and necessary verification fields; document excerpting/redaction and do not retain unrelated public-work entries or private/sensitive incidental material.
@@ -54,7 +54,7 @@ The protocol has no fixed calendar interval, predetermined wave count, or fixed 
 3. `cycle-summary.json` with denominators, retrieval-state counts, relationship-state counts, per-layer and per-lineage classifications, source-fidelity limits, and disposition
 4. `README.md` with the human-readable report and bounded conclusion
 5. Update the cycle index only after the package is retained
-6. Verify receipt-to-index coverage, exact manifest locators, unique IDs, clocks, ledger blob SHAs, summary counts and per-lineage nested endpoint-reference sets. Preserve historical summary versions by commit/path/blob and record any derived correction explicitly. If acquisition/custody fails and the package cannot be closed faithfully, preserve the gap separately and keep unknown attempt counts unknown. Never use later acquisition to reconstruct missing originals.
+6. Verify receipt-to-index coverage, exact manifest locators, unique IDs, clocks, ledger blob SHAs, summary counts and per-lineage nested endpoint-reference sets. Preserve historical summary versions by commit/path/blob and record any derived correction explicitly. If acquisition/custody fails and the package cannot be closed faithfully, preserve the gap separately and keep unknown attempt counts unknown. Never use later acquisition to reconstruct missing originals. A fresh continuation records its own declaration, remaining scope and actual clocks before new requests; unknown original attempts remain unknown.
 
 ## Required report sections
 
