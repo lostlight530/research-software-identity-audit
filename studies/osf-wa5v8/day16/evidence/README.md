@@ -16,6 +16,11 @@
 - [studies/osf-wa5v8/day16/evidence/2026-12-09/04-independent-eligibility-recheck/batch-01.jsonl](2026-12-09/04-independent-eligibility-recheck/batch-01.jsonl) — `c8903c71cb3e3eb106166ca4a77f006dd66f8bad`
 - [studies/osf-wa5v8/day16/evidence/2026-12-09/04-independent-eligibility-recheck/batch-02.jsonl](2026-12-09/04-independent-eligibility-recheck/batch-02.jsonl) — `a83df0ea60511ac3d9d798f8d31af58af50a50a2`
 - [studies/osf-wa5v8/day16/evidence/2026-12-09/04-independent-eligibility-recheck/README.md](2026-12-09/04-independent-eligibility-recheck/README.md) — `e4f002054936aed5b1aa82096a8ea48eac23dc47`
+- [studies/osf-wa5v8/day16/evidence/2026-12-09/05-bounded-infrastructure-review/batch-01.jsonl](2026-12-09/05-bounded-infrastructure-review/batch-01.jsonl) — `f2e910e6d316f0ad821bd7f436a6006df5a10e33`
+- [studies/osf-wa5v8/day16/evidence/2026-12-09/05-bounded-infrastructure-review/batch-02.jsonl](2026-12-09/05-bounded-infrastructure-review/batch-02.jsonl) — `aaba83a8655ec13b80105a57426650039044a7e7`
+- [studies/osf-wa5v8/day16/evidence/2026-12-09/05-bounded-infrastructure-review/batch-03.jsonl](2026-12-09/05-bounded-infrastructure-review/batch-03.jsonl) — `19de74575a4c425d0f563ed52292c127151fdb26`
+- [studies/osf-wa5v8/day16/evidence/2026-12-09/05-bounded-infrastructure-review/batch-04.jsonl](2026-12-09/05-bounded-infrastructure-review/batch-04.jsonl) — `9735f735c5f180cffad96b5af55a5ee47baae630`
+- [studies/osf-wa5v8/day16/evidence/2026-12-09/05-bounded-infrastructure-review/README.md](2026-12-09/05-bounded-infrastructure-review/README.md) — `e4a58c509553842cfe954ef16bd6ec1d1b35ba52`
 - [studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/precollection-declaration.json](../monitoring/2026-12-09/01-bounded-eligibility-review/precollection-declaration.json) — `c5365c0fe86281cd8963aa9e8d3802d86b14edaf`
 - [studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/README.md](../monitoring/2026-12-09/01-bounded-eligibility-review/README.md) — `ec6521020023139fbb1e99a16f953c1d7ae93f47`
 - [studies/osf-wa5v8/day16/monitoring/2026-12-09/01-bounded-eligibility-review/record.json](../monitoring/2026-12-09/01-bounded-eligibility-review/record.json) — `80f2d3d691c8b361b1c5514ae05707ced3721eb5`
@@ -29,7 +34,10 @@
 - [studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/precollection-declaration.json](../monitoring/2026-12-09/04-independent-eligibility-recheck/precollection-declaration.json) — `a3fd98651ce11776b3bcd613c1094a680c04ff14`
 - [studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/README.md](../monitoring/2026-12-09/04-independent-eligibility-recheck/README.md) — `4ee7770a948cf5620cc88bd0eddeab6f54500471`
 - [studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/record.json](../monitoring/2026-12-09/04-independent-eligibility-recheck/record.json) — `b07b3ea4ae788065bca1ec27ba3c14f4ab922fbc`
-- [studies/osf-wa5v8/day16/monitoring/README.md](../monitoring/README.md) — `d23ac7cff8da7c4960639f303cf2bacd165d8e7e`
+- [studies/osf-wa5v8/day16/monitoring/2026-12-09/05-bounded-infrastructure-review/precollection-declaration.json](../monitoring/2026-12-09/05-bounded-infrastructure-review/precollection-declaration.json) — `2ebe0021218adf1f5643555bf49ebf317770ca2f`
+- [studies/osf-wa5v8/day16/monitoring/2026-12-09/05-bounded-infrastructure-review/README.md](../monitoring/2026-12-09/05-bounded-infrastructure-review/README.md) — `bb57706f7da846456f675a798ab4a37da4c9caa4`
+- [studies/osf-wa5v8/day16/monitoring/2026-12-09/05-bounded-infrastructure-review/record.json](../monitoring/2026-12-09/05-bounded-infrastructure-review/record.json) — `cbff14d06a46a7a02896ec5c5b373bee15a6b771`
+- [studies/osf-wa5v8/day16/monitoring/README.md](../monitoring/README.md) — `4142979d80bd1f6b113f190b2fca055bdc72956c`
 
 ## Scope and limitations
 
