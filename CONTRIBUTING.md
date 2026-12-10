@@ -108,6 +108,8 @@ python tools/check.py --mode strict
 
 Report what was actually executed. Do not describe an unrun check as passed.
 
+For research verification, name the assessed claim, exact reviewed revision, the verifier's role and the applicable coverage or denominator. A separate review of public metadata is not an independent re-acquisition or archive-byte check. Do not infer a publication, dataset inclusion, or scientific acceptance from a merge or an advisory check.
+
 ## Pull requests
 
 Keep pull requests small and reviewable. State:

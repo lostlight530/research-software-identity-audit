@@ -40,6 +40,10 @@ Describe the change, its owning study (5b329 / VSHWK) or shared CONTROL scope, a
 - [ ] No object outside `RS01`–`RS10` is introduced into the fixed study corpus.
 - [ ] This research-control repository is not treated as `RS11`.
 
+## Study 1 prospective inclusion (when applicable)
+
+- [ ] The verified first eligible release, applicable predeclared schedule point and read-back precollection declaration are linked before claiming a prospective batch; a diagnostic or candidate review is kept separate from prospective dataset inclusion.
+
 ## Independent Study 2 boundary (when applicable)
 
 - [ ] One Project 490 case, two registered v9 lineages, eight layers, and manifest-scoped endpoint accounting remain distinct.

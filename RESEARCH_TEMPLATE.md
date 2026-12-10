@@ -104,6 +104,8 @@ partial != complete
 ## Verification and counterexample / 复核与反例
 
 - Independent verification attempted:
+- Verification role and assessed scope (same-producer readback, separate review or independent reproduction):
+- Exact reviewed source or artifact revision and publicly inspectable receipt, when available:
 - Counterexample/disconfirming check:
 - Result:
 - Unresolved verification gap:
