@@ -32,7 +32,7 @@
 - [studies/osf-vshwk/cycles/cycle-2026-12-09-pst-03/evidence/batch-05.jsonl](../../cycles/cycle-2026-12-09-pst-03/evidence/batch-05.jsonl) — `24f7b0508fc3e101b9d539fbabf3c9cb39719268`
 - [studies/osf-vshwk/cycles/cycle-2026-12-09-pst-03/evidence/README.md](../../cycles/cycle-2026-12-09-pst-03/evidence/README.md) — `fb780431e3da93bea2e604279854c5feb8950981`
 - [studies/osf-vshwk/cycles/cycle-2026-12-09-pst-03/precollection-intent.json](../../cycles/cycle-2026-12-09-pst-03/precollection-intent.json) — `64e687a575af815a0a096f220bb7b2caf8381293`
-- [studies/osf-vshwk/cycles/cycle-2026-12-09-pst-03/README.md](../../cycles/cycle-2026-12-09-pst-03/README.md) — `109cdeb0e039b6db09938b82c28aa412458fa907`
+- [studies/osf-vshwk/cycles/cycle-2026-12-09-pst-03/README.md](../../cycles/cycle-2026-12-09-pst-03/README.md) — `d665b3f9509911f2e628b4b52ef822919eae0d76`
 
 ## Scope and limitations
 
