@@ -40,14 +40,20 @@ Describe the change, its owning study (5b329 / VSHWK) or shared CONTROL scope, a
 - [ ] No object outside `RS01`–`RS10` is introduced into the fixed study corpus.
 - [ ] This research-control repository is not treated as `RS11`.
 
-## Study 1 prospective inclusion (when applicable)
+## Study records / 研究记录
 
-- [ ] The verified first eligible release, applicable predeclared schedule point and read-back precollection declaration are linked before claiming a prospective batch; a diagnostic or candidate review is kept separate from prospective dataset inclusion.
+Both studies have been active since [Pacific Day 0 (2026-11-23)](../studies/README.md#independent-study-runtime-and-prospective-eligibility). 两项研究均自 Pacific Day 0（2026-11-23）开展，独立保留各自的研究记录
 
-## Independent Study 2 boundary (when applicable)
+## Study 1 timepoint / Study 1 时间点 (when applicable / 适用时)
+
+- [ ] For a scheduled observation batch, link the verified first eligible release, the applicable predeclared schedule point and the read-back precollection declaration. Record diagnostics and candidate reviews as such.
+- [ ] 对按预声明计划执行的观测批次，关联经核实的首个适格发布、适用时间点和经回读的采集前声明；诊断与候选审查按实际类型记录
+
+## Study 2 Cycle / Study 2 周期 (when applicable / 适用时)
 
 - [ ] One Project 490 case, two registered v9 lineages, eight layers, and manifest-scoped endpoint accounting remain distinct.
 - [ ] Actual event/review trigger and committed precollection intent precede any new cycle acquisition; no calendar-triggered or backfilled cycle.
+- [ ] 新 Cycle 采集前记录实际事件或审查触发及已提交的采集前意图，不按日历自动触发，不回填周期。分别保留 Project 490、两条已注册 v9 谱系、八层与清单端点统计
 
 ## Evidence and provenance
 
