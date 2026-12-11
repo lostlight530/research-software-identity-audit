@@ -18,6 +18,7 @@
 - [studies/osf-wa5v8/day18/monitoring/2026-12-11/02-bounded-infrastructure-review/README.md](../monitoring/2026-12-11/02-bounded-infrastructure-review/README.md) — blob `66b52036d4949a2917ffb5050db019536a73ae62`
 - [studies/osf-wa5v8/day18/monitoring/2026-12-11/02-bounded-infrastructure-review/precollection-declaration.json](../monitoring/2026-12-11/02-bounded-infrastructure-review/precollection-declaration.json) — blob `b212cd39de82ae8e0c88914b03632f83cce95acb`
 - [studies/osf-wa5v8/day18/monitoring/2026-12-11/02-bounded-infrastructure-review/record.json](../monitoring/2026-12-11/02-bounded-infrastructure-review/record.json) — blob `8d980ce33496679fe6175f114a6fd14748dabaff`
+- [studies/osf-wa5v8/day18/monitoring/README.md](../monitoring/README.md) — blob `75f03c3ff54a6d9ee76d619222bbee1979d07858`
 
 ## Scope and limitations
 

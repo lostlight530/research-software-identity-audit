@@ -122,6 +122,10 @@
       {
         "path": "studies/osf-wa5v8/day18/monitoring/2026-12-11/02-bounded-infrastructure-review/record.json",
         "git_blob_sha": "8d980ce33496679fe6175f114a6fd14748dabaff"
+      },
+      {
+        "path": "studies/osf-wa5v8/day18/monitoring/README.md",
+        "git_blob_sha": "75f03c3ff54a6d9ee76d619222bbee1979d07858"
       }
     ],
     "source_commit": "742e45d6e9e1dbea909aeb3c26b6e33ddebfb417",
@@ -192,6 +196,10 @@
     {
       "path": "studies/osf-wa5v8/day18/monitoring/2026-12-11/02-bounded-infrastructure-review/record.json",
       "git_blob_sha": "8d980ce33496679fe6175f114a6fd14748dabaff"
+    },
+    {
+      "path": "studies/osf-wa5v8/day18/monitoring/README.md",
+      "git_blob_sha": "75f03c3ff54a6d9ee76d619222bbee1979d07858"
     }
   ],
   "prospective_cells_added": 0,
@@ -225,5 +233,11 @@
       "counts_are_not_study_units": true
     }
   ],
-  "new_acquisition_by_integration": false
+  "new_acquisition_by_integration": false,
+  "presentation_correction": {
+    "corrected_at_utc": "2026-12-11T08:15:22.729Z",
+    "prior_summary_commit": "38205e087a857e645751928c02a2cdd9172450c8",
+    "prior_summary_blob": "abff14c0c8025205ad5b44d34f5e6f474bc8c31c",
+    "reason": "Include owning monitoring index in complete daily source inventory; no source capture or scientific count changed."
+  }
 }
