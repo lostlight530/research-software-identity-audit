@@ -1,0 +1,24 @@
+{
+  "record_class": "RETROSPECTIVE_EVIDENCE_RECOVERY_INTENT_NOT_ORIGINAL_COLLECTION_INTENT",
+  "declared_at_utc": "2026-12-11T08:08:13.853Z",
+  "reporting_day": "2026-12-10",
+  "reporting_timezone": "America/Los_Angeles",
+  "actual_recovery_day": "2026-12-11",
+  "target_interval_utc": {
+    "start_inclusive": "2026-12-10T08:00:00Z",
+    "end_exclusive": "2026-12-11T08:00:00Z"
+  },
+  "base_main": "e78c6381153cb736758349cdc9416451b71bd022",
+  "collection_started": false,
+  "original_acquisition_count": null,
+  "scope_limit": "Recover date-attributed public GitHub records, not reconstruct original observations. No schedule, scientific admission, new Cycle or backdated intent.",
+  "transport": "GitHub connector representations; bounded API pages, record query and retrieval clock, selected fields, no origin HTTP bytes or completeness claim without pagination.",
+  "checkpoint_plan": "Persist and read back each separate study batch before next. Do not substitute Day 18 observations for Day 17.",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "authority": "6afdcc3a7fb0a89b0e3dd7e4",
+  "locators": [
+    "RS01–RS10 GitHub releases?per_page=100, filter created_at/published_at inside target interval; no proof of historical listing state"
+  ],
+  "scope": "Bounded historical release-event context only; original eligibility adjudication and Schedule unresolved."
+}
