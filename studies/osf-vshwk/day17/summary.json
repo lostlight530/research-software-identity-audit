@@ -102,7 +102,7 @@
     "original_presentation": [],
     "aligned_at_utc": null
   },
-  "new_source_acquisition": false,
+  "new_source_acquisition": true,
   "retrospective_source_retrieval": true,
   "project_id": 490,
   "manifest_version": 1,
@@ -223,5 +223,12 @@
     "found_unverified": 74,
     "unresolved": 326,
     "not_assessed": 13
+  },
+  "new_original_day17_acquisition": false,
+  "presentation_correction": {
+    "corrected_at_utc": "2026-12-11T08:11:54.882Z",
+    "prior_summary_commit": "45fa777f38d5dbb5482629d8b8e729ff2b9f2b0f",
+    "prior_summary_blob": "d2efce1445b79a48f90bedbb85a506d2f5559674",
+    "reason": "Clarify that later retrospective source retrieval occurred; no original Day 17 acquisition asserted. No evidence or scientific count changed."
   }
 }

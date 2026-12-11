@@ -122,7 +122,7 @@
     "original_presentation": [],
     "aligned_at_utc": null
   },
-  "new_source_acquisition": false,
+  "new_source_acquisition": true,
   "retrospective_source_retrieval": true,
   "prospective_cells_added": 0,
   "new_formal_prospective_acquisition": false,
@@ -312,5 +312,12 @@
     }
   ],
   "retrospective_visible_rows": 90,
-  "retrospective_day17_date_candidates": 0
+  "retrospective_day17_date_candidates": 0,
+  "new_original_day17_acquisition": false,
+  "presentation_correction": {
+    "corrected_at_utc": "2026-12-11T08:11:54.882Z",
+    "prior_summary_commit": "45fa777f38d5dbb5482629d8b8e729ff2b9f2b0f",
+    "prior_summary_blob": "8e8cd9d32b1fee6be465e7883990f72d52d82814",
+    "reason": "Clarify that later retrospective source retrieval occurred; no original Day 17 acquisition asserted. No evidence or scientific count changed."
+  }
 }
