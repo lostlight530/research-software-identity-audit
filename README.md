@@ -33,21 +33,14 @@ This is the architecture entrypoint for the shared CONTROL repository. The [docu
 
 ### Find the right file by task
 
-- **Study readers and methods reviewers / 研究读者与方法复核者** — Choose the study first: [Study 1](studies/osf-wa5v8/README.md) for research software identity, or [Study 2](studies/osf-vshwk/README.md) for workflow identity. Use that study’s own registration and records to interpret its findings
-- **Evidence reusers and citation readers / 证据复用者与引用读者** — Follow the [daily workspace index](studies/README.md#daily-workspace-index--both-studies-separate-records) to the relevant study record, and use the [citation guide](scholarly/CITATION.md) to distinguish the registered study, project and software archive
-- **CONTROL contributors / 控制仓贡献者** — Use the [maintenance index](docs/control-asset-maintenance.md) and [validator map](tools/README.md) for shared tooling and evidence custody. CONTROL is not a study object
-
-| Task | Start with |
+| Reader task / 读者任务 | Start with / 从这里开始 |
 | --- | --- |
-| Read what was registered | [OSF study registration](https://osf.io/5b329/overview) and [repository contract mapping](contract/preregistration.md) |
-| Check fixed samples and counting rules | [RS01–RS10 manifest](corpus/object-manifest.csv) and [six-layer counting contract](schema/counting-rules.md) |
-| Understand historical versus prospective status | [Initial baseline](baseline/README.md), [operational schedule](schedule/README.md), [prospective raw observation area](observations/raw/README.md) |
-| Review the separate OSF workflow study | [Two-study index](studies/README.md), [Study 2 current contract and cycle ledger](studies/osf-vshwk/README.md) |
-| Distinguish the four OSF scholarly objects | [Two Project / two Study Registration pair crosswalk](studies/governance/osf-object-pairing-crosswalk-2026-11-26.md) |
-| Review wa5v8 daily operational materials | [wa5v8 runtime](studies/osf-wa5v8/README.md) |
-| Review historical diagnostic measurements and retained evidence | [Historical diagnostics index](history/diagnostics/README.md), [evidence inventory](history/evidence/README.md), [provenance discipline](provenance/README.md) |
-| Reproduce or review a contribution | [Tools and advisory checks](tools/README.md), [contributing instructions](CONTRIBUTING.md), [open research method](OPEN_RESEARCH.md), [research templates](templates/README.md) |
-| Cite the correct scholarly object | [Citation and identifier guide](scholarly/CITATION.md), [release policy](RELEASE_POLICY.md) |
+| **Study 1: research software identity / 科研软件身份** | [Study entry and daily records](studies/osf-wa5v8/README.md) · [5b329 registration](https://osf.io/5b329/overview) · [contract map](contract/preregistration.md) · [RS01–RS10 manifest](corpus/object-manifest.csv) · [six-layer counting rules](schema/counting-rules.md) |
+| **Study 1: distinguish historical, diagnostic, and prospective evidence / 区分历史、诊断与前瞻证据** | [Frozen baseline](baseline/README.md) · [operational schedule](schedule/README.md) · [prospective raw records](observations/raw/README.md) |
+| **Study 2: research workflow identity / 科研工作流身份** | [Study entry and daily records](studies/osf-vshwk/README.md) · [VSHWK registration](https://osf.io/vshwk/overview) · [approved contract and endpoint manifest](studies/osf-vshwk/contract/README.md) · [canonical cycle ledger](studies/osf-vshwk/cycles/README.md) |
+| **Find or replay evidence / 查找或复核证据** | [Separate daily workspace indexes](studies/README.md#daily-workspace-index--both-studies-separate-records) · [historical diagnostics](history/diagnostics/README.md) · [historical evidence](history/evidence/README.md) · [provenance policy](provenance/README.md) |
+| **Cite a specific object / 引用具体对象** | [Two Project / two Study Registration pairs](studies/governance/osf-object-pairing-crosswalk-2026-11-26.md) · [citation guide](scholarly/CITATION.md) · [release policy](RELEASE_POLICY.md) |
+| **Maintain shared CONTROL assets / 维护 CONTROL 公共资产** | [Ownership and maintenance](docs/control-asset-maintenance.md) · [tools and advisory checks](tools/README.md) · [contributing](CONTRIBUTING.md) · [open research method](OPEN_RESEARCH.md) · [research templates](templates/README.md) |
 
 **Historical operational-status note (as-of 2026-10-17):** At that dated review, the [local schedule record](schedule/README.md) had no declared numerical offsets. The October 14 fixed-ten public release cohort was recorded separately, and diagnostic monitoring packages were not eligible for retrospective promotion into the prospective dataset. This dated note is not a statement that Study 1 lacks a formal OSF prospective registration. The current approved 2026-11-18 OSF authority is documented in the following section. The registered event eligibility and follow-up rules remain in force; numerical offsets must not be invented or backdated.
 
