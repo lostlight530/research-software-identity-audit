@@ -1,0 +1,55 @@
+{
+  "study": "OSF_VSHWK",
+  "cycle_id": "cycle-2026-12-11-pst-01",
+  "status": "INITIATED_PENDING_COLLECTION",
+  "collection_started": false,
+  "observation_records_at_intent_time": 0,
+  "declared_at_utc": "2026-12-11T08:00:13.188Z",
+  "reporting_day": {
+    "date": "2026-12-11",
+    "timezone": "America/Los_Angeles"
+  },
+  "protocol_clock_zones": [
+    "UTC",
+    "Asia/Shanghai"
+  ],
+  "latest_approved_schema_response": "6afdcc7108de91a0f0cefd6c",
+  "authority_preflight": {
+    "locator": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+    "result": "Two approved public responses, no next page; latest 6afdcc7108de91a0f0cefd6c"
+  },
+  "manifest_ref": "studies/osf-vshwk/contract/endpoints-v1.json",
+  "manifest_version": 1,
+  "manifest_git_blob_sha": "d34e53993100b54da870c4808e4cd441bd90c10f",
+  "case_project_id": "490",
+  "lineages": [
+    {
+      "id": "A",
+      "repo": "welcome-to-github",
+      "record": 2332,
+      "doi": "10.48546/workflowhub.workflow.2332.9",
+      "registered_commit": "1c71b0d983021fd8fbcf6cc8cd2ccbbe7d0d6d2a",
+      "source_repository": "https://github.com/lostlight530/welcome-to-github"
+    },
+    {
+      "id": "B",
+      "repo": "zero-entropy-lab",
+      "record": 2334,
+      "doi": "10.48546/workflowhub.workflow.2334.9",
+      "registered_commit": "5b360ed531812107cdd8fc1d26c808dcb393a4b8",
+      "source_repository": "https://github.com/lostlight530/zero-entropy-lab"
+    }
+  ],
+  "trigger_type": "documented_full_review",
+  "trigger_reason": "Owner-requested 16:00 Asia/Shanghai independent full-scope review of Project 490 and both pinned v9 lineages. Review trigger, not calendar advance or presumed provider event.",
+  "base_main": "e78c6381153cb736758349cdc9416451b71bd022",
+  "transport_change_control": "Direct read-only HTTP GET at existing manifest URLs; retain selected literal response fields, status/content type/headers, distinguish any egress response from origin authentication. Bounded redirects on WorkflowHub HTML preserving exact version/record path and query only; DOI resolutions retain redirect header and do not follow it. No retry or locator substitution.",
+  "checkpoint_plan": "Batches of 4–6 manifest locators. Commit and read back each actual response projection before next batch. No provider-origin byte custody claim for trimmed bodies.",
+  "affected_paths": [
+    "studies/osf-vshwk/cycles/cycle-2026-12-11-pst-01",
+    "studies/osf-vshwk/day18",
+    "studies/osf-vshwk/cycles/README.md",
+    "studies/osf-vshwk/README.md",
+    "studies/README.md"
+  ]
+}
