@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.0",
+  "record_class": "DERIVED_RETROSPECTIVE_DAILY_PRESENTATION_NOT_ORIGINAL_ACQUISITION",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_17",
+  "reporting_day": "2026-12-10",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-11T08:11:03.525Z",
+  "reporting_interval_utc": {
+    "start_inclusive": "2026-12-10T08:00:00Z",
+    "end_exclusive": "2026-12-11T08:00:00Z"
+  },
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation",
+    "first_observation_class": "formal_prospective_cycle"
+  },
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "SUPPLEMENTARY_EXECUTION_CONTEXT_ONLY",
+    "work_scope": "retrospective evidence recovery; original acquisition not verified",
+    "results": "Two date-filtered run-list responses, 52 visible Day 17 run metadata rows, including two scheduled runs; four job and artifact-list responses retain four successful jobs and two artifact metadata records. No verified original Day 17 primary Cycle intent or receipts; no new Cycle. Artifact bytes/digests not independently checked; no equivalence to registered v9 revisions.",
+    "comparison": {
+      "interpretation": "Day 16 retained 23 canonical Cycles / 506 known primary rows. Day 17 retrospective evidence adds no canonical Cycle or primary rows; cumulative historical counts unchanged at this baseline. Historical unknown attempts excluded, not zero.",
+      "source_records": [
+        {
+          "path": "studies/osf-vshwk/day16/summary.json",
+          "git_blob_sha": "deea250cf34ca0fac840ae1a14a4363db7d9bd78",
+          "commit": "e78c6381153cb736758349cdc9416451b71bd022"
+        },
+        {
+          "path": "studies/osf-vshwk/cycles/README.md",
+          "git_blob_sha": "72ac8c2654f3fc0eea9d254588a6519cb4cb56d5",
+          "commit": "e78c6381153cb736758349cdc9416451b71bd022"
+        }
+      ]
+    },
+    "limitations": "Original Day 17 acquisition clocks and primary attempt count unknown; recovery occurred on December 11 Pacific, not Day 17. Connector representations only, no origin HTTP bytes. GitHub job success and artifact metadata are evidence of reported execution, not artifact content integrity or registered-source equivalence. Retained approved OSF authority only; no live revision census or manifest Cycle acquisition.",
+    "acquisition": {
+      "original_review_count": 0,
+      "original_acquisition_window_utc": null,
+      "original_attempt_count": null,
+      "new_acquisition_by_alignment": false,
+      "window_note": "No original Day 17 review verified; newly declared retrospective retrieval has a separate later clock.",
+      "retrospective_retrieval_window_utc": [
+        "2026-12-11T08:08:57.650Z",
+        "2026-12-11T08:09:13.552Z"
+      ],
+      "retrospective_retrieval_window_shanghai": [
+        "2026-12-11T16:08:57.650+08:00",
+        "2026-12-11T16:09:13.552+08:00"
+      ]
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-vshwk/day17/evidence/retrospective-readback-intent.json",
+        "git_blob_sha": "64932396493b54c9d1850885c4f02fe1f9a2186a",
+        "commit": "e892c1737b60aa71cf00c3d6b60bdd6a0057d7d8"
+      },
+      {
+        "path": "studies/osf-vshwk/day17/evidence/retrospective-run-list.jsonl",
+        "git_blob_sha": "eed9c0c7bb4c35c91172935cc1c5d61a3234dfc0",
+        "commit": "4281d63fcbb5d315a2ddb91e287977af11a969fd"
+      },
+      {
+        "path": "studies/osf-vshwk/day17/evidence/retrospective-scheduled-run-details.jsonl",
+        "git_blob_sha": "a4c765deb796ac9c830c8ee0b1d7a19fb78bf2c7",
+        "commit": "e0a3bb2c86e953aa3f60719cab3993707e66f47d"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/osf-vshwk/day17/evidence/retrospective-readback-intent.json",
+        "git_blob_sha": "64932396493b54c9d1850885c4f02fe1f9a2186a",
+        "commit": "e892c1737b60aa71cf00c3d6b60bdd6a0057d7d8"
+      },
+      {
+        "path": "studies/osf-vshwk/day17/evidence/retrospective-run-list.jsonl",
+        "git_blob_sha": "eed9c0c7bb4c35c91172935cc1c5d61a3234dfc0",
+        "commit": "4281d63fcbb5d315a2ddb91e287977af11a969fd"
+      },
+      {
+        "path": "studies/osf-vshwk/day17/evidence/retrospective-scheduled-run-details.jsonl",
+        "git_blob_sha": "a4c765deb796ac9c830c8ee0b1d7a19fb78bf2c7",
+        "commit": "e0a3bb2c86e953aa3f60719cab3993707e66f47d"
+      },
+      {
+        "path": "studies/osf-vshwk/day16/summary.json",
+        "git_blob_sha": "deea250cf34ca0fac840ae1a14a4363db7d9bd78",
+        "commit": "e78c6381153cb736758349cdc9416451b71bd022"
+      },
+      {
+        "path": "studies/osf-vshwk/cycles/README.md",
+        "git_blob_sha": "72ac8c2654f3fc0eea9d254588a6519cb4cb56d5",
+        "commit": "e78c6381153cb736758349cdc9416451b71bd022"
+      }
+    ],
+    "source_commit": "e0a3bb2c86e953aa3f60719cab3993707e66f47d",
+    "original_presentation": [],
+    "aligned_at_utc": null
+  },
+  "new_source_acquisition": false,
+  "retrospective_source_retrieval": true,
+  "project_id": 490,
+  "manifest_version": 1,
+  "independent_cycles": [],
+  "primary_endpoint_attempts": null,
+  "actual_acquisition_window_utc": null,
+  "new_cycle_initiated_by_summary": false,
+  "retrospective_run_rows": 52,
+  "retrospective_scheduled_runs": [
+    {
+      "id": 48522258874,
+      "name": "NEXUS CORTEX Life Cycle",
+      "event": "schedule",
+      "head_sha": "584900ee73f010f2f63e42820ae9bb7b8464bcd3",
+      "created_at": "2026-12-10T10:10:44Z",
+      "run_started_at": "2026-12-10T10:10:44Z",
+      "updated_at": "2026-12-10T10:12:01Z",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/lostlight530/welcome-to-github/actions/runs/48522258874",
+      "lineage": "A"
+    },
+    {
+      "id": 48520691347,
+      "name": "NEXUS CORTEX Life Cycle",
+      "event": "schedule",
+      "head_sha": "f116da03b1c588620659c8f0bd85c2800e72f681",
+      "created_at": "2026-12-10T10:01:48Z",
+      "run_started_at": "2026-12-10T10:01:48Z",
+      "updated_at": "2026-12-10T10:03:19Z",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/lostlight530/zero-entropy-lab/actions/runs/48520691347",
+      "lineage": "B"
+    }
+  ],
+  "retrospective_jobs": [
+    {
+      "id": 149067766817,
+      "name": "Read-only lifecycle validation",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-10T10:10:48Z",
+      "completed_at": "2026-12-10T10:11:03Z",
+      "html_url": "https://github.com/lostlight530/welcome-to-github/actions/runs/48522258874/job/149067766817"
+    },
+    {
+      "id": 149067767447,
+      "name": "Scheduled candidate and guarded apply",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-10T10:10:49Z",
+      "completed_at": "2026-12-10T10:12:00Z",
+      "html_url": "https://github.com/lostlight530/welcome-to-github/actions/runs/48522258874/job/149067767447"
+    },
+    {
+      "id": 149062315963,
+      "name": "Read-only lifecycle validation",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-10T10:01:51Z",
+      "completed_at": "2026-12-10T10:02:12Z",
+      "html_url": "https://github.com/lostlight530/zero-entropy-lab/actions/runs/48520691347/job/149062315963"
+    },
+    {
+      "id": 149062316469,
+      "name": "Scheduled candidate and guarded apply",
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-10T10:01:52Z",
+      "completed_at": "2026-12-10T10:03:18Z",
+      "html_url": "https://github.com/lostlight530/zero-entropy-lab/actions/runs/48520691347/job/149062316469"
+    }
+  ],
+  "retrospective_artifact_metadata": [
+    {
+      "id": 16392438886,
+      "name": "welcome-lifecycle-manifest-48522258874",
+      "size_in_bytes": 939,
+      "created_at": "2026-12-10T10:11:56Z",
+      "updated_at": "2026-12-10T10:11:56Z",
+      "expires_at": "2027-01-09T10:11:55Z",
+      "expired": false,
+      "digest": "sha256:1aeaec91c9325409a90c959cf8f03e23c5310b6058233a8c4cce3ae23ba9dbc5",
+      "workflow_run": {
+        "id": 48522258874,
+        "repository_id": 973661186,
+        "head_repository_id": 973661186,
+        "head_branch": "main",
+        "head_sha": "584900ee73f010f2f63e42820ae9bb7b8464bcd3"
+      }
+    },
+    {
+      "id": 16391389488,
+      "name": "zero-lifecycle-manifest-48520691347",
+      "size_in_bytes": 1241,
+      "created_at": "2026-12-10T10:03:16Z",
+      "updated_at": "2026-12-10T10:03:16Z",
+      "expires_at": "2027-01-09T10:03:15Z",
+      "expired": false,
+      "digest": "sha256:fba1ecc78ed5edac4cfa74d3d7c32e84b4fc1483d7ff7d4f8c6ecde44ec3baf9",
+      "workflow_run": {
+        "id": 48520691347,
+        "repository_id": 1180528645,
+        "head_repository_id": 1180528645,
+        "head_branch": "main",
+        "head_sha": "f116da03b1c588620659c8f0bd85c2800e72f681"
+      }
+    }
+  ],
+  "cumulative_retained_at_base": {
+    "canonical_cycles": 23,
+    "known_primary_rows": 506,
+    "complete": 36,
+    "partial": 371,
+    "errors": 99,
+    "direct": 93,
+    "found_unverified": 74,
+    "unresolved": 326,
+    "not_assessed": 13
+  }
+}
