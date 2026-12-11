@@ -180,3 +180,7 @@ Manifest v1 stays immutable. Any transport change for L3/L6 (e.g. a collector th
 [Cycle 03](cycles/cycle-2026-12-09-pst-03/README.md): 22 retained rows, 18 partial / 4 errors, 2 direct / 20 unresolved; same classification counts, two HEAD identifiers changed. Day 16 total 66 known rows; [cumulative ledger](cycles/README.md#day-16--third-independent-review-shanghai-morning): 23 Cycles / 506 known rows by incremental reconciliation. Unknown gaps remain excluded.
 
 [Pre-morning presentation](https://github.com/lostlight530/research-software-identity-audit/blob/039fd956f060dbba603822763a418f9dc560e781/studies/osf-vshwk/README.md) (blob `8187c008ee9f3f174f17e55d81dc3ee94e6846b3`). Earlier dated snapshots retained.
+
+## Day 18 — 2026-12-11 Pacific full-scope review
+
+[Day 18 report](day18/README.md) · [Cycle 01](cycles/cycle-2026-12-11-pst-01/README.md) · [cumulative ledger](cycles/README.md#day-18--2026-12-11-pacific-full-scope-review): 22/22 declared endpoints attempted; 4 partial / 18 errors; 4 direct / 18 unresolved. The public record links are scoped to Project 490 and the focal v9 records; no source byte equivalence or actual GitHub Actions run was verified.

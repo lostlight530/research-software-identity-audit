@@ -163,3 +163,7 @@ Replayed all 18 earlier canonical endpoint indexes. Unknown custody gaps remain 
 [Cycle 03](cycle-2026-12-09-pst-03/README.md) adds 22 retained manifest rows: 18 partial / 4 errors, 2 direct / 20 unresolved. Day 16 total 66. Incremental accounting from prior retained 484 plus 22 new index rows: 23 Cycles / 506 known rows, 36 complete / 371 partial / 99 errors; 93 direct / 74 found-unverified / 326 unresolved / 13 not assessed. Full historical replay not repeated; unknown gaps and interrupted unretained attempts excluded, not zero. No provider transition or independent sample increment inferred.
 
 [Pre-morning presentation](https://github.com/lostlight530/research-software-identity-audit/blob/039fd956f060dbba603822763a418f9dc560e781/studies/osf-vshwk/cycles/README.md) (blob `d82e22a08f7f61b784b5313ee939cbd9a01cafc9`). Earlier dated snapshots retained.
+
+## Day 18 — 2026-12-11 Pacific full-scope review
+
+[Cycle 01](cycle-2026-12-11-pst-01/README.md): 22/22 declared endpoints attempted; 4 partial / 18 errors; 4 direct / 18 unresolved. Cumulative 24 Cycles / 528 known primary rows — 36 complete / 375 partial / 117 errors; 97 direct / 74 found-unverified / 344 unresolved / 13 not assessed. This adds actual retained attempts to the fixed previous total; unknown historical custody gaps remain excluded and provider-side state transitions are not inferred. [Day 18 evidence and calendar](../day18/README.md).
