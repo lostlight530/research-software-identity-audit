@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "study": "OSF_5B329",
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "reporting_day": "2026-12-11",
+  "reporting_timezone": "America/Los_Angeles",
+  "task_day": "DAY_18",
+  "declared_at_utc": "2026-12-11T07:59:58.732Z",
+  "first_allowed_acquisition_utc": "2026-12-11T08:00:00Z",
+  "base_commit": "e78c6381153cb736758349cdc9416451b71bd022",
+  "authority": {
+    "id": "6afdcc3a7fb0a89b0e3dd7e4",
+    "source": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+    "scope": "Latest publicly visible approved revision verified in preflight before the reporting boundary; not an observation of the fixed corpus"
+  },
+  "scope": "Owner-requested 16:00 Asia/Shanghai recheck of ten fixed release lists only; no applicable predeclared schedule established, no prospective timepoint or external acquisition beyond this exact Study 1 diagnostic. Broad infrastructure and Study 2 collected and classified separately.",
+  "collection_started": false,
+  "dataset_admission": false,
+  "source_repositories_read_only": true,
+  "transport": "Same GitHub connector exact locators as retained Day 16 comparison; selected literal public fields. Origin HTTP body, headers, pagination completeness and status unavailable. Parse only JSON arrays; projected errors retained as failures, not absence.",
+  "locators": [
+    {
+      "object_id": "RS01",
+      "repository": "lostlight530/welcome-to-github",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS02",
+      "repository": "lostlight530/zero-entropy-lab",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS03",
+      "repository": "lostlight530/Axiom-0",
+      "url": "https://api.github.com/repos/lostlight530/Axiom-0/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS04",
+      "repository": "lostlight530/reflective-continuum",
+      "url": "https://api.github.com/repos/lostlight530/reflective-continuum/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS05",
+      "repository": "lostlight530/agent-foundations",
+      "url": "https://api.github.com/repos/lostlight530/agent-foundations/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS06",
+      "repository": "lostlight530/auto-doc-engine",
+      "url": "https://api.github.com/repos/lostlight530/auto-doc-engine/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS07",
+      "repository": "lostlight530/epistemic-pipeline",
+      "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS08",
+      "repository": "lostlight530/sci-render-kit",
+      "url": "https://api.github.com/repos/lostlight530/sci-render-kit/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS09",
+      "repository": "lostlight530/china-agentic-observatory",
+      "url": "https://api.github.com/repos/lostlight530/china-agentic-observatory/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS10",
+      "repository": "lostlight530/agentic-frontier-observatory",
+      "url": "https://api.github.com/repos/lostlight530/agentic-frontier-observatory/releases?per_page=100&page=1"
+    }
+  ],
+  "checkpoint_plan": "Two batches of five. Commit each normalized connector receipt batch to this CONTROL branch and verify exact readback before continuing.",
+  "affected_paths": [
+    "studies/osf-wa5v8/day18/",
+    "studies/osf-wa5v8/README.md"
+  ]
+}
