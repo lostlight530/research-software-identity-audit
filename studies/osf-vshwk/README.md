@@ -89,6 +89,7 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 15 | 2026-12-08 | [Report](day15/README.md) · [Summary](day15/summary.json) | One manifest v1 Cycle; 22 attempted |
 | 16 | 2026-12-09 | [Report](day16/README.md) · [Summary](day16/summary.json) | Three independently declared manifest v1 Cycles; 66 known primary rows, unresolved results |
 | 17 | 2026-12-10 | [Report](day17/README.md) · [Summary](day17/summary.json) | Supplementary execution context; original Cycle unverified |
+| 18 | 2026-12-11 | [Report](day18/README.md) · [Summary](day18/summary.json) | One independently declared Cycle; 22 primary attempts, unresolved results |
 
 The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
 
@@ -183,3 +184,7 @@ Manifest v1 stays immutable. Any transport change for L3/L6 (e.g. a collector th
 [Pre-morning presentation](https://github.com/lostlight530/research-software-identity-audit/blob/039fd956f060dbba603822763a418f9dc560e781/studies/osf-vshwk/README.md) (blob `8187c008ee9f3f174f17e55d81dc3ee94e6846b3`). Earlier dated snapshots retained.
 
 **Day 17 retrospective recovery — 2026-12-11 UTC:** [Day 17](day17/README.md) retains two scheduled run metadata records, four successful jobs and two artifact metadata records; no canonical Cycle added. [Pre-update presentation](https://github.com/lostlight530/research-software-identity-audit/blob/e78c6381153cb736758349cdc9416451b71bd022/studies/osf-vshwk/README.md) (blob `8aff31d1d0252f16977430bfea96ee52f3ec1588`).
+
+## Day 18 — 2026-12-11 Pacific full-scope review
+
+[Day 18 report](day18/README.md) · [Cycle 01](cycles/cycle-2026-12-11-pst-01/README.md) · [cumulative ledger](cycles/README.md#day-18--2026-12-11-pacific-full-scope-review): 22/22 declared endpoints attempted; 4 partial / 18 errors; 4 direct / 18 unresolved. No source-byte equivalence or actual execution verified. [Pre-update presentation](https://github.com/lostlight530/research-software-identity-audit/blob/79ca584050918a6bfac21e17104283e004700f72/studies/osf-vshwk/README.md) (blob `c3b82e6e9ed496df921da7101d87c673d4d791e9`).

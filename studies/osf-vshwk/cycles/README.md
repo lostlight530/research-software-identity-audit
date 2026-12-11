@@ -167,3 +167,7 @@ Replayed all 18 earlier canonical endpoint indexes. Unknown custody gaps remain 
 ## Day 17 — retrospective execution context (no canonical Cycle)
 
 [Day 17](../day17/README.md) retains later supplementary evidence for two scheduled lineage runs, with four successful jobs and two artifact metadata records. No original Day 17 Cycle intent or primary receipts recovered. At the Day 16 baseline: 23 canonical Cycles / 506 known primary rows; no Day 17 increment. Historical attempt count unknown. [Pre-update ledger](https://github.com/lostlight530/research-software-identity-audit/blob/e78c6381153cb736758349cdc9416451b71bd022/studies/osf-vshwk/cycles/README.md) (blob `72ac8c2654f3fc0eea9d254588a6519cb4cb56d5`).
+
+## Day 18 — 2026-12-11 Pacific full-scope review
+
+[Cycle 01](cycle-2026-12-11-pst-01/README.md): 22/22 declared endpoints attempted; 4 partial / 18 errors; 4 direct / 18 unresolved. Cumulative 24 Cycles / 528 known primary rows — 36 complete / 375 partial / 117 errors; 97 direct / 74 found-unverified / 344 unresolved / 13 not assessed. Incremental reconciliation from Day 16; Day 17 retrospective context adds no primary rows. Unknown historical attempts excluded, not zero. [Day 18 report](../day18/README.md). [Pre-update presentation](https://github.com/lostlight530/research-software-identity-audit/blob/79ca584050918a6bfac21e17104283e004700f72/studies/osf-vshwk/cycles/README.md) (blob `d4259bb4f208e4a9cb52c84c03238ef6b42169f4`).
