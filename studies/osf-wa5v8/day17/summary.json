@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.0",
+  "record_class": "DERIVED_RETROSPECTIVE_DAILY_PRESENTATION_NOT_ORIGINAL_ACQUISITION",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_17",
+  "reporting_day": "2026-12-10",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-11T08:11:03.525Z",
+  "reporting_interval_utc": {
+    "start_inclusive": "2026-12-10T08:00:00Z",
+    "end_exclusive": "2026-12-11T08:00:00Z"
+  },
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation",
+    "first_observation_class": "diagnostic_observation"
+  },
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "ORIGINAL_DAILY_ACQUISITION_NOT_VERIFIED",
+    "work_scope": "retrospective evidence recovery; original acquisition not verified",
+    "results": "Ten bounded current GitHub release-list representations: 90 visible rows, compared with 80 retained Day 16 rows. All ten previous ordered ID sequences remain present; ten additional visible releases have published_at 2026-12-10T07:45:21Z through 2026-12-10T07:51:30Z, before the Day 17 Pacific boundary. Zero visible release rows have created_at or published_at within Day 17. No historical listing reconstruction or eligibility adjudication; zero prospective cells added.",
+    "comparison": {
+      "interpretation": "Day 16 retained 80 visible rows; retrospective 90-row view adds ten releases published before Day 17. All prior ordered IDs preserved. No Day 17 original release state or eligibility inferred.",
+      "source_records": [
+        {
+          "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/04-independent-eligibility-recheck/batch-01.jsonl",
+          "git_blob_sha": "c8903c71cb3e3eb106166ca4a77f006dd66f8bad",
+          "commit": "e78c6381153cb736758349cdc9416451b71bd022"
+        },
+        {
+          "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/04-independent-eligibility-recheck/batch-02.jsonl",
+          "git_blob_sha": "a83df0ea60511ac3d9d798f8d31af58af50a50a2",
+          "commit": "e78c6381153cb736758349cdc9416451b71bd022"
+        },
+        {
+          "path": "studies/osf-wa5v8/day16/summary.json",
+          "git_blob_sha": "6ed0a668bea26839e0793ed8a5a8fb53c16a19ec",
+          "commit": "e78c6381153cb736758349cdc9416451b71bd022"
+        },
+        {
+          "path": "schedule/README.md",
+          "git_blob_sha": "a6f0c96df6ed70e1e2e0aeba63de1264b6fdad88",
+          "commit": "e78c6381153cb736758349cdc9416451b71bd022"
+        }
+      ]
+    },
+    "limitations": "Original Day 17 acquisition clocks and count unknown; recovery occurred on December 11 Pacific, not Day 17. Bounded connector representations only; no origin HTTP bytes, pagination headers, full historical listing or provider absence claim. Retained OSF approved authority only; live revision census not rechecked in this retrospective review. No first eligible event adjudicated or applicable predeclared schedule.",
+    "acquisition": {
+      "original_review_count": 0,
+      "original_acquisition_window_utc": null,
+      "original_attempt_count": null,
+      "new_acquisition_by_alignment": false,
+      "window_note": "No original Day 17 review verified; newly declared retrospective retrieval has a separate later clock.",
+      "retrospective_retrieval_window_utc": [
+        "2026-12-11T08:08:33.922Z",
+        "2026-12-11T08:08:40.284Z"
+      ],
+      "retrospective_retrieval_window_shanghai": [
+        "2026-12-11T16:08:33.922+08:00",
+        "2026-12-11T16:08:40.284+08:00"
+      ]
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day17/evidence/retrospective-readback-intent.json",
+        "git_blob_sha": "4d0f476c00bc60739e6d31ce99e476ffc5124f06",
+        "commit": "e892c1737b60aa71cf00c3d6b60bdd6a0057d7d8"
+      },
+      {
+        "path": "studies/osf-wa5v8/day17/evidence/retrospective-release-batch-01.jsonl",
+        "git_blob_sha": "c60c3a417056fdf86c9664156db614a01b54e22b",
+        "commit": "c8e08993dfbe20e4674390ef8f7159535dad4a39"
+      },
+      {
+        "path": "studies/osf-wa5v8/day17/evidence/retrospective-release-batch-02.jsonl",
+        "git_blob_sha": "3431e5b6fe0d04679b96a3baa981f5ae5cd01835",
+        "commit": "67c8deebb911abfc76538aa89b95abfd3f341a92"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/osf-wa5v8/day17/evidence/retrospective-readback-intent.json",
+        "git_blob_sha": "4d0f476c00bc60739e6d31ce99e476ffc5124f06",
+        "commit": "e892c1737b60aa71cf00c3d6b60bdd6a0057d7d8"
+      },
+      {
+        "path": "studies/osf-wa5v8/day17/evidence/retrospective-release-batch-01.jsonl",
+        "git_blob_sha": "c60c3a417056fdf86c9664156db614a01b54e22b",
+        "commit": "c8e08993dfbe20e4674390ef8f7159535dad4a39"
+      },
+      {
+        "path": "studies/osf-wa5v8/day17/evidence/retrospective-release-batch-02.jsonl",
+        "git_blob_sha": "3431e5b6fe0d04679b96a3baa981f5ae5cd01835",
+        "commit": "67c8deebb911abfc76538aa89b95abfd3f341a92"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/04-independent-eligibility-recheck/batch-01.jsonl",
+        "git_blob_sha": "c8903c71cb3e3eb106166ca4a77f006dd66f8bad",
+        "commit": "e78c6381153cb736758349cdc9416451b71bd022"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/evidence/2026-12-09/04-independent-eligibility-recheck/batch-02.jsonl",
+        "git_blob_sha": "a83df0ea60511ac3d9d798f8d31af58af50a50a2",
+        "commit": "e78c6381153cb736758349cdc9416451b71bd022"
+      },
+      {
+        "path": "studies/osf-wa5v8/day16/summary.json",
+        "git_blob_sha": "6ed0a668bea26839e0793ed8a5a8fb53c16a19ec",
+        "commit": "e78c6381153cb736758349cdc9416451b71bd022"
+      },
+      {
+        "path": "schedule/README.md",
+        "git_blob_sha": "a6f0c96df6ed70e1e2e0aeba63de1264b6fdad88",
+        "commit": "e78c6381153cb736758349cdc9416451b71bd022"
+      }
+    ],
+    "source_commit": "e0a3bb2c86e953aa3f60719cab3993707e66f47d",
+    "original_presentation": [],
+    "aligned_at_utc": null
+  },
+  "new_source_acquisition": true,
+  "retrospective_source_retrieval": true,
+  "prospective_cells_added": 0,
+  "new_formal_prospective_acquisition": false,
+  "original_acquisition_attempt_count": null,
+  "first_eligible_release": "UNRESOLVED",
+  "schedule": "NO_APPLICABLE_PREDECLARED_SCHEDULE_VERIFIED",
+  "retrospective_release_comparison": [
+    {
+      "object_id": "RS01",
+      "prior_visible": 8,
+      "current_visible": 9,
+      "added_visible": [
+        {
+          "id": 476327951,
+          "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+          "created_at": "2026-12-10T05:57:52Z",
+          "published_at": "2026-12-10T07:51:30Z",
+          "draft": false,
+          "prerelease": false,
+          "html_url": "https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+        }
+      ],
+      "prior_ordered_ids_preserved": true,
+      "day17_date_candidates": 0
+    },
+    {
+      "object_id": "RS02",
+      "prior_visible": 8,
+      "current_visible": 9,
+      "added_visible": [
+        {
+          "id": 476327852,
+          "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+          "created_at": "2026-12-10T05:58:36Z",
+          "published_at": "2026-12-10T07:51:24Z",
+          "draft": false,
+          "prerelease": false,
+          "html_url": "https://github.com/lostlight530/zero-entropy-lab/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+        }
+      ],
+      "prior_ordered_ids_preserved": true,
+      "day17_date_candidates": 0
+    },
+    {
+      "object_id": "RS03",
+      "prior_visible": 8,
+      "current_visible": 9,
+      "added_visible": [
+        {
+          "id": 476327897,
+          "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+          "created_at": "2026-12-10T04:48:01Z",
+          "published_at": "2026-12-10T07:51:26Z",
+          "draft": false,
+          "prerelease": false,
+          "html_url": "https://github.com/lostlight530/Axiom-0/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+        }
+      ],
+      "prior_ordered_ids_preserved": true,
+      "day17_date_candidates": 0
+    },
+    {
+      "object_id": "RS04",
+      "prior_visible": 8,
+      "current_visible": 9,
+      "added_visible": [
+        {
+          "id": 476327764,
+          "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+          "created_at": "2026-12-10T04:48:04Z",
+          "published_at": "2026-12-10T07:51:18Z",
+          "draft": false,
+          "prerelease": false,
+          "html_url": "https://github.com/lostlight530/reflective-continuum/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+        }
+      ],
+      "prior_ordered_ids_preserved": true,
+      "day17_date_candidates": 0
+    },
+    {
+      "object_id": "RS05",
+      "prior_visible": 8,
+      "current_visible": 9,
+      "added_visible": [
+        {
+          "id": 476327668,
+          "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+          "created_at": "2026-12-10T06:02:55Z",
+          "published_at": "2026-12-10T07:51:12Z",
+          "draft": false,
+          "prerelease": false,
+          "html_url": "https://github.com/lostlight530/agent-foundations/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+        }
+      ],
+      "prior_ordered_ids_preserved": true,
+      "day17_date_candidates": 0
+    },
+    {
+      "object_id": "RS06",
+      "prior_visible": 8,
+      "current_visible": 9,
+      "added_visible": [
+        {
+          "id": 476327435,
+          "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+          "created_at": "2026-12-10T06:03:43Z",
+          "published_at": "2026-12-10T07:50:57Z",
+          "draft": false,
+          "prerelease": false,
+          "html_url": "https://github.com/lostlight530/auto-doc-engine/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+        }
+      ],
+      "prior_ordered_ids_preserved": true,
+      "day17_date_candidates": 0
+    },
+    {
+      "object_id": "RS07",
+      "prior_visible": 8,
+      "current_visible": 9,
+      "added_visible": [
+        {
+          "id": 476327497,
+          "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+          "created_at": "2026-12-10T06:03:39Z",
+          "published_at": "2026-12-10T07:51:01Z",
+          "draft": false,
+          "prerelease": false,
+          "html_url": "https://github.com/lostlight530/epistemic-pipeline/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+        }
+      ],
+      "prior_ordered_ids_preserved": true,
+      "day17_date_candidates": 0
+    },
+    {
+      "object_id": "RS08",
+      "prior_visible": 8,
+      "current_visible": 9,
+      "added_visible": [
+        {
+          "id": 476327551,
+          "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+          "created_at": "2026-12-10T06:03:37Z",
+          "published_at": "2026-12-10T07:51:05Z",
+          "draft": false,
+          "prerelease": false,
+          "html_url": "https://github.com/lostlight530/sci-render-kit/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+        }
+      ],
+      "prior_ordered_ids_preserved": true,
+      "day17_date_candidates": 0
+    },
+    {
+      "object_id": "RS09",
+      "prior_visible": 8,
+      "current_visible": 9,
+      "added_visible": [
+        {
+          "id": 476322291,
+          "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+          "created_at": "2026-12-10T06:02:57Z",
+          "published_at": "2026-12-10T07:45:21Z",
+          "draft": false,
+          "prerelease": false,
+          "html_url": "https://github.com/lostlight530/china-agentic-observatory/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+        }
+      ],
+      "prior_ordered_ids_preserved": true,
+      "day17_date_candidates": 0
+    },
+    {
+      "object_id": "RS10",
+      "prior_visible": 8,
+      "current_visible": 9,
+      "added_visible": [
+        {
+          "id": 476325243,
+          "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+          "created_at": "2026-12-10T06:03:00Z",
+          "published_at": "2026-12-10T07:48:35Z",
+          "draft": false,
+          "prerelease": false,
+          "html_url": "https://github.com/lostlight530/agentic-frontier-observatory/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+        }
+      ],
+      "prior_ordered_ids_preserved": true,
+      "day17_date_candidates": 0
+    }
+  ],
+  "retrospective_visible_rows": 90,
+  "retrospective_day17_date_candidates": 0,
+  "new_original_day17_acquisition": false,
+  "presentation_correction": {
+    "corrected_at_utc": "2026-12-11T08:11:54.882Z",
+    "prior_summary_commit": "45fa777f38d5dbb5482629d8b8e729ff2b9f2b0f",
+    "prior_summary_blob": "8e8cd9d32b1fee6be465e7883990f72d52d82814",
+    "reason": "Clarify that later retrospective source retrieval occurred; no original Day 17 acquisition asserted. No evidence or scientific count changed."
+  }
+}
