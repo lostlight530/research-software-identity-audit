@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "task_day": "DAY_18",
+  "reporting_day": "2026-12-11",
+  "reporting_timezone": "America/Los_Angeles",
+  "actual_acquisition_window_utc": [
+    "2026-12-11T08:00:11.008Z",
+    "2026-12-11T08:00:15.459Z"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-11T16:00:11.008+08:00",
+    "2026-12-11T16:00:15.459+08:00"
+  ],
+  "base_commit": "e78c6381153cb736758349cdc9416451b71bd022",
+  "precollection_declaration_commit": "23455ee15c91b0aeae1dee68678116106b7f1178",
+  "compiled_at_utc": "2026-12-11T08:01:19.340Z",
+  "disposition": "PARTIAL_OR_UNRESOLVED",
+  "authority": {
+    "id": "6afdcc3a7fb0a89b0e3dd7e4",
+    "source": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+    "scope": "Latest publicly visible approved revision verified in preflight before the reporting boundary; not an observation of the fixed corpus"
+  },
+  "eligibility": {
+    "fixed_corpus_count": 10,
+    "control_in_corpus": false,
+    "preregistered_layers": 6,
+    "operational_platforms": 7,
+    "units_per_eligible_timepoint": 60,
+    "possible_platform_checks_per_eligible_timepoint": 70,
+    "retained_release_ids": 90,
+    "post_registration_date_candidates": 60,
+    "earliest_visible_candidate": {
+      "id": 412628982,
+      "tag_name": "v2026.10-fourteen-day-evidence-checkpoint",
+      "published_at": "2026-10-14T11:14:44Z",
+      "draft": false,
+      "prerelease": false,
+      "target_commitish": "main",
+      "html_url": "https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.10-fourteen-day-evidence-checkpoint"
+    },
+    "date_filter": "non-draft published_at after 5b329 registration date_created 2026-10-05T14:04:13.825314Z; date filter does not determine eligibility",
+    "first_eligible_event": "UNADJUDICATED",
+    "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT",
+    "schedule_blob": "a6f0c96df6ed70e1e2e0aeba63de1264b6fdad88"
+  },
+  "prospective_dataset_member": false,
+  "prospective_cells_added": 0,
+  "github": {
+    "release_lists_returned": 10,
+    "visible_rows": 90
+  },
+  "comparison": {
+    "previous": "studies/osf-wa5v8/day16/monitoring/2026-12-09/04-independent-eligibility-recheck/record.json",
+    "prior_visible_rows": 80,
+    "new_visible_releases": [
+      {
+        "id": 476327951,
+        "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+        "published_at": "2026-12-10T07:51:30Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main",
+        "html_url": "https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+      },
+      {
+        "id": 476327852,
+        "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+        "published_at": "2026-12-10T07:51:24Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main",
+        "html_url": "https://github.com/lostlight530/zero-entropy-lab/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+      },
+      {
+        "id": 476327897,
+        "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+        "published_at": "2026-12-10T07:51:26Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main",
+        "html_url": "https://github.com/lostlight530/Axiom-0/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+      },
+      {
+        "id": 476327764,
+        "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+        "published_at": "2026-12-10T07:51:18Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main",
+        "html_url": "https://github.com/lostlight530/reflective-continuum/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+      },
+      {
+        "id": 476327668,
+        "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+        "published_at": "2026-12-10T07:51:12Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main",
+        "html_url": "https://github.com/lostlight530/agent-foundations/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+      },
+      {
+        "id": 476327435,
+        "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+        "published_at": "2026-12-10T07:50:57Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main",
+        "html_url": "https://github.com/lostlight530/auto-doc-engine/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+      },
+      {
+        "id": 476327497,
+        "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+        "published_at": "2026-12-10T07:51:01Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main",
+        "html_url": "https://github.com/lostlight530/epistemic-pipeline/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+      },
+      {
+        "id": 476327551,
+        "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+        "published_at": "2026-12-10T07:51:05Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main",
+        "html_url": "https://github.com/lostlight530/sci-render-kit/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+      },
+      {
+        "id": 476322291,
+        "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+        "published_at": "2026-12-10T07:45:21Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main",
+        "html_url": "https://github.com/lostlight530/china-agentic-observatory/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+      },
+      {
+        "id": 476325243,
+        "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+        "published_at": "2026-12-10T07:48:35Z",
+        "draft": false,
+        "prerelease": false,
+        "target_commitish": "main",
+        "html_url": "https://github.com/lostlight530/agentic-frontier-observatory/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint"
+      }
+    ],
+    "prior_rows_changed": 0,
+    "prior_ordered_projections_preserved": true
+  },
+  "evidence": [
+    {
+      "path": "studies/osf-wa5v8/day18/evidence/2026-12-11/01-bounded-eligibility-review/batch-01.jsonl",
+      "git_blob_sha": "adff1d118514a25720ce0324cae38b9c8b9f0985",
+      "rows": 5,
+      "reachable_checkpoint_commit": "95c08eaf626dd257db1082a712ba363e55b91602"
+    },
+    {
+      "path": "studies/osf-wa5v8/day18/evidence/2026-12-11/01-bounded-eligibility-review/batch-02.jsonl",
+      "git_blob_sha": "6902a9f7421709a4ae632206b35f2706d212e66b",
+      "rows": 5,
+      "reachable_checkpoint_commit": "db15bc3a9439c29756a5a29a9a5dd253ee03dcfc"
+    }
+  ],
+  "limitations": "First-page connector projections, not HTTP origin bytes or a full release-history census. Current comparison supports first visibility in this retained series only, not first publication on the reporting day. A new tag family does not establish the first eligible release or an applicable prospectively declared follow-up. Broader platform coverage is separate."
+}

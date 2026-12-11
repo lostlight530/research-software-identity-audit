@@ -1,0 +1,497 @@
+{
+  "record_class": "BOUNDED_INFRASTRUCTURE_MONITORING",
+  "study": "OSF_5B329",
+  "task_day": "DAY_18",
+  "reporting_day": "2026-12-11",
+  "reporting_timezone": "America/Los_Angeles",
+  "counts_are_not_study_units": true,
+  "actual_acquisition_started": true,
+  "precollection_declaration_path": "studies/osf-wa5v8/day18/monitoring/2026-12-11/02-bounded-infrastructure-review/precollection-declaration.json",
+  "precollection_commit": "e6a214c9294776eb0329b22e4b6bc9e09ccbce2f",
+  "base_main": "e78c6381153cb736758349cdc9416451b71bd022",
+  "capture_window_utc": [
+    "2026-12-11T08:00:43.797Z",
+    "2026-12-11T08:02:09.256Z"
+  ],
+  "capture_window_shanghai": [
+    "2026-12-11T16:00:43.797+08:00",
+    "2026-12-11T16:02:09.256+08:00"
+  ],
+  "primary_partitions": {
+    "CORE_REPRESENTATIVE": {
+      "attempts": 7,
+      "primary_direct_status": {
+        "ENDPOINT_ERROR": 4,
+        "RESPONSE_PARTIAL": 3
+      },
+      "same_locator_connector_followups": 1,
+      "rows_with_retained_response_projection": 4
+    },
+    "SUPPLEMENTARY_SURFACE": {
+      "attempts": 34,
+      "primary_direct_status": {
+        "ENDPOINT_ERROR": 23,
+        "RESPONSE_PARTIAL": 9,
+        "ACCESS_BLOCKED": 2
+      },
+      "same_locator_connector_followups": 2,
+      "rows_with_retained_response_projection": 11
+    },
+    "INSTITUTIONAL_INTERACTION": {
+      "attempts": 4,
+      "primary_direct_status": {
+        "ENDPOINT_ERROR": 4
+      },
+      "same_locator_connector_followups": 4,
+      "rows_with_retained_response_projection": 4
+    }
+  },
+  "primary_direct_status_totals": {
+    "ENDPOINT_ERROR": 31,
+    "RESPONSE_PARTIAL": 12,
+    "ACCESS_BLOCKED": 2
+  },
+  "same_locator_connector_followups_with_projection": 7,
+  "primary_locator_rows": 45,
+  "rows_with_retained_response_projection": 19,
+  "institutional_threads": [
+    {
+      "attempt_id": 42,
+      "url": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1870",
+      "fields": {
+        "number": 1870,
+        "state": "closed",
+        "state_reason": "completed",
+        "title": "Custom markdown issue",
+        "updated_at": "2026-10-16T12:11:19Z",
+        "closed_at": "2026-10-16T12:11:19Z",
+        "html_url": "https://github.com/research-software-directory/RSD-as-a-service/issues/1870"
+      },
+      "common_fields": [
+        "number",
+        "state",
+        "state_reason",
+        "title",
+        "updated_at",
+        "closed_at",
+        "html_url"
+      ],
+      "changes": {},
+      "comparison": "NO_MATERIAL_CHANGE"
+    },
+    {
+      "attempt_id": 43,
+      "url": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1871",
+      "fields": {
+        "number": 1871,
+        "state": "closed",
+        "state_reason": "completed",
+        "title": "ERC classification UX layout",
+        "updated_at": "2026-11-16T14:13:33Z",
+        "closed_at": "2026-11-16T14:13:33Z",
+        "html_url": "https://github.com/research-software-directory/RSD-as-a-service/issues/1871"
+      },
+      "common_fields": [
+        "number",
+        "state",
+        "state_reason",
+        "title",
+        "updated_at",
+        "closed_at",
+        "html_url"
+      ],
+      "changes": {},
+      "comparison": "NO_MATERIAL_CHANGE"
+    },
+    {
+      "attempt_id": 44,
+      "url": "https://api.github.com/repos/rseng/software/pulls/498",
+      "fields": {
+        "number": 498,
+        "state": "open",
+        "title": "Add eleven public repositories from lostlight530",
+        "updated_at": "2026-10-07T13:02:55Z",
+        "closed_at": null,
+        "merged": false,
+        "merged_at": null,
+        "html_url": "https://github.com/rseng/software/pull/498"
+      },
+      "common_fields": [
+        "number",
+        "state",
+        "title",
+        "updated_at",
+        "closed_at",
+        "merged",
+        "merged_at",
+        "html_url"
+      ],
+      "changes": {},
+      "comparison": "NO_MATERIAL_CHANGE"
+    },
+    {
+      "attempt_id": 45,
+      "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/pulls/261",
+      "fields": {
+        "number": 261,
+        "state": "closed",
+        "title": "fix: reject malformed claim-verification handoff payloads without silent data loss",
+        "updated_at": "2026-11-20T02:22:53Z",
+        "closed_at": "2026-11-20T02:22:51Z",
+        "merged": true,
+        "merged_at": "2026-11-20T02:22:51Z",
+        "html_url": "https://github.com/lostlight530/epistemic-pipeline/pull/261"
+      },
+      "common_fields": [
+        "number",
+        "state",
+        "title",
+        "updated_at",
+        "closed_at",
+        "merged",
+        "merged_at",
+        "html_url"
+      ],
+      "changes": {},
+      "comparison": "NO_MATERIAL_CHANGE"
+    }
+  ],
+  "representative_findings": {
+    "repo_head": {
+      "attempt_id": 1,
+      "commit": "03ffc02e8830a0460b83fc9f755f2814c640fb21",
+      "commit_url": "https://github.com/lostlight530/welcome-to-github/commit/03ffc02e8830a0460b83fc9f755f2814c640fb21"
+    },
+    "zenodo_datacite_version": {
+      "attempt_ids": [
+        2,
+        3
+      ],
+      "version_doi": "10.5281/zenodo.24683532",
+      "concept_doi": "10.5281/zenodo.22790907",
+      "version": "v2026.11-30-evidence-checkpoint",
+      "datacite_state": "findable"
+    },
+    "openalex_concept": {
+      "attempt_id": 5,
+      "work": "https://openalex.org/W7213430624",
+      "query_version_doi": "10.5281/zenodo.24683532",
+      "returned_doi": "https://doi.org/10.5281/zenodo.22790907",
+      "version_equivalence_established": false
+    },
+    "supplementary_release_list": {
+      "attempt_id": 37,
+      "first_release": {
+        "html_url": "https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint",
+        "id": 476327951,
+        "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+        "name": "welcome-to-github — 2026.12 D10 AS_OF Evidence Checkpoint",
+        "draft": false,
+        "prerelease": false,
+        "published_at": "2026-12-10T07:51:30Z"
+      },
+      "scope": "Returned page only; not a Study 1 eligibility result"
+    },
+    "usage": {
+      "attempt_id": 2,
+      "record": 24683532,
+      "views": 631,
+      "unique_views": 520,
+      "downloads": 17,
+      "unique_downloads": 16,
+      "boundary": "Zenodo source fields as returned for queried record; no delta, independent user population, or cross-version aggregation inferred"
+    }
+  },
+  "evidence_ledgers": [
+    {
+      "path": "studies/osf-wa5v8/day18/evidence/2026-12-11/02-bounded-infrastructure-review/batch-01.jsonl",
+      "git_blob_sha": "94db92c4b2b1df53c5902b4eb0d7ff1bd024f6b3",
+      "rows": 8,
+      "reachable_checkpoint_commit": "77996fd6e4a7227ac1d9a96bab0b0b32c3343f05"
+    },
+    {
+      "path": "studies/osf-wa5v8/day18/evidence/2026-12-11/02-bounded-infrastructure-review/batch-02.jsonl",
+      "git_blob_sha": "08022eb5fab19092601bff8dafead32031375c66",
+      "rows": 8,
+      "reachable_checkpoint_commit": "d1c44de3ea7f5262a289ef3936d9c6c3081b4656"
+    },
+    {
+      "path": "studies/osf-wa5v8/day18/evidence/2026-12-11/02-bounded-infrastructure-review/batch-03.jsonl",
+      "git_blob_sha": "8f319a6476b1c15d447a1461a6b6abb8e003a627",
+      "rows": 8,
+      "reachable_checkpoint_commit": "6b19d20617d6fc7a544b701879a1386d6ef3c242"
+    },
+    {
+      "path": "studies/osf-wa5v8/day18/evidence/2026-12-11/02-bounded-infrastructure-review/batch-04.jsonl",
+      "git_blob_sha": "190105afa0f710069862208212773cd732addc91",
+      "rows": 8,
+      "reachable_checkpoint_commit": "824570376bf19e1d1059ec2dfd4f925c68e7a13b"
+    },
+    {
+      "path": "studies/osf-wa5v8/day18/evidence/2026-12-11/02-bounded-infrastructure-review/batch-05.jsonl",
+      "git_blob_sha": "614dddef298ebbb4443394a37db298798724690f",
+      "rows": 8,
+      "reachable_checkpoint_commit": "eb2d2e42e619d0dce79b06b54fa5cf929b4f45e4"
+    },
+    {
+      "path": "studies/osf-wa5v8/day18/evidence/2026-12-11/02-bounded-infrastructure-review/batch-06.jsonl",
+      "git_blob_sha": "944c039d8d41790db2c6b198fe7c60896eca4201",
+      "rows": 5,
+      "reachable_checkpoint_commit": "910a28aea300548220e2909c6fdbbafb134f5f8f"
+    }
+  ],
+  "comparison": {
+    "prior_record": {
+      "path": "studies/osf-wa5v8/day16/monitoring/2026-12-09/05-bounded-infrastructure-review/record.json",
+      "commit": "e78c6381153cb736758349cdc9416451b71bd022",
+      "git_blob_sha": "cbff14d06a46a7a02896ec5c5b373bee15a6b771"
+    },
+    "original_inventory": {
+      "path": "history/evidence/2026-11-20/01-firstday-to-current-infrastructure-diagnostic/surface-source-attempts.jsonl",
+      "commit": "e78c6381153cb736758349cdc9416451b71bd022",
+      "git_blob_sha": "f50b77c42a5a9453fd6def4bf3a92069506cb828"
+    },
+    "scope": "Exact common institutional fields only; historic Day 16 used a different transport and six core representatives, and queried supplementary Zenodo versions/latest instead of original inventory record 24112453; no inference of provider-state changes from retrieval-count differences."
+  },
+  "exceptions": [
+    {
+      "attempt_id": 1,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": "RESPONSE_PARTIAL"
+    },
+    {
+      "attempt_id": 4,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": 405,
+      "reason": "NON_SUCCESS_HTTP_AT_QUERIED_LOCATOR",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 6,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 7,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 8,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 9,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 14,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 15,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": "RESPONSE_PARTIAL"
+    },
+    {
+      "attempt_id": 16,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 17,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 18,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 20,
+      "primary_state": "ACCESS_BLOCKED",
+      "http_status": 403,
+      "reason": "ACCESS_CONTROL_OR_INTERSTITIAL",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 21,
+      "primary_state": "ACCESS_BLOCKED",
+      "http_status": 403,
+      "reason": "ACCESS_CONTROL_OR_INTERSTITIAL",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 22,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": 200,
+      "reason": "TRANSFER_NOT_COMPLETE",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 25,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 26,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 27,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 28,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 29,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 30,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 31,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 32,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 33,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 35,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 36,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 37,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": "RESPONSE_PARTIAL"
+    },
+    {
+      "attempt_id": 38,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 40,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": 404,
+      "reason": "NON_SUCCESS_HTTP_AT_QUERIED_LOCATOR",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 41,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": null
+    },
+    {
+      "attempt_id": 42,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": "RESPONSE_PARTIAL"
+    },
+    {
+      "attempt_id": 43,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": "RESPONSE_PARTIAL"
+    },
+    {
+      "attempt_id": 44,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": "RESPONSE_PARTIAL"
+    },
+    {
+      "attempt_id": 45,
+      "primary_state": "ENDPOINT_ERROR",
+      "http_status": null,
+      "reason": "TRANSPORT_OR_LOCAL_POLICY",
+      "connector_followup_state": "RESPONSE_PARTIAL"
+    }
+  ],
+  "disposition": "PARTIAL_OR_UNRESOLVED",
+  "limits": [
+    "Attempt coverage is not a complete ten-object platform census, eligible timepoint, Study 2 cycle, package/run execution or adoption.",
+    "Non-success status or timeout describes only that attempt through the current transport; it is not global absence or proof of a provider outage.",
+    "Only metadata projections are persisted. Fields are bounded (text up to 340 characters); derived counts are labelled. Body digests describe bytes delivered by the retrieval path when complete; raw response bytes were not retained. No provider-origin body preservation claim.",
+    "Same locator may occur in several scopes; duplicates and connector follow-ups are not independent evidence or added denominators.",
+    "No strong ORCID relation is inferred from a transport-only supplementary result."
+  ]
+}
