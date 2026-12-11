@@ -33,6 +33,10 @@ This is the architecture entrypoint for the shared CONTROL repository. The [docu
 
 ### Find the right file by task
 
+- **Study readers and methods reviewers / 研究读者与方法复核者** — Choose the study first: [Study 1](studies/osf-wa5v8/README.md) for research software identity, or [Study 2](studies/osf-vshwk/README.md) for workflow identity. Use that study’s own registration and records to interpret its findings
+- **Evidence reusers and citation readers / 证据复用者与引用读者** — Follow the [daily workspace index](studies/README.md#daily-workspace-index--both-studies-separate-records) to the relevant study record, and use the [citation guide](scholarly/CITATION.md) to distinguish the registered study, project and software archive
+- **CONTROL contributors / 控制仓贡献者** — Use the [maintenance index](docs/control-asset-maintenance.md) and [validator map](tools/README.md) for shared tooling and evidence custody. CONTROL is not a study object
+
 | Task | Start with |
 | --- | --- |
 | Read what was registered | [OSF study registration](https://osf.io/5b329/overview) and [repository contract mapping](contract/preregistration.md) |
