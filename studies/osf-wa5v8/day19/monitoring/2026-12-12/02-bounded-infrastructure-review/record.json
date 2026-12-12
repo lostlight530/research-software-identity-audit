@@ -8,13 +8,13 @@
   "precollection_commit": "8b9568e36343538f45b5d2ff0ef81e1d032714b8",
   "capture_window_utc": [
     "2026-12-12T09:11:22.812Z",
-    "2026-12-12T09:32:00.377Z"
+    null
   ],
   "capture_window_shanghai": [
     "2026-12-12 17:11:22 GMT+8",
-    "2026-12-12 17:32:00 GMT+8"
+    null
   ],
-  "capture_window_note": "Envelope includes GitHub connector and browser retrieval calls; browser tool exposes no per-request source clocks or HTTP status",
+  "capture_window_note": "The GitHub connector subrequests have clocks; browser retrieval per-request clocks are not exposed, so the final source timestamp is unknown rather than inferred.",
   "counts_are_not_study_units": true,
   "primary_partitions": {
     "CORE_REPRESENTATIVE": {
