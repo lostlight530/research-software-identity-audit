@@ -2,8 +2,10 @@
 
 ## Retained records
 
+- [evidence/2026-12-12/01-bounded-eligibility-review/README.md](2026-12-12/01-bounded-eligibility-review/README.md) — Git blob `da73e1f548f5f0e471e44dca3e0da00f4e0b3045`
 - [evidence/2026-12-12/01-bounded-eligibility-review/batch-01.jsonl](2026-12-12/01-bounded-eligibility-review/batch-01.jsonl) — Git blob `0e6088a8d7b3f46412e105442a76768104f63fd1`
 - [evidence/2026-12-12/01-bounded-eligibility-review/batch-02.jsonl](2026-12-12/01-bounded-eligibility-review/batch-02.jsonl) — Git blob `51c0bfbee44c9d10cbba14eb01fd5b8f39f71753`
+- [evidence/2026-12-12/02-bounded-infrastructure-review/README.md](2026-12-12/02-bounded-infrastructure-review/README.md) — Git blob `3f7c008858144054dd1fd38eedd9aea439160b44`
 - [evidence/2026-12-12/02-bounded-infrastructure-review/batch-01.jsonl](2026-12-12/02-bounded-infrastructure-review/batch-01.jsonl) — Git blob `9b609663719de1eb9707fb57c85020270e4c5dcb`
 - [evidence/2026-12-12/02-bounded-infrastructure-review/batch-02.jsonl](2026-12-12/02-bounded-infrastructure-review/batch-02.jsonl) — Git blob `c0043b118e4d8641be17e02313edad54fdfd2944`
 - [evidence/2026-12-12/02-bounded-infrastructure-review/batch-03.jsonl](2026-12-12/02-bounded-infrastructure-review/batch-03.jsonl) — Git blob `92292e38405a5f93295f75a11ef798c79b18f426`
@@ -20,4 +22,4 @@
 
 ## Scope and limitations
 
-Separate release and infrastructure scopes; tool errors do not establish absence. Superseded presentation pinned in the daily summary; no new acquisition.
+Separate release and infrastructure scopes; tool errors do not establish absence. Event entrypoints describe retained batches only. Superseded presentation pinned in the daily summary; no new acquisition.
