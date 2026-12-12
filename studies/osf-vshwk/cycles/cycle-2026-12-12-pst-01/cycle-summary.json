@@ -277,6 +277,32 @@
     "prior_unresolved": 18,
     "interpretation": "Current transport differs; retrieval and relationship counts are not provider-side change."
   },
-  "limitations": "Only the WorkflowHub Project 490 page was directly readable; it names both version-9 lineages and also lists Life Science Knowledge Workflow 2347.2, not a study sample. Individual version, DOI, archive, attribution, discovery and Actions-run endpoints were not retrievable. Errors do not prove global absence. No origin custody bytes, execution proof, adoption or runtime verification.",
-  "capture_window_note": "GitHub connector requests ended at 09:14:11.395Z; subsequent browser retrieval per-request source clocks are not exposed, so the final source timestamp is unknown."
+  "limitations": "Only the WorkflowHub Project 490 page was directly readable; it names both version-9 lineages and also lists Life Science Knowledge Workflow 2347.2, not a study sample. Individual version, DOI, archive, attribution, discovery and Actions-run endpoints were not retrievable. Errors do not prove global absence. No origin custody bytes, execution proof, adoption or runtime verification. The declared before-next-batch checkpoint cadence is not evidenced: all three source ledgers first appear together in one commit. Their contents remain individually identifiable by Git blob SHA, but no intermediate readback guarantee is claimed.",
+  "capture_window_note": "The cycle-level first-request timestamp is retained as 2026-12-12T09:14:09.427Z. The GitHub connector sequence ended at 09:14:11.395Z, but per-endpoint start/end clocks were not retained in the endpoint index; subsequent browser retrievals do not expose per-request clocks. The overall capture end is unknown; no per-endpoint timestamps are inferred.",
+  "source_ledgers": [
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-12-pst-01/evidence/batch-01.jsonl",
+      "git_blob_sha": "59f19deb5528dc40e9a886e38fb4674c9de60c83",
+      "rows": 8,
+      "commit": "efc762b5c93c1f9697b058640ed04c6a4bd0cd20"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-12-pst-01/evidence/batch-02.jsonl",
+      "git_blob_sha": "0a54b7f153e970b8976264f509aba9954758ba1d",
+      "rows": 8,
+      "commit": "efc762b5c93c1f9697b058640ed04c6a4bd0cd20"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-12-pst-01/evidence/batch-03.jsonl",
+      "git_blob_sha": "6bf55114b24206b8f08360d1d1817eee2f5cdffd",
+      "rows": 6,
+      "commit": "efc762b5c93c1f9697b058640ed04c6a4bd0cd20"
+    }
+  ],
+  "checkpoint_deviation": {
+    "status": "DEVIATION_RETAINED",
+    "planned": "Three sequential batches of at most eight endpoints, with each batch committed and read back before proceeding to the next.",
+    "observed": "All three batch files (8, 8, and 6 rows) first appear together in commit efc762b5c93c1f9697b058640ed04c6a4bd0cd20 at 2026-12-12T09:32:05Z. No separate intermediate checkpoint commits or before-next-batch readbacks are evidenced in the PR history.",
+    "interpretation": "The three source ledgers are retained and their Git blob identities are verifiable, but the declared temporal checkpoint guarantee is not established. No retrospective checkpoint claims are made."
+  }
 }

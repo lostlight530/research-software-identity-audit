@@ -5,7 +5,10 @@
   "project": "AUHJF",
   "project_id": "490",
   "task_day": "DAY_19",
-  "reporting_day": "2026-12-12",
+  "reporting_day": {
+    "date": "2026-12-12",
+    "timezone": "America/Los_Angeles"
+  },
   "reporting_timezone": "America/Los_Angeles",
   "cycle_id": "cycle-2026-12-12-pst-01",
   "declared_at_utc": "2026-12-12T09:08:31.663Z",
@@ -424,6 +427,24 @@
     "independent_statistical_samples_not_16": true
   },
   "lineages": [
+    2332,
+    2334
+  ],
+  "acquisition_rule": "Attempt every manifest v1 endpoint once at its exact declared locator. No retries, locator substitutions, credentials or silent transport changes. Preserve raw response/error projection, endpoint retrieval state and relationship verification as separate dimensions. A timeout or error is not global absence.",
+  "checkpoint_plan": "Sequential batches of no more than eight endpoints; commit and read back each checkpoint before proceeding. Preserve actual UTC and Asia/Shanghai acquisition windows; Pacific is the reporting-day label only.",
+  "prior_preflight": "Repository and contract inspection before declaration is governance preflight, not an endpoint attempt. No Study 2 source endpoint was queried before this intent.",
+  "status": "INITIATED_PENDING_COLLECTION",
+  "collection_started": false,
+  "observation_records_at_intent_time": 0,
+  "protocol_clock_zones": [
+    "UTC",
+    "Asia/Shanghai"
+  ],
+  "manifest_ref": "studies/osf-vshwk/contract/endpoints-v1.json",
+  "manifest_version": 1,
+  "manifest_git_blob_sha": "d34e53993100b54da870c4808e4cd441bd90c10f",
+  "case_project_id": 490,
+  "lineage_details": [
     {
       "id": "A",
       "workflowhub_record": "2332",
@@ -437,7 +458,11 @@
       "doi": "10.48546/workflowhub.workflow.2334.9"
     }
   ],
-  "acquisition_rule": "Attempt every manifest v1 endpoint once at its exact declared locator. No retries, locator substitutions, credentials or silent transport changes. Preserve raw response/error projection, endpoint retrieval state and relationship verification as separate dimensions. A timeout or error is not global absence.",
-  "checkpoint_plan": "Sequential batches of no more than eight endpoints; commit and read back each checkpoint before proceeding. Preserve actual UTC and Asia/Shanghai acquisition windows; Pacific is the reporting-day label only.",
-  "prior_preflight": "Repository and contract inspection before declaration is governance preflight, not an endpoint attempt. No Study 2 source endpoint was queried before this intent."
+  "base_main": "5dbb3029a39ff2f0ccbb65c23176345bbd00ee57",
+  "presentation_correction": {
+    "corrected_at_utc": "2026-12-12T11:54:41Z",
+    "original_intent_commit": "8b9568e36343538f45b5d2ff0ef81e1d032714b8",
+    "original_intent_blob": "4b444118097e47f9f4848c63e3881a91ce036745",
+    "reason": "Normalize reporting_day, project ID, lineage IDs, and manifest references to the current VSHWK structural validator. The original precollection intent remains preserved at its first commit with the same declaration time, scope, manifest snapshot, and acquisition rule; no scientific scope or timing changed."
+  }
 }

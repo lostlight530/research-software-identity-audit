@@ -15,6 +15,7 @@ WorkflowHub Project 490 names both lineages and records 2332 v9 and 2334 v9. It 
 - L7_researcher_attribution: 1 endpoints; 1 ENDPOINT_ERROR; 1 UNRESOLVED
 - L8_discovery_aggregation: 4 endpoints; 4 ENDPOINT_ERROR; 4 UNRESOLVED
 
-GitHub Actions run locators were rejected by the connector before source HTTP status. Individual WorkflowHub version pages, DOI, Zenodo, Software Heritage, ORCID, OpenAIRE and OpenAlex were not retrievable. Errors are not global absence; no execution proof, adoption or runtime verification.
+GitHub Actions run locators were rejected by the connector before source HTTP status. Individual WorkflowHub version pages, DOI, Zenodo, Software Heritage, ORCID, OpenAIRE and OpenAlex were not retrievable. Errors are not global absence; no execution proof, adoption or runtime verification. The predeclared checkpoint cadence is a retained deviation: all three source batches first appear together in one commit, with no separate intermediate checkpoint commits/readbacks evidenced.
 
 [First committed intent](precollection-intent.json) · [Endpoint index](endpoint-outcome-index.jsonl) · [Evidence batches](evidence/README.md) · [Cycle summary](cycle-summary.json)
+
