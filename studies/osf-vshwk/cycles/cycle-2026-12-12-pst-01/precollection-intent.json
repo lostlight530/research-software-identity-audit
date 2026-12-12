@@ -1,0 +1,443 @@
+{
+  "schema_version": "1.0",
+  "record_class": "INDEPENDENT_FULL_SCOPE_REVIEW",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "project_id": "490",
+  "task_day": "DAY_19",
+  "reporting_day": "2026-12-12",
+  "reporting_timezone": "America/Los_Angeles",
+  "cycle_id": "cycle-2026-12-12-pst-01",
+  "declared_at_utc": "2026-12-12T09:08:31.663Z",
+  "declared_at_shanghai": "2026-12-12 17:08:31 GMT+8",
+  "declared_at_pacific": "2026-12-12 01:08:31 GMT−8",
+  "initiation_reason": "Explicit user-directed full-scope Day 19 review of both studies, recorded before this cycle's first endpoint request. This is a documented full-scope research review under the approved protocol, not a cycle initiated merely because the calendar advanced.",
+  "latest_approved_schema_response": "6afdcc7108de91a0f0cefd6c",
+  "manifest": {
+    "path": "studies/osf-vshwk/contract/endpoints-v1.json",
+    "version": 1,
+    "git_blob_sha": "d34e53993100b54da870c4808e4cd441bd90c10f",
+    "expected_endpoints": 22,
+    "endpoint_manifest": [
+      {
+        "endpoint_id": "L1-A-head",
+        "layer": "L1_source_repository",
+        "platform": "GitHub",
+        "method": "GET",
+        "url": "https://api.github.com/repos/lostlight530/welcome-to-github/commits/main",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "repository main commit",
+        "identity_verification_rule": "exact owner/repo and returned SHA; registered commit preserved as different historical anchor",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L1-A-workflow",
+        "layer": "L1_source_repository",
+        "platform": "GitHub",
+        "method": "GET",
+        "url": "https://api.github.com/repos/lostlight530/welcome-to-github/contents/.github/workflows/nexus-life-cycle.yml?ref=main",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "workflow definition content/blob",
+        "identity_verification_rule": "exact path and exact source SHA; presence does not prove execution",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L1-B-head",
+        "layer": "L1_source_repository",
+        "platform": "GitHub",
+        "method": "GET",
+        "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/commits/main",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "repository main commit",
+        "identity_verification_rule": "exact owner/repo and returned SHA; registered commit preserved as different historical anchor",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L1-B-workflow",
+        "layer": "L1_source_repository",
+        "platform": "GitHub",
+        "method": "GET",
+        "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/contents/.github/workflows/nexus-life-cycle.yml?ref=main",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "workflow definition content/blob",
+        "identity_verification_rule": "exact path and exact source SHA; presence does not prove execution",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L2-A-version9",
+        "layer": "L2_workflow_registry",
+        "platform": "WorkflowHub",
+        "method": "GET",
+        "url": "https://workflowhub.org/workflows/2332?version=9",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "workflow 2332/2334 at v9",
+        "identity_verification_rule": "exact record and requested version, DOI and documented commit link",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L2-B-version9",
+        "layer": "L2_workflow_registry",
+        "platform": "WorkflowHub",
+        "method": "GET",
+        "url": "https://workflowhub.org/workflows/2334?version=9",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "workflow 2332/2334 at v9",
+        "identity_verification_rule": "exact record and requested version, DOI and documented commit link",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L2-shared-project490",
+        "layer": "L2_workflow_registry",
+        "platform": "WorkflowHub",
+        "method": "GET",
+        "url": "https://workflowhub.org/projects/490",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "shared",
+        "expected_record_type": "project page and membership",
+        "identity_verification_rule": "project identity 490, both focal workflow IDs; share source ONCE, reference in both nested analyses",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L3-A-zenodo-search",
+        "layer": "L3_archival_repository",
+        "platform": "Zenodo",
+        "method": "GET",
+        "url": "https://zenodo.org/api/records?q=10.48546%2Fworkflowhub.workflow.2332.9&size=25",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "candidate archival search results",
+        "identity_verification_rule": "strict direct DOI/source/provenance check; empty result does not establish global absence",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": "candidate-only query not proof of an archive of the workflow; no inferred concept DOI"
+      },
+      {
+        "endpoint_id": "L3-B-zenodo-search",
+        "layer": "L3_archival_repository",
+        "platform": "Zenodo",
+        "method": "GET",
+        "url": "https://zenodo.org/api/records?q=10.48546%2Fworkflowhub.workflow.2334.9&size=25",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "candidate archival search results",
+        "identity_verification_rule": "strict direct DOI/source/provenance check; empty result does not establish global absence",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": "candidate-only query not proof of an archive of the workflow; no inferred concept DOI"
+      },
+      {
+        "endpoint_id": "L4-A-datacite",
+        "layer": "L4_identifier_registration_resolution",
+        "platform": "DataCite",
+        "method": "GET",
+        "url": "https://api.datacite.org/dois/10.48546%2Fworkflowhub.workflow.2332.9",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "DataCite DOI metadata",
+        "identity_verification_rule": "exact DOI metadata, registration agency/type and related identifiers, not adoption",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L4-A-doi-resolve",
+        "layer": "L4_identifier_registration_resolution",
+        "platform": "DOI resolver",
+        "method": "GET",
+        "url": "https://doi.org/10.48546/workflowhub.workflow.2332.9",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "redirect or landing page",
+        "identity_verification_rule": "exact DOI request; preserve resolver target only if observed",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L4-B-datacite",
+        "layer": "L4_identifier_registration_resolution",
+        "platform": "DataCite",
+        "method": "GET",
+        "url": "https://api.datacite.org/dois/10.48546%2Fworkflowhub.workflow.2334.9",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "DataCite DOI metadata",
+        "identity_verification_rule": "exact DOI metadata, registration agency/type and related identifiers, not adoption",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L4-B-doi-resolve",
+        "layer": "L4_identifier_registration_resolution",
+        "platform": "DOI resolver",
+        "method": "GET",
+        "url": "https://doi.org/10.48546/workflowhub.workflow.2334.9",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "redirect or landing page",
+        "identity_verification_rule": "exact DOI request; preserve resolver target only if observed",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L5-A-swh-visit",
+        "layer": "L5_source_preservation",
+        "platform": "Software Heritage",
+        "method": "GET",
+        "url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/lostlight530/welcome-to-github/visit/latest/",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "origin latest visit structured record",
+        "identity_verification_rule": "must be actual structured visit response, NOT example/documentation",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": "failed origin lookup does not establish no archived origin"
+      },
+      {
+        "endpoint_id": "L5-B-swh-visit",
+        "layer": "L5_source_preservation",
+        "platform": "Software Heritage",
+        "method": "GET",
+        "url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/lostlight530/zero-entropy-lab/visit/latest/",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "origin latest visit structured record",
+        "identity_verification_rule": "must be actual structured visit response, NOT example/documentation",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": "failed origin lookup does not establish no archived origin"
+      },
+      {
+        "endpoint_id": "L6-A-actions",
+        "layer": "L6_testing_monitoring_execution",
+        "platform": "GitHub Actions",
+        "method": "GET",
+        "url": "https://api.github.com/repos/lostlight530/welcome-to-github/actions/workflows/nexus-life-cycle.yml/runs?per_page=20",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "workflow-run list",
+        "identity_verification_rule": "workflow name/path, run id/attempt, event, SHA, status/conclusion; CodeQL/unrelated runs excluded",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": "must not infer success from workflow definition; no authorizing workflow dispatch"
+      },
+      {
+        "endpoint_id": "L6-B-actions",
+        "layer": "L6_testing_monitoring_execution",
+        "platform": "GitHub Actions",
+        "method": "GET",
+        "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/actions/workflows/nexus-life-cycle.yml/runs?per_page=20",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "workflow-run list",
+        "identity_verification_rule": "workflow name/path, run id/attempt, event, SHA, status/conclusion; CodeQL/unrelated runs excluded",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": "must not infer success from workflow definition; no authorizing workflow dispatch"
+      },
+      {
+        "endpoint_id": "L7-shared-orcid-works",
+        "layer": "L7_researcher_attribution",
+        "platform": "ORCID",
+        "method": "GET",
+        "url": "https://pub.orcid.org/v3.0/0009-0001-3617-0832/works",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "shared_candidate",
+        "expected_record_type": "public researcher works",
+        "identity_verification_rule": "only direct DOI/source assertion linking author to specific lineage; ORCID profile alone does not establish a work relation",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": "public candidate; do not infer ORCID match from same display name"
+      },
+      {
+        "endpoint_id": "L8-A-openaire",
+        "layer": "L8_discovery_aggregation",
+        "platform": "OpenAIRE",
+        "method": "GET",
+        "url": "https://api.openaire.eu/search/software?doi=10.48546%2Fworkflowhub.workflow.2332.9&format=json",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "DOI-keyed discovery results",
+        "identity_verification_rule": "exact DOI in actual result and record type; connector failure is UNKNOWN",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L8-A-openalex",
+        "layer": "L8_discovery_aggregation",
+        "platform": "OpenAlex",
+        "method": "GET",
+        "url": "https://api.openalex.org/works/https://doi.org/10.48546/workflowhub.workflow.2332.9",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "DOI-keyed Work lookup",
+        "identity_verification_rule": "exact DOI and type, no assumption that Work equals source software",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L8-B-openaire",
+        "layer": "L8_discovery_aggregation",
+        "platform": "OpenAIRE",
+        "method": "GET",
+        "url": "https://api.openaire.eu/search/software?doi=10.48546%2Fworkflowhub.workflow.2334.9&format=json",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "DOI-keyed discovery results",
+        "identity_verification_rule": "exact DOI in actual result and record type; connector failure is UNKNOWN",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L8-B-openalex",
+        "layer": "L8_discovery_aggregation",
+        "platform": "OpenAlex",
+        "method": "GET",
+        "url": "https://api.openalex.org/works/https://doi.org/10.48546/workflowhub.workflow.2334.9",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "DOI-keyed Work lookup",
+        "identity_verification_rule": "exact DOI and type, no assumption that Work equals source software",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      }
+    ]
+  },
+  "study_units": {
+    "project_case_count": 1,
+    "project_layer_bundles": 8,
+    "nested_lineage_layer_bundles": 16,
+    "independent_statistical_samples_not_16": true
+  },
+  "lineages": [
+    {
+      "id": "A",
+      "workflowhub_record": "2332",
+      "version": 9,
+      "doi": "10.48546/workflowhub.workflow.2332.9"
+    },
+    {
+      "id": "B",
+      "workflowhub_record": "2334",
+      "version": 9,
+      "doi": "10.48546/workflowhub.workflow.2334.9"
+    }
+  ],
+  "acquisition_rule": "Attempt every manifest v1 endpoint once at its exact declared locator. No retries, locator substitutions, credentials or silent transport changes. Preserve raw response/error projection, endpoint retrieval state and relationship verification as separate dimensions. A timeout or error is not global absence.",
+  "checkpoint_plan": "Sequential batches of no more than eight endpoints; commit and read back each checkpoint before proceeding. Preserve actual UTC and Asia/Shanghai acquisition windows; Pacific is the reporting-day label only.",
+  "prior_preflight": "Repository and contract inspection before declaration is governance preflight, not an endpoint attempt. No Study 2 source endpoint was queried before this intent."
+}
