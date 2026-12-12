@@ -19,3 +19,6 @@ GitHub Actions run locators were rejected by the connector before source HTTP st
 
 [First committed intent](precollection-intent.json) · [Endpoint index](endpoint-outcome-index.jsonl) · [Evidence batches](evidence/README.md) · [Cycle summary](cycle-summary.json)
 
+## Evidence index correction — 2026-12-12
+
+At 2026-12-12T13:05:53Z the maintenance reconciliation began. All three retained source batches were read back; 22 unique endpoint IDs and every original source field matched the derived index. Commit `b91b61872238d12d5e8aa6af2b5286efbc35d028` corrects 17 path/line/blob references to the actual 8/8/6-row batches. No source bytes, retrieval/relationship states, attempt clocks, counts, or checkpoint deviation changed. The [superseded index](https://github.com/lostlight530/research-software-identity-audit/blob/c4341e84bb1a833032ba473d2867c10105ddb146/studies/osf-vshwk/cycles/cycle-2026-12-12-pst-01/endpoint-outcome-index.jsonl) (blob `3c38dcd93b3a5230d4c0d583638d70b866d0cb19`) and [previous report](https://github.com/lostlight530/research-software-identity-audit/blob/c4341e84bb1a833032ba473d2867c10105ddb146/studies/osf-vshwk/cycles/cycle-2026-12-12-pst-01/README.md) (blob `f899df6f7b2535692b1a0e40b6b2873945db5b46`) remain pinned. This is a custody-reference correction, not acquisition or proof of intermediate readbacks.
