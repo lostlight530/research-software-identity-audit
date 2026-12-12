@@ -158,11 +158,11 @@
   "precollection_committed_first_at": "8b9568e36343538f45b5d2ff0ef81e1d032714b8",
   "capture_window_utc": [
     "2026-12-12T09:14:09.427Z",
-    "2026-12-12T09:32:00.377Z"
+    null
   ],
   "capture_window_shanghai": [
     "2026-12-12 17:14:09 GMT+8",
-    "2026-12-12 17:32:00 GMT+8"
+    null
   ],
   "expected_endpoints": 22,
   "primary_endpoint_attempts": 22,
@@ -277,5 +277,6 @@
     "prior_unresolved": 18,
     "interpretation": "Current transport differs; retrieval and relationship counts are not provider-side change."
   },
-  "limitations": "Only the WorkflowHub Project 490 page was directly readable; it names both version-9 lineages and also lists Life Science Knowledge Workflow 2347.2, not a study sample. Individual version, DOI, archive, attribution, discovery and Actions-run endpoints were not retrievable. Errors do not prove global absence. No origin custody bytes, execution proof, adoption or runtime verification."
+  "limitations": "Only the WorkflowHub Project 490 page was directly readable; it names both version-9 lineages and also lists Life Science Knowledge Workflow 2347.2, not a study sample. Individual version, DOI, archive, attribution, discovery and Actions-run endpoints were not retrievable. Errors do not prove global absence. No origin custody bytes, execution proof, adoption or runtime verification.",
+  "capture_window_note": "GitHub connector requests ended at 09:14:11.395Z; subsequent browser retrieval per-request source clocks are not exposed, so the final source timestamp is unknown."
 }
