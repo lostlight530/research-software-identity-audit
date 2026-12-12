@@ -80,6 +80,41 @@ def need(condition: bool, message: str) -> None:
         raise ContractError(message)
 
 
+def validate_attempt_clock(row: dict, state: str, declared: datetime,
+                           report_date: str, report_zone: str, eid: str):
+    """Validate a recorded attempt clock or an explicit, non-inferred unknown."""
+    if state == "NOT_QUERIED":
+        need(bool(row.get("unattempted_reason")),
+             f"{eid}: NOT_QUERIED requires a reason")
+        return None, None
+
+    clock_state = row.get("primary_attempt_clock_state", "RECORDED")
+    if clock_state == "NOT_RETAINED":
+        need(bool(row.get("primary_attempt_clock_unavailable_reason")),
+             f"{eid}: NOT_RETAINED attempt clock requires a reason")
+        clock_fields = (
+            "primary_attempt_start_utc", "primary_attempt_end_utc",
+            "primary_attempt_start_pst", "primary_attempt_start_shanghai",
+        )
+        need(not any(row.get(field) for field in clock_fields),
+             f"{eid}: NOT_RETAINED clock cannot carry inferred timestamps")
+        return None, None
+
+    need(clock_state == "RECORDED", f"{eid}: invalid attempt clock state {clock_state}")
+    start = clock(row.get("primary_attempt_start_utc"), f"{eid}.start")
+    end = clock(row.get("primary_attempt_end_utc"), f"{eid}.end")
+    need(start <= end and start >= declared, f"{eid}: invalid acquisition interval")
+    pacific = start.astimezone(ZoneInfo(report_zone))
+    need(pacific.date().isoformat() == report_date,
+         f"{eid}: reporting date does not match UTC acquisition clock")
+    need(row.get("primary_attempt_start_pst") == pacific.isoformat(timespec="milliseconds"),
+         f"{eid}: Pacific reporting clock mismatch")
+    need(row.get("primary_attempt_start_shanghai") ==
+         start.astimezone(ZoneInfo("Asia/Shanghai")).isoformat(timespec="milliseconds"),
+         f"{eid}: Asia/Shanghai clock mismatch")
+    return start, end
+
+
 def validate(root: Path = ROOT) -> dict:
     study = root / STUDY_REL
     manifest = read_json(study / "contract/endpoints-v1.json")
@@ -215,6 +250,7 @@ def validate(root: Path = ROOT) -> dict:
 
         retrieval, relationship = Counter(), Counter()
         starts, ends = [], []
+        unknown_clock_rows = 0
         endpoint_map = {item["endpoint_id"]: item for item in endpoints}
         for row in rows:
             eid, spec = row["endpoint_id"], endpoint_map[row["endpoint_id"]]
@@ -232,22 +268,14 @@ def validate(root: Path = ROOT) -> dict:
             need(git_blob_sha(source_path.read_bytes()) == row.get("primary_source_blob_sha"),
                  f"{cycle_id}/{eid}: primary source Git blob SHA mismatch")
 
-            if state == "NOT_QUERIED":
-                need(bool(row.get("unattempted_reason")), f"{cycle_id}/{eid}: NOT_QUERIED requires a reason")
-            else:
-                start = clock(row.get("primary_attempt_start_utc"), f"{cycle_id}/{eid}.start")
-                end = clock(row.get("primary_attempt_end_utc"), f"{cycle_id}/{eid}.end")
-                need(start <= end and start >= declared, f"{cycle_id}/{eid}: invalid acquisition interval")
-                starts.append(start)
-                ends.append(end)
-                pacific = start.astimezone(ZoneInfo(report_zone))
-                need(pacific.date().isoformat() == report_date,
-                     f"{cycle_id}/{eid}: reporting date does not match UTC acquisition clock")
-                need(row.get("primary_attempt_start_pst") == pacific.isoformat(timespec="milliseconds"),
-                     f"{cycle_id}/{eid}: Pacific reporting clock mismatch")
-                need(row.get("primary_attempt_start_shanghai") ==
-                     start.astimezone(ZoneInfo("Asia/Shanghai")).isoformat(timespec="milliseconds"),
-                     f"{cycle_id}/{eid}: Asia/Shanghai clock mismatch")
+            start, end = validate_attempt_clock(
+                row, state, declared, report_date, report_zone, f"{cycle_id}/{eid}")
+            if state != "NOT_QUERIED":
+                if start is None:
+                    unknown_clock_rows += 1
+                else:
+                    starts.append(start)
+                    ends.append(end)
             if state in {"ENDPOINT_ERROR", "ACCESS_BLOCKED", "RATE_LIMITED"}:
                 need(row.get("absence_inferred") is False,
                      f"{cycle_id}/{eid}: endpoint failure must not infer global absence")
@@ -301,7 +329,23 @@ def validate(root: Path = ROOT) -> dict:
             count_rows = sum(1 for line in path.read_text(encoding="utf-8").splitlines() if line.strip())
             need(count_rows == ledger.get("rows"), f"{cycle_id}: source ledger row count mismatch")
 
-        if starts:
+        if unknown_clock_rows:
+            window = summary.get("capture_window_utc")
+            note = summary.get("capture_window_note", "").lower()
+            need(isinstance(window, list) and len(window) == 2 and
+                 isinstance(window[0], str) and window[1] is None,
+                 f"{cycle_id}: unknown per-endpoint clocks require an open-ended cycle window")
+            first = clock(window[0], f"{cycle_id}.capture_window_start")
+            need(first >= declared, f"{cycle_id}: cycle window starts before declaration")
+            pacific = first.astimezone(ZoneInfo(report_zone))
+            need(pacific.date().isoformat() == report_date,
+                 f"{cycle_id}: cycle window reporting date mismatch")
+            need("per-endpoint" in note and "not retained" in note and "unknown" in note,
+                 f"{cycle_id}: unknown clock window requires an explicit fidelity note")
+            if starts:
+                need(first <= min(starts),
+                     f"{cycle_id}: cycle window starts after a retained endpoint clock")
+        elif starts:
             first = min(starts).isoformat(timespec="milliseconds").replace("+00:00", "Z")
             last = max(ends).isoformat(timespec="milliseconds").replace("+00:00", "Z")
             need(summary.get("capture_window_utc") == [first, last],

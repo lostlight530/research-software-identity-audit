@@ -5,11 +5,12 @@ import shutil
 import sys
 import tempfile
 import unittest
+from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from tools.check_vshwk_contract import ContractError, validate
+from tools.check_vshwk_contract import ContractError, validate, validate_attempt_clock
 
 
 class VshwkContractTests(unittest.TestCase):
@@ -21,6 +22,37 @@ class VshwkContractTests(unittest.TestCase):
 
     def tearDown(self):
         self.tmp.cleanup()
+
+
+    def test_unretained_attempt_clock_is_explicit_and_non_inferred(self):
+        declared = datetime.fromisoformat("2026-12-12T09:08:31.663+00:00")
+        row = {
+            "primary_attempt_clock_state": "NOT_RETAINED",
+            "primary_attempt_clock_unavailable_reason": "Per-endpoint clocks were not retained.",
+        }
+        self.assertEqual(
+            validate_attempt_clock(row, "ENDPOINT_ERROR", declared,
+                                    "2026-12-12", "America/Los_Angeles", "L1-A-head"),
+            (None, None),
+        )
+
+    def test_unretained_attempt_clock_requires_reason(self):
+        declared = datetime.fromisoformat("2026-12-12T09:08:31.663+00:00")
+        with self.assertRaisesRegex(ContractError, "requires a reason"):
+            validate_attempt_clock({"primary_attempt_clock_state": "NOT_RETAINED"},
+                                   "ENDPOINT_ERROR", declared,
+                                   "2026-12-12", "America/Los_Angeles", "L1-A-head")
+
+    def test_unretained_attempt_clock_rejects_inferred_timestamp(self):
+        declared = datetime.fromisoformat("2026-12-12T09:08:31.663+00:00")
+        row = {
+            "primary_attempt_clock_state": "NOT_RETAINED",
+            "primary_attempt_clock_unavailable_reason": "Per-endpoint clocks were not retained.",
+            "primary_attempt_start_utc": "2026-12-12T09:14:09.427Z",
+        }
+        with self.assertRaisesRegex(ContractError, "cannot carry inferred timestamps"):
+            validate_attempt_clock(row, "ENDPOINT_ERROR", declared,
+                                   "2026-12-12", "America/Los_Angeles", "L1-A-head")
 
     def test_current_study_package_passes(self):
         result = validate(self.root)

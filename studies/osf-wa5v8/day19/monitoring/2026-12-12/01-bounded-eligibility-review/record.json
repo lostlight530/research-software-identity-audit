@@ -1,0 +1,170 @@
+{
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_19",
+  "reporting_day": "2026-12-12",
+  "reporting_timezone": "America/Los_Angeles",
+  "precollection_declaration_path": "studies/osf-wa5v8/day19/monitoring/2026-12-12/01-bounded-eligibility-review/precollection-declaration.json",
+  "precollection_commit": "8b9568e36343538f45b5d2ff0ef81e1d032714b8",
+  "capture_window_utc": [
+    "2026-12-12T09:10:06.327Z",
+    "2026-12-12T09:10:10.921Z"
+  ],
+  "capture_window_shanghai": [
+    "2026-12-12 17:10:06 GMT+8",
+    "2026-12-12 17:10:10 GMT+8"
+  ],
+  "fixed_objects": 10,
+  "lists_attempted": 10,
+  "visible_rows": 90,
+  "post_registration_date_candidates": 60,
+  "first_eligible_event": "UNADJUDICATED",
+  "applicable_predeclared_timepoint": false,
+  "prospective_cells": 0,
+  "per_object_projection": [
+    {
+      "object_id": "RS01",
+      "software_family": "welcome-to-github",
+      "release_id": 476327951,
+      "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+      "published_at": "2026-12-10T07:51:30Z",
+      "oldest_visible_published_at": "2026-09-16T08:26:48Z",
+      "visible_rows": 9,
+      "request_url": "https://api.github.com/repos/lostlight530/welcome-to-github/releases?per_page=10",
+      "retrieval_state": "RESPONSE_PARTIAL",
+      "list_scope": "first page; per_page=10",
+      "full_historical_census": false
+    },
+    {
+      "object_id": "RS02",
+      "software_family": "zero-entropy-lab",
+      "release_id": 476327852,
+      "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+      "published_at": "2026-12-10T07:51:24Z",
+      "oldest_visible_published_at": "2026-09-16T08:33:49Z",
+      "visible_rows": 9,
+      "request_url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/releases?per_page=10",
+      "retrieval_state": "RESPONSE_PARTIAL",
+      "list_scope": "first page; per_page=10",
+      "full_historical_census": false
+    },
+    {
+      "object_id": "RS03",
+      "software_family": "Axiom-0",
+      "release_id": 476327897,
+      "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+      "published_at": "2026-12-10T07:51:26Z",
+      "oldest_visible_published_at": "2026-09-16T08:35:10Z",
+      "visible_rows": 9,
+      "request_url": "https://api.github.com/repos/lostlight530/Axiom-0/releases?per_page=10",
+      "retrieval_state": "RESPONSE_PARTIAL",
+      "list_scope": "first page; per_page=10",
+      "full_historical_census": false
+    },
+    {
+      "object_id": "RS04",
+      "software_family": "reflective-continuum",
+      "release_id": 476327764,
+      "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+      "published_at": "2026-12-10T07:51:18Z",
+      "oldest_visible_published_at": "2026-09-16T08:36:44Z",
+      "visible_rows": 9,
+      "request_url": "https://api.github.com/repos/lostlight530/reflective-continuum/releases?per_page=10",
+      "retrieval_state": "RESPONSE_PARTIAL",
+      "list_scope": "first page; per_page=10",
+      "full_historical_census": false
+    },
+    {
+      "object_id": "RS05",
+      "software_family": "agent-foundations",
+      "release_id": 476327668,
+      "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+      "published_at": "2026-12-10T07:51:12Z",
+      "oldest_visible_published_at": "2026-09-16T08:38:46Z",
+      "visible_rows": 9,
+      "request_url": "https://api.github.com/repos/lostlight530/agent-foundations/releases?per_page=10",
+      "retrieval_state": "RESPONSE_PARTIAL",
+      "list_scope": "first page; per_page=10",
+      "full_historical_census": false
+    },
+    {
+      "object_id": "RS06",
+      "software_family": "auto-doc-engine",
+      "release_id": 476327435,
+      "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+      "published_at": "2026-12-10T07:50:57Z",
+      "oldest_visible_published_at": "2026-09-16T08:49:18Z",
+      "visible_rows": 9,
+      "request_url": "https://api.github.com/repos/lostlight530/auto-doc-engine/releases?per_page=10",
+      "retrieval_state": "RESPONSE_PARTIAL",
+      "list_scope": "first page; per_page=10",
+      "full_historical_census": false
+    },
+    {
+      "object_id": "RS07",
+      "software_family": "epistemic-pipeline",
+      "release_id": 476327497,
+      "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+      "published_at": "2026-12-10T07:51:01Z",
+      "oldest_visible_published_at": "2026-09-16T08:51:00Z",
+      "visible_rows": 9,
+      "request_url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/releases?per_page=10",
+      "retrieval_state": "RESPONSE_PARTIAL",
+      "list_scope": "first page; per_page=10",
+      "full_historical_census": false
+    },
+    {
+      "object_id": "RS08",
+      "software_family": "sci-render-kit",
+      "release_id": 476327551,
+      "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+      "published_at": "2026-12-10T07:51:05Z",
+      "oldest_visible_published_at": "2026-09-16T08:47:58Z",
+      "visible_rows": 9,
+      "request_url": "https://api.github.com/repos/lostlight530/sci-render-kit/releases?per_page=10",
+      "retrieval_state": "RESPONSE_PARTIAL",
+      "list_scope": "first page; per_page=10",
+      "full_historical_census": false
+    },
+    {
+      "object_id": "RS09",
+      "software_family": "china-agentic-observatory",
+      "release_id": 476322291,
+      "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+      "published_at": "2026-12-10T07:45:21Z",
+      "oldest_visible_published_at": "2026-09-16T08:45:06Z",
+      "visible_rows": 9,
+      "request_url": "https://api.github.com/repos/lostlight530/china-agentic-observatory/releases?per_page=10",
+      "retrieval_state": "RESPONSE_PARTIAL",
+      "list_scope": "first page; per_page=10",
+      "full_historical_census": false
+    },
+    {
+      "object_id": "RS10",
+      "software_family": "agentic-frontier-observatory",
+      "release_id": 476325243,
+      "tag_name": "v2026.12-10-d10-as-of-evidence-checkpoint",
+      "published_at": "2026-12-10T07:48:35Z",
+      "oldest_visible_published_at": "2026-09-16T08:46:10Z",
+      "visible_rows": 9,
+      "request_url": "https://api.github.com/repos/lostlight530/agentic-frontier-observatory/releases?per_page=10",
+      "retrieval_state": "RESPONSE_PARTIAL",
+      "list_scope": "first page; per_page=10",
+      "full_historical_census": false
+    }
+  ],
+  "comparison": {
+    "day18_visible_rows": 90,
+    "day18_post_registration_candidates": 60,
+    "current_visible_rows": 90,
+    "current_latest_published_at": "2026-12-10T07:51:30Z",
+    "interpretation": "Same visible row count and latest date; no claim of identical complete history or new releases. First eligible event remains unadjudicated."
+  },
+  "authority": {
+    "retained_approved_schema_response": "6afdcc3a7fb0a89b0e3dd7e4",
+    "live_revision_census": "UNAVAILABLE_OSF_API_RETRIEVAL_ERROR",
+    "schedule_numeric_offsets_declared": false
+  },
+  "limitations": "First-page projections only; no full historical release census. The 60 candidate count is carried from the comparable Day 18 classification, not a new adjudication. OSF live authority endpoint could not be retrieved, so no live revision census is claimed. No prospective cells admitted."
+}
