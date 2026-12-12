@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "record_class": "daily_research_package",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_19",
+  "reporting_day": "2026-12-12",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-12T09:32:00.377Z",
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "PARTIAL_OR_UNRESOLVED",
+    "work_scope": "One bounded RS01–RS10 release diagnostic and one separate 45-locator infrastructure review.",
+    "results": "Release: 10/10 lists, 90 visible rows, 60 retained post-registration candidates, first eligible event unadjudicated, no applicable timepoint, zero prospective cells. Infrastructure: 45 locator rows (7 core,34 supplementary,4 institutional), 14 partial / 31 errors / 0 access blocked; four institutional comparisons unchanged.",
+    "comparison": {
+      "interpretation": "Day 18 also had 90 visible rows and 60 candidates. Infrastructure retrieval counts differ under different transport; no provider transition inferred.",
+      "source_records": [
+        {
+          "path": "studies/osf-wa5v8/day18/summary.json",
+          "git_blob_sha": "72932ece1be93898629bf1c1f6f803ef2a698193"
+        },
+        {
+          "path": "studies/osf-wa5v8/day18/monitoring/2026-12-11/02-bounded-infrastructure-review/record.json",
+          "git_blob_sha": "8d980ce33496679fe6175f114a6fd14748dabaff"
+        }
+      ]
+    },
+    "limitations": "First-page release projections only; no full history. OSF live authority revision retrieval unavailable. 31 tool errors expose no authenticated HTTP status and do not prove absence. No prospective inclusion or usage growth inferred.",
+    "acquisition": {
+      "original_review_count": 2,
+      "new_acquisition_by_alignment": false,
+      "window_note": "Two separate bounded windows; infrastructure is an envelope because browser per-request source clocks are unavailable.",
+      "actual_acquisition_window_utc": [
+        "2026-12-12T09:10:06.327Z",
+        "2026-12-12T09:32:00.377Z"
+      ],
+      "actual_acquisition_window_shanghai": [
+        "2026-12-12 17:10:06 GMT+8",
+        "2026-12-12 17:32:00 GMT+8"
+      ]
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day19/monitoring/2026-12-12/01-bounded-eligibility-review/precollection-declaration.json",
+        "git_blob_sha": "25beb29324e9d6a0a3c8ec09c5a6e446b9444e58"
+      },
+      {
+        "path": "studies/osf-wa5v8/day19/monitoring/2026-12-12/02-bounded-infrastructure-review/precollection-declaration.json",
+        "git_blob_sha": "3253afbd02ac6e8b36aad0999f2f335ec6cac417"
+      }
+    ],
+    "source_inventory": [],
+    "original_presentation": [],
+    "aligned_at_utc": null,
+    "source_commit": "8b9568e36343538f45b5d2ff0ef81e1d032714b8"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "record_class": "daily_research_package",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_19",
+  "reporting_day": "2026-12-12",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-12T09:32:00.377Z",
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS",
+    "work_scope": "One independently declared full-scope Cycle using immutable manifest v1 for WorkflowHub Project 490 and two anchored lineages.",
+    "results": "22/22 endpoints attempted; 5 partial / 17 errors; 1 direct project-level relationship / 21 unresolved. One project case, eight project-layer bundles, sixteen nested lineage-layer bundles; not sixteen independent samples.",
+    "comparison": {
+      "interpretation": "Day 18: 22 attempts, 4 partial / 18 errors, 4 direct / 18 unresolved. Transport differs; counts do not establish provider-side changes.",
+      "source_records": [
+        {
+          "path": "studies/osf-vshwk/day18/summary.json",
+          "git_blob_sha": "8d7ba8bcb41be6fd0652d32e76a23002eb3aaf89"
+        },
+        {
+          "path": "studies/osf-vshwk/cycles/cycle-2026-12-11-pst-01/cycle-summary.json",
+          "git_blob_sha": "b7dbda424f2da1ccf12a1812cf8437a662a27ad6"
+        }
+      ]
+    },
+    "limitations": "Only WorkflowHub Project 490 was directly readable. Actions-run endpoints were rejected before source HTTP status; other errors do not prove absence. No origin custody bytes, execution proof, adoption or runtime verification.",
+    "acquisition": {
+      "original_review_count": 1,
+      "new_acquisition_by_alignment": false,
+      "window_note": "One bounded 22-endpoint cycle; GitHub connector clocks are retained, browser per-request clocks unavailable.",
+      "actual_acquisition_window_utc": [
+        "2026-12-12T09:14:09.427Z",
+        "2026-12-12T09:32:00.377Z"
+      ],
+      "actual_acquisition_window_shanghai": [
+        "2026-12-12 17:14:09 GMT+8",
+        "2026-12-12 17:32:00 GMT+8"
+      ]
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-vshwk/cycles/cycle-2026-12-12-pst-01/precollection-intent.json",
+        "git_blob_sha": "4b444118097e47f9f4848c63e3881a91ce036745"
+      }
+    ],
+    "source_inventory": [],
+    "original_presentation": [],
+    "aligned_at_utc": null,
+    "source_commit": "8b9568e36343538f45b5d2ff0ef81e1d032714b8"
+  }
+}
