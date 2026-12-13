@@ -189,3 +189,7 @@ Manifest v1 stays immutable. Any transport change for L3/L6 (e.g. a collector th
 ## Day 18 — 2026-12-11 Pacific full-scope review
 
 [Day 18 report](day18/README.md) · [Cycle 01](cycles/cycle-2026-12-11-pst-01/README.md) · [cumulative ledger](cycles/README.md#day-18--2026-12-11-pacific-full-scope-review): 22/22 declared endpoints attempted; 4 partial / 18 errors; 4 direct / 18 unresolved. No source-byte equivalence or actual execution verified. [Pre-update presentation](https://github.com/lostlight530/research-software-identity-audit/blob/79ca584050918a6bfac21e17104283e004700f72/studies/osf-vshwk/README.md) (blob `c3b82e6e9ed496df921da7101d87c673d4d791e9`).
+
+## Day 19 — 2026-12-12 Pacific full-scope review
+
+[Day 19 report](day19/README.md) · [Cycle 01](cycles/cycle-2026-12-12-pst-01/README.md) · [cumulative ledger](cycles/README.md#day-19--2026-12-12-pacific-full-scope-review): 22/22 declared endpoints attempted; 5 partial / 17 errors; 1 direct project-level relationship / 21 unresolved. Cumulative 25 retained Cycles / 550 known primary rows; unknown historical attempts remain excluded, not zero. Different transport does not establish a provider-side transition. No execution proof or source-byte equivalence verified. The three source batches first appear together; separate intermediate checkpoint readbacks remain unevidenced. The retained [evidence index correction](cycles/cycle-2026-12-12-pst-01/README.md#evidence-index-correction--2026-12-12) changes derived references only, not acquisition or classifications.
