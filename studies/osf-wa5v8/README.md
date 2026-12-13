@@ -42,6 +42,7 @@ First primary acquisition: `2026-11-23T16:13:17.652Z` to `2026-11-23T16:24:26.42
 | 17 | 2026-12-10 | [Report](day17/README.md) · [Summary](day17/summary.json) | Retrospective release context; original acquisition unverified; zero new prospective cells |
 | 18 | 2026-12-11 | [Report](day18/README.md) · [Summary](day18/summary.json) | One independent release diagnostic; separate 45-locator infrastructure review; zero prospective cells |
 | 19 | 2026-12-12 | [Report](day19/README.md) · [Summary](day19/summary.json) | One bounded release diagnostic; separate 45-locator infrastructure review; zero prospective cells |
+| 20 | 2026-12-13 | [Report](day20/README.md) · [Summary](day20/summary.json) | Bounded release and infrastructure diagnostics; no prospective cells |
 
 **Separate original prospective dataset accounting (through Day 18, retained-record replay):** zero eligible scheduled prospective cells; first eligible release adjudication and applicable predeclared schedule remain unresolved. This describes inclusion in that dataset only, not the status, completion or validity of the ongoing formal study. Ten fixed objects, six layers, seven operational platforms and 60 analytical units per eligible scheduled point remain distinct. CONTROL is not RS11. No day label or navigation change establishes a new observation.
 
@@ -137,3 +138,5 @@ Daily summaries, the [daily workspace index](#daily-workspace-index) and the [sh
 
 
 **Day 19 — 2026-12-12:** [Report](day19/README.md) · [Summary](day19/summary.json). One bounded release diagnostic: 10/10 lists, 90 visible rows, 60 retained candidates, first eligible event unadjudicated, no applicable schedule point, zero prospective cells. Separate infrastructure review: 45 locator rows, 14 partial / 31 tool errors, four institutional comparisons unchanged. No provider transition, full census or prospective admission inferred.
+
+**Day 20 — 2026-12-13:** [Report](day20/README.md) · [Summary](day20/summary.json). First-page diagnostic: 10 lists, 90 visible releases, zero prospective cells. Separate 45-locator attempt register: 32 normalized fetches / 13 errors, not full evidence verification.

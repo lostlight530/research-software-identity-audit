@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "record_class": "daily_research_package",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_20",
+  "reporting_day": "2026-12-13",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-13T15:00:42.539124+00:00",
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "diagnostic_observation",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  },
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "DIAGNOSTICS_RETAINED_WITH_UNRESOLVED_RESULTS",
+    "work_scope": "Release candidate diagnostic (RS01–RS10) and separate bounded infrastructure diagnostics.",
+    "results": "10/10 first-page lists; 90 visible release rows; zero prospective additions. Infrastructure: 45 distinct locator rows, 32 normalized fetches and 13 errors.",
+    "comparison": {
+      "interpretation": "Day 19 had 10 lists and 45 separate locator rows. Transport and content scope do not establish provider-side change.",
+      "source_records": [
+        {
+          "path": "studies/osf-wa5v8/day19/summary.json",
+          "git_blob_sha": "3ab02d906a6a3ad1fe5710928b03dbacce49c4a8"
+        }
+      ]
+    },
+    "limitations": "No first eligible Release or applicable Schedule established. Normalized fetches are not complete evidence verification. No provider-byte or external-clock claims.",
+    "acquisition": {
+      "original_review_count": 2,
+      "new_acquisition_by_alignment": false,
+      "window_note": "Per-request provider clocks are not available; retained collector windows are not provider timestamps.",
+      "actual_acquisition_window_utc": null,
+      "actual_acquisition_window_shanghai": null
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day20/monitoring/2026-12-13/01-bounded-eligibility-review/record.json",
+        "git_blob_sha": "61829ed667db98794ebf04c9c865979afd8191ba"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/monitoring/2026-12-13/02-bounded-infrastructure-review/record.json",
+        "git_blob_sha": "6ddb2644a79d3922b7b0928956b130def422788e"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/governance/day20-execution-reconciliation-2026-12-13.json",
+        "git_blob_sha": "930b7c074e4cad8e49687a11a96f45891b7ebb0d"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/01-bounded-eligibility-review/README.md",
+        "git_blob_sha": "0e1eda3ddadac4697e89665e0ab46df70a9b3917"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/01-bounded-eligibility-review/batch-01.jsonl",
+        "git_blob_sha": "7f590a1347760a00c39380396ce9e65760659281"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/01-bounded-eligibility-review/batch-02.jsonl",
+        "git_blob_sha": "e9d507e92ace4f9a4c8b163ff5609c5710c0df63"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/README.md",
+        "git_blob_sha": "5692d1949ba6c4941df37e164c9b88f3240504f8"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-01.jsonl",
+        "git_blob_sha": "08f0bc04c4873d3d1c3c0b9bbae71c17608e31f0"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-02.jsonl",
+        "git_blob_sha": "c436df39017e3a27cd93079ed77b1334f79cdd54"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-03.jsonl",
+        "git_blob_sha": "b3efb0b0ede8321ad43b6a8d504e608f1e55a097"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-04.jsonl",
+        "git_blob_sha": "2ac7e4de9e3ac55d5efaf114b4cc02c6968a0a92"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-05.jsonl",
+        "git_blob_sha": "d4c0a19cb755bc95dc22c7f5b04aab34cce00e5d"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-06.jsonl",
+        "git_blob_sha": "f465b5d789055c41f41ba029897b92fca832e6ef"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/monitoring/2026-12-13/01-bounded-eligibility-review/README.md",
+        "git_blob_sha": "e19c43047d7c8ab4744e6b6e4bb917b47a87b0ce"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/monitoring/2026-12-13/01-bounded-eligibility-review/precollection-declaration.json",
+        "git_blob_sha": "1c3fc06c49c2fdd6d0b4c2b325e5aa641694fa62"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/monitoring/2026-12-13/01-bounded-eligibility-review/record.json",
+        "git_blob_sha": "61829ed667db98794ebf04c9c865979afd8191ba"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/monitoring/2026-12-13/02-bounded-infrastructure-review/README.md",
+        "git_blob_sha": "e8249ce4bff47dfbfc28bd7b866a86ac6d514551"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/monitoring/2026-12-13/02-bounded-infrastructure-review/precollection-declaration.json",
+        "git_blob_sha": "3f49aeee6c101b802d6b75817a755ad976e4f9a6"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/monitoring/2026-12-13/02-bounded-infrastructure-review/record.json",
+        "git_blob_sha": "6ddb2644a79d3922b7b0928956b130def422788e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day20/monitoring/README.md",
+        "git_blob_sha": "4d34ca471237d719280a84164f12401b743caba8"
+      }
+    ],
+    "original_presentation": [],
+    "aligned_at_utc": null,
+    "source_commit": "cbbc91312deb1a2459598280f3d44dd68b021dfb"
+  },
+  "prospective_cells_added": 0
+}

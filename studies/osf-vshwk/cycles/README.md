@@ -180,3 +180,5 @@ Replayed all 18 earlier canonical endpoint indexes. Unknown custody gaps remain 
 ## Day 19 — 2026-12-12 Pacific full-scope review
 
 [Cycle 01](cycle-2026-12-12-pst-01/README.md): 22/22 manifest v1 endpoints attempted; 5 partial / 17 errors; 1 direct project-level relationship / 21 unresolved. Cumulative 25 Cycles / 550 known primary rows — 36 complete / 380 partial / 134 errors; 98 direct / 74 found-unverified / 365 unresolved / 13 not assessed. Day 18 baseline is retained; historical custody gaps remain unknown and excluded. Transport differs from Day 18, so no provider-side change is inferred. Checkpoint deviation: all three Day 19 source batches first appear together in one commit; separate intermediate checkpoint readbacks are not evidenced. [Day 19 report](../day19/README.md).
+
+**Day 20 — December 13 Pacific:** [capture gap](../capture-gaps/2026-12-13-pst-01/README.md), not a validated Cycle; no increment to the 25 Cycles / 550 known primary rows.

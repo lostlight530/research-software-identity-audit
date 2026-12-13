@@ -60,6 +60,7 @@ Each completed daily workspace contains a substantive report, machine-readable s
 | **Day 17** | 2026-12-10 | [Day 17](osf-wa5v8/day17/README.md) — retrospective release context; original acquisition unverified; zero new prospective cells | [Day 17](osf-vshwk/day17/README.md) — supplementary execution context; no verified original Cycle | Later recovery; no backdated observation or scientific unit |
 | **Day 18** | 2026-12-11 | [Day 18](osf-wa5v8/day18/README.md) — bounded release diagnostic and separate infrastructure review | [Day 18](osf-vshwk/day18/README.md) — one 22-endpoint Cycle | Independent actual captures, separate denominators |
 | **Day 19** | 2026-12-12 | [Day 19](osf-wa5v8/day19/README.md) — bounded release diagnostic and separate infrastructure review | [Day 19](osf-vshwk/day19/README.md) — one independent 22-endpoint Cycle | Separate acquisition scopes; retained checkpoint deviation and unresolved outcomes |
+| **Day 20** | 2026-12-13 | [Day 20](osf-wa5v8/day20/README.md) — bounded diagnostics | [Day 20](osf-vshwk/day20/README.md) — capture gap | No prospective additions or validated Cycle |
 
 **2026-11-26 Pacific — earlier separate review (original task-day label unassigned; indexed under Day 3):** [Startup gate review](governance/startup-gate-review-2026-11-26.json) retains release candidates for Study 1 (zero prospective cells added) and Study 2 event evidence. Study 2 [capture attempt 01](osf-vshwk/capture-gaps/2026-11-26-pst-01/README.md) remains blocked with unknown attempt count. The [independent cycle 02](osf-vshwk/cycles/cycle-2026-11-26-pst-02/README.md) retains 22/22 new attempt receipts (4 complete expected identity-field responses, 14 partial, 4 errors); dated extractor representations do not establish fresh origin state.
 
@@ -144,3 +145,5 @@ Superseded navigation prose is retained in the [previous pinned index](https://g
 
 
 **Day 19 — 2026-12-12 Pacific:** [Study 1](osf-wa5v8/day19/README.md) retains one release diagnostic (10/10 lists, 90 visible rows, no prospective cells) and a separate 45-locator infrastructure review. [Study 2](osf-vshwk/day19/README.md) retains one independently declared [Cycle 01](osf-vshwk/cycles/cycle-2026-12-12-pst-01/README.md), 22/22 manifest attempts; 25 Cycles / 550 known primary rows cumulative. Retrieval and relationship denominators remain separate; errors do not establish absence.
+
+**Day 20 — 2026-12-13 Pacific:** [Study 1 diagnostics](osf-wa5v8/day20/README.md) and [Study 2 capture gap](osf-vshwk/day20/README.md). No new prospective cells or validated Cycle.
