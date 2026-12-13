@@ -41,6 +41,7 @@ First primary acquisition: `2026-11-23T16:13:17.652Z` to `2026-11-23T16:24:26.42
 | 16 | 2026-12-09 | [Report](day16/README.md) · [Summary](day16/summary.json) | Three independent bounded release eligibility diagnostics; zero prospective cells; two separate 44-locator infrastructure reviews |
 | 17 | 2026-12-10 | [Report](day17/README.md) · [Summary](day17/summary.json) | Retrospective release context; original acquisition unverified; zero new prospective cells |
 | 18 | 2026-12-11 | [Report](day18/README.md) · [Summary](day18/summary.json) | One independent release diagnostic; separate 45-locator infrastructure review; zero prospective cells |
+| 19 | 2026-12-12 | [Report](day19/README.md) · [Summary](day19/summary.json) | One bounded release diagnostic; separate 45-locator infrastructure review; zero prospective cells |
 
 **Separate original prospective dataset accounting (through Day 18, retained-record replay):** zero eligible scheduled prospective cells; first eligible release adjudication and applicable predeclared schedule remain unresolved. This describes inclusion in that dataset only, not the status, completion or validity of the ongoing formal study. Ten fixed objects, six layers, seven operational platforms and 60 analytical units per eligible scheduled point remain distinct. CONTROL is not RS11. No day label or navigation change establishes a new observation.
 

@@ -90,6 +90,7 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 16 | 2026-12-09 | [Report](day16/README.md) · [Summary](day16/summary.json) | Three independently declared manifest v1 Cycles; 66 known primary rows, unresolved results |
 | 17 | 2026-12-10 | [Report](day17/README.md) · [Summary](day17/summary.json) | Supplementary execution context; original Cycle unverified |
 | 18 | 2026-12-11 | [Report](day18/README.md) · [Summary](day18/summary.json) | One independently declared Cycle; 22 primary attempts, unresolved results |
+| 19 | 2026-12-12 | [Report](day19/README.md) · [Summary](day19/summary.json) | One independently declared [Cycle](cycles/cycle-2026-12-12-pst-01/README.md); 22 primary attempts, unresolved results and checkpoint deviation |
 
 The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
 
