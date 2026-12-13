@@ -1,0 +1,37 @@
+{
+  "record_class": "CAPTURE_IDENTITY_GAP_NOT_VALIDATED_CYCLE",
+  "reported_day": "2026-12-13",
+  "reported_timezone": "America/Los_Angeles",
+  "planned_cycle_directory": "cycle-2026-12-13-pst-01",
+  "declared_cycle_id": "cycle-2026-12-12-pst-01",
+  "failure_layer": "precollection identity mismatch and incomplete source verification",
+  "retained_projection_rows": 34,
+  "distinct_manifest_locators_in_retained_rows": 22,
+  "validated_cycle_count": 0,
+  "canonical_endpoint_rows_added": 0,
+  "provider_absence_inferred": false,
+  "scientific_disposition": "NO_CONCLUSION",
+  "note": "Precollection text is unchanged. The conflicting date identifier is not retroactively corrected. Aggregate and fallback rows overlap; unique locator coverage is neither primary-attempt count nor validated Cycle.",
+  "evidence_inventory": [
+    {
+      "path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/evidence/batch-01.jsonl",
+      "git_blob_sha": "714532b9ce6b7f0677fc54e3d8cfe3e4b97841b0"
+    },
+    {
+      "path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/evidence/batch-02-aggregate.jsonl",
+      "git_blob_sha": "a809c36d256f01d0629cb5495615c26e81dff457"
+    },
+    {
+      "path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/evidence/batch-02.jsonl",
+      "git_blob_sha": "709b50adb0cffc69ed0cc0c34c417fb5d6950775"
+    },
+    {
+      "path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/evidence/batch-03.jsonl",
+      "git_blob_sha": "934d0817655eb7af74edc934a62d5d177b255b62"
+    }
+  ],
+  "declaration": {
+    "path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/precollection-intent.json",
+    "git_blob_sha": "892c7d6400b5f157a0a4f36a2e18cffea0ba96e5"
+  }
+}

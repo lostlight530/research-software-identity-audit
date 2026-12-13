@@ -1,0 +1,25 @@
+{
+  "record_class": "BOUNDED_RELEASE_CANDIDATE_DIAGNOSTIC",
+  "reporting_day": "2026-12-13",
+  "reporting_timezone": "America/Los_Angeles",
+  "task_day": "DAY_20",
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day20/monitoring/2026-12-13/01-bounded-eligibility-review/precollection-declaration.json",
+      "git_blob_sha": "1c3fc06c49c2fdd6d0b4c2b325e5aa641694fa62"
+    },
+    {
+      "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/01-bounded-eligibility-review/batch-01.jsonl",
+      "git_blob_sha": "7f590a1347760a00c39380396ce9e65760659281"
+    },
+    {
+      "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/01-bounded-eligibility-review/batch-02.jsonl",
+      "git_blob_sha": "e9d507e92ace4f9a4c8b163ff5609c5710c0df63"
+    }
+  ],
+  "distinct_primary_rows": 10,
+  "scientific_disposition": "NO_CONCLUSION",
+  "prospective_cells_added": 0,
+  "source_http_and_origin_bytes_verified": false,
+  "disposition": "10 first-page lists, 90 visible release rows, one common first-listed tag across all ten repositories. Earliest qualifying release and schedule eligibility not established; zero prospective cells added."
+}

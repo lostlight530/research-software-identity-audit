@@ -17,3 +17,5 @@ This directory records execution/custody failures that cannot be represented as 
 | [2026-11-26 Pacific attempt 01](2026-11-26-pst-01/README.md) | BLOCKED_CAPTURE_ORCHESTRATION_LIMIT | Unknown; zero reachable endpoint ledgers at review, not zero attempts |
 
 The [November 24 legacy custody gap](../cycles/cycle-2026-11-24-pst-01/custody-gap.json) remains at its existing path, with its historical validation rules unchanged. The [independent November 26 cycle 02](../cycles/cycle-2026-11-26-pst-02/README.md) does not replace either gap. No existing history is relocated by this procedure.
+
+**December 13 Pacific:** [attempt 01](2026-12-13-pst-01/README.md) preserves a declared/staging Cycle identity mismatch and 22 distinct locator IDs in overlapping projections, not a validated Cycle or canonical attempt count.

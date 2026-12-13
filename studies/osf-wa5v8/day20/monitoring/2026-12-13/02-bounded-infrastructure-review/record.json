@@ -1,0 +1,41 @@
+{
+  "record_class": "BOUNDED_INFRASTRUCTURE_DIAGNOSTIC",
+  "reporting_day": "2026-12-13",
+  "reporting_timezone": "America/Los_Angeles",
+  "task_day": "DAY_20",
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day20/monitoring/2026-12-13/02-bounded-infrastructure-review/precollection-declaration.json",
+      "git_blob_sha": "3f49aeee6c101b802d6b75817a755ad976e4f9a6"
+    },
+    {
+      "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-01.jsonl",
+      "git_blob_sha": "08f0bc04c4873d3d1c3c0b9bbae71c17608e31f0"
+    },
+    {
+      "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-02.jsonl",
+      "git_blob_sha": "c436df39017e3a27cd93079ed77b1334f79cdd54"
+    },
+    {
+      "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-03.jsonl",
+      "git_blob_sha": "b3efb0b0ede8321ad43b6a8d504e608f1e55a097"
+    },
+    {
+      "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-04.jsonl",
+      "git_blob_sha": "2ac7e4de9e3ac55d5efaf114b4cc02c6968a0a92"
+    },
+    {
+      "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-05.jsonl",
+      "git_blob_sha": "d4c0a19cb755bc95dc22c7f5b04aab34cce00e5d"
+    },
+    {
+      "path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-06.jsonl",
+      "git_blob_sha": "f465b5d789055c41f41ba029897b92fca832e6ef"
+    }
+  ],
+  "distinct_primary_rows": 45,
+  "scientific_disposition": "NO_CONCLUSION",
+  "prospective_cells_added": 0,
+  "source_http_and_origin_bytes_verified": false,
+  "disposition": "45 distinct locator outcome rows: 32 normalized fetches, 13 fetch errors. Fetch success is not verification; origins and provider HTTP statuses were not independently established."
+}

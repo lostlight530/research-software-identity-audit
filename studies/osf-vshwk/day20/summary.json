@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "record_class": "daily_research_package",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_20",
+  "reporting_day": "2026-12-13",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-13T15:00:42.539124+00:00",
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "formal_prospective_cycle",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  },
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "CAPTURE_GAP_NOT_VALIDATED_CYCLE",
+    "work_scope": "Recovery of an incomplete manifest-v1 capture under a mismatched Cycle identifier.",
+    "results": "34 retained projection rows cover 22 distinct locator IDs, with overlapping channels. No validated Cycle, canonical primary-attempt count or execution claim was added.",
+    "comparison": {
+      "interpretation": "The separate Day 19 Cycle is unchanged; cumulative validated ledger remains 25 Cycles / 550 known primary rows.",
+      "source_records": [
+        {
+          "path": "studies/osf-vshwk/day19/summary.json",
+          "git_blob_sha": "c27cfe1a7b1e72e221495af04ea6b351c37c4194"
+        }
+      ]
+    },
+    "limitations": "The original declaration and staged Cycle IDs differ. Unknown clocks, relationships, execution and status remain unknown.",
+    "acquisition": {
+      "original_review_count": 0,
+      "new_acquisition_by_alignment": false,
+      "window_note": "Per-request provider clocks are not available; retained collector windows are not provider timestamps.",
+      "actual_acquisition_window_utc": null,
+      "actual_acquisition_window_shanghai": null
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/custody-gap.json",
+        "git_blob_sha": "6a1a87cf136f38f737f07569c4dbc7e0ef2f42b0"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/governance/day20-execution-reconciliation-2026-12-13.json",
+        "git_blob_sha": "930b7c074e4cad8e49687a11a96f45891b7ebb0d"
+      },
+      {
+        "path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/README.md",
+        "git_blob_sha": "7a469cb54e55deddca391bfb2157f2a8ad86b63e"
+      },
+      {
+        "path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/custody-gap.json",
+        "git_blob_sha": "6a1a87cf136f38f737f07569c4dbc7e0ef2f42b0"
+      },
+      {
+        "path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/evidence/README.md",
+        "git_blob_sha": "b7d84030e795fede49709f5838ede8b977e666bf"
+      },
+      {
+        "path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/evidence/batch-01.jsonl",
+        "git_blob_sha": "714532b9ce6b7f0677fc54e3d8cfe3e4b97841b0"
+      },
+      {
+        "path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/evidence/batch-02-aggregate.jsonl",
+        "git_blob_sha": "a809c36d256f01d0629cb5495615c26e81dff457"
+      },
+      {
+        "path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/evidence/batch-02.jsonl",
+        "git_blob_sha": "709b50adb0cffc69ed0cc0c34c417fb5d6950775"
+      },
+      {
+        "path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/evidence/batch-03.jsonl",
+        "git_blob_sha": "934d0817655eb7af74edc934a62d5d177b255b62"
+      },
+      {
+        "path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/precollection-intent.json",
+        "git_blob_sha": "892c7d6400b5f157a0a4f36a2e18cffea0ba96e5"
+      }
+    ],
+    "original_presentation": [],
+    "aligned_at_utc": null,
+    "source_commit": "cbbc91312deb1a2459598280f3d44dd68b021dfb"
+  },
+  "independent_cycles": [],
+  "primary_endpoint_attempts": null
+}

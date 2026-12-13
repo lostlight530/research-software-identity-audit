@@ -1,0 +1,101 @@
+{
+  "record_class": "DAY_20_PACKAGE_RECOVERY",
+  "original_source_head": "cbbc91312deb1a2459598280f3d44dd68b021dfb",
+  "reporting_day": "2026-12-13",
+  "pacific_day": 20,
+  "derived_at_utc": "2026-12-13T15:00:42.539124+00:00",
+  "source_records": [
+    "studies/osf-wa5v8/day20/README.md",
+    "studies/osf-vshwk/day20/README.md",
+    "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/README.md"
+  ],
+  "scientific_status": "PARTIAL_NO_CONCLUSION",
+  "engineering_status": "RECONCILED_CANDIDATE",
+  "new_acquisition": false,
+  "original_checkpoint_identities": [
+    {
+      "original_path": "studies/day20/2026-12-13-partial-execution-summary.json",
+      "original_commit": "cbbc91312deb1a2459598280f3d44dd68b021dfb",
+      "original_git_blob": "8f0dec226735f9d2ea941376e851fc328103cb95"
+    },
+    {
+      "original_path": "studies/osf-wa5v8/day20/evidence/2026-12-13/01-bounded-eligibility-review/batch-01.jsonl",
+      "original_commit": "875e3bcb5323ac5225619339c48baa584b86f708",
+      "original_git_blob": "1320b764039e5580350ed0ef485b3de75e6e622e",
+      "projection_path": "studies/osf-wa5v8/day20/evidence/2026-12-13/01-bounded-eligibility-review/batch-01.jsonl"
+    },
+    {
+      "original_path": "studies/osf-wa5v8/day20/evidence/2026-12-13/01-bounded-eligibility-review/batch-02.jsonl",
+      "original_commit": "59a0abbeef1b97fc17a32be1fdb6d893846598f6",
+      "original_git_blob": "287ca5170064c7f161bed2834468f580823976f7",
+      "projection_path": "studies/osf-wa5v8/day20/evidence/2026-12-13/01-bounded-eligibility-review/batch-02.jsonl"
+    },
+    {
+      "original_path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-01.jsonl",
+      "original_commit": "dc0cbef4fa480470fc84c6ef74108f46fed13c87",
+      "original_git_blob": "aa593d834632fb9df28b22a8a64637eab1088f54",
+      "projection_path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-01.jsonl"
+    },
+    {
+      "original_path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-02.jsonl",
+      "original_commit": "b3aa1ba5724a461414b1039ffcc07a93b5b63035",
+      "original_git_blob": "85d398d5a5d9b130e46d4f2e5ea960cd3affb207",
+      "projection_path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-02.jsonl"
+    },
+    {
+      "original_path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-03.jsonl",
+      "original_commit": "acef27c3f3e02acf3e9c433d724cc136eb97f0eb",
+      "original_git_blob": "94b9bcaf4e04bd86627688012fd9819af14d6cfd",
+      "projection_path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-03.jsonl"
+    },
+    {
+      "original_path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-04.jsonl",
+      "original_commit": "54588cba1e6c1230037fdec0d53f7fc7cb8b5bfe",
+      "original_git_blob": "c6f5f3ba7c8d0d04c476b55acd10e37ddace207e",
+      "projection_path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-04.jsonl"
+    },
+    {
+      "original_path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-05.jsonl",
+      "original_commit": "3b3231ac3513bc17ccd25526a5e2ddb3db39e49d",
+      "original_git_blob": "216f6b5ff6bb3351cbc7fb3b34a0032421b8e331",
+      "projection_path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-05.jsonl"
+    },
+    {
+      "original_path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-06.jsonl",
+      "original_commit": "b7c46fe854f042ae92158a15ace5766a9e9c63a9",
+      "original_git_blob": "64fbb6bffcd5da63754262a6928969244b7e380a",
+      "projection_path": "studies/osf-wa5v8/day20/evidence/2026-12-13/02-bounded-infrastructure-review/batch-06.jsonl"
+    },
+    {
+      "original_path": "studies/osf-vshwk/cycles/cycle-2026-12-13-pst-01/evidence/batch-01.jsonl",
+      "original_commit": "358a8b740f47feea4de8984d07c3e65dd1388f6f",
+      "original_git_blob": "cbbcebe71a0b6e47e0f7476b1f364784547f6e70",
+      "projection_path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/evidence/batch-01.jsonl"
+    },
+    {
+      "original_path": "studies/osf-vshwk/cycles/cycle-2026-12-13-pst-01/evidence/batch-02-aggregate.jsonl",
+      "original_commit": "3e5ae230e8add39652251b35c0316a453abbc9e0",
+      "original_git_blob": "d367d0fcdb40790a50583d044001ee3d80a8ded0",
+      "projection_path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/evidence/batch-02-aggregate.jsonl"
+    },
+    {
+      "original_path": "studies/osf-vshwk/cycles/cycle-2026-12-13-pst-01/evidence/batch-02.jsonl",
+      "original_commit": "8dd149328d7cd1f3d4f8415cd493622b41c17598",
+      "original_git_blob": "a3472a27c0d89c813a12b985d896bb2db388b8ce",
+      "projection_path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/evidence/batch-02.jsonl"
+    },
+    {
+      "original_path": "studies/osf-vshwk/cycles/cycle-2026-12-13-pst-01/evidence/batch-03.jsonl",
+      "original_commit": "3df4b5422bdb40dc5166e25ccbeb7e34e3ee33c4",
+      "original_git_blob": "6592de2c281340a678f573503ce8d867507f6439",
+      "projection_path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/evidence/batch-03.jsonl"
+    },
+    {
+      "original_path": "studies/osf-vshwk/cycles/cycle-2026-12-13-pst-01/precollection-intent.json",
+      "original_commit": "4e78cbe45815be89f1127b2adfa145626eb51d3c",
+      "original_git_blob": "892c7d6400b5f157a0a4f36a2e18cffea0ba96e5",
+      "projection_path": "studies/osf-vshwk/capture-gaps/2026-12-13-pst-01/precollection-intent.json"
+    }
+  ],
+  "limitations": "Public current projections omit unnecessary source payloads and incidental personal data. Original PR history is not rewritten; it must not become main ancestry. Original connector output is not provider raw bytes. The final published tree must be checked before merge."
+}
