@@ -1,0 +1,50 @@
+{
+  "record_class": "DAY_20_PARTIAL_EXECUTION_SUMMARY",
+  "reporting_day": "2026-12-13",
+  "pacific_day": 20,
+  "branch": "research/day20-2026-12-13-capture",
+  "base_main": "3f434ee74e50e6f27935852773ab5278a22f911c",
+  "latest_branch_head": "b7c46fe854f042ae92158a15ace5766a9e9c63a9",
+  "osf_authority": {
+    "study1": "5b329 latest approved Schema Response 6afdcc3a7fb0a89b0e3dd7e4; four responses in live list; approved transition verified",
+    "study2": "vshwk latest approved Schema Response 6afdcc7108de91a0f0cefd6c; two responses in live list; approved transition verified"
+  },
+  "study1": {
+    "release_diagnostic": "10/10 fixed RS01-RS10 first-page releases endpoint attempts completed and checkpointed in two durable batches",
+    "finding": "All ten first visible release entries are the same v2026.12-10-d10-as-of-evidence-checkpoint tag, published 2026-12-10. This is a candidate diagnostic only; no numeric schedule offsets/timepoint list exists in the approved structured response or schedule README, so no prospective timepoint or 60-cell inclusion is asserted.",
+    "prospective_inclusion": "NOT_ESTABLISHED",
+    "formal_infrastructure_review": "PARTIAL; locators 1-45 declared; attempts checkpointed in six batches; each batch read back; several retrieval errors; source clocks/HTTP status/raw bytes unavailable via connectors"
+  },
+  "study2": {
+    "manifest_version": 1,
+    "expected_endpoints": 22,
+    "attempt_accounting": "PARTIAL: all 22 endpoints have an attempt record across three checkpoints, but some connector GitHub-host restrictions were followed by single-URL web fetch; no raw bytes or origin HTTP status; failures retained",
+    "retrieval": "L1 A/B heads and workflow definitions fetched; L2 A/B workflow pages and Project 490 fetched; DataCite and DOI resolution fetched for both; SWH A fetched, B empty; Actions run listings fetched for both; shared ORCID fetched; Zenodo search errors; OpenAIRE 405; OpenAlex unavailable",
+    "cycle_disposition": "PARTIAL; no completed full-scope evidence verification"
+  },
+  "custody": {
+    "study1_release_batches": 2,
+    "study1_infrastructure_batches": 6,
+    "study2_batches": 3,
+    "all_batch_files_read_back": true,
+    "connector_normalized_not_raw": true
+  },
+  "engineering": {
+    "source_repositories_read_only": true,
+    "control_main_unchanged": true,
+    "branch_head": "b7c46fe854f042ae92158a15ace5766a9e9c63a9",
+    "pr_created": false,
+    "merge_performed": false,
+    "ci_validation": "NOT_RUN",
+    "post_merge_verification": "NOT_APPLICABLE"
+  },
+  "limitations": [
+    "No actual source HTTP status or source clock surfaced by the connector/web fetch representation; not substituted with collector timestamps.",
+    "No body SHA-256 asserted because raw provider response bytes were unavailable.",
+    "Study 1 schedule has no numerical offsets; prospective eligibility remains unresolved.",
+    "Study 1 45-locator review has errors and is not complete evidence verification.",
+    "Study 2 22 endpoint records include explicit failures and normalized representations; relationship adjudication and final cycle summary remain outstanding.",
+    "Historical debt audit, canonical daily workspace/index/cumulative ledger synchronization, validators, maintenance preflight, PR CI and merge are not completed."
+  ],
+  "status": "PARTIAL_BLOCKED_FROM_MERGE"
+}
