@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "record_class": "separate_supplementary_execution_review",
+  "task_day": "DAY_21",
+  "reporting_day": "2026-12-14",
+  "declared_at_utc": "2026-12-14T12:08:27.450Z",
+  "related_cycle": "cycle-2026-12-14-pst-01",
+  "reason": "Independent supplementary corroboration of Day 21 unresolved execution evidence; no alteration to primary manifest, no new cycle.",
+  "scope": {
+    "repositories": [
+      "welcome-to-github",
+      "zero-entropy-lab"
+    ],
+    "exact_path": ".github/workflows/nexus-life-cycle.yml",
+    "repository_wide_lists": "first page per_page=20; exact workflow path match",
+    "known_run": {
+      "repo": "zero-entropy-lab",
+      "run_id": 49091995897
+    },
+    "followup": "Latest exact-path focal run from each list and known B run, deduplicated by repo/run ID; native run metadata, jobs and artifact metadata only."
+  },
+  "transport": "GitHub connector selected fields; no origin bytes, no binary artifacts or remote execution.",
+  "checkpoint_plan": "Commit/read back list receipt before run followup; commit/read back run receipts before interpretation.",
+  "authority": "6afdcc7108de91a0f0cefd6c; live list/detail unavailable in this invocation",
+  "source_repositories_read_only": true,
+  "primary_endpoint_accounting_changed": false
+}
