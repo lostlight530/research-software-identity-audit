@@ -1,0 +1,36 @@
+{
+  "study": "OSF_5B329",
+  "reporting_day": "2026-12-14",
+  "reporting_timezone": "America/Los_Angeles",
+  "task_day": "DAY_21",
+  "scientific_disposition": "NO_CONCLUSION",
+  "prospective_cells_added": 0,
+  "source_http_and_origin_bytes_verified": false,
+  "record_class": "BOUNDED_RELEASE_CANDIDATE_DIAGNOSTIC",
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day21/monitoring/2026-12-14/01-bounded-eligibility-review/precollection-declaration.json",
+      "git_blob_sha": "36fa50c1003dcefa441be6362628645a2e30da72"
+    },
+    {
+      "path": "studies/osf-wa5v8/day21/evidence/2026-12-14/01-bounded-eligibility-review/batch-01.jsonl",
+      "git_blob_sha": "b78d31d7d5e75d196f4af4dc686499e7d0ca0f94"
+    },
+    {
+      "path": "studies/osf-wa5v8/day21/evidence/2026-12-14/01-bounded-eligibility-review/batch-02.jsonl",
+      "git_blob_sha": "ef4341f300230013284cf2d7b2685f35f639d843"
+    }
+  ],
+  "actual_acquisition_window_utc": [
+    "2026-12-14T09:23:46.056Z",
+    "2026-12-14T09:23:51.803Z"
+  ],
+  "distinct_primary_rows": 10,
+  "successful_lists": 10,
+  "visible_release_rows": 90,
+  "first_listed_tags": [
+    "v2026.12-10-d10-as-of-evidence-checkpoint"
+  ],
+  "disposition": "10/10 first-page lists, 90 returned release rows, 1 distinct first-listed tag(s); zero new prospective cells. Earliest eligible Release is not adjudicated; no applicable offset Schedule is declared.",
+  "declared_intent_commit": "e6944d6664192a8a3fbe1657944e3c61bdefbf2c"
+}

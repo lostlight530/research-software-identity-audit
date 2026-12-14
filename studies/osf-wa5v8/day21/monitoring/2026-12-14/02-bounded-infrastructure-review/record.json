@@ -1,0 +1,84 @@
+{
+  "study": "OSF_5B329",
+  "reporting_day": "2026-12-14",
+  "reporting_timezone": "America/Los_Angeles",
+  "task_day": "DAY_21",
+  "scientific_disposition": "NO_CONCLUSION",
+  "prospective_cells_added": 0,
+  "source_http_and_origin_bytes_verified": false,
+  "record_class": "BOUNDED_INFRASTRUCTURE_DIAGNOSTIC",
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day21/monitoring/2026-12-14/02-bounded-infrastructure-review/precollection-declaration.json",
+      "git_blob_sha": "ab40b800ae14aa1b0b93bdd57bb22ce7fdc6f1be"
+    },
+    {
+      "path": "studies/osf-wa5v8/day21/evidence/2026-12-14/02-bounded-infrastructure-review/batch-01.jsonl",
+      "git_blob_sha": "eb9f6860f74a9bfb07bd9311e6fa6d94b72e47f6"
+    },
+    {
+      "path": "studies/osf-wa5v8/day21/evidence/2026-12-14/02-bounded-infrastructure-review/batch-02.jsonl",
+      "git_blob_sha": "ef96546136cc361c2aae8b16e0ad6f194fe24bdf"
+    },
+    {
+      "path": "studies/osf-wa5v8/day21/evidence/2026-12-14/02-bounded-infrastructure-review/batch-03.jsonl",
+      "git_blob_sha": "8af2dd7b255be00078e2daedf1f2ebc964dd61b6"
+    },
+    {
+      "path": "studies/osf-wa5v8/day21/evidence/2026-12-14/02-bounded-infrastructure-review/batch-04.jsonl",
+      "git_blob_sha": "f23b333b53b163e6cb5e28c3a0206dca21cda5df"
+    },
+    {
+      "path": "studies/osf-wa5v8/day21/evidence/2026-12-14/02-bounded-infrastructure-review/batch-05.jsonl",
+      "git_blob_sha": "731ad11dd33f028c6e5a8107f75e97bf1d033a14"
+    },
+    {
+      "path": "studies/osf-wa5v8/day21/evidence/2026-12-14/02-bounded-infrastructure-review/batch-06.jsonl",
+      "git_blob_sha": "7895cab5266e3e745e4871a525f27f8688b1a8b8"
+    }
+  ],
+  "actual_acquisition_window_utc": [
+    "2026-12-14T09:25:02.674Z",
+    "2026-12-14T09:26:33.794Z"
+  ],
+  "distinct_primary_rows": 45,
+  "distinct_exact_urls": 42,
+  "transport_outcomes": {
+    "RESPONSE_RETURNED": 32,
+    "COLLECTOR_LIMIT": 4,
+    "HTTP_RESPONSE_ERROR": 7,
+    "REDIRECT_NOT_FOLLOWED": 2
+  },
+  "disposition": "45 scoped attempts (42 exact URLs): RESPONSE_RETURNED 32, COLLECTOR_LIMIT 4, HTTP_RESPONSE_ERROR 7, REDIRECT_NOT_FOLLOWED 2. Outcome counts are transport/readability accounting, not verified records or a census.",
+  "declared_intent_commit": "e6944d6664192a8a3fbe1657944e3c61bdefbf2c",
+  "core_supplementary_interactions": {
+    "core": 7,
+    "supplementary": 34,
+    "institutional": 4
+  },
+  "scope_results": [
+    [
+      "CORE_REPRESENTATIVE",
+      {
+        "RESPONSE_RETURNED": 5,
+        "COLLECTOR_LIMIT": 1,
+        "HTTP_RESPONSE_ERROR": 1
+      }
+    ],
+    [
+      "SUPPLEMENTARY",
+      {
+        "RESPONSE_RETURNED": 23,
+        "COLLECTOR_LIMIT": 3,
+        "HTTP_RESPONSE_ERROR": 6,
+        "REDIRECT_NOT_FOLLOWED": 2
+      }
+    ],
+    [
+      "INSTITUTIONAL",
+      {
+        "RESPONSE_RETURNED": 4
+      }
+    ]
+  ]
+}
