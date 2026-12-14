@@ -92,6 +92,7 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 18 | 2026-12-11 | [Report](day18/README.md) · [Summary](day18/summary.json) | One independently declared Cycle; 22 primary attempts, unresolved results |
 | 19 | 2026-12-12 | [Report](day19/README.md) · [Summary](day19/summary.json) | One independently declared [Cycle](cycles/cycle-2026-12-12-pst-01/README.md); 22 primary attempts, unresolved results and checkpoint deviation |
 | 20 | 2026-12-13 | [Report](day20/README.md) · [Summary](day20/summary.json) | [Capture gap](capture-gaps/2026-12-13-pst-01/README.md), not a validated Cycle |
+| 21 | 2026-12-14 | [Report](day21/README.md) · [Summary](day21/summary.json) | 22 manifest attempts; conditions and relationship conclusions unresolved |
 
 The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
 
@@ -196,3 +197,5 @@ Manifest v1 stays immutable. Any transport change for L3/L6 (e.g. a collector th
 [Day 19 report](day19/README.md) · [Cycle 01](cycles/cycle-2026-12-12-pst-01/README.md) · [cumulative ledger](cycles/README.md#day-19--2026-12-12-pacific-full-scope-review): 22/22 declared endpoints attempted; 5 partial / 17 errors; 1 direct project-level relationship / 21 unresolved. Cumulative 25 retained Cycles / 550 known primary rows; unknown historical attempts remain excluded, not zero. Different transport does not establish a provider-side transition. No execution proof or source-byte equivalence verified. The three source batches first appear together; separate intermediate checkpoint readbacks remain unevidenced. The retained [evidence index correction](cycles/cycle-2026-12-12-pst-01/README.md#evidence-index-correction--2026-12-12) changes derived references only, not acquisition or classifications.
 
 **Day 20 — 2026-12-13 Pacific:** [Report](day20/README.md) · [Summary](day20/summary.json) · [Capture gap](capture-gaps/2026-12-13-pst-01/README.md). No validated Cycle or cumulative increment.
+
+**Day 21 — 2026-12-14 Pacific:** [Report](day21/README.md) · [Summary](day21/summary.json). 22 manifest attempts; conditions and relationship conclusions unresolved.
