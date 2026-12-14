@@ -1,0 +1,69 @@
+{
+  "study": "OSF_5B329",
+  "reporting_day": "2026-12-14",
+  "reporting_timezone": "America/Los_Angeles",
+  "task_day": "DAY_21",
+  "record_class": "BOUNDED_RELEASE_CANDIDATE_DIAGNOSTIC",
+  "scientific_disposition": "NO_CONCLUSION",
+  "prospective_cells_added": 0,
+  "source_http_and_origin_bytes_verified": false,
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day21/monitoring/2026-12-14/03-bounded-eligibility-review/precollection-declaration.json",
+      "git_blob_sha": "0c329b0feecbc1c0e15c8bfd1d21d00e5888b3d0",
+      "commit": "afb07da69f3f4948f8348392ecb06c8a452c3d17"
+    },
+    {
+      "path": "studies/osf-wa5v8/day21/evidence/2026-12-14/03-bounded-eligibility-review/batch-01.jsonl",
+      "git_blob_sha": "40c8d17c1644de958d938ef64f54c53f69700b50",
+      "commit": "2059e82f9dd8f096ce538de85e11f06d41273eb5"
+    },
+    {
+      "path": "studies/osf-wa5v8/day21/evidence/2026-12-14/03-bounded-eligibility-review/batch-02.jsonl",
+      "git_blob_sha": "c87eb00e59f0cf037c13635b2f87896f3681b856",
+      "commit": "a486ac7188d08c17bb58fc705fc7cb4a8e42599c"
+    }
+  ],
+  "actual_acquisition_window_utc": [
+    "2026-12-14T12:08:43.650Z",
+    "2026-12-14T12:08:59.946Z"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-14T20:08:43.650+08:00",
+    "2026-12-14T20:08:59.946+08:00"
+  ],
+  "declared_intent_commit": "afb07da69f3f4948f8348392ecb06c8a452c3d17",
+  "distinct_primary_rows": 10,
+  "successful_lists": 10,
+  "visible_release_rows": 90,
+  "unique_release_ids": 90,
+  "per_page": 100,
+  "first_listed_tags": [
+    "v2026.12-10-d10-as-of-evidence-checkpoint"
+  ],
+  "comparison": {
+    "prior_record": {
+      "path": "studies/osf-wa5v8/day21/monitoring/2026-12-14/01-bounded-eligibility-review/record.json",
+      "git_blob_sha": "00fd708e15702355cddcc3dfa5195fabeea0f737"
+    },
+    "ordered_selected_fields_equal_objects": 10,
+    "prior_per_page": 10,
+    "new_per_page": 100,
+    "additional_visible_rows": 0
+  },
+  "conservative_date_candidate_screen": {
+    "rule": "Published >= 2026-10-06T00:00:00Z (conservative next UTC date after October 5 registration), neither draft nor prerelease; date screening is not eligibility adjudication",
+    "count": 60,
+    "earliest_visible": {
+      "id": 412628982,
+      "tag_name": "v2026.10-fourteen-day-evidence-checkpoint",
+      "published_at": "2026-10-14T11:14:44Z",
+      "draft": false,
+      "prerelease": false,
+      "target_commitish": "main",
+      "html_url": "https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.10-fourteen-day-evidence-checkpoint",
+      "object_id": "RS01"
+    }
+  },
+  "disposition": "10/10 wider first pages, 90 distinct release IDs, all ten ordered selected-field lists equal earlier Day 21 first pages. No new visible release row; pagination headers and provider origin bytes unavailable; no first eligible Release decision or applicable Schedule."
+}

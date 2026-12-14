@@ -199,3 +199,5 @@ Manifest v1 stays immutable. Any transport change for L3/L6 (e.g. a collector th
 **Day 20 — 2026-12-13 Pacific:** [Report](day20/README.md) · [Summary](day20/summary.json) · [Capture gap](capture-gaps/2026-12-13-pst-01/README.md). No validated Cycle or cumulative increment.
 
 **Day 21 — 2026-12-14 Pacific:** [Report](day21/README.md) · [Summary](day21/summary.json). 22 manifest attempts; conditions and relationship conclusions unresolved.
+
+**Day 21 separate supplementary execution:** [daily report](day21/README.md) and [run receipts](day21/supplementary-run-jobs-artifacts-01.jsonl) retain three exact native Run identities, six successful Jobs and three artifact metadata records. Two same-day runs began after Cycle 01; no v9 linkage or binary artifact acceptance. [Cumulative ledger](cycles/README.md) independently replays 26 canonical Cycles / 572 known rows; no primary increment. [Prior presentation](https://github.com/lostlight530/research-software-identity-audit/blob/c33b55f0fbd8075de1c3965528b02d793b10ae8f/studies/osf-vshwk/README.md) (blob `eed3c9dd9de1098d6e0c1ef55d9071b78184cd96`).
