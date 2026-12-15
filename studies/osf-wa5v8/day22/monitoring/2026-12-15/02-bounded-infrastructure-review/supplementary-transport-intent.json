@@ -1,0 +1,64 @@
+{
+  "record_class": "SUPPLEMENTARY_TRANSPORT_READBACK_DECLARATION",
+  "task_day": "DAY_22",
+  "parent_intent_commit": "f83a04c674f5c1474d227c16799004b5c9f89e8d",
+  "declared_at_utc": "2026-12-15T14:30:44.048Z",
+  "reason": "All six non-GitHub core locator requests in the original patrol returned web extractor errors. A separate bounded alternate extractor read may recover rendered exact source projections without overwriting the original transport outcomes.",
+  "locators": [
+    {
+      "id": 2,
+      "kind": "CORE_REPRESENTATIVE",
+      "surface": "Zenodo",
+      "surface_row": null,
+      "object_id": "RS01",
+      "url": "https://zenodo.org/api/records/24683532",
+      "predeclared": true
+    },
+    {
+      "id": 3,
+      "kind": "CORE_REPRESENTATIVE",
+      "surface": "DataCite",
+      "surface_row": null,
+      "object_id": "RS01",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.24683532",
+      "predeclared": true
+    },
+    {
+      "id": 4,
+      "kind": "CORE_REPRESENTATIVE",
+      "surface": "OpenAIRE",
+      "surface_row": null,
+      "object_id": "RS01",
+      "url": "https://api.openaire.eu/search/software?doi=10.5281%2Fzenodo.24683532&format=json",
+      "predeclared": true
+    },
+    {
+      "id": 5,
+      "kind": "CORE_REPRESENTATIVE",
+      "surface": "OpenAlex",
+      "surface_row": null,
+      "object_id": "RS01",
+      "url": "https://api.openalex.org/works/https://doi.org/10.5281/zenodo.24683532",
+      "predeclared": true
+    },
+    {
+      "id": 6,
+      "kind": "CORE_REPRESENTATIVE",
+      "surface": "Software Heritage",
+      "surface_row": null,
+      "object_id": "RS01",
+      "url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/lostlight530/welcome-to-github/visit/latest/",
+      "predeclared": true
+    },
+    {
+      "id": 7,
+      "kind": "CORE_REPRESENTATIVE",
+      "surface": "ORCID",
+      "surface_row": null,
+      "object_id": null,
+      "url": "https://pub.orcid.org/v3.0/0009-0001-3617-0832/works",
+      "predeclared": true
+    }
+  ],
+  "transport": "Parallel exact-URL extract in one bounded batch; no query expansion, retry or target substitution. Return readable metadata excerpts only; record exact requested and returned locators, freshness, extractor HTTP status if reported, and no origin bytes. No Study 1 or Study 2 count change; no addition to the primary 45 denominator."
+}
