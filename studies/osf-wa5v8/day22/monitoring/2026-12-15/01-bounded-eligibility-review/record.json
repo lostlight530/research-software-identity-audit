@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "study": "OSF_5B329",
+  "record_class": "BOUNDED_RELEASE_CANDIDATE_DIAGNOSTIC",
+  "task_day": "DAY_22",
+  "reporting_day": "2026-12-15",
+  "reporting_timezone": "America/Los_Angeles",
+  "authority": {
+    "retained_approved_schema_response": "6afdcc3a7fb0a89b0e3dd7e4",
+    "live_revision_history_status": "Direct OSF browser readback during separate same-day preflight: 4 public items, next null, latest approved response matches. Browser-rendered JSON; no origin bytes retained.",
+    "source_url": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+    "numeric_offsets_declared": false
+  },
+  "base_main": "bc51a2ce96487afc11df7324450be4df73085e44",
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day22/monitoring/2026-12-15/01-bounded-eligibility-review/precollection-declaration.json",
+      "git_blob_sha": "832ee9cfe504b52b1b40eed8d6eebbeb7054ad62",
+      "commit": "4fb774ef83c8a0f35f2a3293b15e81643f3c39a9"
+    },
+    {
+      "path": "studies/osf-wa5v8/day22/evidence/2026-12-15/01-bounded-eligibility-review/batch-01.jsonl",
+      "git_blob_sha": "acc888dd6f90ec800322ddc623076338bbcf8992",
+      "commit": "3f442cc20e2bcfc6174a95aa25f4ca5acd3c825a"
+    },
+    {
+      "path": "studies/osf-wa5v8/day22/evidence/2026-12-15/01-bounded-eligibility-review/batch-02.jsonl",
+      "git_blob_sha": "6a0cdd65a075538c948e04731fcf7a326e240cca",
+      "commit": "8bc853824ee01ffb89eb2595d8c8807e92452126"
+    }
+  ],
+  "checkpoint_readback_utc": [
+    "2026-12-15T11:54:04.550Z",
+    "2026-12-15T11:54:14.258Z",
+    "2026-12-15T11:54:16.625Z"
+  ],
+  "comparison": {
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day21/evidence/2026-12-14/03-bounded-eligibility-review/batch-01.jsonl",
+        "git_blob_sha": "40c8d17c1644de958d938ef64f54c53f69700b50",
+        "commit": "bc51a2ce96487afc11df7324450be4df73085e44"
+      },
+      {
+        "path": "studies/osf-wa5v8/day21/evidence/2026-12-14/03-bounded-eligibility-review/batch-02.jsonl",
+        "git_blob_sha": "c87eb00e59f0cf037c13635b2f87896f3681b856",
+        "commit": "bc51a2ce96487afc11df7324450be4df73085e44"
+      }
+    ],
+    "ordered_selected_field_matches": 10,
+    "additional_visible_release_ids": 0
+  },
+  "actual_acquisition_window_utc": [
+    "2026-12-15T11:54:12.131Z",
+    "2026-12-15T11:54:14.893Z"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-15T19:54:12.131+08:00",
+    "2026-12-15T19:54:14.893+08:00"
+  ],
+  "successful_lists": 10,
+  "release_rows": 90,
+  "distinct_release_ids": 90,
+  "conservative_date_candidates": 60,
+  "first_listed_tags": [
+    "v2026.12-10-d10-as-of-evidence-checkpoint"
+  ],
+  "prospective_cells_added": 0,
+  "first_eligible_release": "UNRESOLVED",
+  "applicable_schedule": "NOT_DECLARED",
+  "wider_infrastructure_patrol": "NOT_EXECUTED",
+  "scientific_disposition": "NO_CONCLUSION"
+}
