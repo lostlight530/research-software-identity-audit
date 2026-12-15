@@ -1,0 +1,18 @@
+{
+  "record_class": "SUPPLEMENTARY_NATIVE_EXECUTION_READBACK_INTENT",
+  "cycle_id": "cycle-2026-12-15-pst-01",
+  "parent_intent_commit": "ce04b9a80f6b8c12cf477e0964f60bfbf697169b",
+  "declared_at_utc": "2026-12-15T14:33:14.301Z",
+  "reason": "The two exact manifest Actions workflow-list calls returned connector errors. Inspect the latest repository-level first page for literal path .github/workflows/nexus-life-cycle.yml; if found read exact selected run's job/artifact metadata. This is supplementary only: the primary results remain errors.",
+  "targets": [
+    {
+      "repo": "lostlight530/welcome-to-github",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/actions/runs?per_page=30&page=1"
+    },
+    {
+      "repo": "lostlight530/zero-entropy-lab",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/actions/runs?per_page=30&page=1"
+    }
+  ],
+  "selection": "Select the latest created run with exact workflow path, no retries or further page; retain source head/run attempt and version correlation separately. Only metadata, no invocation or artifact download."
+}

@@ -4,20 +4,20 @@ Formal research observation start: Pacific Day 0 (2026-11-23)
 
 ## Research status and scope
 
-One bounded GitHub release-list diagnostic, two separately retained batches across fixed RS01–RS10. CONTROL is not RS11.
+The earlier GitHub release-list diagnostic covers fixed RS01–RS10. A later, separately declared administrative infrastructure patrol uses 7 core representatives, 34 supplementary surfaces and 4 institutional interactions; it is not a study sample or a census.
 
 ## Results and comparison
 
-10/10 first pages returned 90 distinct IDs. All ten ordered selected-field projections matched Day 21 review 03 exactly. Sixty conservative date candidates; zero new prospective cells. Same objects, GitHub connector, per_page=100 and page=1. All 90 ordered selected-field rows match the prior same-scope projection. No result about Releases outside these views.
+Study 1: ten first pages and 90 distinct IDs, identical ordered projections to Day 21; 60 conservative date candidates and zero prospective additions. Separate patrol: 45 primary scoped attempts over 42 URLs, 14 readable connector/extractor representations and 31 extractor errors. Six separate alternate core reads returned exact-locator representations. All four comparable institutional state/updated-at fields match.
 
 ## Evidence and provenance
 
 [Machine summary](summary.json) · [Evidence index](evidence/README.md)
 
-Acquisition UTC: `2026-12-15T11:54:12.131Z` to `2026-12-15T11:54:14.893Z`. The declaration and each batch were separately committed and read back before the next collection. The OSF revision list showed four public rows and no next page; the latest approved response was `6afdcc3a7fb0a89b0e3dd7e4`.
+[Earlier diagnostic](monitoring/2026-12-15/01-bounded-eligibility-review/README.md) and [later infrastructure patrol](monitoring/2026-12-15/02-bounded-infrastructure-review/README.md) have distinct source records. Patrol UTC: `2026-12-15T14:30:11.768Z` to `2026-12-15T14:30:28.137Z`. Both declarations and their source batches have separate verified checkpoints. [Earlier presentation](https://github.com/lostlight530/research-software-identity-audit/blob/4b8e2490bc4919adff3aab42563b1ae5633de8a6/studies/osf-wa5v8/day22/README.md).
 
 ## Limitations and disposition
 
-First eligible Release unresolved, no applicable predeclared Schedule. No origin bytes or pagination headers, no release-history census, no broader platform patrol and no scientific conclusion.
+No adjudicated first eligible Release, applicable predeclared Schedule or provider-origin body custody. Alternate extractor projections may be older: Zenodo/DataCite exact DOI is visible; the OpenAlex projection cites a different DOI from the requested release. No provider transition, current growth or global absence inferred from these projections.
 
-中文：10 个仓库的首屏投影与前次同口径一致，尚无可纳入原前瞻数据集的新单元
+中文：十对象资格诊断与广域巡检分别留证，前瞻数据未新增；渠道失败不等于来源不存在

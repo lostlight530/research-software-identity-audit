@@ -4,20 +4,20 @@ Formal research observation start: Pacific Day 0 (2026-11-23)
 
 ## Research status and scope
 
-Bounded OSF and WorkflowHub trigger surveillance plus retained-index replay, not a manifest-v1 Cycle.
+Earlier bounded trigger check and retained-index replay, followed by a separately initiated documented full-scope review. The 22 manifest-v1 endpoints, eight project layers and 16 nested lineage-layer bundles retain their own denominators.
 
 ## Results and comparison
 
-Both inspected WorkflowHub lineages still show v9 as latest. Retained ledger replay: 26 Cycles, 572 known rows; 36 complete, 385 partial, 151 errors. No Cycle initiated. The latest retained Day 21 ledger reconciles exactly, including relationship counts: 98 direct, 77 found-unverified, 384 unresolved, 13 not assessed. Unknown historical attempts remain excluded, not zero.
+The earlier gate did not start a Cycle. A later owner-directed full-scope review started after a new declaration. The Cycle produced 16 partial representations and 6 endpoint errors, with 12 records found but unverified linkage and 10 unresolved. Cumulative: 27 Cycles, 594 known primary rows. Two supplementary native runs, four jobs and two artifact metadata rows are outside the primary denominator.
 
 ## Evidence and provenance
 
 [Machine summary](summary.json) · [Evidence index](evidence/README.md)
 
-The OSF revision list showed two public rows and no next page; the latest approved response was `6afdcc7108de91a0f0cefd6c`. The two WorkflowHub version links and the exact 26 retained index references are in the [trigger review](evidence/trigger-review.json).
+[Unchanged earlier gate](evidence/trigger-review.json) · [Later Cycle](../cycles/cycle-2026-12-15-pst-01/README.md). The earlier trigger-review report is also [pinned here](https://github.com/lostlight530/research-software-identity-audit/blob/4b8e2490bc4919adff3aab42563b1ae5633de8a6/studies/osf-vshwk/day22/README.md). The later source declaration and each batch were independently committed and read back.
 
 ## Limitations and disposition
 
-Public browser-rendered signals only. The web extraction path did not retrieve the same OSF list or versioned WorkflowHub pages; the browser did. No fresh 22-endpoint acquisition, exact per-request clocks for the browser preflight, source execution proof or conclusion about unqueried events.
+Both latest public approved OSF responses were checked in the earlier same-day review. The Cycle does not certify raw provider bytes, registered-version execution, artifact bytes, completeness of external services or causation. Original trigger-only and unknown historical attempts remain unchanged.
 
-中文：只完成触发预检及保留账本复算，不新增 Cycle，不将未查范围视为零
+中文：先前触发复核不是新 Cycle；后来独立声明并执行 22 个端点，真实原生执行元数据不代表 v9 关联验收

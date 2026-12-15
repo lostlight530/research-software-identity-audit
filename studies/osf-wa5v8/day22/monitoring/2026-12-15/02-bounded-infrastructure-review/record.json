@@ -1,0 +1,317 @@
+{
+  "schema_version": "1.0",
+  "task_day": "DAY_22",
+  "reporting_day": "2026-12-15",
+  "reporting_timezone": "America/Los_Angeles",
+  "record_class": "BOUNDED_INFRASTRUCTURE_DIAGNOSTIC",
+  "scientific_disposition": "NO_CONCLUSION",
+  "counts_are_not_study_units": true,
+  "actual_acquisition_window_utc": [
+    "2026-12-15T14:30:11.768Z",
+    "2026-12-15T14:30:28.137Z"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-15T22:30:11.768+08:00",
+    "2026-12-15T22:30:28.137+08:00"
+  ],
+  "core_supplementary_interactions": {
+    "core": 7,
+    "supplementary": 34,
+    "institutional": 4
+  },
+  "distinct_primary_rows": 45,
+  "distinct_exact_urls": 42,
+  "transport_outcomes": {
+    "CONNECTOR_REPRESENTATION": 7,
+    "EXTRACTOR_ERROR": 31,
+    "EXTRACTOR_REPRESENTATION": 7
+  },
+  "scope_results": [
+    {
+      "scope": "CORE_REPRESENTATIVE",
+      "n": 7,
+      "outcomes": {
+        "CONNECTOR_REPRESENTATION": 1,
+        "EXTRACTOR_ERROR": 6
+      }
+    },
+    {
+      "scope": "SUPPLEMENTARY_SURFACE",
+      "n": 34,
+      "outcomes": {
+        "EXTRACTOR_REPRESENTATION": 7,
+        "EXTRACTOR_ERROR": 25,
+        "CONNECTOR_REPRESENTATION": 2
+      }
+    },
+    {
+      "scope": "INSTITUTIONAL_INTERACTION",
+      "n": 4,
+      "outcomes": {
+        "CONNECTOR_REPRESENTATION": 4
+      }
+    }
+  ],
+  "context_repo_readbacks": {
+    "CONTROL": {
+      "main": "4b8e2490bc4919adff3aab42563b1ae5633de8a6",
+      "tree": "0207bd096600f17968c2936844fb8d4770e0444d",
+      "open_prs": []
+    },
+    "source_repos": [
+      {
+        "id": "RS01",
+        "repo": "lostlight530/welcome-to-github",
+        "main": "c25030c822bde58ec7ba05883c1535fc6bad21c9",
+        "tree": "27344c0c7cebb5c5b25f55e079e20d9227256be3",
+        "main_error": null,
+        "open_prs": [],
+        "pr_error": null,
+        "start_utc": "2026-12-15T14:29:25.121Z",
+        "end_utc": "2026-12-15T14:29:25.716Z"
+      },
+      {
+        "id": "RS02",
+        "repo": "lostlight530/zero-entropy-lab",
+        "main": "f2060af5dc54366c58af10a4c86143ae47ba898e",
+        "tree": "b8e8ad47a8f6f6804ab21de2458fe3affdd88df7",
+        "main_error": null,
+        "open_prs": [],
+        "pr_error": null,
+        "start_utc": "2026-12-15T14:29:25.123Z",
+        "end_utc": "2026-12-15T14:29:25.905Z"
+      },
+      {
+        "id": "RS03",
+        "repo": "lostlight530/Axiom-0",
+        "main": "af15dac6a8e51ba83b5b7677d21229776ffce226",
+        "tree": "603d3369a9c5c89ef35d387d92faac130b2a04fc",
+        "main_error": null,
+        "open_prs": [],
+        "pr_error": null,
+        "start_utc": "2026-12-15T14:29:25.123Z",
+        "end_utc": "2026-12-15T14:29:25.721Z"
+      },
+      {
+        "id": "RS04",
+        "repo": "lostlight530/reflective-continuum",
+        "main": "d02444dfa99cdbfda0ef615fb516798c7abfb2b7",
+        "tree": "a7f525eb718ceb77566c095c2cf8ce06cbc27d56",
+        "main_error": null,
+        "open_prs": [],
+        "pr_error": null,
+        "start_utc": "2026-12-15T14:29:25.123Z",
+        "end_utc": "2026-12-15T14:29:25.767Z"
+      },
+      {
+        "id": "RS05",
+        "repo": "lostlight530/agent-foundations",
+        "main": "c8d2ac4647783c0439d8b88a5e4aed108d3bef75",
+        "tree": "45d0b00ec4f89207005f46cdbfe986b69d3b9b12",
+        "main_error": null,
+        "open_prs": [],
+        "pr_error": null,
+        "start_utc": "2026-12-15T14:29:25.123Z",
+        "end_utc": "2026-12-15T14:29:25.629Z"
+      },
+      {
+        "id": "RS06",
+        "repo": "lostlight530/auto-doc-engine",
+        "main": "51f96bd64d8b96bfb1a7daa0720d2d014d787dcc",
+        "tree": "1881f4e1f5fe8000d63bd33fd65c7ab6849d7409",
+        "main_error": null,
+        "open_prs": [],
+        "pr_error": null,
+        "start_utc": "2026-12-15T14:29:25.905Z",
+        "end_utc": "2026-12-15T14:29:26.595Z"
+      },
+      {
+        "id": "RS07",
+        "repo": "lostlight530/epistemic-pipeline",
+        "main": "ff499891f4af548e280d8c823a9f5a795487f629",
+        "tree": "f511a019e96cb393d0e63f10da8425f1df5a64e2",
+        "main_error": null,
+        "open_prs": [],
+        "pr_error": null,
+        "start_utc": "2026-12-15T14:29:25.905Z",
+        "end_utc": "2026-12-15T14:29:26.595Z"
+      },
+      {
+        "id": "RS08",
+        "repo": "lostlight530/sci-render-kit",
+        "main": "468f74c04c29818b2ea8b022a42ac71390bfc8ca",
+        "tree": "ecdbeae86332808593cb2594523e0e274bd21909",
+        "main_error": null,
+        "open_prs": [],
+        "pr_error": null,
+        "start_utc": "2026-12-15T14:29:25.905Z",
+        "end_utc": "2026-12-15T14:29:26.476Z"
+      },
+      {
+        "id": "RS09",
+        "repo": "lostlight530/china-agentic-observatory",
+        "main": "32c3041fae50c1728da6053e3c592c102aa2c133",
+        "tree": "7ab6c1dfe60168fc7087a4594f39cc393501dee1",
+        "main_error": null,
+        "open_prs": [],
+        "pr_error": null,
+        "start_utc": "2026-12-15T14:29:25.905Z",
+        "end_utc": "2026-12-15T14:29:26.449Z"
+      },
+      {
+        "id": "RS10",
+        "repo": "lostlight530/agentic-frontier-observatory",
+        "main": "5c19937ca22500fdf7815e3b12bb56ab062bfe94",
+        "tree": "de4521212178ac449ae098fa141dd694e3d8cfcf",
+        "main_error": null,
+        "open_prs": [],
+        "pr_error": null,
+        "start_utc": "2026-12-15T14:29:25.905Z",
+        "end_utc": "2026-12-15T14:29:26.548Z"
+      }
+    ],
+    "boundary": "Engineering preflight only, branch/PR lists bounded first page. Not patrol, formal study or GitHub adoption evidence."
+  },
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day22/monitoring/2026-12-15/02-bounded-infrastructure-review/precollection-declaration.json",
+      "git_blob_sha": "55da91abfebdde3d559392dd19beefe9844297c2",
+      "commit": "f83a04c674f5c1474d227c16799004b5c9f89e8d"
+    },
+    {
+      "path": "studies/osf-wa5v8/day22/evidence/2026-12-15/02-bounded-infrastructure-review/batch-01.jsonl",
+      "git_blob_sha": "b87be10e5012a9fc920fe0500b1e1dc73f7e800c",
+      "commit": "935d575e4756afb6e2f55adfbc326d505100838d"
+    },
+    {
+      "path": "studies/osf-wa5v8/day22/evidence/2026-12-15/02-bounded-infrastructure-review/batch-02.jsonl",
+      "git_blob_sha": "67a0b863b70cd0176f0f709810185bdae27ceb05",
+      "commit": "b8a34603ec2e0e5fdd5985111e27401ff3dfe639"
+    },
+    {
+      "path": "studies/osf-wa5v8/day22/evidence/2026-12-15/02-bounded-infrastructure-review/batch-03.jsonl",
+      "git_blob_sha": "7402e17b04e9446cf070e82419a1ad8749ff6719",
+      "commit": "28d753154a9b6c685fafebbf5103a4b2adb1b2e8"
+    },
+    {
+      "path": "studies/osf-wa5v8/day22/evidence/2026-12-15/02-bounded-infrastructure-review/batch-04.jsonl",
+      "git_blob_sha": "403a8e044eff3f54d8f512bd3f5e2db9a1938667",
+      "commit": "040e5203af066594da293711f04e89ee94972ac1"
+    },
+    {
+      "path": "studies/osf-wa5v8/day22/evidence/2026-12-15/02-bounded-infrastructure-review/batch-05.jsonl",
+      "git_blob_sha": "b9955d66a148e117bf1f7e78ff748eb186b4c929",
+      "commit": "78f0ffa5e5d1e55b104daa276c4b5726b8b50b3f"
+    },
+    {
+      "path": "studies/osf-wa5v8/day22/evidence/2026-12-15/02-bounded-infrastructure-review/batch-06.jsonl",
+      "git_blob_sha": "c225fb274470fd8b23f86223f7332bec1dbe561e",
+      "commit": "0619f713b36d5fec9bb79e741957b9ad93440c01"
+    },
+    {
+      "path": "studies/osf-wa5v8/day22/monitoring/2026-12-15/02-bounded-infrastructure-review/supplementary-transport-intent.json",
+      "git_blob_sha": "bb7ed40929adb2289092858fdba1b45bb11e7308",
+      "commit": "d7c09769875791b055c9caff7cde8c6a11ecfe48"
+    },
+    {
+      "path": "studies/osf-wa5v8/day22/evidence/2026-12-15/02-bounded-infrastructure-review/supplementary-core-readback.jsonl",
+      "git_blob_sha": "5e162d60b765c26fe1b1bfc8bd1bea6a516c78dc",
+      "commit": "671f7afe1b96711f744e297d8d34d17254fbaaad"
+    }
+  ],
+  "checkpoint_readback_utc": [
+    "2026-12-15T14:29:45.245Z",
+    "2026-12-15T14:30:16.240Z",
+    "2026-12-15T14:30:18.632Z",
+    "2026-12-15T14:30:21.300Z",
+    "2026-12-15T14:30:24.018Z",
+    "2026-12-15T14:30:27.526Z",
+    "2026-12-15T14:30:30.457Z",
+    "2026-12-15T14:30:45.782Z",
+    "2026-12-15T14:31:00.880Z"
+  ],
+  "comparison": {
+    "prior_record": {
+      "path": "studies/osf-wa5v8/day21/monitoring/2026-12-14/02-bounded-infrastructure-review/record.json",
+      "git_blob_sha": "66880a017778d6276f50860921f4f557b11c1028",
+      "commit": "4b8e2490bc4919adff3aab42563b1ae5633de8a6"
+    },
+    "prior_institutional_fields": {
+      "path": "studies/osf-wa5v8/day21/evidence/2026-12-14/02-bounded-infrastructure-review/batch-06.jsonl",
+      "git_blob_sha": "7895cab5266e3e745e4871a525f27f8688b1a8b8",
+      "commit": "4b8e2490bc4919adff3aab42563b1ae5633de8a6"
+    },
+    "institutional_shared_fields": [
+      {
+        "id": 42,
+        "source_url": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1870",
+        "fields": [
+          "id",
+          "state",
+          "updated_at"
+        ],
+        "matches": true,
+        "current": {
+          "id": 5763194210,
+          "state": "closed",
+          "updated_at": "2026-10-16T12:11:19Z"
+        }
+      },
+      {
+        "id": 43,
+        "source_url": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1871",
+        "fields": [
+          "id",
+          "state",
+          "updated_at"
+        ],
+        "matches": true,
+        "current": {
+          "id": 5763226818,
+          "state": "closed",
+          "updated_at": "2026-11-16T14:13:33Z"
+        }
+      },
+      {
+        "id": 44,
+        "source_url": "https://api.github.com/repos/rseng/software/pulls/498",
+        "fields": [
+          "id",
+          "state",
+          "updated_at"
+        ],
+        "matches": true,
+        "current": {
+          "id": 4773029025,
+          "state": "open",
+          "updated_at": "2026-10-07T13:02:55Z"
+        }
+      },
+      {
+        "id": 45,
+        "source_url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/pulls/261",
+        "fields": [
+          "id",
+          "state",
+          "updated_at"
+        ],
+        "matches": true,
+        "current": {
+          "id": 5404704880,
+          "state": "closed",
+          "updated_at": "2026-11-20T02:22:53Z"
+        }
+      }
+    ],
+    "transport_limit": "Day 21 curl vs Day 22 extractor/connector. Do not interpret transport/status counts as provider changes."
+  },
+  "supplementary_core": {
+    "n": 6,
+    "outcomes": {
+      "ALTERNATE_EXTRACTOR_REPRESENTATION": 6
+    },
+    "counts_excluded_from_primary_attempts": true,
+    "notes": "Zenodo and DataCite representations expose exact 10.5281/zenodo.24683532; OpenAlex surfaces a different DOI (concept family), not a validated exact Work; OpenAIRE no decisive retained identity fields; Software Heritage snapshot is a cached extract; usage values are extractor-dated, not today's live metrics."
+  },
+  "limitations": "Seven core representatives and 34 supplementary surfaces, not 70 object/platform opportunities or either study's scientific dataset. Failed access is not global absence. Technical specifications/examples are not target software records. No native execution inference from metadata."
+}
