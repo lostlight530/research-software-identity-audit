@@ -93,6 +93,7 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 19 | 2026-12-12 | [Report](day19/README.md) · [Summary](day19/summary.json) | One independently declared [Cycle](cycles/cycle-2026-12-12-pst-01/README.md); 22 primary attempts, unresolved results and checkpoint deviation |
 | 20 | 2026-12-13 | [Report](day20/README.md) · [Summary](day20/summary.json) | [Capture gap](capture-gaps/2026-12-13-pst-01/README.md), not a validated Cycle |
 | 21 | 2026-12-14 | [Report](day21/README.md) · [Summary](day21/summary.json) | 22 manifest attempts; conditions and relationship conclusions unresolved |
+| 22 | 2026-12-15 | [Report](day22/README.md) · [Summary](day22/summary.json) | Earlier trigger review added no Cycle; later independently declared Cycle with 22 primary attempts |
 
 The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
 
