@@ -119,3 +119,23 @@ Read back [navigation-only #224](https://github.com/lostlight530/research-softwa
 The full-history daily-package checker verified 2,002 current and 316 pinned custody references, with zero errors or unavailable pins. Record-path verification returned zero missing entrypoints, zero orphans, and zero network calls. These are archive and navigation checks, not provider-origin status, Release eligibility, new prospective cells, a new Cycle, or verification of scientific interpretation
 
 中文：两项研究各核对 23 个既有日包；同日期的摘要互换时，日期检查仍相同，但研究身份校验能拒绝；本次不发起新采集，不改登记合同和正式证据
+
+## Retained endpoint-locator custody replay — 2026-12-18 UTC (Pacific Day 25)
+
+**Scope and cutoff.** Repository-only replay through approximately `2026-12-18T11:36Z` UTC (19:36 Shanghai), fixed at [CONTROL main `2e164cec7c40d0aea68e03db2645a2eace8c7095`](https://github.com/lostlight530/research-software-identity-audit/commit/2e164cec7c40d0aea68e03db2645a2eace8c7095), tree `4ffeaa4cd603d49f4eca62d109f5231166ad0e48`. Scope: VSHWK [endpoint manifest v1](https://github.com/lostlight530/research-software-identity-audit/blob/2e164cec7c40d0aea68e03db2645a2eace8c7095/studies/osf-vshwk/contract/endpoints-v1.json), Git Blob `d34e53993100b54da870c4808e4cd441bd90c10f`, and the 27 retained canonical [Cycle indexes](https://github.com/lostlight530/research-software-identity-audit/tree/2e164cec7c40d0aea68e03db2645a2eace8c7095/studies/osf-vshwk/cycles) from Pacific November 23 through December 15
+
+**Method and result.** For each canonical `endpoint-outcome-index.jsonl`, compare the exact `endpoint_id` set and require one row per ID; then compare `scope`, `layer` and `platform` to the manifest. All 27 indexes matched all 22 unique endpoints, covering 594 retained rows. Compare inline `source_url` or `url` literally to the manifest locator. For rows without either inline field, resolve `primary_source_path` and `primary_source_blob_sha` against the pinned Tree, then select the original record by its 1-based line or, when absent, by the single exact `endpoint_id` match
+
+| Locator custody route | Retained rows | Verification |
+| --- | ---: | --- |
+| Inline `source_url` | 198 | Exact manifest URL |
+| Inline `url` | 66 | Exact manifest URL |
+| Source path and Blob with explicit line | 308 | Source ID and URL both match |
+| Source path and Blob with no inline line | 22 | Unique source ID and exact URL match in [2026-12-09 Pacific Cycle 01](https://github.com/lostlight530/research-software-identity-audit/tree/2e164cec7c40d0aea68e03db2645a2eace8c7095/studies/osf-vshwk/cycles/cycle-2026-12-09-pst-01) |
+| **Total** | **594** | 27 indexes and 69 exact source Blobs for the 330 indirect rows |
+
+**Negative control.** In memory, replace one endpoint ID in a retained 22-row index with a duplicate of another. The raw row count still passes; exact ID uniqueness and manifest-set equality reject the altered index. The original passes both. No source file or endpoint index was changed
+
+**Disposition.** All 594 retained rows are traceable to their registered locators through either an inline field or a pinned source record; zero index rows asserted `absence_inferred`. This replay does not revisit provider endpoints, validate current URL availability, establish execution, add a Cycle or add Study 1 prospective cells
+
+本次只核对 CONTROL 内已保管的 Cycle、端点身份与定位符；330 条未在索引直接写 URL 的记录不等于缺测，必须沿原路径及固定 Blob 回核，其中 22 条按唯一端点 ID 定位而非补造行号；保留原始记录、既有失败状态与两项研究各自的分母
