@@ -110,3 +110,12 @@ Repository-only replay at the [post-navigation baseline](https://github.com/lost
 - **Study 2:** Followed all 22 rows in the [Day 22 Cycle index](../osf-vshwk/cycles/cycle-2026-12-15-pst-01/endpoint-outcome-index.jsonl) to the exact retained source Blob and one-based source line. Endpoint ID, URL, transport, absence flag and both clocks aligned. The joint outcome count is 12 partial/found-link-unverified, 4 partial/unresolved and 6 error/unresolved. The full retained census remains 27 indexes / 594 known primary rows; unresolved and unknown attempt history is unchanged. Row agreement is not provider-origin custody, proof of WorkflowHub v9 execution or newly established relationships
 
 中文：复测只验证留存投影、索引、来源行与原有口径；45 条主要尝试与 42 个精确网址并不冲突，替代回读不改写原通道失败，两项研究不合并分母，不新增前瞻单元或 Cycle
+
+
+## December 18 CONTROL navigation and custody replay — Pacific Day 24
+
+Read back [navigation-only #224](https://github.com/lostlight530/research-software-identity-audit/pull/224) at fixed main `4ac4b31644e87d276ee3e4ed820270b3dfd54af7`, tree `dbe79c9ca5ba0e73ec92e49cc1557a0bd29af59f`, executed `2026-12-18T03:20:04.612948+00:00` UTC. The two owning indexes each resolve Day 0–22 once. For all 46 retained daily packages, checked the summary's study identifier, task day, Pacific date and timezone separately from path existence. All 92 README/summary target blobs match both the before and after control commits. In a negative control, swapping the two Day 22 summary identities passed the date-only comparison but the study-aware predicate rejected both swaps. No canonical summary or raw record was changed
+
+The full-history daily-package checker verified 2,002 current and 316 pinned custody references, with zero errors or unavailable pins. Record-path verification returned zero missing entrypoints, zero orphans, and zero network calls. These are archive and navigation checks, not provider-origin status, Release eligibility, new prospective cells, a new Cycle, or verification of scientific interpretation
+
+中文：两项研究各核对 23 个既有日包；同日期的摘要互换时，日期检查仍相同，但研究身份校验能拒绝；本次不发起新采集，不改登记合同和正式证据
