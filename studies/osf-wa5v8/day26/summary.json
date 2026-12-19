@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "record_class": "daily_research_package",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_26",
+  "reporting_day": "2026-12-19",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-19T11:18:51.415Z",
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "diagnostic_observation",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  },
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "BOUNDED_RELEASE_DIAGNOSTIC",
+    "work_scope": "One separately declared bounded first-page GitHub Release-list diagnostic of fixed RS01–RS10; no wider infrastructure patrol or prospective collection",
+    "results": "10/10 bounded release-list reads returned Release arrays; 90 distinct IDs; 60 rows met the date-only screen. 10/10 exact selected-field projections match Day 25. Zero prospective additions.",
+    "comparison": {
+      "interpretation": "Compared ten ordered selected-field arrays against the exact Day 25 source records. Matching projection is not a complete release census or a first eligible release judgment.",
+      "source_records": [
+        {
+          "path": "studies/osf-wa5v8/day25/evidence/2026-12-18/01-bounded-eligibility-review/batch-01.jsonl",
+          "git_blob_sha": "5060bd5c585ea71d35c8d3f51d431d878b7db3e4",
+          "commit": "d388dfad5c8c69e6d973a4ce91976d3b60c0c5e9"
+        },
+        {
+          "path": "studies/osf-wa5v8/day25/evidence/2026-12-18/01-bounded-eligibility-review/batch-02.jsonl",
+          "git_blob_sha": "1dcbddaacb652d6550c053919ad8969a96a24041",
+          "commit": "d388dfad5c8c69e6d973a4ce91976d3b60c0c5e9"
+        }
+      ]
+    },
+    "limitations": "No applicable predeclared Schedule, no verified first eligible release, no prospective cells, and no separate infrastructure census. Only selected fields from bounded first-page connector representations; no provider bodies or headers. Exa exposed the retained authority ID in a truncated excerpt, not a current complete revision census.",
+    "acquisition": {
+      "original_review_count": 1,
+      "new_acquisition_by_alignment": false,
+      "actual_acquisition_window_utc": [
+        "2026-12-19T11:17:27.042Z",
+        "2026-12-19T11:17:34.279Z"
+      ],
+      "actual_acquisition_window_shanghai": [
+        "2026-12-19T19:17:27.042+08:00",
+        "2026-12-19T19:17:34.279+08:00"
+      ],
+      "window_note": "GitHub connector invocation window only; distinct from source publish and commit clocks"
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day26/monitoring/2026-12-19/01-bounded-eligibility-review/record.json",
+        "commit": "1714461f3b9cbc2670e500f5d6934ff31117a4b3",
+        "git_blob_sha": "3538703f36fcbdf8f168200dc3a8ae98c054111d"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/osf-wa5v8/day26/monitoring/2026-12-19/01-bounded-eligibility-review/precollection-declaration.json",
+        "commit": "e6fab7be26449ef8f0ffb9c08586a48c9af4942d",
+        "git_blob_sha": "f6ae0f4eee220058588bf849cb36d0506d587bc9"
+      },
+      {
+        "path": "studies/osf-wa5v8/day26/evidence/2026-12-19/01-bounded-eligibility-review/batch-01.jsonl",
+        "commit": "fda13f345572d88118098057a4969fcf0535f54e",
+        "git_blob_sha": "f26965b6d3a8d837517dba6c92ee5bd28f1fac8c"
+      },
+      {
+        "path": "studies/osf-wa5v8/day26/evidence/2026-12-19/01-bounded-eligibility-review/batch-02.jsonl",
+        "commit": "1f966931480a1ea712a3e65cc22d169e461793e5",
+        "git_blob_sha": "ab614b284a88ca5af3890d18f9bf8f635b5ed8ff"
+      },
+      {
+        "path": "studies/osf-wa5v8/day26/monitoring/2026-12-19/01-bounded-eligibility-review/record.json",
+        "commit": "1714461f3b9cbc2670e500f5d6934ff31117a4b3",
+        "git_blob_sha": "3538703f36fcbdf8f168200dc3a8ae98c054111d"
+      },
+      {
+        "path": "studies/osf-wa5v8/day26/monitoring/2026-12-19/01-bounded-eligibility-review/README.md",
+        "commit": "1714461f3b9cbc2670e500f5d6934ff31117a4b3",
+        "git_blob_sha": "dfc171f112fdf6f6cea0b5731663920f5d467f26"
+      },
+      {
+        "path": "studies/osf-wa5v8/day26/evidence/2026-12-19/01-bounded-eligibility-review/README.md",
+        "commit": "1714461f3b9cbc2670e500f5d6934ff31117a4b3",
+        "git_blob_sha": "895bda247d26ce438120e57fbdf983232f94b8df"
+      },
+      {
+        "path": "studies/osf-wa5v8/day26/monitoring/README.md",
+        "commit": "1714461f3b9cbc2670e500f5d6934ff31117a4b3",
+        "git_blob_sha": "6e04f846e1c46a9e2fd994018cdce5a5507e00ab"
+      }
+    ],
+    "original_presentation": [],
+    "aligned_at_utc": null,
+    "source_commit": "1714461f3b9cbc2670e500f5d6934ff31117a4b3"
+  },
+  "prospective_cells_added": 0,
+  "first_eligible_release": "UNRESOLVED",
+  "applicable_schedule": "NOT_DECLARED",
+  "wider_infrastructure_patrol": "NOT_EXECUTED"
+}
