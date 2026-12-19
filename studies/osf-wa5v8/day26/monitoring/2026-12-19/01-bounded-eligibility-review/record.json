@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "record_class": "BOUNDED_RELEASE_CANDIDATE_DIAGNOSTIC",
+  "task_day": "DAY_26",
+  "reporting_day": "2026-12-19",
+  "reporting_timezone": "America/Los_Angeles",
+  "authority": {
+    "retained_approved_schema_response": "6afdcc3a7fb0a89b0e3dd7e4",
+    "live_revision_history_status": "NOT_VERIFIED; exact official list transformed by Exa shows retained ID in excerpt, truncated list; no asserted newest provider state or completeness",
+    "numeric_offsets_declared": false,
+    "exact_locator_attempt": {
+      "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+      "invocation_start_utc": "2026-12-19T11:16:45.560Z",
+      "invocation_end_utc": "2026-12-19T11:16:47.519Z",
+      "ids": [
+        "6afdcc3a7fb0a89b0e3dd7e4"
+      ],
+      "mentions_2332": false,
+      "mentions_2334": false,
+      "exact_requested_url_echo": true,
+      "excerpt": "# Registration Schema Response List – Django REST framework\nURL: https://api.osf.io/v2/registrations/5b329/schema_responses/\n\nRegistration Schema Response List – Django REST framework\n\n# Registration Schema Response List\n\n```\nGET /v2/registrations/5b329/schema_responses/\n```\n",
+      "truncated": true,
+      "raw_provider_response": false,
+      "origin_http_status_verified": false,
+      "error": false
+    }
+  },
+  "base_main": "d388dfad5c8c69e6d973a4ce91976d3b60c0c5e9",
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day26/monitoring/2026-12-19/01-bounded-eligibility-review/precollection-declaration.json",
+      "commit": "e6fab7be26449ef8f0ffb9c08586a48c9af4942d",
+      "git_blob_sha": "f6ae0f4eee220058588bf849cb36d0506d587bc9"
+    },
+    {
+      "path": "studies/osf-wa5v8/day26/evidence/2026-12-19/01-bounded-eligibility-review/batch-01.jsonl",
+      "commit": "fda13f345572d88118098057a4969fcf0535f54e",
+      "git_blob_sha": "f26965b6d3a8d837517dba6c92ee5bd28f1fac8c"
+    },
+    {
+      "path": "studies/osf-wa5v8/day26/evidence/2026-12-19/01-bounded-eligibility-review/batch-02.jsonl",
+      "commit": "1f966931480a1ea712a3e65cc22d169e461793e5",
+      "git_blob_sha": "ab614b284a88ca5af3890d18f9bf8f635b5ed8ff"
+    }
+  ],
+  "checkpoint_readback_utc": [
+    "2026-12-19T11:17:02.709Z",
+    "2026-12-19T11:17:30.735Z",
+    "2026-12-19T11:17:37.798Z"
+  ],
+  "comparison": {
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day25/evidence/2026-12-18/01-bounded-eligibility-review/batch-01.jsonl",
+        "git_blob_sha": "5060bd5c585ea71d35c8d3f51d431d878b7db3e4",
+        "commit": "d388dfad5c8c69e6d973a4ce91976d3b60c0c5e9"
+      },
+      {
+        "path": "studies/osf-wa5v8/day25/evidence/2026-12-18/01-bounded-eligibility-review/batch-02.jsonl",
+        "git_blob_sha": "1dcbddaacb652d6550c053919ad8969a96a24041",
+        "commit": "d388dfad5c8c69e6d973a4ce91976d3b60c0c5e9"
+      }
+    ],
+    "results": [
+      {
+        "object_id": "RS01",
+        "comparable": true,
+        "projection_changed": false,
+        "visible_rows": 9
+      },
+      {
+        "object_id": "RS02",
+        "comparable": true,
+        "projection_changed": false,
+        "visible_rows": 9
+      },
+      {
+        "object_id": "RS03",
+        "comparable": true,
+        "projection_changed": false,
+        "visible_rows": 9
+      },
+      {
+        "object_id": "RS04",
+        "comparable": true,
+        "projection_changed": false,
+        "visible_rows": 9
+      },
+      {
+        "object_id": "RS05",
+        "comparable": true,
+        "projection_changed": false,
+        "visible_rows": 9
+      },
+      {
+        "object_id": "RS06",
+        "comparable": true,
+        "projection_changed": false,
+        "visible_rows": 9
+      },
+      {
+        "object_id": "RS07",
+        "comparable": true,
+        "projection_changed": false,
+        "visible_rows": 9
+      },
+      {
+        "object_id": "RS08",
+        "comparable": true,
+        "projection_changed": false,
+        "visible_rows": 9
+      },
+      {
+        "object_id": "RS09",
+        "comparable": true,
+        "projection_changed": false,
+        "visible_rows": 9
+      },
+      {
+        "object_id": "RS10",
+        "comparable": true,
+        "projection_changed": false,
+        "visible_rows": 9
+      }
+    ]
+  },
+  "actual_acquisition_window_utc": [
+    "2026-12-19T11:17:27.042Z",
+    "2026-12-19T11:17:34.279Z"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-19T19:17:27.042+08:00",
+    "2026-12-19T19:17:34.279+08:00"
+  ],
+  "bounded_requests": 10,
+  "successful_requests": 10,
+  "distinct_release_ids": 90,
+  "date_candidates": 60,
+  "prospective_cells_added": 0,
+  "first_eligible_release": "UNRESOLVED",
+  "applicable_schedule": "NOT_DECLARED",
+  "wider_infrastructure_patrol": "NOT_EXECUTED",
+  "limitations": "No applicable predeclared Schedule, no verified first eligible release, no prospective cells, and no separate infrastructure census. Only selected fields from bounded first-page connector representations; no provider bodies or headers. Exa exposed the retained authority ID in a truncated excerpt, not a current complete revision census."
+}
