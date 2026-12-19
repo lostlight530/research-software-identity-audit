@@ -10,7 +10,7 @@
 - [studies/osf-vshwk/cycles/cycle-2026-12-18-pst-01/endpoint-outcome-index.jsonl](../../cycles/cycle-2026-12-18-pst-01/endpoint-outcome-index.jsonl) · `a843cfbec8e5243f03ee803163e08276592c9824` · `5d30f765b53059fba03b7ef469f02e43319b1bb1`
 - [studies/osf-vshwk/cycles/cycle-2026-12-18-pst-01/cycle-summary.json](../../cycles/cycle-2026-12-18-pst-01/cycle-summary.json) · `40a7b338b4015c94df4337d1283aa63a1d87b0cb` · `5d30f765b53059fba03b7ef469f02e43319b1bb1`
 - [studies/osf-vshwk/cycles/cycle-2026-12-18-pst-01/README.md](../../cycles/cycle-2026-12-18-pst-01/README.md) · `606159b9c3a9f3acc7d8c9600f18a9428ab27606` · current tracked source; prior pinned presentation `438a220e45c808d444d44ec766b951582e5b0b33` at `5d30f765b53059fba03b7ef469f02e43319b1bb1`
-- [studies/osf-vshwk/cycles/cycle-2026-12-18-pst-01/evidence/README.md](../../cycles/cycle-2026-12-18-pst-01/evidence/README.md) · `024baf720f37faae4bfb387b16a3f6c1c0c74acc` · current tracked source; prior pinned presentation `41e711edddd706238dc750a03ea630dc8ff4c903` at `5d30f765b53059fba03b7ef469f02e43319b1bb1`
+- [studies/osf-vshwk/cycles/cycle-2026-12-18-pst-01/evidence/README.md](../../cycles/cycle-2026-12-18-pst-01/evidence/README.md) · `120a2e02a854b57042e3f5007c20becf7c43a7d2` · current tracked source; prior pinned presentation `41e711edddd706238dc750a03ea630dc8ff4c903` at `5d30f765b53059fba03b7ef469f02e43319b1bb1`
 - [studies/osf-vshwk/cycles/README.md](../../cycles/README.md) · `615c582102f3bd5a01711e48d73b56555895c6ad` · `5d30f765b53059fba03b7ef469f02e43319b1bb1`
 
 ## Scope and limitations
