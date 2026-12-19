@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "record_class": "daily_research_package",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_24",
+  "reporting_day": "2026-12-17",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-19T04:44:44.478Z",
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "formal_prospective_cycle",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  },
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "RETROSPECTIVE_RETAINED_EVIDENCE_REVIEW_NO_NEW_ACQUISITION_VERIFIED",
+    "work_scope": "Retrospective record of contemporaneous CONTROL navigation and custody replay relevant to Study 2.",
+    "results": "The contemporaneous CONTROL readback verified that the Study 2 index resolves each of the 23 existing daily packages (Day 0–22) once and checked study identity, Pacific dates and preserved README/summary blobs. A negative control rejected swapped study identities even when their dates matched.",
+    "comparison": {
+      "interpretation": "Retained evidence compared only within the scope of the original replay; not a same-day external source comparison.",
+      "source_records": [
+        {
+          "path": "studies/osf-vshwk/day22/summary.json",
+          "git_blob_sha": "8e0bd5eae730fbbefc00e9fb14251188c39110ff",
+          "commit": "674fbe1cbb94751e6b103eacb669495df7edc211"
+        }
+      ]
+    },
+    "limitations": "No contemporaneous observation request/response, independent fresh run, or capture window for this reporting day was verified in the inspected records. The original count of any undocumented attempts is unknown. This retrospective presentation adds no scientific acquisition, prospective unit, or Cycle and does not change a frozen source.",
+    "acquisition": {
+      "original_review_count": 0,
+      "new_acquisition_by_alignment": false,
+      "actual_acquisition_window_utc": null,
+      "actual_acquisition_window_shanghai": null,
+      "window_note": "No original fresh external acquisition window verified; original attempt count unknown. Commit receipt and retrospective compilation time are not acquisition times."
+    },
+    "source_records": [
+      {
+        "path": "studies/governance/README.md",
+        "git_blob_sha": "47683c15ae26ec8ee904b2924cbe4771cf1347b3",
+        "commit": "2e164cec7c40d0aea68e03db2645a2eace8c7095"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/governance/README.md",
+        "git_blob_sha": "47683c15ae26ec8ee904b2924cbe4771cf1347b3",
+        "commit": "2e164cec7c40d0aea68e03db2645a2eace8c7095"
+      },
+      {
+        "path": "studies/osf-vshwk/day22/summary.json",
+        "git_blob_sha": "8e0bd5eae730fbbefc00e9fb14251188c39110ff",
+        "commit": "674fbe1cbb94751e6b103eacb669495df7edc211"
+      },
+      {
+        "path": "studies/osf-vshwk/README.md",
+        "git_blob_sha": "9e740c5a9dc6d665d16f06f3decae285f3cff971",
+        "commit": "4ac4b31644e87d276ee3e4ed820270b3dfd54af7"
+      }
+    ],
+    "original_presentation": [],
+    "aligned_at_utc": null,
+    "source_commit": "2e164cec7c40d0aea68e03db2645a2eace8c7095"
+  },
+  "retrospective_compilation": {
+    "completed_at_utc": "2026-12-19T04:44:44.478Z",
+    "recorded_for_pacific_date": "2026-12-17",
+    "original_receipt_merge_at_utc": "2026-12-18T03:21:04Z",
+    "verified_original_fresh_attempts": null
+  },
+  "independent_cycles": [],
+  "primary_endpoint_attempts": null,
+  "actual_acquisition_window_utc": null
+}

@@ -94,6 +94,9 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 20 | 2026-12-13 | [Report](day20/README.md) · [Summary](day20/summary.json) | [Capture gap](capture-gaps/2026-12-13-pst-01/README.md), not a validated Cycle |
 | 21 | 2026-12-14 | [Report](day21/README.md) · [Summary](day21/summary.json) | 22 manifest attempts; conditions and relationship conclusions unresolved |
 | 22 | 2026-12-15 | [Report](day22/README.md) · [Summary](day22/summary.json) | Earlier trigger review added no Cycle; later independently declared Cycle with 22 primary attempts |
+| 23 | 2026-12-16 | [Report](day23/README.md) · [Summary](day23/summary.json) | Retrospective retained endpoint-custody replay; no new Cycle verified |
+| 24 | 2026-12-17 | [Report](day24/README.md) · [Summary](day24/summary.json) | Retrospective navigation and custody checks on previously held packages |
+| 25 | 2026-12-18 | [Report](day25/README.md) · [Summary](day25/summary.json) | Documented full-scope review, 22 exact primary locators |
 
 The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
 
@@ -204,3 +207,5 @@ Manifest v1 stays immutable. Any transport change for L3/L6 (e.g. a collector th
 **Day 21 separate supplementary execution:** [daily report](day21/README.md) and [run receipts](day21/supplementary-run-jobs-artifacts-01.jsonl) retain three exact native Run identities, six successful Jobs and three artifact metadata records. Two same-day runs began after Cycle 01; no v9 linkage or binary artifact acceptance. [Cumulative ledger](cycles/README.md) independently replays 26 canonical Cycles / 572 known rows; no primary increment. [Prior presentation](https://github.com/lostlight530/research-software-identity-audit/blob/c33b55f0fbd8075de1c3965528b02d793b10ae8f/studies/osf-vshwk/README.md) (blob `eed3c9dd9de1098d6e0c1ef55d9071b78184cd96`).
 
 **Day 22 — 2026-12-15 Pacific:** [Report](day22/README.md) · [Summary](day22/summary.json) · [Later independent Cycle](cycles/cycle-2026-12-15-pst-01/README.md). Earlier trigger review remains a non-Cycle event; later 22 primary attempts bring cumulative known coverage to 27 Cycles / 594 rows.
+
+**Day 25 — 2026-12-18 Pacific:** [Report](day25/README.md) · [Summary](day25/summary.json) · [Cycle](cycles/cycle-2026-12-18-pst-01/README.md). 22 exact locators attempted, 18 partial representations and 4 errors. Relationships: 1 direct Project 490 membership, 14 found-unverified, 7 unresolved. Cumulative 28 Cycles and 616 known rows. Actual primary reads took place on December 19 Asia/Shanghai.

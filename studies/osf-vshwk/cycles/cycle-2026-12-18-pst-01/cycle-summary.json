@@ -1,0 +1,342 @@
+{
+  "schema_version": "1.0",
+  "study": "OSF_VSHWK",
+  "latest_approved_schema_response": "6afdcc7108de91a0f0cefd6c",
+  "study_units": {
+    "project_case_count": 1,
+    "project_layer_bundles": 8,
+    "nested_lineage_layer_bundles": 16,
+    "independent_statistical_samples_not_16": true
+  },
+  "manifest_version": 1,
+  "disposition": "CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS",
+  "task_day": "DAY_25",
+  "cycle_id": "cycle-2026-12-18-pst-01",
+  "logical_day": {
+    "date": "2026-12-18",
+    "tz": "America/Los_Angeles"
+  },
+  "intent_declared_at_utc": "2026-12-19T04:43:15.213Z",
+  "precollection_committed_first_at": "4a6262ef6ea2273679b13cd5b063026b8057e431",
+  "capture_window_utc": [
+    "2026-12-19T04:43:44.550Z",
+    "2026-12-19T04:44:15.558Z"
+  ],
+  "capture_window_shanghai": [
+    "2026-12-19T12:43:44.550+08:00",
+    "2026-12-19T12:44:15.558+08:00"
+  ],
+  "expected_endpoints": 22,
+  "primary_endpoint_attempts": 22,
+  "not_queried_endpoints": 0,
+  "primary_retrieval_statuses": {
+    "RESPONSE_PARTIAL": 18,
+    "ENDPOINT_ERROR": 4
+  },
+  "relationship_verification_statuses": {
+    "RECORD_FOUND_LINK_UNVERIFIED": 14,
+    "VERIFIED_DIRECT_LINK": 1,
+    "UNRESOLVED": 7
+  },
+  "endpoint_outcome_index": "studies/osf-vshwk/cycles/cycle-2026-12-18-pst-01/endpoint-outcome-index.jsonl",
+  "per_layer_classification": [
+    {
+      "layer": "L1_source_repository",
+      "endpoint_count": 4,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 4
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 4
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "layer": "L2_workflow_registry",
+      "endpoint_count": 3,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 3
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 2,
+        "VERIFIED_DIRECT_LINK": 1
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "layer": "L3_archival_repository",
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "ENDPOINT_ERROR": 2
+      },
+      "relationship_verification_status_counts": {
+        "UNRESOLVED": 2
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "layer": "L4_identifier_registration_resolution",
+      "endpoint_count": 4,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 4
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 4
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "layer": "L5_source_preservation",
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 2
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 2
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "layer": "L6_testing_monitoring_execution",
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "ENDPOINT_ERROR": 2
+      },
+      "relationship_verification_status_counts": {
+        "UNRESOLVED": 2
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "layer": "L7_researcher_attribution",
+      "endpoint_count": 1,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 1
+      },
+      "relationship_verification_status_counts": {
+        "UNRESOLVED": 1
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "layer": "L8_discovery_aggregation",
+      "endpoint_count": 4,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 4
+      },
+      "relationship_verification_status_counts": {
+        "UNRESOLVED": 2,
+        "RECORD_FOUND_LINK_UNVERIFIED": 2
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    }
+  ],
+  "nested_lineage_layer_classification": [
+    {
+      "lineage": "A",
+      "layer": "L1_source_repository",
+      "endpoint_ids": [
+        "L1-A-head",
+        "L1-A-workflow"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L2_workflow_registry",
+      "endpoint_ids": [
+        "L2-A-version9",
+        "L2-shared-project490"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L3_archival_repository",
+      "endpoint_ids": [
+        "L3-A-zenodo-search"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L4_identifier_registration_resolution",
+      "endpoint_ids": [
+        "L4-A-datacite",
+        "L4-A-doi-resolve"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L5_source_preservation",
+      "endpoint_ids": [
+        "L5-A-swh-visit"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L6_testing_monitoring_execution",
+      "endpoint_ids": [
+        "L6-A-actions"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L7_researcher_attribution",
+      "endpoint_ids": [
+        "L7-shared-orcid-works"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L8_discovery_aggregation",
+      "endpoint_ids": [
+        "L8-A-openaire",
+        "L8-A-openalex"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L1_source_repository",
+      "endpoint_ids": [
+        "L1-B-head",
+        "L1-B-workflow"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L2_workflow_registry",
+      "endpoint_ids": [
+        "L2-B-version9",
+        "L2-shared-project490"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L3_archival_repository",
+      "endpoint_ids": [
+        "L3-B-zenodo-search"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L4_identifier_registration_resolution",
+      "endpoint_ids": [
+        "L4-B-datacite",
+        "L4-B-doi-resolve"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L5_source_preservation",
+      "endpoint_ids": [
+        "L5-B-swh-visit"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L6_testing_monitoring_execution",
+      "endpoint_ids": [
+        "L6-B-actions"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L7_researcher_attribution",
+      "endpoint_ids": [
+        "L7-shared-orcid-works"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L8_discovery_aggregation",
+      "endpoint_ids": [
+        "L8-B-openaire",
+        "L8-B-openalex"
+      ],
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    }
+  ],
+  "execution_evidence": [],
+  "record_conditions": "NOT_ASSESSED beyond selected representations. No provider-side transition, absence, deployment or stale metadata asserted.",
+  "comparison": {
+    "prior_cycle": "cycle-2026-12-15-pst-01",
+    "prior_attempts": 22,
+    "prior_partial": 16,
+    "prior_errors": 6,
+    "interpretation": "Two previously unparsable workflow definitions now retained as YAML text excerpts using the same exact manifest URLs. That is a collector representation change, not provider recovery. Four earlier Zenodo/Actions limitations persist in the current exact-locator attempts."
+  },
+  "limitations": "Views of provider records, not original bytes. No Zenodo or v9 execution inference. No supplementary native run or artifact acquisition was initiated. Shared membership direct link is limited to rendered Project 490 links, not v9 source or runtime validation.",
+  "source_ledgers": [
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-18-pst-01/evidence/batch-01.jsonl",
+      "git_blob_sha": "82ea52a3c9db7d514a3a437cde3a74866e60949e",
+      "rows": 8,
+      "commit": "5e0808517b604c9dd9859ab6611034db58a0ee95",
+      "readback_verified_at_utc": "2026-12-19T04:43:52.901Z"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-18-pst-01/evidence/batch-02.jsonl",
+      "git_blob_sha": "f979e12de0a0b3037dc3b3c3bd5509e3f03896d5",
+      "rows": 8,
+      "commit": "1022601faf1a6dcb1f1aea3cdd0b29c990742500",
+      "readback_verified_at_utc": "2026-12-19T04:44:10.120Z"
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-18-pst-01/evidence/batch-03.jsonl",
+      "git_blob_sha": "04cf1cb035262812ad31316c78c1b39f1074f83d",
+      "rows": 6,
+      "commit": "af3a06de49f6cee4ca8f2df66812d45ef27637b2",
+      "readback_verified_at_utc": "2026-12-19T04:44:17.581Z"
+    }
+  ],
+  "checkpoint_deviation": {
+    "status": "NONE_OBSERVED",
+    "observed": "Intent and all three evidence commits independently read back before the next acquisition."
+  },
+  "authority_readback": {
+    "source_urls": [
+      "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+      "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/"
+    ],
+    "extract_id": "extract_0852d816540f2257017afedbd1f9c076",
+    "collector_invocation_window_utc": [
+      "2026-12-19T04:42:37.621Z",
+      "2026-12-19T04:42:43.705Z"
+    ],
+    "extractor_acquired_day": "2026-12-19T00:00:00Z",
+    "public_items": 2,
+    "next": null,
+    "newest_approved": "6afdcc7108de91a0f0cefd6c",
+    "newest_modified": "2026-11-18T18:58:27.281343Z",
+    "original_approved": "6af56f49221ba1b47e9f7490",
+    "origin_bytes_retained": false
+  },
+  "cumulative_incremental": {
+    "cycles": 28,
+    "known_primary_rows": 616,
+    "retrieval": {
+      "RESPONSE_COMPLETE": 36,
+      "RESPONSE_PARTIAL": 419,
+      "ENDPOINT_ERROR": 161
+    },
+    "relationships": {
+      "VERIFIED_DIRECT_LINK": 99,
+      "RECORD_FOUND_LINK_UNVERIFIED": 103,
+      "UNRESOLVED": 401,
+      "NOT_ASSESSED": 13
+    }
+  }
+}
