@@ -7,10 +7,10 @@
 - [batch-01.jsonl](../../cycles/cycle-2026-12-20-pst-01/evidence/batch-01.jsonl) · commit \`718ad397622d8c1a6f90d909f62956d6cc7ce5a8\` · blob \`8a7bef98268647229c04999629738c6ac9eb7567\`
 - [batch-02.jsonl](../../cycles/cycle-2026-12-20-pst-01/evidence/batch-02.jsonl) · commit \`3cd4a84ec9f393e21df9fceccb591bc55e747cd7\` · blob \`9aeabc8063e80c95de51d8daa2960aa13a6d60d4\`
 - [batch-03.jsonl](../../cycles/cycle-2026-12-20-pst-01/evidence/batch-03.jsonl) · commit \`42c19c3b547849c42af0d1894d3f644a63171f7c\` · blob \`7cc5b92345f5cb8fe5b38c3edef25be35dc7aba3\`
-- [README.md](../../cycles/cycle-2026-12-20-pst-01/README.md) · commit \`8d7e8d1386c6da7a127dfcfa3cc771f627656038\` · blob \`cc58ff4494cbeb317a47edd178e299ae82a2d5d3\`
-- [cycle-summary.json](../../cycles/cycle-2026-12-20-pst-01/cycle-summary.json) · commit \`8d7e8d1386c6da7a127dfcfa3cc771f627656038\` · blob \`4173efa4f05f489c914bc1f572b2beed52ffbc15\`
-- [endpoint-outcome-index.jsonl](../../cycles/cycle-2026-12-20-pst-01/endpoint-outcome-index.jsonl) · commit \`8d7e8d1386c6da7a127dfcfa3cc771f627656038\` · blob \`ccc0ed84399998793792d06addbe20385eaf7d95\`
-- [README.md](../../cycles/cycle-2026-12-20-pst-01/evidence/README.md) · commit \`8d7e8d1386c6da7a127dfcfa3cc771f627656038\` · blob \`4a81fc68d4c617a658d2ebcc5fe7ac28ae8c5e27\`
+- [README.md](../../cycles/cycle-2026-12-20-pst-01/README.md) · commit \`5bad4a0160f9b73f825cb7d9509b37fe2b63e75e\` · blob \`bf1b8f2279cb68f6153d4e9db6e5f06c77aa0cbf\`
+- [cycle-summary.json](../../cycles/cycle-2026-12-20-pst-01/cycle-summary.json) · commit \`5bad4a0160f9b73f825cb7d9509b37fe2b63e75e\` · blob \`d12e226712b713381aafb12b063c86c24185b8ce\`
+- [endpoint-outcome-index.jsonl](../../cycles/cycle-2026-12-20-pst-01/endpoint-outcome-index.jsonl) · commit \`5bad4a0160f9b73f825cb7d9509b37fe2b63e75e\` · blob \`ccc0ed84399998793792d06addbe20385eaf7d95\`
+- [README.md](../../cycles/cycle-2026-12-20-pst-01/evidence/README.md) · commit \`5bad4a0160f9b73f825cb7d9509b37fe2b63e75e\` · blob \`8fca8a656ce9c16bfd7e38faeb58dc0e17a986e8\`
 
 ## Scope and limitations
 
