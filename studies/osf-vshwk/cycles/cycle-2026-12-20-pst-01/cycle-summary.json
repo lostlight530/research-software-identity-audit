@@ -1,0 +1,544 @@
+{
+  "schema_version": "1.0",
+  "study": "OSF_VSHWK",
+  "latest_approved_schema_response": "6afdcc7108de91a0f0cefd6c",
+  "study_units": {
+    "project_case_count": 1,
+    "project_layer_bundles": 8,
+    "nested_lineage_layer_bundles": 16,
+    "independent_statistical_samples_not_16": true
+  },
+  "manifest_version": 1,
+  "disposition": "CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS",
+  "task_day": "DAY_27",
+  "cycle_id": "cycle-2026-12-20-pst-01",
+  "logical_day": {
+    "date": "2026-12-20",
+    "tz": "America/Los_Angeles"
+  },
+  "intent_declared_at_utc": "2026-12-20T08:06:46.912Z",
+  "precollection_committed_first_at": "5eba48f1e748d5b09d03d0992a5a4fdaf6f19975",
+  "receipt_readback_utc": [
+    "2026-12-20T08:06:53.100Z",
+    "2026-12-20T08:08:01.395Z",
+    "2026-12-20T08:08:16.415Z",
+    "2026-12-20T08:08:37.174Z"
+  ],
+  "capture_window_utc": [
+    "2026-12-20T08:07:39.703+00:00",
+    "2026-12-20T08:08:32.485+00:00"
+  ],
+  "capture_window_shanghai": [
+    "2026-12-20T16:07:39.703+08:00",
+    "2026-12-20T16:08:32.485+08:00"
+  ],
+  "expected_endpoints": 22,
+  "primary_endpoint_attempts": 22,
+  "not_queried_endpoints": 0,
+  "primary_retrieval_statuses": {
+    "RESPONSE_COMPLETE": 13,
+    "RESPONSE_PARTIAL": 5,
+    "ENDPOINT_ERROR": 4
+  },
+  "relationship_verification_statuses": {
+    "RECORD_FOUND_LINK_UNVERIFIED": 11,
+    "UNRESOLVED": 4,
+    "VERIFIED_DIRECT_LINK": 7
+  },
+  "endpoint_outcome_index": "studies/osf-vshwk/cycles/cycle-2026-12-20-pst-01/endpoint-outcome-index.jsonl",
+  "per_layer_classification": [
+    {
+      "layer": "L1_source_repository",
+      "endpoint_count": 4,
+      "retrieval_status_counts": {
+        "RESPONSE_COMPLETE": 4
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 4
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "layer": "L2_workflow_registry",
+      "endpoint_count": 3,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 3
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 3
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "layer": "L3_archival_repository",
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "ENDPOINT_ERROR": 2
+      },
+      "relationship_verification_status_counts": {
+        "UNRESOLVED": 2
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "layer": "L4_identifier_registration_resolution",
+      "endpoint_count": 4,
+      "retrieval_status_counts": {
+        "RESPONSE_COMPLETE": 4
+      },
+      "relationship_verification_status_counts": {
+        "VERIFIED_DIRECT_LINK": 4
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "layer": "L5_source_preservation",
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "RESPONSE_COMPLETE": 2
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 2
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "layer": "L6_testing_monitoring_execution",
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 2
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 2
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "layer": "L7_researcher_attribution",
+      "endpoint_count": 1,
+      "retrieval_status_counts": {
+        "RESPONSE_COMPLETE": 1
+      },
+      "relationship_verification_status_counts": {
+        "VERIFIED_DIRECT_LINK": 1
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "layer": "L8_discovery_aggregation",
+      "endpoint_count": 4,
+      "retrieval_status_counts": {
+        "ENDPOINT_ERROR": 2,
+        "RESPONSE_COMPLETE": 2
+      },
+      "relationship_verification_status_counts": {
+        "UNRESOLVED": 2,
+        "VERIFIED_DIRECT_LINK": 2
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    }
+  ],
+  "nested_lineage_layer_classification": [
+    {
+      "lineage": "A",
+      "layer": "L1_source_repository",
+      "endpoint_ids": [
+        "L1-A-head",
+        "L1-A-workflow"
+      ],
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "RESPONSE_COMPLETE": 2
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 2
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L2_workflow_registry",
+      "endpoint_ids": [
+        "L2-A-version9",
+        "L2-shared-project490"
+      ],
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 2
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 2
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L3_archival_repository",
+      "endpoint_ids": [
+        "L3-A-zenodo-search"
+      ],
+      "endpoint_count": 1,
+      "retrieval_status_counts": {
+        "ENDPOINT_ERROR": 1
+      },
+      "relationship_verification_status_counts": {
+        "UNRESOLVED": 1
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L4_identifier_registration_resolution",
+      "endpoint_ids": [
+        "L4-A-datacite",
+        "L4-A-doi-resolve"
+      ],
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "RESPONSE_COMPLETE": 2
+      },
+      "relationship_verification_status_counts": {
+        "VERIFIED_DIRECT_LINK": 2
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L5_source_preservation",
+      "endpoint_ids": [
+        "L5-A-swh-visit"
+      ],
+      "endpoint_count": 1,
+      "retrieval_status_counts": {
+        "RESPONSE_COMPLETE": 1
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 1
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L6_testing_monitoring_execution",
+      "endpoint_ids": [
+        "L6-A-actions"
+      ],
+      "endpoint_count": 1,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 1
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 1
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L7_researcher_attribution",
+      "endpoint_ids": [
+        "L7-shared-orcid-works"
+      ],
+      "endpoint_count": 1,
+      "retrieval_status_counts": {
+        "RESPONSE_COMPLETE": 1
+      },
+      "relationship_verification_status_counts": {
+        "VERIFIED_DIRECT_LINK": 1
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "A",
+      "layer": "L8_discovery_aggregation",
+      "endpoint_ids": [
+        "L8-A-openaire",
+        "L8-A-openalex"
+      ],
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "ENDPOINT_ERROR": 1,
+        "RESPONSE_COMPLETE": 1
+      },
+      "relationship_verification_status_counts": {
+        "UNRESOLVED": 1,
+        "VERIFIED_DIRECT_LINK": 1
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L1_source_repository",
+      "endpoint_ids": [
+        "L1-B-head",
+        "L1-B-workflow"
+      ],
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "RESPONSE_COMPLETE": 2
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 2
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L2_workflow_registry",
+      "endpoint_ids": [
+        "L2-B-version9",
+        "L2-shared-project490"
+      ],
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 2
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 2
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L3_archival_repository",
+      "endpoint_ids": [
+        "L3-B-zenodo-search"
+      ],
+      "endpoint_count": 1,
+      "retrieval_status_counts": {
+        "ENDPOINT_ERROR": 1
+      },
+      "relationship_verification_status_counts": {
+        "UNRESOLVED": 1
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L4_identifier_registration_resolution",
+      "endpoint_ids": [
+        "L4-B-datacite",
+        "L4-B-doi-resolve"
+      ],
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "RESPONSE_COMPLETE": 2
+      },
+      "relationship_verification_status_counts": {
+        "VERIFIED_DIRECT_LINK": 2
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L5_source_preservation",
+      "endpoint_ids": [
+        "L5-B-swh-visit"
+      ],
+      "endpoint_count": 1,
+      "retrieval_status_counts": {
+        "RESPONSE_COMPLETE": 1
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 1
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L6_testing_monitoring_execution",
+      "endpoint_ids": [
+        "L6-B-actions"
+      ],
+      "endpoint_count": 1,
+      "retrieval_status_counts": {
+        "RESPONSE_PARTIAL": 1
+      },
+      "relationship_verification_status_counts": {
+        "RECORD_FOUND_LINK_UNVERIFIED": 1
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L7_researcher_attribution",
+      "endpoint_ids": [
+        "L7-shared-orcid-works"
+      ],
+      "endpoint_count": 1,
+      "retrieval_status_counts": {
+        "RESPONSE_COMPLETE": 1
+      },
+      "relationship_verification_status_counts": {
+        "VERIFIED_DIRECT_LINK": 1
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    },
+    {
+      "lineage": "B",
+      "layer": "L8_discovery_aggregation",
+      "endpoint_ids": [
+        "L8-B-openaire",
+        "L8-B-openalex"
+      ],
+      "endpoint_count": 2,
+      "retrieval_status_counts": {
+        "ENDPOINT_ERROR": 1,
+        "RESPONSE_COMPLETE": 1
+      },
+      "relationship_verification_status_counts": {
+        "UNRESOLVED": 1,
+        "VERIFIED_DIRECT_LINK": 1
+      },
+      "classification": "ACCOUNTED_NOT_FULLY_VERIFIED"
+    }
+  ],
+  "execution_evidence": {
+    "workflowhub_v9_execution_verified": false,
+    "source_actions_bounded_list": {
+      "A": {
+        "retained_rows": 20,
+        "latest": {
+          "id": 50589323237,
+          "run_attempt": 1,
+          "event": "push",
+          "head_sha": "b8b67fcb58b37d77750473489ce098e710f1e4bd",
+          "path": ".github/workflows/nexus-life-cycle.yml",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-20T06:06:31Z",
+          "updated_at": "2026-12-20T06:06:52Z",
+          "run_started_at": "2026-12-20T06:06:31Z",
+          "html_url": "https://github.com/lostlight530/welcome-to-github/actions/runs/50589323237"
+        }
+      },
+      "B": {
+        "retained_rows": 20,
+        "latest": {
+          "id": 50589315243,
+          "run_attempt": 1,
+          "event": "push",
+          "head_sha": "0556cfbc9de0acb78744a0a4a726fbdca409c63e",
+          "path": ".github/workflows/nexus-life-cycle.yml",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-20T06:06:25Z",
+          "updated_at": "2026-12-20T06:06:54Z",
+          "run_started_at": "2026-12-20T06:06:25Z",
+          "html_url": "https://github.com/lostlight530/zero-entropy-lab/actions/runs/50589315243"
+        }
+      }
+    }
+  },
+  "record_conditions": {
+    "failure_receipts": [
+      {
+        "endpoint_id": "L3-A-zenodo-search",
+        "http_status": 500,
+        "error": {
+          "type": "HTTP_STATUS",
+          "reason": "500",
+          "public_message": "Internal server error"
+        }
+      },
+      {
+        "endpoint_id": "L3-B-zenodo-search",
+        "http_status": 500,
+        "error": {
+          "type": "HTTP_STATUS",
+          "reason": "500",
+          "public_message": "Internal server error"
+        }
+      },
+      {
+        "endpoint_id": "L8-A-openaire",
+        "http_status": null,
+        "error": {
+          "type": "TimeoutError",
+          "reason": "The read operation timed out"
+        }
+      },
+      {
+        "endpoint_id": "L8-B-openaire",
+        "http_status": null,
+        "error": {
+          "type": "TimeoutError",
+          "reason": "The read operation timed out"
+        }
+      }
+    ],
+    "absence_inferred": false,
+    "direct_relationship_endpoint_ids": [
+      "L4-A-datacite",
+      "L4-A-doi-resolve",
+      "L4-B-datacite",
+      "L4-B-doi-resolve",
+      "L7-shared-orcid-works",
+      "L8-A-openalex",
+      "L8-B-openalex"
+    ],
+    "not_assessed_on_other_endpoints": true
+  },
+  "comparison": {
+    "prior_cycle": {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-19-pst-01/cycle-summary.json",
+      "commit": "accf6ee3b644a6c22f3f6408d9fc74bad367f35c",
+      "git_blob_sha": "840772d129ceb19710b891625e03b231d3fc76c5"
+    },
+    "interpretation": "Day 26 used transformed connectors; Day 27 used bounded direct HTTPS. Different response and relationship counts are not evidence of a provider-side change. Unknown historical attempts are excluded, not zero."
+  },
+  "limitations": "Direct HTTPS response projections, not a proof that intermediaries were bypassed. Response bodies and artifacts were not retained. Positive links are specific to the returned locator and semantics; retrieval failures cannot establish absence. No WorkflowHub v9 native execution was established and A/B run listings are source-workflow evidence only.",
+  "source_ledgers": [
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-20-pst-01/evidence/batch-01.jsonl",
+      "commit": "718ad397622d8c1a6f90d909f62956d6cc7ce5a8",
+      "git_blob_sha": "8a7bef98268647229c04999629738c6ac9eb7567",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-20-pst-01/evidence/batch-02.jsonl",
+      "commit": "3cd4a84ec9f393e21df9fceccb591bc55e747cd7",
+      "git_blob_sha": "9aeabc8063e80c95de51d8daa2960aa13a6d60d4",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-vshwk/cycles/cycle-2026-12-20-pst-01/evidence/batch-03.jsonl",
+      "commit": "42c19c3b547849c42af0d1894d3f644a63171f7c",
+      "git_blob_sha": "7cc5b92345f5cb8fe5b38c3edef25be35dc7aba3",
+      "rows": 6
+    }
+  ],
+  "checkpoint_deviation": null,
+  "authority_readback": {
+    "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+    "status": 200,
+    "observed_at_utc": "2026-12-20T08:06:46.861466+00:00",
+    "next": null,
+    "responses": [
+      {
+        "id": "6afdcc7108de91a0f0cefd6c",
+        "reviews_state": "approved",
+        "date_submitted": "2026-11-18T18:58:20.050020"
+      },
+      {
+        "id": "6af56f49221ba1b47e9f7490",
+        "reviews_state": "approved",
+        "date_submitted": null
+      }
+    ]
+  },
+  "cumulative_incremental": {
+    "cycles": 30,
+    "known_primary_rows": 660,
+    "retrieval": {
+      "RESPONSE_COMPLETE": 49,
+      "RESPONSE_PARTIAL": 439,
+      "ENDPOINT_ERROR": 172
+    },
+    "relationships": {
+      "VERIFIED_DIRECT_LINK": 106,
+      "RECORD_FOUND_LINK_UNVERIFIED": 125,
+      "NOT_ASSESSED": 13,
+      "UNRESOLVED": 416
+    }
+  }
+}
