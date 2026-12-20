@@ -15,22 +15,18 @@
 
 ## 2. Daily gate — monitoring is not a prospective timepoint
 
-**Formal research observation start: Pacific Day 0 (2026-11-23).** Retain this fixed start in each daily report and derived summary, distinct from its own actual acquisition time. The preregistered prospective path is best-case methodological alignment, not a requirement for conducting formal research observations. Longitudinal diagnostic and cross-infrastructure observations began on Day 0 as formal research. In each research status or progress summary, report actual work, evidence and supported findings first. Record eligibility/schedule and cell counts separately as original prospective dataset inclusion accounting; never use them as a study-start, completion or validity rating.
+**Formal research observation start: Pacific Day 0 (2026-11-23).** Report the declared work actually performed, its outcome, evidence, limits and next question. Bounded diagnostic and cross-infrastructure work is independently reportable and can close without a release decision or Schedule. The calendar groups work; it does not create an acquisition or a dataset obligation.
 
 For Study 1, a full end-to-end review is the preferred operational path, not an evaluation standard for the study, researcher or agent, nor a condition of research validity. Preserve partial work and judge claims by their supporting evidence and scope; provider outcomes, prospective inclusion and internal human–agent follow-through are distinct. See the [Study 1 closure distinction](README.md#review-closure).
 
 Derive operational Day N from the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-calendar) (formal research observation start for both studies: Pacific Day 0 = 2026-11-23); use that day workspace for new diagnostic packages. For the preferred complete daily presentation, use a substantive README, derived summary.json and evidence/README.md, plus actual monitoring/evidence records and precollection intent. Compare each review to its immediate comparable predecessor, preserve incomplete/unknown fields and distinct retrieval/clock scopes; a navigation-only README is not a completed daily research package. Follow the [common daily package presentation format](../../docs/record-path-conventions.md#daily-package-presentation-format-day-0-onward), including the daily_package envelope and full evidence inventory. Keep historical source records unchanged and pin superseded presentation versions when reconciling. No daily owner reassignment is required. A day with no acquisition may contain an explicitly scoped gate or non-execution note; a date alone proves no work. Never reuse or backdate source state.
 
-The daily eligibility check is a **prospective inclusion gate**, not a research-start or institutional approval gate and not a 60-unit prospective observation. The registered execution path describes the intended best-case methodological alignment. Continue bounded diagnostic research and retain actual evidence, even if that path is not achieved. Do not collect or label a prospective timepoint merely because a day folder exists, invent a release decision or backdate a schedule.
+### Declared research track and optional dataset accounting
 
-1. Read fresh main, open PRs, the frozen contract, the current approved Schema Response, the operational schedule declaration (if any), the fixed corpus, schemas, and latest relevant records. Retain the authority retrieval result and distinguish the latest confirmed approved response from an unavailable live revision census. Check existing same-day diagnostic and wider infrastructure scopes independently; retain the last comparable review, not just the latest day label.
-2. Before a new bounded diagnostic acquisition, commit and read back its scope, source locators, transport, authority freshness and checkpoint plan; record preliminary engineering or authority checks separately. Check whether the **first eligible new release event after registration** has been verified for any object in the fixed RS01–RS10 corpus. Preserve the exact repository/object ID, release tag or version, source timestamp, and evidence locator. Keep surviving public release candidates distinct from adjudicated eligibility; record list scope, filtering, pagination limits and the actual retrieval clock. A current release list does not establish complete historical release history.
-3. If no eligible event is verified, or the source evidence is insufficient, retain the actual monitoring / unresolved result and any separately performed diagnostic work. Create **zero** cells in the original prospective dataset; this is not a stop condition for research.
-4. If an eligible release event is verified, check for a concrete follow-up schedule declaration committed **before** the observations it governs.
-5. The current approved OSF response requires predefined/scheduled follow-up points but does not enumerate numerical offsets. The repository schedule currently records that no numerical offset table is declared. **Do not invent offsets or create a timepoint until an applicable schedule declaration exists.**
-6. Only after both the eligible release trigger and a predeclared applicable schedule point are established may a prospective observation batch be initiated. Commit the precollection declaration before the first source request.
-
-The gate labels below are workflow bookkeeping for this template; they do not add values to the preregistered observation-state taxonomy.
+1. Read fresh main, open PRs, the approved Schema Response and relevant retained material. Check same-day diagnostic and wider infrastructure scopes separately; use the last comparable evidence, not merely the latest date label.
+2. Before new acquisition, commit and read back intent for the actual scope, source locators, transport and checkpoint plan. Report diagnostic acquisition and its outcome independently of formal dataset inclusion.
+3. When original-dataset inclusion is explicitly in scope, record release-event evidence for RS01–RS10 and distinguish candidates from verified eligibility. Only an eligible trigger and a predeclared applicable timepoint together permit a prospective batch. Keep actual clocks, exact release identity and original source limitations. Approved timing rules are in [schedule/README.md](../../schedule/README.md); do not invent or backdate offsets.
+4. Write eligibility, schedule state and cells only in the scoped inclusion section. If not reviewed, omit that section in the human report; preserve a schema-required historical/raw value without promoting it into a workflow verdict. An explicit unknown remains unknown, not zero.
 
 ## 3. Fixed scope and denominators
 
@@ -60,7 +56,7 @@ Use the existing [observation batch template](../../templates/observation-batch.
 - Asia/Shanghai equivalent:
 - Daily record path:
 
-### Eligibility gate
+### Original-dataset inclusion accounting — omit unless explicitly in scope
 
 - First eligible post-registration fixed-corpus release event: VERIFIED / NOT_VERIFIED / UNRESOLVED
 - Candidate post-registration release record(s), if any:
@@ -88,16 +84,9 @@ Use the existing [observation batch template](../../templates/observation-batch.
 - Source evidence index:
 - Provenance / derived-output references:
 
-### Daily disposition
+### Actual research disposition
 
-Choose a bounded description; do not force a positive result:
-
-- MONITORING_ONLY_NO_ELIGIBLE_EVENT_VERIFIED
-- POST_REGISTRATION_RELEASE_CANDIDATES_ELIGIBILITY_NOT_ADJUDICATED (record schedule status separately)
-- ELIGIBLE_EVENT_FOUND_SCHEDULE_NOT_DECLARED
-- SCHEDULED_POINT_ATTEMPTED
-- PARTIAL_OR_UNRESOLVED
-- NO_CONCLUSION
+Report the disposition of the declared work: executed, partial, failed, not executed, or no supported conclusion. State evidence and scope. Do not use a Schedule or eligibility label here; those labels describe inclusion only.
 
 ### Corrections, deviations, and next review
 
