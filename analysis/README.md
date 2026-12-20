@@ -1,6 +1,6 @@
 # Analysis
 
-Both studies formally began research observation on Pacific Day 0 (2026-11-23). The preregistered prospective path is intended best-case alignment, not a prerequisite for formal research observation; actual evidence classes and inclusion rules remain distinct. Do not exclude diagnostic research from descriptive analysis merely because it is outside the original prospective dataset; declare the evidence class and comparison limits. See [shared chronology](../studies/README.md#independent-study-runtime-and-prospective-eligibility).
+Both studies formally began research observation on Pacific Day 0 (2026-11-23). Original-dataset inclusion rules do not determine whether separate research activity was executed; actual evidence classes and inclusion rules remain distinct. Do not exclude diagnostic research from descriptive analysis merely because it is outside the original prospective dataset; declare the evidence class and comparison limits. See [shared chronology](../studies/README.md#independent-study-runtime-and-prospective-eligibility).
 
 ## 中文专业对应与范围 / Chinese subject counterpart and scope
 

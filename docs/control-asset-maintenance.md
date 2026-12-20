@@ -1,6 +1,6 @@
 # CONTROL asset maintenance / 控制仓公共资产维护
 
-Both studies formally began research observation on Pacific Day 0 (2026-11-23). The preregistered prospective path is intended best-case alignment, not a prerequisite for formal research observation; actual evidence classes and inclusion rules remain distinct. See [shared chronology](../studies/README.md#independent-study-runtime-and-prospective-eligibility).
+Both studies formally began research observation on Pacific Day 0 (2026-11-23). Original-dataset inclusion rules do not determine whether separate research activity was executed; actual evidence classes and inclusion rules remain distinct. See [shared chronology](../studies/README.md#independent-study-runtime-and-prospective-eligibility).
 
 **Purpose:** current repository-level ownership and maintenance index, before any possible extraction or reuse. This is documentation of the existing CONTROL, not an independent study, a new framework, a migration plan, or a scientific contract.
 

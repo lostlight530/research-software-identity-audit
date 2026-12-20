@@ -2,11 +2,11 @@
 
 **Study observation start / 研究观测起点：Pacific Day 0 (2026-11-23, America/Los_Angeles)**
 
-Both independent studies have been active since Day 0. Study 1 began longitudinal diagnostics and cross-infrastructure observation; Study 2 began its first Cycle. Report the actual record type, trigger or schedule, and declaration where applicable. Preserve diagnostic, partial, failed and unresolved results as recorded.
+Both independent studies have been active since Day 0. Study 1 began longitudinal diagnostics and cross-infrastructure observation; Study 2 began its first Cycle. Report the actual record type, trigger or schedule, and declaration where applicable. Preserve diagnostic, partial, failed and unresolved results as recorded. Do not carry Study 1 original-dataset inclusion fields into general status or into Study 2.
 
 两项独立研究均自 Day 0 开展。Study 1 从纵向诊断与跨基础设施观测开始，Study 2 启动首个 Cycle。按实际记录类型说明观测时间点或周期的触发条件及采集前声明，保留诊断、部分结果、失败与未知。参见 [study chronology / 研究时间线](studies/README.md#independent-study-runtime-and-prospective-eligibility)
 
-Status: prospective human-facing research template  
+Status: human-facing template for new research records
 Scope: new bounded research, reconciliation, special analysis, or exploratory records
 
 Operational observation batches should use the machine-oriented templates under
