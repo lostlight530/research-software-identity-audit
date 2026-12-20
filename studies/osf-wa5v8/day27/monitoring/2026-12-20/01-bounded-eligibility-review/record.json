@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.0",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "task_day": "DAY_27",
+  "reporting_day": "2026-12-20",
+  "reporting_timezone": "America/Los_Angeles",
+  "base_main": "accf6ee3b644a6c22f3f6408d9fc74bad367f35c",
+  "authority": {
+    "retained_approved_schema_response": "6afdcc3a7fb0a89b0e3dd7e4",
+    "live_revision_history_status": "HTTP 200 official list, no next page; latest approved response matches retained authority",
+    "exact_locator_attempt": {
+      "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+      "status": 200,
+      "observed_at_utc": "2026-12-20T08:06:46.819923+00:00",
+      "next": null,
+      "responses": [
+        {
+          "id": "6afdcc3a7fb0a89b0e3dd7e4",
+          "reviews_state": "approved",
+          "date_submitted": "2026-11-18T18:58:21.950303"
+        },
+        {
+          "id": "6af57c509950cc35b3fe0538",
+          "reviews_state": "approved",
+          "date_submitted": "2026-11-12T08:58:50.391026"
+        },
+        {
+          "id": "6ac4c12fed97b8b77ce88a9c",
+          "reviews_state": "approved",
+          "date_submitted": "2026-10-06T09:58:52.719704"
+        },
+        {
+          "id": "6ac3ae5e6da32e3d0576ed72",
+          "reviews_state": "approved",
+          "date_submitted": null
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day27/monitoring/2026-12-20/01-bounded-eligibility-review/precollection-declaration.json",
+      "commit": "5eba48f1e748d5b09d03d0992a5a4fdaf6f19975",
+      "git_blob_sha": "0b20aeb479e88ff6c5bfe1576b4f7a2cecf22e7b"
+    },
+    {
+      "path": "studies/osf-wa5v8/day27/evidence/2026-12-20/01-bounded-eligibility-review/batch-01.jsonl",
+      "commit": "718ad397622d8c1a6f90d909f62956d6cc7ce5a8",
+      "git_blob_sha": "bd900d46f68c2aa5e8f7892e15f67194171fb36c"
+    },
+    {
+      "path": "studies/osf-wa5v8/day27/evidence/2026-12-20/01-bounded-eligibility-review/batch-02.jsonl",
+      "commit": "3cd4a84ec9f393e21df9fceccb591bc55e747cd7",
+      "git_blob_sha": "7a03c50efb9ac3b9297526123c456dd03b6f8007"
+    }
+  ],
+  "checkpoint_readback_utc": [
+    "2026-12-20T08:06:53.100Z",
+    "2026-12-20T08:08:01.395Z",
+    "2026-12-20T08:08:16.415Z"
+  ],
+  "comparison": {
+    "prior": [
+      {
+        "path": "studies/osf-wa5v8/day26/evidence/2026-12-19/01-bounded-eligibility-review/batch-01.jsonl",
+        "commit": "accf6ee3b644a6c22f3f6408d9fc74bad367f35c",
+        "git_blob_sha": "f26965b6d3a8d837517dba6c92ee5bd28f1fac8c"
+      },
+      {
+        "path": "studies/osf-wa5v8/day26/evidence/2026-12-19/01-bounded-eligibility-review/batch-02.jsonl",
+        "commit": "accf6ee3b644a6c22f3f6408d9fc74bad367f35c",
+        "git_blob_sha": "ab614b284a88ca5af3890d18f9bf8f635b5ed8ff"
+      }
+    ],
+    "by_repository": [
+      {
+        "object_id": "RS01",
+        "repository": "welcome-to-github",
+        "ordered_projection_equal": false,
+        "new_ids": [
+          {
+            "id": 489754786,
+            "tag_name": "v2026.12-20-d20-as-of-evidence-checkpoint",
+            "published_at": "2026-12-20T06:06:29Z"
+          }
+        ],
+        "missing_ids": [],
+        "prior_rows_unchanged": true
+      },
+      {
+        "object_id": "RS02",
+        "repository": "zero-entropy-lab",
+        "ordered_projection_equal": false,
+        "new_ids": [
+          {
+            "id": 489754740,
+            "tag_name": "v2026.12-20-d20-as-of-evidence-checkpoint",
+            "published_at": "2026-12-20T06:06:23Z"
+          }
+        ],
+        "missing_ids": [],
+        "prior_rows_unchanged": true
+      },
+      {
+        "object_id": "RS03",
+        "repository": "Axiom-0",
+        "ordered_projection_equal": false,
+        "new_ids": [
+          {
+            "id": 489754517,
+            "tag_name": "v2026.12-20-d20-as-of-evidence-checkpoint",
+            "published_at": "2026-12-20T06:05:59Z"
+          }
+        ],
+        "missing_ids": [],
+        "prior_rows_unchanged": true
+      },
+      {
+        "object_id": "RS04",
+        "repository": "reflective-continuum",
+        "ordered_projection_equal": false,
+        "new_ids": [
+          {
+            "id": 489754585,
+            "tag_name": "v2026.12-20-d20-as-of-evidence-checkpoint",
+            "published_at": "2026-12-20T06:06:06Z"
+          }
+        ],
+        "missing_ids": [],
+        "prior_rows_unchanged": true
+      },
+      {
+        "object_id": "RS05",
+        "repository": "agent-foundations",
+        "ordered_projection_equal": false,
+        "new_ids": [
+          {
+            "id": 489754687,
+            "tag_name": "v2026.12-20-d20-as-of-evidence-checkpoint",
+            "published_at": "2026-12-20T06:06:16Z"
+          }
+        ],
+        "missing_ids": [],
+        "prior_rows_unchanged": true
+      },
+      {
+        "object_id": "RS06",
+        "repository": "auto-doc-engine",
+        "ordered_projection_equal": false,
+        "new_ids": [
+          {
+            "id": 489757060,
+            "tag_name": "v2026.12-20-d20-as-of-evidence-checkpoint",
+            "published_at": "2026-12-20T06:11:04Z"
+          }
+        ],
+        "missing_ids": [],
+        "prior_rows_unchanged": true
+      },
+      {
+        "object_id": "RS07",
+        "repository": "epistemic-pipeline",
+        "ordered_projection_equal": false,
+        "new_ids": [
+          {
+            "id": 489757000,
+            "tag_name": "v2026.12-20-d20-as-of-evidence-checkpoint",
+            "published_at": "2026-12-20T06:10:55Z"
+          }
+        ],
+        "missing_ids": [],
+        "prior_rows_unchanged": true
+      },
+      {
+        "object_id": "RS08",
+        "repository": "sci-render-kit",
+        "ordered_projection_equal": false,
+        "new_ids": [
+          {
+            "id": 489756962,
+            "tag_name": "v2026.12-20-d20-as-of-evidence-checkpoint",
+            "published_at": "2026-12-20T06:10:51Z"
+          }
+        ],
+        "missing_ids": [],
+        "prior_rows_unchanged": true
+      },
+      {
+        "object_id": "RS09",
+        "repository": "china-agentic-observatory",
+        "ordered_projection_equal": false,
+        "new_ids": [
+          {
+            "id": 489754437,
+            "tag_name": "v2026.12-20-d20-as-of-evidence-checkpoint",
+            "published_at": "2026-12-20T06:05:50Z"
+          }
+        ],
+        "missing_ids": [],
+        "prior_rows_unchanged": true
+      },
+      {
+        "object_id": "RS10",
+        "repository": "agentic-frontier-observatory",
+        "ordered_projection_equal": false,
+        "new_ids": [
+          {
+            "id": 489754384,
+            "tag_name": "v2026.12-20-d20-as-of-evidence-checkpoint",
+            "published_at": "2026-12-20T06:05:43Z"
+          }
+        ],
+        "missing_ids": [],
+        "prior_rows_unchanged": true
+      }
+    ],
+    "new_visible_release_ids": 10,
+    "new_visible_d20_tag_count": 10
+  },
+  "actual_acquisition_window_utc": [
+    "2026-12-20T08:07:39.684+00:00",
+    "2026-12-20T08:08:05.674+00:00"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-20T16:07:39.684+08:00",
+    "2026-12-20T16:08:05.674+08:00"
+  ],
+  "bounded_requests": 10,
+  "successful_requests": 10,
+  "distinct_release_ids": 100,
+  "date_candidates": 70,
+  "limitations": "One page per repository, selected public HTTP response fields only. Comparison to Day 26 crosses collection routes and does not establish a release census, scientific eligibility, cross-platform propagation or formal dataset inclusion. Wider patrol not run in this task."
+}

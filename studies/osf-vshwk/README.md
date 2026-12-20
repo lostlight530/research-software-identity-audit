@@ -98,6 +98,7 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 24 | 2026-12-17 | [Report](day24/README.md) · [Summary](day24/summary.json) | Retrospective navigation and custody checks on previously held packages |
 | 25 | 2026-12-18 | [Report](day25/README.md) · [Summary](day25/summary.json) | Documented full-scope review, 22 exact primary locators |
 | 26 | 2026-12-19 | [Report](day26/README.md) · [Summary](day26/summary.json) | Fresh documented full-scope Cycle; 22 primary attempts; route deviation retained |
+| 27 | 2026-12-20 | [Report](day27/README.md) · [Summary](day27/summary.json) | Independent 22-locator review; retrieval, links and execution kept separate |
 
 The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
 
