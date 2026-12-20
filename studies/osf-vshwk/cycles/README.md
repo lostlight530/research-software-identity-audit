@@ -56,6 +56,7 @@ All retained canonical cycle summaries are enumerated below, separate from the b
 | 22 | 2026-12-15 | [cycle-2026-12-15-pst-01](cycle-2026-12-15-pst-01/README.md) | v1 | 22/22 | 0 / 16 / 6 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 | 25 | 2026-12-18 | [cycle-2026-12-18-pst-01](cycle-2026-12-18-pst-01/README.md) | v1 | 22/22 | 0 / 18 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 | 26 | 2026-12-19 | [cycle-2026-12-19-pst-01](cycle-2026-12-19-pst-01/README.md) | v1 | 22/22 | 0 / 15 / 7 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
+| 27 | 2026-12-20 | [cycle-2026-12-20-pst-01](cycle-2026-12-20-pst-01/README.md) | v1 | 22/22 | 13 / 5 / 4 | \`CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS\` |
 
 **Full retained index replay, Day 0–26 (2026-12-20 UTC / Asia/Shanghai, still Day 26 Pacific):** 29 canonical cycles and 638 known primary endpoint rows. Retrieval: 36 complete / 434 partial / 168 endpoint errors. Relationships: 99 direct / 114 found with link unverified / 412 unresolved / 13 not assessed. Counts come from canonical normalized endpoint indexes, not raw transport-batch labels or supplementary trials. Each cycle contains exactly 22 unique declared endpoint IDs; no capture-gap attempt count is inferred. The index rows above repair an omission in the [prior ledger presentation](https://github.com/lostlight530/research-software-identity-audit/blob/efba3e52bcb827d4609f0f826a8de45ed3d6b9a7/studies/osf-vshwk/cycles/README.md): Days 25 and 26 were already recorded below and in the canonical packages, but were missing from the table. No new Cycle, endpoint attempt, version-9 execution claim or provider-state verification.
 
@@ -205,3 +206,9 @@ Replayed all 18 earlier canonical endpoint indexes. Unknown custody gaps remain 
 ### Pacific Day 26 incremental closure
 
 - [cycle-2026-12-19-pst-01](./cycle-2026-12-19-pst-01/README.md) — documented full-scope Day 26 review; 22/22 exact manifest endpoint locators attempted: 15 partial and 7 errors. Relationships: 0 directly verified, 11 found but not linked, 11 unresolved. Cumulative: 29 retained Cycles and 638 known primary rows.
+
+### Pacific Day 27 retained-index replay
+
+[Day 27](cycle-2026-12-20-pst-01/README.md). 22/22 fixed endpoint attempts; RESPONSE_COMPLETE=13, RESPONSE_PARTIAL=5, ENDPOINT_ERROR=4. Relationships: RECORD_FOUND_LINK_UNVERIFIED=11, UNRESOLVED=4, VERIFIED_DIRECT_LINK=7. Full replay plus this Cycle: 30 canonical Cycles / 660 known primary rows.
+
+Replayed all 29 prior canonical indexes from the pinned base plus the 22 new rows; unknown custody-gap attempts remain uncounted. Cumulative retrieval: RESPONSE_COMPLETE=49, RESPONSE_PARTIAL=439, ENDPOINT_ERROR=172. Cumulative relationships: VERIFIED_DIRECT_LINK=106, RECORD_FOUND_LINK_UNVERIFIED=125, NOT_ASSESSED=13, UNRESOLVED=416. Counts are endpoint receipts, not independent samples.
