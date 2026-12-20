@@ -70,6 +70,8 @@ Each completed daily workspace contains a substantive report, machine-readable s
 
 **2026-11-26 Pacific — earlier separate review (original task-day label unassigned; indexed under Day 3):** [Startup gate review](governance/startup-gate-review-2026-11-26.json) retains release candidates for Study 1 (zero prospective cells added) and Study 2 event evidence. Study 2 [capture attempt 01](osf-vshwk/capture-gaps/2026-11-26-pst-01/README.md) remains blocked with unknown attempt count. The [independent cycle 02](osf-vshwk/cycles/cycle-2026-11-26-pst-02/README.md) retains 22/22 new attempt receipts (4 complete expected identity-field responses, 14 partial, 4 errors); dated extractor representations do not establish fresh origin state.
 
+**Day 0–26 retained verification:** [Study 1 daily workspace and prospective accounting](osf-wa5v8/README.md#daily-workspace-index) and the [complete Study 2 canonical Cycle index](osf-vshwk/cycles/README.md#cycle-index) were reconciled separately. This maintenance run adds no acquisition and does not update the [separate Day 22 infrastructure patrol](osf-wa5v8/day22/monitoring/2026-12-15/02-bounded-infrastructure-review/README.md).
+
 **Protocol boundary:** Study 1 daily workspaces do not themselves create eligible scheduled prospective timepoints. Study 2's approved protocol initiates cycles from a relevant public-infrastructure event or a documented full-scope review; it prescribes no fixed daily interval or wave count. A Day label never replaces an actual UTC / Asia-Shanghai acquisition timestamp.
 
 
