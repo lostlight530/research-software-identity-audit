@@ -76,6 +76,39 @@ Each completed daily workspace contains a substantive report, machine-readable s
 **Protocol boundary:** Study 1 daily workspaces do not themselves create eligible scheduled prospective timepoints. Study 2's approved protocol initiates cycles from a relevant public-infrastructure event or a documented full-scope review; it prescribes no fixed daily interval or wave count. A Day label never replaces an actual UTC / Asia-Shanghai acquisition timestamp.
 
 
+## 2026-12-01 to 2026-12-20 Pacific coverage reconciliation / 双研究二十日覆盖对账
+
+**Window:** 2026-12-01 through 2026-12-20, inclusive, in `America/Los_Angeles` (Day 8–27). Replayed on 2026-12-20 UTC from the [retained baseline](https://github.com/lostlight530/research-software-identity-audit/tree/ebfb6b95be847dafad08776cd77f5bc8f9e15708). This is a retrospective coverage check, not 20 new observations. The two studies have separate evidence and denominators.
+
+- **Study 1 (5b329):** 20/20 daily packages were present; 15 dates contain retained original review activity. The daily review counter can include gates and separately scoped infrastructure diagnostics; neither that counter nor the number of dates measures independent observations, complete infrastructure coverage, or original-dataset inclusion. On five dates (Days 9, 10, 17, 23, 24), original same-day acquisition was not verified.
+- **Study 2 (VSHWK):** 20/20 daily packages were present; 15 dates contain a retained canonical Cycle. The 19 canonical endpoint indexes contain 418 known primary rows: 23 complete responses, 274 partial responses, 121 endpoint errors; separately, 37 direct links, 76 records found with link unverified, and 305 unresolved. Every included index was replayed against the same 22 manifest identities. These are window totals, not the lifetime ledger or independent study samples.
+- **中文核对：** 日包覆盖连续不等于每天都有新采集。补充执行证据、回放和保管缺口不计为 Cycle；不把未知尝试数写成零，不把巡检混入研究分母，不把结果反推为历史实时状态
+
+| Pacific Day | Pacific date | Study 1 retained scope | Study 2 retained coverage |
+| --- | --- | --- | --- |
+| 8 | 2026-12-01 | [Day 8](osf-wa5v8/day8/README.md) · Bounded diagnostic; partial evidence | [Day 8](osf-vshwk/day8/README.md) · 1 Cycle(s); 22 rows (2 complete / 16 partial / 4 errors) |
+| 9 | 2026-12-02 | [Day 9](osf-wa5v8/day9/README.md) · Independent review not verified | [Day 9](osf-vshwk/day9/README.md) · 1 Cycle(s); 22 rows (2 complete / 16 partial / 4 errors) |
+| 10 | 2026-12-03 | [Day 10](osf-wa5v8/day10/README.md) · Original acquisition not verified | [Day 10](osf-vshwk/day10/README.md) · Supplementary execution context only |
+| 11 | 2026-12-04 | [Day 11](osf-wa5v8/day11/README.md) · Release gate plus bounded diagnostic | [Day 11](osf-vshwk/day11/README.md) · 2 Cycle(s); 44 rows (6 complete / 32 partial / 6 errors) |
+| 12 | 2026-12-05 | [Day 12](osf-wa5v8/day12/README.md) · Bounded diagnostics; broader coverage reported separately | [Day 12](osf-vshwk/day12/README.md) · 2 Cycle(s); 44 rows (0 complete / 32 partial / 12 errors) |
+| 13 | 2026-12-06 | [Day 13](osf-wa5v8/day13/README.md) · Bounded diagnostic; broader coverage reported separately | [Day 13](osf-vshwk/day13/README.md) · 1 Cycle(s); 22 rows (0 complete / 18 partial / 4 errors) |
+| 14 | 2026-12-07 | [Day 14](osf-wa5v8/day14/README.md) · Bounded release diagnostic | [Day 14](osf-vshwk/day14/README.md) · 1 Cycle(s); 22 rows (0 complete / 18 partial / 4 errors) |
+| 15 | 2026-12-08 | [Day 15](osf-wa5v8/day15/README.md) · Release diagnostic; infrastructure review separate | [Day 15](osf-vshwk/day15/README.md) · 1 Cycle(s); 22 rows (0 complete / 20 partial / 2 errors) |
+| 16 | 2026-12-09 | [Day 16](osf-wa5v8/day16/README.md) · Release diagnostics; infrastructure reviews separate | [Day 16](osf-vshwk/day16/README.md) · 3 Cycle(s); 66 rows (0 complete / 54 partial / 12 errors) |
+| 17 | 2026-12-10 | [Day 17](osf-wa5v8/day17/README.md) · Original acquisition not verified | [Day 17](osf-vshwk/day17/README.md) · Supplementary execution context only |
+| 18 | 2026-12-11 | [Day 18](osf-wa5v8/day18/README.md) · Release diagnostic; infrastructure review separate | [Day 18](osf-vshwk/day18/README.md) · 1 Cycle(s); 22 rows (0 complete / 4 partial / 18 errors) |
+| 19 | 2026-12-12 | [Day 19](osf-wa5v8/day19/README.md) · Release diagnostic; infrastructure review separate | [Day 19](osf-vshwk/day19/README.md) · 1 Cycle(s); 22 rows (0 complete / 5 partial / 17 errors) |
+| 20 | 2026-12-13 | [Day 20](osf-wa5v8/day20/README.md) · Release candidate diagnostic; infrastructure review separate | [Day 20](osf-vshwk/day20/README.md) · Capture gap; primary attempt count unknown |
+| 21 | 2026-12-14 | [Day 21](osf-wa5v8/day21/README.md) · Release diagnostics; infrastructure review separate | [Day 21](osf-vshwk/day21/README.md) · 1 Cycle(s); 22 rows (0 complete / 5 partial / 17 errors) |
+| 22 | 2026-12-15 | [Day 22](osf-wa5v8/day22/README.md) · Release diagnostic; administrative patrol separate | [Day 22](osf-vshwk/day22/README.md) · 1 Cycle(s); 22 rows (0 complete / 16 partial / 6 errors) |
+| 23 | 2026-12-16 | [Day 23](osf-wa5v8/day23/README.md) · Retained-evidence replay; no fresh acquisition verified | [Day 23](osf-vshwk/day23/README.md) · Retrospective replay; no fresh acquisition verified |
+| 24 | 2026-12-17 | [Day 24](osf-wa5v8/day24/README.md) · Navigation and custody replay; no fresh acquisition verified | [Day 24](osf-vshwk/day24/README.md) · Retrospective replay; no fresh acquisition verified |
+| 25 | 2026-12-18 | [Day 25](osf-wa5v8/day25/README.md) · Bounded ten-repository Release diagnostic | [Day 25](osf-vshwk/day25/README.md) · 1 Cycle(s); 22 rows (0 complete / 18 partial / 4 errors) |
+| 26 | 2026-12-19 | [Day 26](osf-wa5v8/day26/README.md) · Bounded ten-repository Release diagnostic | [Day 26](osf-vshwk/day26/README.md) · 1 Cycle(s); 22 rows (0 complete / 15 partial / 7 errors) |
+| 27 | 2026-12-20 | [Day 27](osf-wa5v8/day27/README.md) · Bounded ten-repository Release diagnostic; ten newly visible D20 IDs | [Day 27](osf-vshwk/day27/README.md) · 1 Cycle(s); 22 rows (13 complete / 5 partial / 4 errors) |
+
+Rows come from both owning daily summaries and the canonical Study 2 outcome indexes. Dates without a retained Cycle are not evidence that no attempts took place. Source clocks and historical captures remain unchanged; no external request belongs to this reconciliation.
+
 ## Study 1 — Research software identity propagation
 
 - Public Project: [OSF wa5v8](https://osf.io/wa5v8/) · Project DOI [10.17605/OSF.IO/WA5V8](https://doi.org/10.17605/OSF.IO/WA5V8) · DataCite Work type `Project` (DOI registered 2026-10-31 in the supplied Works listing)
