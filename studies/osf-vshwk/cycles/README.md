@@ -54,6 +54,13 @@ All retained canonical cycle summaries are enumerated below, separate from the b
 | 19 | 2026-12-12 | [cycle-2026-12-12-pst-01](cycle-2026-12-12-pst-01/README.md) | v1 | 22/22 | 0 / 5 / 17 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 | 21 | 2026-12-14 | [cycle-2026-12-14-pst-01](cycle-2026-12-14-pst-01/README.md) | v1 | 22/22 | 0 / 5 / 17 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 | 22 | 2026-12-15 | [cycle-2026-12-15-pst-01](cycle-2026-12-15-pst-01/README.md) | v1 | 22/22 | 0 / 16 / 6 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
+| 25 | 2026-12-18 | [cycle-2026-12-18-pst-01](cycle-2026-12-18-pst-01/README.md) | v1 | 22/22 | 0 / 18 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
+| 26 | 2026-12-19 | [cycle-2026-12-19-pst-01](cycle-2026-12-19-pst-01/README.md) | v1 | 22/22 | 0 / 15 / 7 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
+
+**Full retained index replay, Day 0–26 (2026-12-20 UTC / Asia/Shanghai, still Day 26 Pacific):** 29 canonical cycles and 638 known primary endpoint rows. Retrieval: 36 complete / 434 partial / 168 endpoint errors. Relationships: 99 direct / 114 found with link unverified / 412 unresolved / 13 not assessed. Counts come from canonical normalized endpoint indexes, not raw transport-batch labels or supplementary trials. Each cycle contains exactly 22 unique declared endpoint IDs; no capture-gap attempt count is inferred. The index rows above repair an omission in the [prior ledger presentation](https://github.com/lostlight530/research-software-identity-audit/blob/efba3e52bcb827d4609f0f826a8de45ed3d6b9a7/studies/osf-vshwk/cycles/README.md): Days 25 and 26 were already recorded below and in the canonical packages, but were missing from the table. No new Cycle, endpoint attempt, version-9 execution claim or provider-state verification.
+
+**中文核对：** 共 29 个已保管 Cycle、638 条已知主要端点记录；读取完整 36、部分 434、失败 168；直接关系 99、找到记录但关系未核实 114、未解决 412、未评估 13；两处补入的是已有 Cycle 的索引，不是两次新采集；保管缺口保留未知
+
 
 **Earlier cumulative known primary rows, Day 0–11 (derived 2026-12-04 from the fourteen endpoint indexes above):** 308 rows = 34 complete / 213 partial / 61 endpoint error; relationship 75 direct / 66 found-unverified / 154 unresolved / 13 not assessed. Day 0–8 subtotal 264 = 28 / 181 / 55 (10.6% complete); the row count is not a sample size. Systematic errors: L3-A and L3-B Zenodo search 14/14 cycles each; L6-A and L6-B Actions 12/14 cycles each (collector allowlist refusal). Day 1 custody gap and Day 3 blocked capture keep unknown attempt counts and are excluded, not counted as zero. Failure table and inference boundary: [Study 2 Day 0–11 review](../README.md#day-0-11-retained-record-review).
 
