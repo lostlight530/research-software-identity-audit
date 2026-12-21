@@ -396,3 +396,31 @@ postpublication_release_reconciliation_2026_11_26:
   new_deposit_verified_by_recheck: false
   control_repository_is_rs11: false
   new_prospective_observation: false
+
+# Dated standalone archival identity readback, not an OSF study observation.
+control_release_identity_readback_2026_12_21:
+  record_class: "control_software_release_metadata_readback"
+  public_representation_acquired_day_utc: "2026-12-21"
+  zenodo_concept_doi: "10.5281/zenodo.23166490"
+  archive_bytes_rehashed: false
+  fixed_corpus_membership_effect: "none"
+  study_execution_credit: "none"
+  versions:
+    - release_tag: "v2026.12-dec10-day16-governance-reconciliation"
+      github_release_published_at_utc: "2026-12-10T08:14:39Z"
+      github_release_api: "https://api.github.com/repos/lostlight530/research-software-identity-audit/releases/tags/v2026.12-dec10-day16-governance-reconciliation"
+      zenodo_record_id: 25039788
+      zenodo_source: "https://zenodo.org/api/records/25039788"
+      datacite_source: "https://api.datacite.org/dois/10.5281/zenodo.25039788"
+      version_doi: "10.5281/zenodo.25039788"
+      datacite_state: "findable"
+      datacite_is_version_of_concept: true
+    - release_tag: "v2026.12.20"
+      github_release_published_at_utc: "2026-12-20T09:35:46Z"
+      github_release_api: "https://api.github.com/repos/lostlight530/research-software-identity-audit/releases/tags/v2026.12.20"
+      zenodo_record_id: 25446011
+      zenodo_source: "https://zenodo.org/api/records/25446011"
+      datacite_source: "https://api.datacite.org/dois/10.5281/zenodo.25446011"
+      version_doi: "10.5281/zenodo.25446011"
+      datacite_state: "findable"
+      datacite_is_version_of_concept: true
