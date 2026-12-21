@@ -212,3 +212,7 @@ Replayed all 18 earlier canonical endpoint indexes. Unknown custody gaps remain 
 [Day 27](cycle-2026-12-20-pst-01/README.md). 22/22 fixed endpoint attempts; RESPONSE_COMPLETE=13, RESPONSE_PARTIAL=5, ENDPOINT_ERROR=4. Relationships: RECORD_FOUND_LINK_UNVERIFIED=11, UNRESOLVED=4, VERIFIED_DIRECT_LINK=7. Full replay plus this Cycle: 30 canonical Cycles / 660 known primary rows.
 
 Replayed all 29 prior canonical indexes from the pinned base plus the 22 new rows; unknown custody-gap attempts remain uncounted. Cumulative retrieval: RESPONSE_COMPLETE=49, RESPONSE_PARTIAL=439, ENDPOINT_ERROR=172. Cumulative relationships: VERIFIED_DIRECT_LINK=106, RECORD_FOUND_LINK_UNVERIFIED=125, NOT_ASSESSED=13, UNRESOLVED=416. Counts are endpoint receipts, not independent samples.
+
+### Pacific Day 28 retained-index replay
+
+[Day 28](cycle-2026-12-21-pst-01/README.md). 22/22 attempts: 10 complete, 8 partial, 4 endpoint errors. 6 verified direct endpoint links. The two source repositories each showed a fresh successful scheduled run; the two Zenodo searches rendered “Internal server error” and the two OpenAIRE locators rendered “No static resource search/software.” Cumulative ledger: 31 Cycles and 682 known primary rows.

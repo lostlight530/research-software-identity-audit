@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "record_class": "daily_research_package",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "diagnostic_observation",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  },
+  "task_day": "DAY_28",
+  "reporting_day": "2026-12-21",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-21T08:43:06.014453+00:00",
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "BOUNDED_RELEASE_DIAGNOSTIC",
+    "work_scope": "Owner-directed diagnostic of the fixed ten repositories (RS01–RS10), separate from Study 2; first formal research activity began on Pacific Day 0, not on this reporting date.",
+    "results": "10/10 fresh release-list reads returned 100 distinct visible Release IDs. All ten ordered projections (ID, tag, published time) matched Day 27; no new or missing ID in the compared projections. The ten D20 IDs remained visible. Eight transfer errors in the first checkpoint were reconciled against the original browser capture; the checkpoint remains intact and the exact corrections are in the diagnostic record.",
+    "comparison": {
+      "interpretation": "Day 27 direct HTTPS and Day 28 browser rendering agree on the three retained common fields. Stable bounded projections do not prove no change between retrievals or in other fields.",
+      "source_records": [
+        {
+          "path": "studies/osf-wa5v8/day27/evidence/2026-12-20/01-bounded-eligibility-review/batch-01.jsonl",
+          "git_blob_sha": "bd900d46f68c2aa5e8f7892e15f67194171fb36c",
+          "commit": "8d03d769d4f66468e0f6961316633c135b140ede"
+        },
+        {
+          "path": "studies/osf-wa5v8/day27/evidence/2026-12-20/01-bounded-eligibility-review/batch-02.jsonl",
+          "git_blob_sha": "7a03c50efb9ac3b9297526123c456dd03b6f8007",
+          "commit": "8d03d769d4f66468e0f6961316633c135b140ede"
+        }
+      ]
+    },
+    "limitations": "Browser-rendered selected fields only. Pagination headers and provider-origin HTTP status were not independently captured. This is not a full Release census, a cross-platform propagation finding, or original-dataset inclusion assessment. Broader infrastructure patrol is separate and was not repeated by this Day 28 package.",
+    "acquisition": {
+      "actual_acquisition_window_utc": [
+        "2026-12-21T08:38:29.662Z",
+        "2026-12-21T08:39:05.612Z"
+      ],
+      "actual_acquisition_window_shanghai": [
+        "2026-12-21T16:38:29.662+08:00",
+        "2026-12-21T16:39:05.612+08:00"
+      ],
+      "new_acquisition_by_alignment": false,
+      "original_review_count": 1,
+      "window_note": "Fresh browser request and projection boundaries; excludes authority readback and Git checkpoints."
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day28/monitoring/2026-12-21/01-bounded-eligibility-review/record.json",
+        "git_blob_sha": "cbd1cac6cd247a6aa2bc8323f53e081cce970830"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/osf-wa5v8/day28/monitoring/2026-12-21/01-bounded-eligibility-review/precollection-declaration.json",
+        "git_blob_sha": "2f022fa20e9353582157b39df6d5f0d848eb4306",
+        "commit": "1e5165c4384363248af0495cb9c0c0c9cac6f2b6"
+      },
+      {
+        "path": "studies/osf-wa5v8/day28/evidence/2026-12-21/01-bounded-eligibility-review/batch-01.jsonl",
+        "git_blob_sha": "cd7eb3c3dda88b67a76503f11ba52af61f1433be",
+        "commit": "bed940752dff229fea91f25404dfb61c4e0cd2f0"
+      },
+      {
+        "path": "studies/osf-wa5v8/day28/evidence/2026-12-21/01-bounded-eligibility-review/batch-02.jsonl",
+        "git_blob_sha": "81ac12f7391fe35ad9b0ebf75db4147b13f3744e",
+        "commit": "08a775b6579e4af22e3db2733d1ed56d2bda0e20"
+      },
+      {
+        "path": "studies/osf-wa5v8/day28/monitoring/README.md",
+        "git_blob_sha": "4d1f4be53416bbc582aebcc23c6eb8d0a57a8a10"
+      },
+      {
+        "path": "studies/osf-wa5v8/day28/monitoring/2026-12-21/01-bounded-eligibility-review/README.md",
+        "git_blob_sha": "380ab7f2a8a42eb34b9515bd6dc7e34473d290aa"
+      },
+      {
+        "path": "studies/osf-wa5v8/day28/monitoring/2026-12-21/01-bounded-eligibility-review/record.json",
+        "git_blob_sha": "cbd1cac6cd247a6aa2bc8323f53e081cce970830"
+      },
+      {
+        "path": "studies/osf-wa5v8/day28/evidence/2026-12-21/01-bounded-eligibility-review/README.md",
+        "git_blob_sha": "30bea033c21edbd5192a2cbb3697d9707109ebd7"
+      }
+    ],
+    "original_presentation": [],
+    "aligned_at_utc": null,
+    "source_commit": "d2523aebfa2e5961250ac8c2c6c057bc2156ac15"
+  }
+}

@@ -51,7 +51,7 @@ This is the architecture entrypoint for the shared CONTROL repository. The [docu
 
 ## Retained approved OSF authority — 2026-11-26
 
-Both studies have formal OSF preregistrations and retained approved schema-response revisions. The latest retained list check is dated 2026-12-20 (Pacific Day 27): the [Study 1 declaration](studies/osf-wa5v8/day27/monitoring/2026-12-20/01-bounded-eligibility-review/precollection-declaration.json) and [Study 2 intent](studies/osf-vshwk/cycles/cycle-2026-12-20-pst-01/precollection-intent.json) record distinct official OSF list reads, each HTTP 200 with no next page. These are dated authority observations, not a claim about later live revisions. “Prospective” describes their registered research designs; it does not mean every future observation cycle has already occurred or every external provider must respond successfully.
+Both studies have formal OSF preregistrations and retained approved schema-response revisions. The latest retained list check is dated 2026-12-21 (Pacific Day 28): the [Study 1 declaration](studies/osf-wa5v8/day28/monitoring/2026-12-21/01-bounded-eligibility-review/precollection-declaration.json) and [Study 2 intent](studies/osf-vshwk/cycles/cycle-2026-12-21-pst-01/precollection-intent.json) separately retain fields from the official OSF browser-rendered lists (both displayed HTTP 200 and no next page). This dated check does not assert later live revisions. “Prospective” describes their registered research designs; it does not mean every future observation cycle has already occurred or every external provider must respond successfully.
 
 | Study | OSF public Project | OSF Study Registration | Current approved schema response | Current registered frame |
 | --- | --- | --- | --- | --- |
