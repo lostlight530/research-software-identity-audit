@@ -35,6 +35,8 @@ The repository Zenodo badge intentionally points to this concept DOI. It does no
 | `v2026.10-evidence-integrity` | 2026-10-18T04:38:57Z | [`10.5281/zenodo.23446162`](https://doi.org/10.5281/zenodo.23446162) |
 | `v2026.10-control-lifecycle-reconciliation` | 2026-10-31T15:55:06Z | [`10.5281/zenodo.23839900`](https://doi.org/10.5281/zenodo.23839900) |
 | [`v2026.11-nov15-identity-reconciliation`](https://github.com/lostlight530/research-software-identity-audit/releases/tag/v2026.11-nov15-identity-reconciliation) | 2026-11-15T15:55:57Z | [`10.5281/zenodo.24249720`](https://doi.org/10.5281/zenodo.24249720) |
+| [`v2026.12-dec10-day16-governance-reconciliation`](https://github.com/lostlight530/research-software-identity-audit/releases/tag/v2026.12-dec10-day16-governance-reconciliation) | 2026-12-10T08:14:39Z | [`10.5281/zenodo.25039788`](https://doi.org/10.5281/zenodo.25039788) |
+| [`v2026.12.20`](https://github.com/lostlight530/research-software-identity-audit/releases/tag/v2026.12.20) | 2026-12-20T09:35:46Z | [`10.5281/zenodo.25446011`](https://doi.org/10.5281/zenodo.25446011) |
 
 This table indexes the six release identities in the December 1 GitHub release list and the existing dated archive reconciliations below. It does not claim a fresh Zenodo census or archive-byte verification. The last row is supported by the November 26 registry evidence; the older November 17 unknown remains preserved below as history.
 
