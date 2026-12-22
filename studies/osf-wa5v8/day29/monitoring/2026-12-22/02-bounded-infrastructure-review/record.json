@@ -1,0 +1,2711 @@
+{
+  "schema_version": "1.0",
+  "study": "OSF_5B329",
+  "record_class": "BOUNDED_INFRASTRUCTURE_DIAGNOSTIC",
+  "task_day": "DAY_29",
+  "reporting_day": "2026-12-22",
+  "reporting_timezone": "America/Los_Angeles",
+  "scientific_disposition": "NO_CONCLUSION",
+  "counts_are_not_study_units": true,
+  "actual_acquisition_window_utc": [
+    "2026-12-22T08:37:06.769675+00:00",
+    "2026-12-22T08:38:51.424938+00:00"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-22T16:37:06.769675+08:00",
+    "2026-12-22T16:38:51.424938+08:00"
+  ],
+  "core_supplementary_interactions": {
+    "core": 7,
+    "supplementary": 34,
+    "institutional": 4
+  },
+  "distinct_primary_rows": 45,
+  "distinct_exact_urls": 42,
+  "transport_outcomes": {
+    "RESPONSE_PARTIAL": 29,
+    "ENDPOINT_ERROR": 5,
+    "ACCESS_BLOCKED": 9,
+    "NOT_FOUND_AT_QUERIED_ENDPOINT": 2
+  },
+  "scope_results": [
+    {
+      "scope": "CORE_REPRESENTATIVE",
+      "n": 7,
+      "outcomes": {
+        "RESPONSE_PARTIAL": 5,
+        "ENDPOINT_ERROR": 2
+      }
+    },
+    {
+      "scope": "INSTITUTIONAL_INTERACTION",
+      "n": 4,
+      "outcomes": {
+        "ACCESS_BLOCKED": 4
+      }
+    },
+    {
+      "scope": "SUPPLEMENTARY_SURFACE",
+      "n": 34,
+      "outcomes": {
+        "RESPONSE_PARTIAL": 24,
+        "ENDPOINT_ERROR": 3,
+        "ACCESS_BLOCKED": 5,
+        "NOT_FOUND_AT_QUERIED_ENDPOINT": 2
+      }
+    }
+  ],
+  "context_repo_readbacks": {
+    "boundary": "Maintenance preflight, not study samples; selected root source bytes read and checked. Conflicting path representations retained independently. No source repo changes.",
+    "repos": [
+      {
+        "object_id": "RS01",
+        "repo": "welcome-to-github",
+        "start_utc": "2026-12-22T08:36:43.227323+00:00",
+        "main_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/welcome-to-github/commits/main",
+          "link": null
+        },
+        "pr_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/welcome-to-github/pulls?state=open&per_page=100",
+          "link": null
+        },
+        "main": "e1c2424902680c307069c17306e5320410055daa",
+        "tree": "b446d72806e02bfe42a25e325fccfb60370033d2",
+        "open_prs": [],
+        "git_transport_main": "e1c2424902680c307069c17306e5320410055daa",
+        "git_transport_matches": true,
+        "root_tree_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/trees/b446d72806e02bfe42a25e325fccfb60370033d2",
+          "link": null
+        },
+        "root_templates": {
+          "README.md": {
+            "status": "LISTED",
+            "blob": "bbdd407a28335efc6c5375fbc2ad7667bf72e0fe",
+            "size": 14697,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/welcome-to-github/e1c2424902680c307069c17306e5320410055daa/README.md",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:38:52.676923+00:00"
+            },
+            "read_blob": "bbdd407a28335efc6c5375fbc2ad7667bf72e0fe",
+            "exact_blob": true,
+            "headings": [
+              "# lostlight530 | GitHub Repository",
+              "## 2025–2026 Yearbook",
+              "### Research portfolio identities / 研究体系的不同身份",
+              "## Public Research and Software Map",
+              "## 2026 Public Milestones",
+              "## Repository-Native Guides",
+              "## Engineering and Research Principles",
+              "## Engineering Standards and Architecture",
+              "## Citation and Reuse",
+              "## Security",
+              "## Digital Museum",
+              "## Archived checkpoint — 2026-10-14"
+            ]
+          },
+          "LICENSE": {
+            "status": "LISTED",
+            "blob": "56aecb226c68611d49ce9ba7abe35fcef5f73133",
+            "size": 1096,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/welcome-to-github/e1c2424902680c307069c17306e5320410055daa/LICENSE",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:38:56.068231+00:00"
+            },
+            "read_blob": "56aecb226c68611d49ce9ba7abe35fcef5f73133",
+            "exact_blob": true,
+            "headings": []
+          },
+          "AUTHORS": {
+            "status": "LISTED",
+            "blob": "6ed021491646d1afc207d0c268aee907c5acaf91",
+            "size": 1290,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/welcome-to-github/e1c2424902680c307069c17306e5320410055daa/AUTHORS",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:38:59.301296+00:00"
+            },
+            "read_blob": "6ed021491646d1afc207d0c268aee907c5acaf91",
+            "exact_blob": true,
+            "headings": [
+              "# Authors",
+              "## Primary author and maintainer",
+              "### 身份、贡献与出版边界 / Identity, attribution and publication",
+              "## Public open-source identity"
+            ]
+          },
+          "CONTRIBUTING.md": {
+            "status": "LISTED",
+            "blob": "19102cd5028cf1666e5d22f6b5e8eb11d2e4c0fa",
+            "size": 6144,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/welcome-to-github/e1c2424902680c307069c17306e5320410055daa/CONTRIBUTING.md",
+              "link": null
+            },
+            "read_blob": "19102cd5028cf1666e5d22f6b5e8eb11d2e4c0fa",
+            "exact_blob": true,
+            "headings": [
+              "# Contributing",
+              "## Open research contributions",
+              "## Choose the owning surface first",
+              "## Before proposing a change",
+              "### Stage and citation review / 阶段与引用审阅",
+              "## Evidence and documentation",
+              "## Implementation and dependencies",
+              "## Verification",
+              "## Pull requests",
+              "## Security and privacy",
+              "## Conduct, license, and attribution"
+            ]
+          },
+          "CODE_OF_CONDUCT.md": {
+            "status": "LISTED",
+            "blob": "2099ef911f44ec9aaf87baf98553a92839778f3f",
+            "size": 2308,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/welcome-to-github/e1c2424902680c307069c17306e5320410055daa/CODE_OF_CONDUCT.md",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:39:00.697554+00:00"
+            },
+            "read_blob": "2099ef911f44ec9aaf87baf98553a92839778f3f",
+            "exact_blob": true,
+            "headings": [
+              "# Code of Conduct",
+              "## Scope",
+              "## Expected conduct",
+              "### 中文研究协作边界 / Research-collaboration evidence boundary",
+              "## Research and engineering integrity",
+              "## Sensitive information",
+              "## Moderation"
+            ]
+          },
+          "SECURITY.md": {
+            "status": "LISTED",
+            "blob": "f66778069e2a86df342dbfa9e5254f8fd38b7196",
+            "size": 2660,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/welcome-to-github/e1c2424902680c307069c17306e5320410055daa/SECURITY.md",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:39:02.550080+00:00"
+            },
+            "read_blob": "f66778069e2a86df342dbfa9e5254f8fd38b7196",
+            "exact_blob": true,
+            "headings": [
+              "# Security Policy",
+              "## Supported State",
+              "### 中文安全报告与发布边界 / Private reporting and publication boundary",
+              "## Private Reporting",
+              "## Scope",
+              "## Security Boundaries",
+              "## Historical Material"
+            ]
+          },
+          "OPEN_RESEARCH.md": {
+            "status": "LISTED",
+            "blob": "2bbf045347ee2aba52546c783ce6449466eeced1",
+            "size": 11863,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/welcome-to-github/e1c2424902680c307069c17306e5320410055daa/OPEN_RESEARCH.md",
+              "link": null
+            },
+            "read_blob": "2bbf045347ee2aba52546c783ce6449466eeced1",
+            "exact_blob": true,
+            "headings": [
+              "# Open Research / 开放科研",
+              "## Language policy / 语言政策",
+              "## 1. Authority",
+              "## 2. Canonical positioning",
+              "## Research scope and workflows / 科研范围与工作流",
+              "## 3. Open-research production model",
+              "## 4. Repository-specific method",
+              "## 5. Evidence and execution discipline",
+              "## 6. Open-science foundation",
+              "### Open research and display evidence / 开放科研与展示来源",
+              "## 7. Scholarly metadata discipline",
+              "## 8. Shadow classification"
+            ]
+          },
+          "RESEARCH_TEMPLATE.md": {
+            "status": "LISTED",
+            "blob": "14934f25f7d8ee51b493f045309871c5bd9354d3",
+            "size": 9371,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/welcome-to-github/e1c2424902680c307069c17306e5320410055daa/RESEARCH_TEMPLATE.md",
+              "link": null
+            },
+            "read_blob": "14934f25f7d8ee51b493f045309871c5bd9354d3",
+            "exact_blob": true,
+            "headings": [
+              "# Research Template / 科研记录模板",
+              "## Language policy / 语言政策",
+              "## Repository positioning boundary / 仓库定位边界",
+              "### External classification check",
+              "## Research identity / 研究身份",
+              "## Research question / 研究问题",
+              "## Falsifiable hypothesis or judgment under test / 可证伪假设",
+              "### Long-term display and publication fields / 长期展示与出版字段",
+              "## Evidence or source basis / 证据基础",
+              "## Identity boundary / 身份边界",
+              "## Controls / 控制条件",
+              "## Trial or bounded evidence procedure / 实验或有界证据过程"
+            ]
+          },
+          "RELEASE_POLICY.md": {
+            "status": "LISTED",
+            "blob": "329c5889b2a873d5ea860682a00e70a2455e09c2",
+            "size": 7930,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/welcome-to-github/e1c2424902680c307069c17306e5320410055daa/RELEASE_POLICY.md",
+              "link": null
+            },
+            "read_blob": "329c5889b2a873d5ea860682a00e70a2455e09c2",
+            "exact_blob": true,
+            "headings": [
+              "# Release and Archival Policy",
+              "## Policy",
+              "## Initial archived software publication — 2026-09-16",
+              "## Verified archived version lineage (2026-10-10)",
+              "## Archived checkpoint — 2026-10-14",
+              "### Publication identity versus longitudinal display / 出版身份与长期展示数据",
+              "## Open-science reuse and research records",
+              "## Archived checkpoint — 2026-11-10"
+            ]
+          },
+          "CITATION.cff": {
+            "status": "LISTED",
+            "blob": "306728bef7e58a2fbcbaa647dbbb91917bc62b49",
+            "size": 775,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/welcome-to-github/e1c2424902680c307069c17306e5320410055daa/CITATION.cff",
+              "link": null
+            },
+            "read_blob": "306728bef7e58a2fbcbaa647dbbb91917bc62b49",
+            "exact_blob": true,
+            "headings": []
+          },
+          "codemeta.json": {
+            "status": "LISTED",
+            "blob": "c7a8ff0939c65c2c8e00a1ab2932479a014f82a6",
+            "size": 935,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/welcome-to-github/e1c2424902680c307069c17306e5320410055daa/codemeta.json",
+              "link": null
+            },
+            "read_blob": "c7a8ff0939c65c2c8e00a1ab2932479a014f82a6",
+            "exact_blob": true,
+            "headings": []
+          }
+        },
+        "pr_page_complete": true,
+        "end_utc": "2026-12-22T08:37:11.120116+00:00"
+      },
+      {
+        "object_id": "RS02",
+        "repo": "zero-entropy-lab",
+        "start_utc": "2026-12-22T08:36:43.228625+00:00",
+        "main_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/commits/main",
+          "link": null
+        },
+        "pr_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/pulls?state=open&per_page=100",
+          "link": null
+        },
+        "main": "6a84fdbf88f57554209c864bce173ea03398af07",
+        "tree": "19f2b58e97ac3e832845cab127ffdd200a42c535",
+        "open_prs": [],
+        "git_transport_main": "6a84fdbf88f57554209c864bce173ea03398af07",
+        "git_transport_matches": true,
+        "root_tree_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/trees/19f2b58e97ac3e832845cab127ffdd200a42c535",
+          "link": null
+        },
+        "root_templates": {
+          "README.md": {
+            "status": "LISTED",
+            "blob": "16b81e34fea9a878799172f3469de4ee09705ecb",
+            "size": 7291,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/zero-entropy-lab/6a84fdbf88f57554209c864bce173ea03398af07/README.md",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:38:52.708875+00:00"
+            },
+            "read_blob": "16b81e34fea9a878799172f3469de4ee09705ecb",
+            "exact_blob": true,
+            "headings": [
+              "# Zero-Entropy Lab",
+              "## Status",
+              "## Architecture",
+              "## Research and Evidence Surfaces",
+              "### Long-term evidence and stage status / 长期证据与阶段状态",
+              "## Verification",
+              "## Optional Local Server",
+              "## Security Boundaries",
+              "## External Synchronization",
+              "## Citation and Publication Identity",
+              "## Archived checkpoint — 2026-10-14"
+            ]
+          },
+          "LICENSE": {
+            "status": "LISTED",
+            "blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+            "size": 1069,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/zero-entropy-lab/6a84fdbf88f57554209c864bce173ea03398af07/LICENSE",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:38:56.051177+00:00"
+            },
+            "read_blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+            "exact_blob": true,
+            "headings": []
+          },
+          "AUTHORS": {
+            "status": "LISTED",
+            "blob": "2b6381ff3d0403a2d8e23addc18300f369085abc",
+            "size": 1208,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/zero-entropy-lab/6a84fdbf88f57554209c864bce173ea03398af07/AUTHORS",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:38:59.069283+00:00"
+            },
+            "read_blob": "2b6381ff3d0403a2d8e23addc18300f369085abc",
+            "exact_blob": true,
+            "headings": [
+              "# Authors",
+              "## Primary author and maintainer",
+              "### 作者与独立证据 / Authorship and independent evidence",
+              "## Public open-source identity"
+            ]
+          },
+          "CONTRIBUTING.md": {
+            "status": "LISTED",
+            "blob": "f9fb2a0543c1c9a8089f6c4cf17985f9fa0fae74",
+            "size": 5625,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/zero-entropy-lab/6a84fdbf88f57554209c864bce173ea03398af07/CONTRIBUTING.md",
+              "link": null
+            },
+            "read_blob": "f9fb2a0543c1c9a8089f6c4cf17985f9fa0fae74",
+            "exact_blob": true,
+            "headings": [
+              "# Contributing",
+              "## Open research contributions",
+              "## Repository surfaces",
+              "## Before proposing a change",
+              "### Longitudinal reliability review / 长期可靠性数据审查",
+              "## Evidence boundaries",
+              "## Verification",
+              "## Data, archive, and provenance",
+              "## Pull requests",
+              "## Security and privacy",
+              "## Conduct, license, and attribution"
+            ]
+          },
+          "CODE_OF_CONDUCT.md": {
+            "status": "LISTED",
+            "blob": "c8ba248dd75901db5421357b21a14327ff7528dd",
+            "size": 2248,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/zero-entropy-lab/6a84fdbf88f57554209c864bce173ea03398af07/CODE_OF_CONDUCT.md",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:39:00.722213+00:00"
+            },
+            "read_blob": "c8ba248dd75901db5421357b21a14327ff7528dd",
+            "exact_blob": true,
+            "headings": [
+              "# Code of Conduct",
+              "## Scope",
+              "## Expected conduct",
+              "### 中文可靠性协作纪律 / Reliability-collaboration integrity",
+              "## Research and engineering integrity",
+              "## Sensitive information",
+              "## Moderation"
+            ]
+          },
+          "SECURITY.md": {
+            "status": "LISTED",
+            "blob": "9bfdede5339cddf9d5bffc32122cf6e21678df1c",
+            "size": 2496,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/zero-entropy-lab/6a84fdbf88f57554209c864bce173ea03398af07/SECURITY.md",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:39:02.521674+00:00"
+            },
+            "read_blob": "9bfdede5339cddf9d5bffc32122cf6e21678df1c",
+            "exact_blob": true,
+            "headings": [
+              "# Security Policy",
+              "## Supported State",
+              "### 中文安全报告与权限范围 / Private vulnerability reporting and authority",
+              "## Private Reporting",
+              "## Scope",
+              "## Runtime Boundaries",
+              "## Historical Material"
+            ]
+          },
+          "OPEN_RESEARCH.md": {
+            "status": "LISTED",
+            "blob": "e3ab06a77b927387d6c22009578fc14e7eaf58d8",
+            "size": 10936,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/zero-entropy-lab/6a84fdbf88f57554209c864bce173ea03398af07/OPEN_RESEARCH.md",
+              "link": null
+            },
+            "read_blob": "e3ab06a77b927387d6c22009578fc14e7eaf58d8",
+            "exact_blob": true,
+            "headings": [
+              "# Open Research / 开放科研",
+              "## Language policy / 语言政策",
+              "## Authority",
+              "## Canonical positioning",
+              "## Research scope and workflows / 科研范围与工作流",
+              "## Research-production method",
+              "## Repository-specific method",
+              "## Evidence and execution discipline",
+              "## Open-science file responsibilities",
+              "### Data-plane and observation-plane separation / 数据层与观察口径分离",
+              "## Scholarly metadata discipline",
+              "## Shadow classification"
+            ]
+          },
+          "RESEARCH_TEMPLATE.md": {
+            "status": "LISTED",
+            "blob": "12df2bc6898190042e24993e36d0b9d9fade4e4e",
+            "size": 9608,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/zero-entropy-lab/6a84fdbf88f57554209c864bce173ea03398af07/RESEARCH_TEMPLATE.md",
+              "link": null
+            },
+            "read_blob": "12df2bc6898190042e24993e36d0b9d9fade4e4e",
+            "exact_blob": true,
+            "headings": [
+              "# Research Template / 科研记录模板",
+              "## Language policy / 语言政策",
+              "## Repository positioning boundary / 仓库定位边界",
+              "### External classification check",
+              "## Research identity / 研究身份",
+              "## Research question / 研究问题",
+              "## Falsifiable hypothesis or judgment under test / 可证伪假设",
+              "### Reliable state and version evidence / 状态与版本证据字段",
+              "## Evidence or source basis / 证据基础",
+              "## Identity boundary / 身份边界",
+              "## Controls / 控制条件",
+              "## Trial or bounded evidence procedure / 实验或有界证据过程"
+            ]
+          },
+          "RELEASE_POLICY.md": {
+            "status": "LISTED",
+            "blob": "50769018cb2b05bee1401742d3d48ed0eca4bafa",
+            "size": 8016,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/zero-entropy-lab/6a84fdbf88f57554209c864bce173ea03398af07/RELEASE_POLICY.md",
+              "link": null
+            },
+            "read_blob": "50769018cb2b05bee1401742d3d48ed0eca4bafa",
+            "exact_blob": true,
+            "headings": [
+              "# Release and Archival Policy",
+              "## Policy",
+              "## Initial archived software publication — 2026-09-16",
+              "## Verified archived version lineage (2026-10-10)",
+              "## Archived checkpoint — 2026-10-14",
+              "### 固定软件归档与可演进的可靠性证据 / Fixed releases and evolving reliability evidence",
+              "## Open-science reuse and research records",
+              "## Archived checkpoint — 2026-11-10"
+            ]
+          },
+          "CITATION.cff": {
+            "status": "LISTED",
+            "blob": "01a03cf00248d851ff663a12afba98523c2962ec",
+            "size": 754,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/zero-entropy-lab/6a84fdbf88f57554209c864bce173ea03398af07/CITATION.cff",
+              "link": null
+            },
+            "read_blob": "01a03cf00248d851ff663a12afba98523c2962ec",
+            "exact_blob": true,
+            "headings": []
+          },
+          "codemeta.json": {
+            "status": "LISTED",
+            "blob": "cd8eadbf1721e4dd7faa3c880d9f927612db91fd",
+            "size": 949,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/zero-entropy-lab/6a84fdbf88f57554209c864bce173ea03398af07/codemeta.json",
+              "link": null
+            },
+            "read_blob": "cd8eadbf1721e4dd7faa3c880d9f927612db91fd",
+            "exact_blob": true,
+            "headings": []
+          }
+        },
+        "pr_page_complete": true,
+        "end_utc": "2026-12-22T08:37:11.247480+00:00"
+      },
+      {
+        "object_id": "RS03",
+        "repo": "Axiom-0",
+        "start_utc": "2026-12-22T08:36:43.229503+00:00",
+        "main_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/Axiom-0/commits/main",
+          "link": null
+        },
+        "pr_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/Axiom-0/pulls?state=open&per_page=100",
+          "link": null
+        },
+        "main": "ff0e88ecd0d4c2f5055bc40661654ad905754273",
+        "tree": "bb8e24be79d943b7abcd081fffa71106bc7a844b",
+        "open_prs": [],
+        "git_transport_main": "ff0e88ecd0d4c2f5055bc40661654ad905754273",
+        "git_transport_matches": true,
+        "root_tree_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/Axiom-0/git/trees/bb8e24be79d943b7abcd081fffa71106bc7a844b",
+          "link": null
+        },
+        "root_templates": {
+          "README.md": {
+            "status": "LISTED",
+            "blob": "59f201aa0a634d1fbefa81be31b98994918471b1",
+            "size": 12453,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/Axiom-0/ff0e88ecd0d4c2f5055bc40661654ad905754273/README.md",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:38:52.656913+00:00"
+            },
+            "read_blob": "59f201aa0a634d1fbefa81be31b98994918471b1",
+            "exact_blob": true,
+            "headings": [
+              "# Axiom-0",
+              "## 1. 仓库目的与非目标 / Repository purpose and non-goals",
+              "## 2. 已实现能力 / Implemented capabilities",
+              "## 3. 十阶段参考流程 / Ten-stage reference flow",
+              "## 4. 验证与运行环境 / Verification and runtime",
+              "## 5. 前端与 Pages 边界 / Frontend and Pages boundary",
+              "## 6. 规范、决策、方法、证据、安全与复现 / Specification, decisions, methodology, evidence, security, and reproducibility",
+              "### 日／周／月科研证据与版本快照 / Longitudinal research evidence versus versioned software",
+              "## 7. 限制 / Limitations",
+              "## Current periodic evidence note — 2026-09-23",
+              "## Current periodic evidence note — 2026-09-24",
+              "## Archived checkpoint — 2026-10-14"
+            ]
+          },
+          "LICENSE": {
+            "status": "LISTED",
+            "blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+            "size": 1069,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/Axiom-0/ff0e88ecd0d4c2f5055bc40661654ad905754273/LICENSE",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:38:56.017031+00:00"
+            },
+            "read_blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+            "exact_blob": true,
+            "headings": []
+          },
+          "AUTHORS": {
+            "status": "LISTED",
+            "blob": "3a2559fb74be64de16ce9d332dded47f2b1054a0",
+            "size": 1250,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/Axiom-0/ff0e88ecd0d4c2f5055bc40661654ad905754273/AUTHORS",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:38:59.048836+00:00"
+            },
+            "read_blob": "3a2559fb74be64de16ce9d332dded47f2b1054a0",
+            "exact_blob": true,
+            "headings": [
+              "# Authors",
+              "## Primary author and maintainer",
+              "### Research attribution versus implementation evidence / 科研署名与实现证据",
+              "## Public open-source identity"
+            ]
+          },
+          "CONTRIBUTING.md": {
+            "status": "LISTED",
+            "blob": "24c6a45eb3c6f8f4a4bfb9dacede12bbd94f06cb",
+            "size": 5783,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/Axiom-0/ff0e88ecd0d4c2f5055bc40661654ad905754273/CONTRIBUTING.md",
+              "link": null
+            },
+            "read_blob": "24c6a45eb3c6f8f4a4bfb9dacede12bbd94f06cb",
+            "exact_blob": true,
+            "headings": [
+              "# Contributing",
+              "## Open research contributions",
+              "## Start from the owning contract",
+              "## Implementation changes",
+              "### Evidence-chain review / 证据链审查",
+              "## Evidence and research changes",
+              "## Local verification",
+              "## Documentation, ADRs, and methodology",
+              "## Pull requests",
+              "## Security, privacy, and attribution"
+            ]
+          },
+          "CODE_OF_CONDUCT.md": {
+            "status": "LISTED",
+            "blob": "084ac3c222dd3764656e6924a46841d27be3c6f1",
+            "size": 1694,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/Axiom-0/ff0e88ecd0d4c2f5055bc40661654ad905754273/CODE_OF_CONDUCT.md",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:39:00.721108+00:00"
+            },
+            "read_blob": "084ac3c222dd3764656e6924a46841d27be3c6f1",
+            "exact_blob": true,
+            "headings": [
+              "# Code of Conduct",
+              "## Our standard",
+              "### 中文证据与行为要求 / Evidence-aware collaboration",
+              "## Evidence-aware collaboration",
+              "## Enforcement"
+            ]
+          },
+          "SECURITY.md": {
+            "status": "LISTED",
+            "blob": "fbef25f271841559ce45199636ba48bcfa6d2f98",
+            "size": 1945,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/Axiom-0/ff0e88ecd0d4c2f5055bc40661654ad905754273/SECURITY.md",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:39:02.539943+00:00"
+            },
+            "read_blob": "fbef25f271841559ce45199636ba48bcfa6d2f98",
+            "exact_blob": true,
+            "headings": [
+              "# Security Policy",
+              "## Supported code",
+              "### 私密漏洞通报与声明强度 / Private disclosure and claim scope",
+              "## Private reporting",
+              "## Response expectations",
+              "## Security boundaries"
+            ]
+          },
+          "OPEN_RESEARCH.md": {
+            "status": "LISTED",
+            "blob": "34eba99af9acb88b39f280a1d886b3591a8754f8",
+            "size": 10169,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/Axiom-0/ff0e88ecd0d4c2f5055bc40661654ad905754273/OPEN_RESEARCH.md",
+              "link": null
+            },
+            "read_blob": "34eba99af9acb88b39f280a1d886b3591a8754f8",
+            "exact_blob": true,
+            "headings": [
+              "# Open Research / 开放科研",
+              "## Language policy / 语言政策",
+              "## Authority",
+              "## Canonical positioning",
+              "## Research scope and workflows / 科研范围与工作流",
+              "## Research-production method",
+              "## Repository-specific method",
+              "## Evidence and execution discipline",
+              "## Open-science file responsibilities",
+              "### 阶段统计的源身份 / Stage metrics and source identities",
+              "## Scholarly metadata discipline",
+              "## Shadow classification"
+            ]
+          },
+          "RESEARCH_TEMPLATE.md": {
+            "status": "LISTED",
+            "blob": "ce09d2d0f143b4799f6eab8dc8e08c8f6e7100cc",
+            "size": 9592,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/Axiom-0/ff0e88ecd0d4c2f5055bc40661654ad905754273/RESEARCH_TEMPLATE.md",
+              "link": null
+            },
+            "read_blob": "ce09d2d0f143b4799f6eab8dc8e08c8f6e7100cc",
+            "exact_blob": true,
+            "headings": [
+              "# Research Template / 科研记录模板",
+              "## Language policy / 语言政策",
+              "## Repository positioning boundary / 仓库定位边界",
+              "### External classification check",
+              "## Research identity / 研究身份",
+              "## Research question / 研究问题",
+              "## Falsifiable hypothesis or judgment under test / 可证伪假设",
+              "### 研究记录的时间与发布身份 / Temporal and publication identity",
+              "## Evidence or source basis / 证据基础",
+              "## Identity boundary / 身份边界",
+              "## Controls / 控制条件",
+              "## Trial or bounded evidence procedure / 实验或有界证据过程"
+            ]
+          },
+          "RELEASE_POLICY.md": {
+            "status": "LISTED",
+            "blob": "04875329413bee5c5fd90a1948ed0312dd8cd31f",
+            "size": 8228,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/Axiom-0/ff0e88ecd0d4c2f5055bc40661654ad905754273/RELEASE_POLICY.md",
+              "link": null
+            },
+            "read_blob": "04875329413bee5c5fd90a1948ed0312dd8cd31f",
+            "exact_blob": true,
+            "headings": [
+              "# Release and Archival Policy",
+              "## Policy",
+              "## Initial archived software publication — 2026-09-16",
+              "## Verified archived version lineage (2026-10-10)",
+              "## Archived checkpoint — 2026-10-14",
+              "### Frozen publication and evolving source / 冻结版本与持续演进",
+              "## Open-science reuse and research records",
+              "## Archived October 30 version-DOI checkpoint — 2026-10-30"
+            ]
+          },
+          "CITATION.cff": {
+            "status": "LISTED",
+            "blob": "21fbd335ab846a7a1412f0d4603b10fa8a476664",
+            "size": 741,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/Axiom-0/ff0e88ecd0d4c2f5055bc40661654ad905754273/CITATION.cff",
+              "link": null
+            },
+            "read_blob": "21fbd335ab846a7a1412f0d4603b10fa8a476664",
+            "exact_blob": true,
+            "headings": []
+          },
+          "codemeta.json": {
+            "status": "LISTED",
+            "blob": "257ca692eefe15535f22cc70fd79a02e65169bab",
+            "size": 936,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/Axiom-0/ff0e88ecd0d4c2f5055bc40661654ad905754273/codemeta.json",
+              "link": null
+            },
+            "read_blob": "257ca692eefe15535f22cc70fd79a02e65169bab",
+            "exact_blob": true,
+            "headings": []
+          }
+        },
+        "pr_page_complete": true,
+        "end_utc": "2026-12-22T08:37:11.095983+00:00"
+      },
+      {
+        "object_id": "RS04",
+        "repo": "reflective-continuum",
+        "start_utc": "2026-12-22T08:36:43.230175+00:00",
+        "main_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/reflective-continuum/commits/main",
+          "link": null
+        },
+        "pr_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/reflective-continuum/pulls?state=open&per_page=100",
+          "link": null
+        },
+        "main": "289c2f761c967724f661c4a7ad6853938f8006ed",
+        "tree": "7814d2535dac1f1e8fb3092bf45fe2b6c4e87fe7",
+        "open_prs": [],
+        "git_transport_main": "289c2f761c967724f661c4a7ad6853938f8006ed",
+        "git_transport_matches": true,
+        "root_tree_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/reflective-continuum/git/trees/7814d2535dac1f1e8fb3092bf45fe2b6c4e87fe7",
+          "link": null
+        },
+        "root_templates": {
+          "README.md": {
+            "status": "LISTED",
+            "blob": "debc384ff4d6aff5e4482f148e17dc6e2c224525",
+            "size": 16605,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/reflective-continuum/289c2f761c967724f661c4a7ad6853938f8006ed/README.md",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:38:52.644973+00:00"
+            },
+            "read_blob": "debc384ff4d6aff5e4482f148e17dc6e2c224525",
+            "exact_blob": true,
+            "headings": [
+              "# Reflective Continuum | 反射连续体",
+              "## Executable contracts | 可执行合同",
+              "### Storage and search | 存储与搜索",
+              "### Deltas and analysis | 差异与分析",
+              "### Validation, transactions, and hooks | 校验、事务与钩子",
+              "## Task entrypoints | 任务入口",
+              "## Migration warning | 迁移警告",
+              "## Verification | 验证",
+              "## Non-goals and ownership | 非目标与责任边界",
+              "### Versioned longitudinal evidence / 分版本长期研究证据",
+              "## Governing knowledge and evidence | 长期知识、规范与证据",
+              "## Dated periodic evidence routing — 2026-10-28 (historical cutoff)"
+            ]
+          },
+          "LICENSE": {
+            "status": "LISTED",
+            "blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+            "size": 1069,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/reflective-continuum/289c2f761c967724f661c4a7ad6853938f8006ed/LICENSE",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:38:56.054930+00:00"
+            },
+            "read_blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+            "exact_blob": true,
+            "headings": []
+          },
+          "AUTHORS": {
+            "status": "LISTED",
+            "blob": "0a81d3280166f0e5bba413c64069247ecb8c79ad",
+            "size": 1199,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/reflective-continuum/289c2f761c967724f661c4a7ad6853938f8006ed/AUTHORS",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:38:59.014844+00:00"
+            },
+            "read_blob": "0a81d3280166f0e5bba413c64069247ecb8c79ad",
+            "exact_blob": true,
+            "headings": [
+              "# Authors",
+              "## Primary author and maintainer",
+              "### 公开署名与验证分离 / Attribution versus validation",
+              "## Public open-source identity"
+            ]
+          },
+          "CONTRIBUTING.md": {
+            "status": "LISTED",
+            "blob": "929b5f92caf8487d531ecc42d4678d5dc24a6b15",
+            "size": 5480,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/reflective-continuum/289c2f761c967724f661c4a7ad6853938f8006ed/CONTRIBUTING.md",
+              "link": null
+            },
+            "read_blob": "929b5f92caf8487d531ecc42d4678d5dc24a6b15",
+            "exact_blob": true,
+            "headings": [
+              "# Contributing",
+              "## Open research contributions",
+              "## Start from the owning surface",
+              "## Implementation changes",
+              "### State continuity evidence review / 连续性证据审查",
+              "## Evidence and state claims",
+              "## Verification",
+              "## Documentation, ADRs, and corrections",
+              "## Pull requests",
+              "## Security, privacy, license, and attribution"
+            ]
+          },
+          "CODE_OF_CONDUCT.md": {
+            "status": "LISTED",
+            "blob": "b278c392c0ddb5d47b7b0b808d2d947e2d9a933b",
+            "size": 1611,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/reflective-continuum/289c2f761c967724f661c4a7ad6853938f8006ed/CODE_OF_CONDUCT.md",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:39:00.903745+00:00"
+            },
+            "read_blob": "b278c392c0ddb5d47b7b0b808d2d947e2d9a933b",
+            "exact_blob": true,
+            "headings": [
+              "# Code of Conduct",
+              "## 研究协作与证据责任 / Research conduct and evidence responsibility"
+            ]
+          },
+          "SECURITY.md": {
+            "status": "LISTED",
+            "blob": "e62efecdfa7de48d49967e6ca192247b5fa69a83",
+            "size": 1988,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/reflective-continuum/289c2f761c967724f661c4a7ad6853938f8006ed/SECURITY.md",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:39:02.584715+00:00"
+            },
+            "read_blob": "e62efecdfa7de48d49967e6ca192247b5fa69a83",
+            "exact_blob": true,
+            "headings": [
+              "# Security Policy",
+              "## 私密漏洞报告与数据保护 / Private disclosure and data boundaries"
+            ]
+          },
+          "OPEN_RESEARCH.md": {
+            "status": "LISTED",
+            "blob": "fbe69830fe5ec1d9ecddf93f792714e102934a01",
+            "size": 9281,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/reflective-continuum/289c2f761c967724f661c4a7ad6853938f8006ed/OPEN_RESEARCH.md",
+              "link": null
+            },
+            "read_blob": "fbe69830fe5ec1d9ecddf93f792714e102934a01",
+            "exact_blob": true,
+            "headings": [
+              "# Open Research / 开放科研",
+              "## Language policy / 语言政策",
+              "## Authority",
+              "## Canonical positioning",
+              "## Research scope and workflows / 科研范围与工作流",
+              "## Research-production method",
+              "## Repository-specific method",
+              "## Evidence and execution discipline",
+              "## Open-science file responsibilities",
+              "### Longitudinal graph observations / 长期图状态观察",
+              "## Scholarly metadata discipline",
+              "## Shadow classification"
+            ]
+          },
+          "RESEARCH_TEMPLATE.md": {
+            "status": "LISTED",
+            "blob": "c89e7d1cb89d39811f19159c1a537872e74fc51c",
+            "size": 9357,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/reflective-continuum/289c2f761c967724f661c4a7ad6853938f8006ed/RESEARCH_TEMPLATE.md",
+              "link": null
+            },
+            "read_blob": "c89e7d1cb89d39811f19159c1a537872e74fc51c",
+            "exact_blob": true,
+            "headings": [
+              "# Research Template / 科研记录模板",
+              "## Language policy / 语言政策",
+              "## Repository positioning boundary / 仓库定位边界",
+              "### External classification check",
+              "## Research identity / 研究身份",
+              "## Research question / 研究问题",
+              "## Falsifiable hypothesis or judgment under test / 可证伪假设",
+              "### Continuity and archive fields / 连续性与归档字段",
+              "## Evidence or source basis / 证据基础",
+              "## Identity boundary / 身份边界",
+              "## Controls / 控制条件",
+              "## Trial or bounded evidence procedure / 实验或有界证据过程"
+            ]
+          },
+          "RELEASE_POLICY.md": {
+            "status": "LISTED",
+            "blob": "0c0826760a2c93ce9caaf0104e5903fe23d663e3",
+            "size": 7832,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/reflective-continuum/289c2f761c967724f661c4a7ad6853938f8006ed/RELEASE_POLICY.md",
+              "link": null
+            },
+            "read_blob": "0c0826760a2c93ce9caaf0104e5903fe23d663e3",
+            "exact_blob": true,
+            "headings": [
+              "# Release and Archival Policy",
+              "## Policy",
+              "## Initial archived software publication — 2026-09-16",
+              "## Verified archived version lineage (2026-10-10)",
+              "## Archived checkpoint — 2026-10-14",
+              "### Fixed archive versus ongoing R1–R5 research / 冻结版本与持续科研",
+              "## Open-science reuse and research records",
+              "## Archived checkpoint — 2026-11-10"
+            ]
+          },
+          "CITATION.cff": {
+            "status": "LISTED",
+            "blob": "8442059cc888ad87a1a17286fe7db46f9b2ca8d5",
+            "size": 763,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/reflective-continuum/289c2f761c967724f661c4a7ad6853938f8006ed/CITATION.cff",
+              "link": null
+            },
+            "read_blob": "8442059cc888ad87a1a17286fe7db46f9b2ca8d5",
+            "exact_blob": true,
+            "headings": []
+          },
+          "codemeta.json": {
+            "status": "LISTED",
+            "blob": "a0d43bf2b082076b32e81d5e163b20323bba88ea",
+            "size": 958,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/reflective-continuum/289c2f761c967724f661c4a7ad6853938f8006ed/codemeta.json",
+              "link": null
+            },
+            "read_blob": "a0d43bf2b082076b32e81d5e163b20323bba88ea",
+            "exact_blob": true,
+            "headings": []
+          }
+        },
+        "pr_page_complete": true,
+        "end_utc": "2026-12-22T08:37:11.084250+00:00"
+      },
+      {
+        "object_id": "RS05",
+        "repo": "agent-foundations",
+        "start_utc": "2026-12-22T08:36:43.230816+00:00",
+        "main_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/agent-foundations/commits/main",
+          "link": null
+        },
+        "pr_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/agent-foundations/pulls?state=open&per_page=100",
+          "link": null
+        },
+        "main": "86e32a93ea47c53e1b4fd8ac6aaf3d5b10b8060f",
+        "tree": "6f515605f9021db4f674207557551fbfc73c4e08",
+        "open_prs": [],
+        "git_transport_main": "86e32a93ea47c53e1b4fd8ac6aaf3d5b10b8060f",
+        "git_transport_matches": true,
+        "root_tree_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/agent-foundations/git/trees/6f515605f9021db4f674207557551fbfc73c4e08",
+          "link": null
+        },
+        "root_templates": {
+          "README.md": {
+            "status": "LISTED",
+            "blob": "b490b68ff6a722fafdf8d322354652ec44a3d8e7",
+            "size": 13322,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/agent-foundations/86e32a93ea47c53e1b4fd8ac6aaf3d5b10b8060f/README.md",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:38:52.684856+00:00"
+            },
+            "read_blob": "b490b68ff6a722fafdf8d322354652ec44a3d8e7",
+            "exact_blob": true,
+            "headings": [
+              "# Agent Foundations / 智能体理论与证据基础",
+              "## Current verified core / 当前可验证核心",
+              "## Evidence model / 证据模型",
+              "## Four bounded research domains / 四个有边界的研究领域",
+              "## Executable repository evidence / 可执行仓库证据",
+              "### Long-term claim/evidence presentation / 长期声明与证据展示",
+              "## Publication, source, and revision identity / 出版、来源与版本身份",
+              "## Repository streams and historical evidence / 仓库研究流与历史证据",
+              "## AI assistance and limitations / AI 辅助与局限",
+              "## Archived checkpoint — 2026-10-14 / 归档检查点 — 2026-10-14"
+            ]
+          },
+          "LICENSE": {
+            "status": "LISTED",
+            "blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+            "size": 1069,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/agent-foundations/86e32a93ea47c53e1b4fd8ac6aaf3d5b10b8060f/LICENSE",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:38:56.022038+00:00"
+            },
+            "read_blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+            "exact_blob": true,
+            "headings": []
+          },
+          "AUTHORS": {
+            "status": "LISTED",
+            "blob": "fdcfb655a586be45f7ef1f6a58fe3e49c2c5b215",
+            "size": 1263,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/agent-foundations/86e32a93ea47c53e1b4fd8ac6aaf3d5b10b8060f/AUTHORS",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:38:59.054965+00:00"
+            },
+            "read_blob": "fdcfb655a586be45f7ef1f6a58fe3e49c2c5b215",
+            "exact_blob": true,
+            "headings": [
+              "# Authors",
+              "## Primary author and maintainer",
+              "### 作者、理论研究与验证身份 / Attribution and verification identity",
+              "## Public open-source identity"
+            ]
+          },
+          "CONTRIBUTING.md": {
+            "status": "LISTED",
+            "blob": "73684c2984dc1937dae948ca4eb0091d3a799f1d",
+            "size": 6495,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/agent-foundations/86e32a93ea47c53e1b4fd8ac6aaf3d5b10b8060f/CONTRIBUTING.md",
+              "link": null
+            },
+            "read_blob": "73684c2984dc1937dae948ca4eb0091d3a799f1d",
+            "exact_blob": true,
+            "headings": [
+              "# Contributing",
+              "## Open research contributions",
+              "## Start from the current core",
+              "## Claim and source changes",
+              "## Executable and schema changes",
+              "### 阶段数据和独立核验 / Stage data and independent verification",
+              "## Evidence and provenance",
+              "## Pull requests",
+              "## Security, privacy, license, and attribution"
+            ]
+          },
+          "CODE_OF_CONDUCT.md": {
+            "status": "LISTED",
+            "blob": "0e5c891da3dd9d3b3274d19c16298024604b03a9",
+            "size": 2067,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/agent-foundations/86e32a93ea47c53e1b4fd8ac6aaf3d5b10b8060f/CODE_OF_CONDUCT.md",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:39:00.717936+00:00"
+            },
+            "read_blob": "0e5c891da3dd9d3b3274d19c16298024604b03a9",
+            "exact_blob": true,
+            "headings": [
+              "# Code of Conduct",
+              "## Scope",
+              "## Expected conduct",
+              "### 声明与证据纪律 / Claim and evidence discipline",
+              "## Evidence-aware collaboration",
+              "## Sensitive information",
+              "## Moderation"
+            ]
+          },
+          "SECURITY.md": {
+            "status": "LISTED",
+            "blob": "473c4bce444ac7cedf08b926c2873ee931fc366c",
+            "size": 1413,
+            "read_source": {
+              "url": "https://raw.githubusercontent.com/lostlight530/agent-foundations/86e32a93ea47c53e1b4fd8ac6aaf3d5b10b8060f/SECURITY.md",
+              "status": 200,
+              "read_at_utc": "2026-12-22T08:39:02.514508+00:00"
+            },
+            "read_blob": "473c4bce444ac7cedf08b926c2873ee931fc366c",
+            "exact_blob": true,
+            "headings": [
+              "# Security Policy",
+              "### 私密报告与理论／实现边界 / Private reporting and theory-to-implementation boundary",
+              "## Scope"
+            ]
+          },
+          "OPEN_RESEARCH.md": {
+            "status": "LISTED",
+            "blob": "92f8bb47b2f3b0b182171c431ea82d621413cb8d",
+            "size": 8969,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/agent-foundations/86e32a93ea47c53e1b4fd8ac6aaf3d5b10b8060f/OPEN_RESEARCH.md",
+              "link": null
+            },
+            "read_blob": "92f8bb47b2f3b0b182171c431ea82d621413cb8d",
+            "exact_blob": true,
+            "headings": [
+              "# Open Research / 开放科研",
+              "## Language policy / 语言政策",
+              "## Authority",
+              "## Canonical positioning",
+              "## Research scope and workflows / 科研范围与工作流",
+              "## Research-production method",
+              "## Repository-specific method",
+              "## Evidence and execution discipline",
+              "## Open-science file responsibilities",
+              "### Claim lineage, historical stages and citation / 声明血缘、阶段数据与科研引用",
+              "## Scholarly metadata discipline",
+              "## Shadow classification"
+            ]
+          },
+          "RESEARCH_TEMPLATE.md": {
+            "status": "LISTED",
+            "blob": "a8b67168c18fe4819df1f1f177b96ee59f0cb452",
+            "size": 9965,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/agent-foundations/86e32a93ea47c53e1b4fd8ac6aaf3d5b10b8060f/RESEARCH_TEMPLATE.md",
+              "link": null
+            },
+            "read_blob": "a8b67168c18fe4819df1f1f177b96ee59f0cb452",
+            "exact_blob": true,
+            "headings": [
+              "# Research Template / 科研记录模板",
+              "## Language policy / 语言政策",
+              "## Repository positioning boundary / 仓库定位边界",
+              "### External classification check",
+              "## Research identity / 研究身份",
+              "## Research question / 研究问题",
+              "## Falsifiable hypothesis or judgment under test / 可证伪假设",
+              "### Longitudinal claim and publication fields / 长期声明与出版字段",
+              "## Evidence or source basis / 证据基础",
+              "## Identity boundary / 身份边界",
+              "## Controls / 控制条件",
+              "## Trial or bounded evidence procedure / 实验或有界证据过程"
+            ]
+          },
+          "RELEASE_POLICY.md": {
+            "status": "LISTED",
+            "blob": "42561badcbf3742cb9d54d5a7d8fdaef85b59b57",
+            "size": 8092,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/agent-foundations/86e32a93ea47c53e1b4fd8ac6aaf3d5b10b8060f/RELEASE_POLICY.md",
+              "link": null
+            },
+            "read_blob": "42561badcbf3742cb9d54d5a7d8fdaef85b59b57",
+            "exact_blob": true,
+            "headings": [
+              "# Release and Archival Policy",
+              "## Policy",
+              "## Initial archived software publication — 2026-09-16",
+              "## Verified archived version lineage (2026-10-10)",
+              "## Archived checkpoint — 2026-10-14",
+              "### Fixed software archives and evolving theory / 冻结归档与演进理论",
+              "## Open-science reuse and research records",
+              "## Archived checkpoint — 2026-11-10"
+            ]
+          },
+          "CITATION.cff": {
+            "status": "LISTED",
+            "blob": "20d1156bf18e22a81c46eb6032a8b5b1c92d1606",
+            "size": 755,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/agent-foundations/86e32a93ea47c53e1b4fd8ac6aaf3d5b10b8060f/CITATION.cff",
+              "link": null
+            },
+            "read_blob": "20d1156bf18e22a81c46eb6032a8b5b1c92d1606",
+            "exact_blob": true,
+            "headings": []
+          },
+          "codemeta.json": {
+            "status": "LISTED",
+            "blob": "e6f3b7904144fc9a0706e41fa1817ee025c597da",
+            "size": 915,
+            "read_source": {
+              "status": 200,
+              "url": "https://raw.githubusercontent.com/lostlight530/agent-foundations/86e32a93ea47c53e1b4fd8ac6aaf3d5b10b8060f/codemeta.json",
+              "link": null
+            },
+            "read_blob": "e6f3b7904144fc9a0706e41fa1817ee025c597da",
+            "exact_blob": true,
+            "headings": []
+          }
+        },
+        "pr_page_complete": true,
+        "end_utc": "2026-12-22T08:37:11.114947+00:00"
+      },
+      {
+        "object_id": "RS06",
+        "repo": "auto-doc-engine",
+        "start_utc": "2026-12-22T08:37:11.084810+00:00",
+        "main_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/auto-doc-engine/commits/main",
+          "link": null
+        },
+        "pr_request": {
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        "main": "4b60722c3a439c8b160e0660713d506aa51c3dbf",
+        "tree": "9b585e23616fd46494aeddda8d3bcd8ec0eafd6f",
+        "open_prs": null,
+        "git_transport_main": "4b60722c3a439c8b160e0660713d506aa51c3dbf",
+        "git_transport_matches": true,
+        "root_tree_request": {
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        "root_templates": {},
+        "end_utc": "2026-12-22T08:37:23.472554+00:00",
+        "open_pr_connector_followup": {
+          "repo": "auto-doc-engine",
+          "utc": "2026-12-22T08:38:15.796Z",
+          "ok": true,
+          "issues": [],
+          "error": null
+        },
+        "git_tree_followup": {
+          "clock_utc": "2026-12-22T08:38:32.362382+00:00",
+          "main": "4b60722c3a439c8b160e0660713d506aa51c3dbf",
+          "tree": "9b585e23616fd46494aeddda8d3bcd8ec0eafd6f",
+          "root_templates": {
+            "AUTHORS": {
+              "status": "LISTED",
+              "blob": "a23dd41bb89cc5dd8ff919fe6c78f6ede4326e09",
+              "read_blob": "a23dd41bb89cc5dd8ff919fe6c78f6ede4326e09",
+              "exact_blob": true,
+              "size": 1226,
+              "headings": [
+                "# Authors",
+                "## Primary author and maintainer",
+                "### 署名与软件出版身份 / Attribution and software-publication identity",
+                "## Public open-source identity"
+              ]
+            },
+            "CITATION.cff": {
+              "status": "LISTED",
+              "blob": "a2c975d53fccde1b87f960098e3c5e49dd12907e",
+              "read_blob": "a2c975d53fccde1b87f960098e3c5e49dd12907e",
+              "exact_blob": true,
+              "size": 802,
+              "headings": []
+            },
+            "CODE_OF_CONDUCT.md": {
+              "status": "LISTED",
+              "blob": "ea7df2401d51f9a10859a72ff49d9e2d03845080",
+              "read_blob": "ea7df2401d51f9a10859a72ff49d9e2d03845080",
+              "exact_blob": true,
+              "size": 1989,
+              "headings": [
+                "# Code of Conduct",
+                "## Scope",
+                "## Expected conduct",
+                "### 文档产物的诚信审查 / Artifact integrity in collaboration",
+                "## Evidence-aware collaboration",
+                "## Sensitive information",
+                "## Moderation"
+              ]
+            },
+            "CONTRIBUTING.md": {
+              "status": "LISTED",
+              "blob": "1934810959852fc32e0ea97d40c9dbbd8bda9904",
+              "read_blob": "1934810959852fc32e0ea97d40c9dbbd8bda9904",
+              "exact_blob": true,
+              "size": 6114,
+              "headings": [
+                "# Contributing to auto-doc-engine",
+                "## Open research contributions",
+                "## Start from the owning surface",
+                "## Development principles",
+                "## Implementation and contract changes",
+                "### Stage and publication evidence review / 阶段与出版证据审查",
+                "## Evidence and lineage changes",
+                "## Verification",
+                "## Documentation and historical evidence",
+                "## Publication and citation metadata",
+                "## Pull requests",
+                "## Security, privacy, license, and attribution"
+              ]
+            },
+            "LICENSE": {
+              "status": "LISTED",
+              "blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+              "read_blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+              "exact_blob": true,
+              "size": 1069,
+              "headings": []
+            },
+            "OPEN_RESEARCH.md": {
+              "status": "LISTED",
+              "blob": "9a1f1b585151ed3b19769703220ac765f602536b",
+              "read_blob": "9a1f1b585151ed3b19769703220ac765f602536b",
+              "exact_blob": true,
+              "size": 9765,
+              "headings": [
+                "# Open Research / 开放科研",
+                "## Language policy / 语言政策",
+                "## Authority",
+                "## Canonical positioning",
+                "## Research scope and workflows / 科研范围与工作流",
+                "## Independent research-production layer",
+                "## Repository-specific method",
+                "## Evidence and execution discipline",
+                "## Open-science file responsibilities",
+                "### Research-document lineage and data provenance / 科研文档血缘与数据来源",
+                "## Scholarly metadata discipline",
+                "## Shadow classification"
+              ]
+            },
+            "README.md": {
+              "status": "LISTED",
+              "blob": "0ba275a30555fe56c078c50be3774dea5b86b780",
+              "read_blob": "0ba275a30555fe56c078c50be3774dea5b86b780",
+              "exact_blob": true,
+              "size": 18809,
+              "headings": [
+                "# auto-doc-engine",
+                "## Positioning",
+                "## Stable project identifiers",
+                "## Tool / CLI / Agent integration (2026-10-19)",
+                "## Capability map",
+                "### Cross-reference scan boundary (2026-10-19)",
+                "## Data binding",
+                "## Research metadata and process disclosure",
+                "## Assertion basis",
+                "## Portable artifact record",
+                "## Dimensional audit coverage",
+                "## Typed artifact lineage"
+              ]
+            },
+            "RELEASE_POLICY.md": {
+              "status": "LISTED",
+              "blob": "d8cf452eb1ddaeddba043ddb91df4d19fd8e1de2",
+              "read_blob": "d8cf452eb1ddaeddba043ddb91df4d19fd8e1de2",
+              "exact_blob": true,
+              "size": 7797,
+              "headings": [
+                "# Release and Archival Policy",
+                "## Policy",
+                "## Initial archived software publication — 2026-09-16",
+                "## Verified archived version lineage (2026-10-10)",
+                "## Archived checkpoint — 2026-10-14",
+                "### Fixed publication, evolving provenance / 固定出版对象与持续演进",
+                "## Open-science reuse and research records",
+                "## Archived checkpoint — 2026-11-10"
+              ]
+            },
+            "RESEARCH_TEMPLATE.md": {
+              "status": "LISTED",
+              "blob": "dd8e5fb0ace7b7a27a44cf1a13e7c3635b49840a",
+              "read_blob": "dd8e5fb0ace7b7a27a44cf1a13e7c3635b49840a",
+              "exact_blob": true,
+              "size": 9779,
+              "headings": [
+                "# Research Template / 科研记录模板",
+                "## Language policy / 语言政策",
+                "## Repository positioning boundary / 仓库定位边界",
+                "### External classification check",
+                "## Research identity / 研究身份",
+                "## Research question / 研究问题",
+                "## Falsifiable hypothesis or judgment under test / 可证伪假设",
+                "### Document and stage artifact basis / 文档与阶段产物基础",
+                "## Evidence or source basis / 证据基础",
+                "## Identity boundary / 身份边界",
+                "## Controls / 控制条件",
+                "## Trial or bounded evidence procedure / 实验或有界证据过程"
+              ]
+            },
+            "SECURITY.md": {
+              "status": "LISTED",
+              "blob": "081ac47d5f69ca23cc879f71d1c5c2aac790ba8c",
+              "read_blob": "081ac47d5f69ca23cc879f71d1c5c2aac790ba8c",
+              "exact_blob": true,
+              "size": 1259,
+              "headings": [
+                "# Security Policy",
+                "### 中文敏感信息与生成产物边界 / Sensitive data in generated artifacts",
+                "## Scope"
+              ]
+            },
+            "codemeta.json": {
+              "status": "LISTED",
+              "blob": "594080e924dc8ebcc4a60391337ca18d5b440c92",
+              "read_blob": "594080e924dc8ebcc4a60391337ca18d5b440c92",
+              "exact_blob": true,
+              "size": 998,
+              "headings": []
+            }
+          },
+          "transport": "Independent public Git object read; API errors retained."
+        }
+      },
+      {
+        "object_id": "RS07",
+        "repo": "epistemic-pipeline",
+        "start_utc": "2026-12-22T08:37:11.096219+00:00",
+        "main_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/commits/main",
+          "link": null
+        },
+        "pr_request": {
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        "main": "c83185384bc43ed26c948eb0d90076ec76300fc5",
+        "tree": "179aab90e790407ff0904b91fc951811781b3204",
+        "open_prs": null,
+        "git_transport_main": "c83185384bc43ed26c948eb0d90076ec76300fc5",
+        "git_transport_matches": true,
+        "root_tree_request": {
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        "root_templates": {},
+        "end_utc": "2026-12-22T08:37:23.468792+00:00",
+        "open_pr_connector_followup": {
+          "repo": "epistemic-pipeline",
+          "utc": "2026-12-22T08:38:15.719Z",
+          "ok": true,
+          "issues": [],
+          "error": null
+        },
+        "git_tree_followup": {
+          "clock_utc": "2026-12-22T08:38:32.309643+00:00",
+          "main": "c83185384bc43ed26c948eb0d90076ec76300fc5",
+          "tree": "179aab90e790407ff0904b91fc951811781b3204",
+          "root_templates": {
+            "AUTHORS": {
+              "status": "LISTED",
+              "blob": "0f64a90632a41fe1857fa1ffd76d29223a99110b",
+              "read_blob": "0f64a90632a41fe1857fa1ffd76d29223a99110b",
+              "exact_blob": true,
+              "size": 1279,
+              "headings": [
+                "# Authors",
+                "## Primary author and maintainer",
+                "### 贡献与科研验证身份 / Contribution and scientific-verification identity",
+                "## Public open-source identity"
+              ]
+            },
+            "CITATION.cff": {
+              "status": "LISTED",
+              "blob": "46f8a99e57b00c1ba30495aa5c712225e66a64bd",
+              "read_blob": "46f8a99e57b00c1ba30495aa5c712225e66a64bd",
+              "exact_blob": true,
+              "size": 793,
+              "headings": []
+            },
+            "CODE_OF_CONDUCT.md": {
+              "status": "LISTED",
+              "blob": "df35add7fd00d28e3b4bb82a507e9605cd67db75",
+              "read_blob": "df35add7fd00d28e3b4bb82a507e9605cd67db75",
+              "exact_blob": true,
+              "size": 2095,
+              "headings": [
+                "# Code of Conduct",
+                "## Scope",
+                "## Expected conduct",
+                "### 双语科研诚信说明 / Bilingual research-integrity note",
+                "## Evidence-aware collaboration",
+                "## Sensitive information",
+                "## Moderation"
+              ]
+            },
+            "CONTRIBUTING.md": {
+              "status": "LISTED",
+              "blob": "859c9ba08ba6d3f75c4e895098848f6f47b43136",
+              "read_blob": "859c9ba08ba6d3f75c4e895098848f6f47b43136",
+              "exact_blob": true,
+              "size": 6382,
+              "headings": [
+                "# Contributing — Epistemic Pipeline",
+                "## Open research contributions",
+                "## Start from the owning surface",
+                "## Contribution principles",
+                "### 长期阶段数据与归档引用 / Longitudinal stages and archived citations",
+                "## Evidence boundaries",
+                "## Claim-transfer changes",
+                "### 中英阶段数据验收要求 / Bilingual stage-data acceptance",
+                "## Verification",
+                "## Documentation and historical evidence",
+                "## Publication and citation metadata",
+                "## Pull requests"
+              ]
+            },
+            "LICENSE": {
+              "status": "LISTED",
+              "blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+              "read_blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+              "exact_blob": true,
+              "size": 1069,
+              "headings": []
+            },
+            "OPEN_RESEARCH.md": {
+              "status": "LISTED",
+              "blob": "9ab393731d87121e84ae859b40833f193954a820",
+              "read_blob": "9ab393731d87121e84ae859b40833f193954a820",
+              "exact_blob": true,
+              "size": 10298,
+              "headings": [
+                "# Open Research / 开放科研",
+                "## Language policy / 语言政策",
+                "## Authority",
+                "## Canonical positioning",
+                "## Research scope and workflows / 科研范围与工作流",
+                "## Independent research-production layer",
+                "## Repository-specific method",
+                "## Evidence and execution discipline",
+                "## Open-science file responsibilities",
+                "### 研究数据、阶段展示与软件归档 / Research data, stage displays and software archives",
+                "### Research-stage evidence versus publication / 科研阶段证据与软件出版",
+                "## Scholarly metadata discipline"
+              ]
+            },
+            "README.md": {
+              "status": "LISTED",
+              "blob": "29c796e21468e4c60caf07383787a52652a8c18c",
+              "read_blob": "29c796e21468e4c60caf07383787a52652a8c18c",
+              "exact_blob": true,
+              "size": 20128,
+              "headings": [
+                "# Epistemic Pipeline",
+                "## Positioning",
+                "## Stable internal identifiers",
+                "## Tool / CLI / Agent integration (2026-10-19)",
+                "## Core modules",
+                "### Deep dependency-graph validation (2026-10-19)",
+                "## Runtime policy",
+                "## Claim verification",
+                "## Assertion / observation basis",
+                "## Dimensional claim audit coverage",
+                "## Claim transfer",
+                "## Heuristic score semantics"
+              ]
+            },
+            "RELEASE_POLICY.md": {
+              "status": "LISTED",
+              "blob": "2abedfe71a137b792961ab18a12b28fc1e228ef8",
+              "read_blob": "2abedfe71a137b792961ab18a12b28fc1e228ef8",
+              "exact_blob": true,
+              "size": 8533,
+              "headings": [
+                "# Release and Archival Policy",
+                "## Policy",
+                "## Initial archived software publication — 2026-09-16",
+                "## Verified archived version lineage (2026-10-10)",
+                "## Archived checkpoint — 2026-10-14",
+                "### 版本号、研究阶段与归档的不同责任 / Version, research-stage and archive ownership",
+                "### 版本固定、主线演进与引用口径 / Fixed versions, evolving main and citation",
+                "## Open-science reuse and research records",
+                "## Archived checkpoint — 2026-11-10"
+              ]
+            },
+            "RESEARCH_TEMPLATE.md": {
+              "status": "LISTED",
+              "blob": "11a77372b4d95ced8b893705e843fba4eba18a55",
+              "read_blob": "11a77372b4d95ced8b893705e843fba4eba18a55",
+              "exact_blob": true,
+              "size": 10070,
+              "headings": [
+                "# Research Template / 科研记录模板",
+                "## Language policy / 语言政策",
+                "## Repository positioning boundary / 仓库定位边界",
+                "### External classification check",
+                "## Research identity / 研究身份",
+                "## Research question / 研究问题",
+                "## Falsifiable hypothesis or judgment under test / 可证伪假设",
+                "### 来源与阶段可复核字段 / Source and stage provenance fields",
+                "### Longitudinal observation identity / 长期观测身份",
+                "## Evidence or source basis / 证据基础",
+                "## Identity boundary / 身份边界",
+                "## Controls / 控制条件"
+              ]
+            },
+            "SECURITY.md": {
+              "status": "LISTED",
+              "blob": "f41e050f0a29848109fbb03013d86cb7d69f1b1d",
+              "read_blob": "f41e050f0a29848109fbb03013d86cb7d69f1b1d",
+              "exact_blob": true,
+              "size": 1422,
+              "headings": [
+                "# Security Policy",
+                "### 双语安全与数据边界 / Bilingual security and data boundary",
+                "## Scope"
+              ]
+            },
+            "codemeta.json": {
+              "status": "LISTED",
+              "blob": "e2149061014fcaffb8ccb8a77f12f844c22e1406",
+              "read_blob": "e2149061014fcaffb8ccb8a77f12f844c22e1406",
+              "exact_blob": true,
+              "size": 988,
+              "headings": []
+            }
+          },
+          "transport": "Independent public Git object read; API errors retained."
+        }
+      },
+      {
+        "object_id": "RS08",
+        "repo": "sci-render-kit",
+        "start_utc": "2026-12-22T08:37:11.115053+00:00",
+        "main_request": {
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        "pr_request": {
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        "main": null,
+        "tree": null,
+        "open_prs": null,
+        "git_transport_main": "0989e647f1499c5ca44f300c69eb190ad651cc84",
+        "end_utc": "2026-12-22T08:37:18.773720+00:00",
+        "open_pr_connector_followup": {
+          "repo": "sci-render-kit",
+          "utc": "2026-12-22T08:38:15.832Z",
+          "ok": true,
+          "issues": [],
+          "error": null
+        },
+        "git_tree_followup": {
+          "clock_utc": "2026-12-22T08:38:32.359741+00:00",
+          "main": "0989e647f1499c5ca44f300c69eb190ad651cc84",
+          "tree": "2ddbf2ae4e67a97a744025d38d4407e53e8cb2df",
+          "root_templates": {
+            "AUTHORS": {
+              "status": "LISTED",
+              "blob": "73b3e54123248fe59daf679f0c9856ebbecc1138",
+              "read_blob": "73b3e54123248fe59daf679f0c9856ebbecc1138",
+              "exact_blob": true,
+              "size": 1304,
+              "headings": [
+                "# Authors",
+                "## Primary author and maintainer",
+                "### 署名、贡献与科研验证 / Attribution, contribution and scientific validation",
+                "## Public open-source identity"
+              ]
+            },
+            "CITATION.cff": {
+              "status": "LISTED",
+              "blob": "d1e3c3b59fb7283b9b74ee7fbdc1bb54694b7895",
+              "read_blob": "d1e3c3b59fb7283b9b74ee7fbdc1bb54694b7895",
+              "exact_blob": true,
+              "size": 805,
+              "headings": []
+            },
+            "CODE_OF_CONDUCT.md": {
+              "status": "LISTED",
+              "blob": "22d7a33b6fb7e9e15ef14f26b6821d4c8ef594fc",
+              "read_blob": "22d7a33b6fb7e9e15ef14f26b6821d4c8ef594fc",
+              "exact_blob": true,
+              "size": 2097,
+              "headings": [
+                "# Code of Conduct",
+                "## Scope",
+                "## Expected conduct",
+                "### 图表证据诚信 / Figure-evidence integrity",
+                "## Evidence-aware collaboration",
+                "## Sensitive information",
+                "## Moderation"
+              ]
+            },
+            "CONTRIBUTING.md": {
+              "status": "LISTED",
+              "blob": "27787efd0c4809f54845435038c352db1e29db7d",
+              "read_blob": "27787efd0c4809f54845435038c352db1e29db7d",
+              "exact_blob": true,
+              "size": 6082,
+              "headings": [
+                "# Contributing",
+                "## Open research contributions",
+                "## Start from the owning surface",
+                "### 长期数据与图表版本关联 / Longitudinal source and figure version linkage",
+                "## Scientific communication integrity",
+                "## Implementation and contract changes",
+                "### 阶段图表与研究证据验收 / Stage figures and research evidence review",
+                "## Verification",
+                "## Documentation and historical evidence",
+                "## Publication and citation metadata",
+                "## Pull requests",
+                "## Security, privacy, license, and attribution"
+              ]
+            },
+            "LICENSE": {
+              "status": "LISTED",
+              "blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+              "read_blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+              "exact_blob": true,
+              "size": 1069,
+              "headings": []
+            },
+            "OPEN_RESEARCH.md": {
+              "status": "LISTED",
+              "blob": "008ddfb1acbf442b94d41cdcc9a8a9235805214f",
+              "read_blob": "008ddfb1acbf442b94d41cdcc9a8a9235805214f",
+              "exact_blob": true,
+              "size": 10647,
+              "headings": [
+                "# Open Research / 开放科研",
+                "## Language policy / 语言政策",
+                "## Authority",
+                "## Canonical positioning",
+                "## Research scope and workflows / 科研范围与工作流",
+                "## Independent research-production layer",
+                "## Repository-specific method",
+                "## Evidence and execution discipline",
+                "## Open-science file responsibilities",
+                "### 可追踪图表与长期阶段展示 / Traceable figures and longitudinal stage displays",
+                "### Figure evidence, stage metrics and archive identity / 图形证据、阶段数据与归档身份",
+                "## Scholarly metadata discipline"
+              ]
+            },
+            "README.md": {
+              "status": "LISTED",
+              "blob": "3720610cd9eb379e6aeac2d18e784b12415e386b",
+              "read_blob": "3720610cd9eb379e6aeac2d18e784b12415e386b",
+              "exact_blob": true,
+              "size": 23104,
+              "headings": [
+                "# sci-render-kit",
+                "## Positioning",
+                "## Stable internal identifiers",
+                "## Tool / CLI / Agent integration (2026-10-19)",
+                "## Capability map",
+                "## Recipe research context",
+                "## Figure Claim Audit",
+                "## Assertion basis",
+                "## Dimensional communication coverage",
+                "## Two runtime evidence planes",
+                "## Figure Evidence",
+                "## Communication Transfer"
+              ]
+            },
+            "RELEASE_POLICY.md": {
+              "status": "LISTED",
+              "blob": "5ea54f9814fbe8c43ab50cb5cb8780e3e4c46b10",
+              "read_blob": "5ea54f9814fbe8c43ab50cb5cb8780e3e4c46b10",
+              "exact_blob": true,
+              "size": 8496,
+              "headings": [
+                "# Release and Archival Policy",
+                "## Policy",
+                "## Initial archived software publication — 2026-09-16",
+                "## Verified archived version lineage (2026-10-10)",
+                "## Archived checkpoint — 2026-10-14",
+                "### 软件版本与图表数据身份 / Software-version and figure-data identities",
+                "### 不变归档与持续图形工作 / Fixed releases and evolving figure work",
+                "## Open-science reuse and research records",
+                "## Archived checkpoint — 2026-11-10"
+              ]
+            },
+            "RESEARCH_TEMPLATE.md": {
+              "status": "LISTED",
+              "blob": "757045694ffbbe98c9afd3c763e0a7673d57656b",
+              "read_blob": "757045694ffbbe98c9afd3c763e0a7673d57656b",
+              "exact_blob": true,
+              "size": 10148,
+              "headings": [
+                "# Research Template / 科研记录模板",
+                "## Language policy / 语言政策",
+                "## Repository positioning boundary / 仓库定位边界",
+                "### External classification check",
+                "## Research identity / 研究身份",
+                "## Research question / 研究问题",
+                "## Falsifiable hypothesis or judgment under test / 可证伪假设",
+                "### 图表身份与阶段来源 / Figure and stage source identities",
+                "### 图形与长期状态引用 / Figure and longitudinal status identity",
+                "## Evidence or source basis / 证据基础",
+                "## Identity boundary / 身份边界",
+                "## Controls / 控制条件"
+              ]
+            },
+            "SECURITY.md": {
+              "status": "LISTED",
+              "blob": "ea669e7bb978bc683016c8d7e6019aa6586ffc4e",
+              "read_blob": "ea669e7bb978bc683016c8d7e6019aa6586ffc4e",
+              "exact_blob": true,
+              "size": 1479,
+              "headings": [
+                "# Security Policy",
+                "### 双语安全与图形输出边界 / Bilingual security and figure-output boundary",
+                "## Scope"
+              ]
+            },
+            "codemeta.json": {
+              "status": "LISTED",
+              "blob": "9671d048675e8bb7ad121b48c0bc0a7c6581725e",
+              "read_blob": "9671d048675e8bb7ad121b48c0bc0a7c6581725e",
+              "exact_blob": true,
+              "size": 1000,
+              "headings": []
+            }
+          },
+          "transport": "Independent public Git object read; API errors retained."
+        }
+      },
+      {
+        "object_id": "RS09",
+        "repo": "china-agentic-observatory",
+        "start_utc": "2026-12-22T08:37:11.120289+00:00",
+        "main_request": {
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        "pr_request": {
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        "main": null,
+        "tree": null,
+        "open_prs": null,
+        "git_transport_main": "82ff571b345f5a0c1ab26bbf58b24e790d240c7c",
+        "end_utc": "2026-12-22T08:37:18.943100+00:00",
+        "open_pr_connector_followup": {
+          "repo": "china-agentic-observatory",
+          "utc": "2026-12-22T08:38:15.785Z",
+          "ok": true,
+          "issues": [],
+          "error": null
+        },
+        "git_tree_followup": {
+          "clock_utc": "2026-12-22T08:38:37.350822+00:00",
+          "main": "82ff571b345f5a0c1ab26bbf58b24e790d240c7c",
+          "tree": "fe04ebca5eecf9e397ded549d2e1cfde111090bb",
+          "root_templates": {
+            "AUTHORS": {
+              "status": "LISTED",
+              "blob": "df363f9b6ede5c8e91e7fb0fabcf85b2c6070450",
+              "read_blob": "df363f9b6ede5c8e91e7fb0fabcf85b2c6070450",
+              "exact_blob": true,
+              "size": 1200,
+              "headings": [
+                "# Authors",
+                "## Primary author and maintainer",
+                "## 作者、贡献与身份边界 / Attribution and identity",
+                "## Public open-source identity"
+              ]
+            },
+            "CITATION.cff": {
+              "status": "LISTED",
+              "blob": "8634fba8a65e30ade14d228afaeae56de30a8db0",
+              "read_blob": "8634fba8a65e30ade14d228afaeae56de30a8db0",
+              "exact_blob": true,
+              "size": 794,
+              "headings": []
+            },
+            "CODE_OF_CONDUCT.md": {
+              "status": "LISTED",
+              "blob": "de9690f65b6257ea519f3d7530db26926d292c72",
+              "read_blob": "de9690f65b6257ea519f3d7530db26926d292c72",
+              "exact_blob": true,
+              "size": 2234,
+              "headings": [
+                "# Code of Conduct / 行为准则",
+                "## 中文",
+                "## English"
+              ]
+            },
+            "CONTRIBUTING.md": {
+              "status": "LISTED",
+              "blob": "93ab632e9209322c54eb2b9abd01ef2d79c2ca5c",
+              "read_blob": "93ab632e9209322c54eb2b9abd01ef2d79c2ca5c",
+              "exact_blob": true,
+              "size": 6832,
+              "headings": [
+                "# Contributing / 贡献指南",
+                "## 中文",
+                "### 开放科研入口",
+                "### 贡献对象",
+                "### 来源、状态与时间",
+                "### 历史与纠错",
+                "### Pull Request",
+                "### 长期数据与归档身份 / Longitudinal evidence and archive identities",
+                "## English",
+                "### Open-research entry",
+                "### Choose the owning surface",
+                "### Source, status, and date discipline"
+              ]
+            },
+            "LICENSE": {
+              "status": "LISTED",
+              "blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+              "read_blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+              "exact_blob": true,
+              "size": 1069,
+              "headings": []
+            },
+            "OPEN_RESEARCH.md": {
+              "status": "LISTED",
+              "blob": "5460335449588a40449d5edebac5742d10d74b27",
+              "read_blob": "5460335449588a40449d5edebac5742d10d74b27",
+              "exact_blob": true,
+              "size": 10016,
+              "headings": [
+                "# Open Research / 开放科研",
+                "## Language policy / 语言政策",
+                "## Authority",
+                "## Canonical positioning",
+                "## Research scope and workflows / 科研范围与工作流",
+                "## Longitudinal research-production method",
+                "## Repository-specific method",
+                "## Evidence and source discipline",
+                "## Open-science file responsibilities",
+                "## Scholarly metadata discipline",
+                "## Shadow classification",
+                "## Semantic drift audit"
+              ]
+            },
+            "README.md": {
+              "status": "LISTED",
+              "blob": "b4b995f5879d5f0a3c4d9cc6c859e0e926e05e57",
+              "read_blob": "b4b995f5879d5f0a3c4d9cc6c859e0e926e05e57",
+              "exact_blob": true,
+              "size": 9753,
+              "headings": [
+                "# China Agentic Observatory",
+                "## Current observation / 当前观察 — 2026-12-22 AS_OF",
+                "## Historical observation entry — 2026-12-09 AS_OF",
+                "### 中国人工智能与智能体前沿观察站",
+                "## Stable Research Entry Points / 长期研究入口",
+                "## Web Presentation / 展示层",
+                "### Stage-data projection contract / 阶段数据投影契约",
+                "## Evidence Model / 证据模型",
+                "## China-specific Status Discipline / 中国状态纪律",
+                "## Publication and Citation / 出版与引用",
+                "## Research Production and Repository Governance",
+                "## Twin Observatory / 双仓联动"
+              ]
+            },
+            "RELEASE_POLICY.md": {
+              "status": "LISTED",
+              "blob": "5ef5d3000d7a6dac3397c8de3dea3a7b48e3d253",
+              "read_blob": "5ef5d3000d7a6dac3397c8de3dea3a7b48e3d253",
+              "exact_blob": true,
+              "size": 7715,
+              "headings": [
+                "# Release and Archival Policy",
+                "## Policy",
+                "## Initial archived software publication — 2026-09-16",
+                "## Verified archived version lineage (2026-10-10)",
+                "## Archived checkpoint — 2026-10-14",
+                "## Research stage, snapshot and DOI roles / 科研阶段、归档快照与 DOI 身份",
+                "## Open-science reuse and research records",
+                "## Archived checkpoint — 2026-11-10"
+              ]
+            },
+            "RESEARCH_TEMPLATE.md": {
+              "status": "LISTED",
+              "blob": "452a40fcc332d469b70cfea8cf55ff6b32a5bf44",
+              "read_blob": "452a40fcc332d469b70cfea8cf55ff6b32a5bf44",
+              "exact_blob": true,
+              "size": 9554,
+              "headings": [
+                "# Research Template / 科研记录模板",
+                "## Language policy / 语言政策",
+                "## Repository positioning boundary / 仓库定位边界",
+                "### External classification check",
+                "### Longitudinal and citation identity / 长期序列与引用身份",
+                "## Research identity / 研究身份",
+                "## Research question / 研究问题",
+                "## Falsifiable hypothesis or judgment under test / 可证伪假设",
+                "## Evidence or source basis / 证据基础",
+                "## Identity boundary / 身份边界",
+                "## Controls / 控制条件",
+                "## Trial or bounded evidence procedure / 实验或有界证据过程"
+              ]
+            },
+            "SECURITY.md": {
+              "status": "LISTED",
+              "blob": "298ab7c6f21235bb6bf9d70f3fdae447db346919",
+              "read_blob": "298ab7c6f21235bb6bf9d70f3fdae447db346919",
+              "exact_blob": true,
+              "size": 890,
+              "headings": [
+                "# Security / 安全说明",
+                "## 中文",
+                "## English"
+              ]
+            },
+            "codemeta.json": {
+              "status": "LISTED",
+              "blob": "6211544c775bc92a663fefb43774ea74bf39a5cf",
+              "read_blob": "6211544c775bc92a663fefb43774ea74bf39a5cf",
+              "exact_blob": true,
+              "size": 954,
+              "headings": []
+            }
+          },
+          "transport": "Independent public Git object read; API errors retained."
+        }
+      },
+      {
+        "object_id": "RS10",
+        "repo": "agentic-frontier-observatory",
+        "start_utc": "2026-12-22T08:37:11.247626+00:00",
+        "main_request": {
+          "status": 200,
+          "url": "https://api.github.com/repos/lostlight530/agentic-frontier-observatory/commits/main",
+          "link": null
+        },
+        "pr_request": {
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        "main": "1f2904c99f644123ed2baa392f00e19c8640eb29",
+        "tree": "32a28e63bd91fb66cdc5c5284a8640449dcca29a",
+        "open_prs": null,
+        "git_transport_main": "1f2904c99f644123ed2baa392f00e19c8640eb29",
+        "git_transport_matches": true,
+        "root_tree_request": {
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        "root_templates": {},
+        "end_utc": "2026-12-22T08:37:23.469939+00:00",
+        "open_pr_connector_followup": {
+          "repo": "agentic-frontier-observatory",
+          "utc": "2026-12-22T08:38:15.822Z",
+          "ok": true,
+          "issues": [],
+          "error": null
+        },
+        "git_tree_followup": {
+          "clock_utc": "2026-12-22T08:38:37.095235+00:00",
+          "main": "1f2904c99f644123ed2baa392f00e19c8640eb29",
+          "tree": "32a28e63bd91fb66cdc5c5284a8640449dcca29a",
+          "root_templates": {
+            "AUTHORS": {
+              "status": "LISTED",
+              "blob": "c865e3d392aa2fd4cdeac9ca8b215bde029ace95",
+              "read_blob": "c865e3d392aa2fd4cdeac9ca8b215bde029ace95",
+              "exact_blob": true,
+              "size": 1149,
+              "headings": [
+                "# Authors",
+                "## Primary author and maintainer",
+                "## 作者、贡献与引用身份 / Attribution and citation identity",
+                "## Public open-source identity"
+              ]
+            },
+            "CITATION.cff": {
+              "status": "LISTED",
+              "blob": "76004c5934da73099c6cdaf708c059852a3e4739",
+              "read_blob": "76004c5934da73099c6cdaf708c059852a3e4739",
+              "exact_blob": true,
+              "size": 829,
+              "headings": []
+            },
+            "CODE_OF_CONDUCT.md": {
+              "status": "LISTED",
+              "blob": "95515742d4df805bb4480848a753fa806c3105df",
+              "read_blob": "95515742d4df805bb4480848a753fa806c3105df",
+              "exact_blob": true,
+              "size": 2177,
+              "headings": [
+                "# Code of Conduct / 行为准则",
+                "## 中文",
+                "## English"
+              ]
+            },
+            "CONTRIBUTING.md": {
+              "status": "LISTED",
+              "blob": "4fcc11a6f11d8aa8c8ff239a3a8702e4a24f1d73",
+              "read_blob": "4fcc11a6f11d8aa8c8ff239a3a8702e4a24f1d73",
+              "exact_blob": true,
+              "size": 6597,
+              "headings": [
+                "# Contributing / 贡献指南",
+                "## 中文",
+                "### 开放科研入口",
+                "### 贡献对象",
+                "### 来源与时间",
+                "### 历史与纠错",
+                "### Pull Request",
+                "### 长期证据与展示边界 / Longitudinal evidence and display boundary",
+                "## English",
+                "### Open-research entry",
+                "### Choose the owning surface",
+                "### Source and time discipline"
+              ]
+            },
+            "LICENSE": {
+              "status": "LISTED",
+              "blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+              "read_blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+              "exact_blob": true,
+              "size": 1069,
+              "headings": []
+            },
+            "OPEN_RESEARCH.md": {
+              "status": "LISTED",
+              "blob": "5c326901cb4fabf5a7bcbaf19aa747c4fa74afd1",
+              "read_blob": "5c326901cb4fabf5a7bcbaf19aa747c4fa74afd1",
+              "exact_blob": true,
+              "size": 9170,
+              "headings": [
+                "# Open Research / 开放科研",
+                "## Language policy / 语言政策",
+                "## Authority",
+                "## Canonical positioning",
+                "## Research scope and workflows / 科研范围与工作流",
+                "## Longitudinal research-production method",
+                "## Repository-specific method",
+                "## Evidence and source discipline",
+                "## Open-science file responsibilities",
+                "## Scholarly metadata discipline",
+                "## Shadow classification",
+                "## Semantic drift audit"
+              ]
+            },
+            "README.md": {
+              "status": "LISTED",
+              "blob": "71c9932d659a40dc7f114cd903096f66e09f05bc",
+              "read_blob": "71c9932d659a40dc7f114cd903096f66e09f05bc",
+              "exact_blob": true,
+              "size": 9772,
+              "headings": [
+                "# Agentic Frontier Observatory",
+                "## Current observation / 当前观察 — 2026-12-22 AS_OF",
+                "## Historical observation entry — 2026-12-09 AS_OF",
+                "### 全球人工智能与智能体前沿观察站",
+                "## Stable Research Entry Points / 长期研究入口",
+                "## Web Presentation / 展示层",
+                "### Longitudinal display evidence / 长期研究阶段展示依据",
+                "## Evidence Model / 证据模型",
+                "## Research Discipline / 研究纪律",
+                "## Publication and Citation / 出版与引用",
+                "## Research Production and Repository Governance",
+                "## Twin Observatory / 双仓联动"
+              ]
+            },
+            "RELEASE_POLICY.md": {
+              "status": "LISTED",
+              "blob": "aee9357abf3a358bf8ad55943f5b44c9bf033ea6",
+              "read_blob": "aee9357abf3a358bf8ad55943f5b44c9bf033ea6",
+              "exact_blob": true,
+              "size": 7528,
+              "headings": [
+                "# Release and Archival Policy",
+                "## Policy",
+                "## Initial archived software publication — 2026-09-16",
+                "## Verified archived version lineage (2026-10-10)",
+                "## Archived checkpoint — 2026-10-14",
+                "## Source-to-stage and citation identity / 信源到阶段与引用身份",
+                "## Open-science reuse and research records",
+                "## Archived checkpoint — 2026-11-10"
+              ]
+            },
+            "RESEARCH_TEMPLATE.md": {
+              "status": "LISTED",
+              "blob": "32ac0fdcead5ccc36101004168b8ce8fa5c64bd5",
+              "read_blob": "32ac0fdcead5ccc36101004168b8ce8fa5c64bd5",
+              "exact_blob": true,
+              "size": 9424,
+              "headings": [
+                "# Research Template / 科研记录模板",
+                "## Language policy / 语言政策",
+                "## Repository positioning boundary / 仓库定位边界",
+                "### External classification check",
+                "### Period, version and source contract / 周期、版本与信源契约",
+                "## Research identity / 研究身份",
+                "## Research question / 研究问题",
+                "## Falsifiable hypothesis or judgment under test / 可证伪假设",
+                "## Evidence or source basis / 证据基础",
+                "## Identity boundary / 身份边界",
+                "## Controls / 控制条件",
+                "## Trial or bounded evidence procedure / 实验或有界证据过程"
+              ]
+            },
+            "SECURITY.md": {
+              "status": "LISTED",
+              "blob": "298ab7c6f21235bb6bf9d70f3fdae447db346919",
+              "read_blob": "298ab7c6f21235bb6bf9d70f3fdae447db346919",
+              "exact_blob": true,
+              "size": 890,
+              "headings": [
+                "# Security / 安全说明",
+                "## 中文",
+                "## English"
+              ]
+            },
+            "codemeta.json": {
+              "status": "LISTED",
+              "blob": "4b478a9c2c72df01b11b0d778fe9294a1c21308d",
+              "read_blob": "4b478a9c2c72df01b11b0d778fe9294a1c21308d",
+              "exact_blob": true,
+              "size": 989,
+              "headings": []
+            }
+          },
+          "transport": "Independent public Git object read; API errors retained."
+        }
+      },
+      {
+        "object_id": "CONTROL",
+        "repo": "research-software-identity-audit",
+        "start_utc": "2026-12-22T08:37:18.773897+00:00",
+        "main_request": {
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        "pr_request": {
+          "error": "HTTPError: HTTP Error 403: Forbidden"
+        },
+        "main": null,
+        "tree": null,
+        "open_prs": null,
+        "git_transport_main": "1c305a02d11855fc62b892caf6c05ea727ebabcd",
+        "end_utc": "2026-12-22T08:37:29.072060+00:00",
+        "open_pr_connector_followup": {
+          "repo": "research-software-identity-audit",
+          "utc": "2026-12-22T08:38:15.911Z",
+          "ok": true,
+          "issues": [],
+          "error": null
+        },
+        "git_tree_followup": {
+          "clock_utc": "2026-12-22T08:38:32.408713+00:00",
+          "main": "1c305a02d11855fc62b892caf6c05ea727ebabcd",
+          "tree": "5e2665444706f32538393cdad344516ff7baa2f4",
+          "root_templates": {
+            "AUTHORS": {
+              "status": "LISTED",
+              "blob": "fa0e69c5c54538bf2e68aa5881adf2d15ee6fbbc",
+              "read_blob": "fa0e69c5c54538bf2e68aa5881adf2d15ee6fbbc",
+              "exact_blob": true,
+              "size": 1377,
+              "headings": [
+                "# Authors",
+                "## Primary author and maintainer",
+                "## 署名、贡献与机构信息的界限 / Attribution and institutional boundaries",
+                "## Public open-source identity"
+              ]
+            },
+            "CITATION.cff": {
+              "status": "LISTED",
+              "blob": "ec66024ea16096bb8cbebd86e311913c93962b84",
+              "read_blob": "ec66024ea16096bb8cbebd86e311913c93962b84",
+              "exact_blob": true,
+              "size": 1470,
+              "headings": []
+            },
+            "CODE_OF_CONDUCT.md": {
+              "status": "LISTED",
+              "blob": "3bb458d153caed2ec296c79f3221ca95bc18319a",
+              "read_blob": "3bb458d153caed2ec296c79f3221ca95bc18319a",
+              "exact_blob": true,
+              "size": 2312,
+              "headings": [
+                "# Code of Conduct",
+                "## Scope",
+                "## Expected conduct",
+                "### 科研诚信与证据状态 / Research integrity and evidence state",
+                "## Research and engineering integrity",
+                "## Sensitive information",
+                "## Moderation"
+              ]
+            },
+            "CONTRIBUTING.md": {
+              "status": "LISTED",
+              "blob": "272b48d943c6f3647e0f29327a7599de47a6119f",
+              "read_blob": "272b48d943c6f3647e0f29327a7599de47a6119f",
+              "exact_blob": true,
+              "size": 7531,
+              "headings": [
+                "# Contributing",
+                "## Start from the owning surface",
+                "### 根目录文档和科研数据的分界 / Root documentation versus research data",
+                "## Documentation-only contributions",
+                "## Research boundaries",
+                "## Historical records and corrections",
+                "## Public data and privacy",
+                "## Verification",
+                "## Pull requests",
+                "## License and attribution"
+              ]
+            },
+            "LICENSE": {
+              "status": "LISTED",
+              "blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+              "read_blob": "878b46ebf6991144d3d7a947a8752ba80df100c7",
+              "exact_blob": true,
+              "size": 1069,
+              "headings": []
+            },
+            "OPEN_RESEARCH.md": {
+              "status": "LISTED",
+              "blob": "fec94433c82213acaf4c40614c265b4bcf5f7f4c",
+              "read_blob": "fec94433c82213acaf4c40614c265b4bcf5f7f4c",
+              "exact_blob": true,
+              "size": 11820,
+              "headings": [
+                "# Open Research / 开放科研",
+                "## Language policy / 语言政策",
+                "## Authority",
+                "## Research object boundary",
+                "## Research-production method",
+                "## Baseline and prospective separation",
+                "## Evidence discipline",
+                "## Public data and privacy",
+                "## Analysis",
+                "## History and correction",
+                "## Open-science file responsibilities",
+                "### Research-series data contract / 研究序列数据契约"
+              ]
+            },
+            "README.md": {
+              "status": "LISTED",
+              "blob": "32ca4d9a7ea49ee3a4ee772901c5bc877bd2e229",
+              "read_blob": "32ca4d9a7ea49ee3a4ee772901c5bc877bd2e229",
+              "exact_blob": true,
+              "size": 47390,
+              "headings": [
+                "# research-software-identity-audit",
+                "## Start here — documentation and repository navigation",
+                "### Find the right file by task",
+                "## Retained approved OSF authority — 2026-11-26",
+                "### Current authority details",
+                "## 数据层与阶段展示的证据关系 / Longitudinal research and stage-display evidence",
+                "## Research registration",
+                "# Research objective",
+                "# Research questions",
+                "### RQ1 — Propagation",
+                "### RQ2 — Cross-layer consistency",
+                "### RQ3 — Propagation latency"
+              ]
+            },
+            "RELEASE_POLICY.md": {
+              "status": "LISTED",
+              "blob": "e11b12f6bcf489ae358d1f6ec894d58a0b67d8f9",
+              "read_blob": "e11b12f6bcf489ae358d1f6ec894d58a0b67d8f9",
+              "exact_blob": true,
+              "size": 14337,
+              "headings": [
+                "# Release and Archival Policy",
+                "## Policy",
+                "## Publication identities and longitudinal evidence / 出版身份与长期研究证据",
+                "## Existing archive",
+                "## Metadata sources",
+                "## Later formal runtime archive — 2026-10-06",
+                "## Archived evidence-reconciliation release — 2026-10-10",
+                "### Version-tag metadata discrepancy and later correction",
+                "## October 18, 2026 pre-package readiness — no new release",
+                "## Postpublication October 18 evidence-integrity release — dated reconciliation",
+                "## Postpublication October 31 control-lifecycle release — November 1 citation reconciliation",
+                "## 2026-11-26 — sixth CONTROL release identity reconciliation (Day 3)"
+              ]
+            },
+            "RESEARCH_TEMPLATE.md": {
+              "status": "LISTED",
+              "blob": "211d959434000e9435f2fc366934ad3a89fd5f31",
+              "read_blob": "211d959434000e9435f2fc366934ad3a89fd5f31",
+              "exact_blob": true,
+              "size": 7474,
+              "headings": [
+                "# Research Template / 科研记录模板",
+                "## Record identity / 记录身份",
+                "## Research question / 研究问题",
+                "## Contract basis / 合同基础",
+                "## Falsifiable hypothesis or bounded judgment / 可证伪假设",
+                "### Stage and publication linkage / 阶段与出版关联",
+                "## Evidence/source basis / 证据基础",
+                "## Identity boundary / 身份边界",
+                "## Procedure actually executed / 实际过程",
+                "## Raw observations / 原始观测",
+                "## Verification and counterexample / 复核与反例",
+                "## Derived result / 派生结果"
+              ]
+            },
+            "SECURITY.md": {
+              "status": "LISTED",
+              "blob": "3503151aec00d5acdfead0032e7e53b5b505f226",
+              "read_blob": "3503151aec00d5acdfead0032e7e53b5b505f226",
+              "exact_blob": true,
+              "size": 2510,
+              "headings": [
+                "# Security Policy",
+                "## Supported state",
+                "### 中文安全报告指引 / Bilingual vulnerability reporting",
+                "## Private reporting",
+                "## Security-relevant surfaces",
+                "## Data and credential boundary",
+                "## Historical evidence"
+              ]
+            },
+            "codemeta.json": {
+              "status": "LISTED",
+              "blob": "349bb8f9bcdf37add175d522f09996ac845387e2",
+              "read_blob": "349bb8f9bcdf37add175d522f09996ac845387e2",
+              "exact_blob": true,
+              "size": 1257,
+              "headings": []
+            }
+          },
+          "transport": "Independent public Git object read; API errors retained."
+        }
+      }
+    ],
+    "summary": {
+      "git_main_readbacks": 11,
+      "api_git_agreements": 8,
+      "root_template_exact_blob_matches": 121,
+      "open_pr_lists_observed": 11,
+      "open_prs": 0,
+      "fallback_scope": "Independent Git tree and authenticated GitHub read-only connector for maintenance preflight after public API errors; first responses retained."
+    }
+  },
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/02-bounded-infrastructure-review/precollection-declaration.json",
+      "git_blob_sha": "7b1337b4cfb83e5a045c6e0fa684f323e60c1589",
+      "commit": "9e897d12240bcc63dec19197a8e024807d3bc616"
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/02-bounded-infrastructure-review/batch-01.jsonl",
+      "git_blob_sha": "c200a089b85a64b33bae3ef6e26de16f2c6517a8",
+      "commit": "291cb571b1eb8c141869e1ccbc3a939a8133d8a0"
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/02-bounded-infrastructure-review/batch-02.jsonl",
+      "git_blob_sha": "74cab1d12cec718ce27b401a97389e80c3cd3835",
+      "commit": "f8913bf05fea8e2316f2feceacc15b06f1709a24"
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/02-bounded-infrastructure-review/batch-03.jsonl",
+      "git_blob_sha": "4014c82335358c0c5c67c50bb18bf0189b9c13a9",
+      "commit": "fddd211651a68d1974f37282dc95ce39dbbab1c4"
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/02-bounded-infrastructure-review/batch-04.jsonl",
+      "git_blob_sha": "7e2fc308b214bd7856c997c32af2cfb99ea44d7e",
+      "commit": "2ff06e1e0bd43169bc0849320cf29cfbf12f2699"
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/02-bounded-infrastructure-review/batch-05.jsonl",
+      "git_blob_sha": "f4b9ce8fc74139890ab5c24d20060f4263bcdf5f",
+      "commit": "9c47c0cd1b5bf451b751a3d623e800caa4775ef6"
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/02-bounded-infrastructure-review/batch-06.jsonl",
+      "git_blob_sha": "cb921a5516b21f45d06d91097b0c82084cc83202",
+      "commit": "855584f4f91bd84c2425416043ebdeb3f11c3d2a"
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/02-bounded-infrastructure-review/supplementary-institutional-intent.json",
+      "git_blob_sha": "09dcd181ba361eb9d09fdc8084b0984387ba76d8",
+      "commit": "d6f8c75802b12b4bf22851f3f9b844a47f2eeac4"
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/02-bounded-infrastructure-review/supplementary-institutional-readback.jsonl",
+      "git_blob_sha": "4d694236923a6536ef395f7b37fcab0d5d1957cd",
+      "commit": "d091c55d5385dd5547eb025729018a914314194f"
+    }
+  ],
+  "checkpoint_readback_utc": [
+    "2026-12-22T08:35:10.016376967+00:00",
+    "2026-12-22T08:37:20,574158924+00:00",
+    "2026-12-22T08:37:49,785233721+00:00",
+    "2026-12-22T08:38:14,442216180+00:00",
+    "2026-12-22T08:38:36,539703893+00:00",
+    "2026-12-22T08:38:49,109917459+00:00",
+    "2026-12-22T08:38:56,356991375+00:00"
+  ],
+  "comparison": {
+    "prior_record": {
+      "path": "studies/osf-wa5v8/day22/monitoring/2026-12-15/02-bounded-infrastructure-review/record.json",
+      "git_blob_sha": "65679697bb562eef4675c4cc8c70a34addac0584",
+      "commit": "1c305a02d11855fc62b892caf6c05ea727ebabcd"
+    },
+    "institutional_shared_fields": [
+      {
+        "id": 42,
+        "locator": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1870",
+        "prior": {},
+        "current": {},
+        "matches": null,
+        "source_fields_complete": false,
+        "merged": null
+      },
+      {
+        "id": 43,
+        "locator": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1871",
+        "prior": {},
+        "current": {},
+        "matches": null,
+        "source_fields_complete": false,
+        "merged": null
+      },
+      {
+        "id": 44,
+        "locator": "https://api.github.com/repos/rseng/software/pulls/498",
+        "prior": {},
+        "current": {},
+        "matches": null,
+        "source_fields_complete": false,
+        "merged": null
+      },
+      {
+        "id": 45,
+        "locator": "https://api.github.com/repos/lostlight530/epistemic-pipeline/pulls/261",
+        "prior": {},
+        "current": {},
+        "matches": null,
+        "source_fields_complete": false,
+        "merged": null
+      }
+    ],
+    "transport_limit": "Compare exact source fields, not transport counters."
+  },
+  "limitations": "Representative scopes, no universal identity/adoption or usage conclusion. Direct HTTP selected metadata vs prior indirect projections; observed response class changes are not provider changes. No full object-platform census. Record conditions and execution linkage remain scope-specific. Standard documents and alternate mirrors are not software instances or independent records.",
+  "supplementary_institutional": {
+    "separate_scope": true,
+    "primary_failures_preserved": true,
+    "attempted": 4,
+    "returned": 4,
+    "comparisons": [
+      {
+        "id": 42,
+        "current": {
+          "state": "closed",
+          "updated_at": "2026-10-16T12:11:19Z"
+        },
+        "prior": {
+          "state": "closed",
+          "updated_at": "2026-10-16T12:11:19Z"
+        },
+        "matches": true,
+        "merged": null,
+        "fields": [
+          "state",
+          "updated_at"
+        ]
+      },
+      {
+        "id": 43,
+        "current": {
+          "state": "closed",
+          "updated_at": "2026-11-16T14:13:33Z"
+        },
+        "prior": {
+          "state": "closed",
+          "updated_at": "2026-11-16T14:13:33Z"
+        },
+        "matches": true,
+        "merged": null,
+        "fields": [
+          "state",
+          "updated_at"
+        ]
+      },
+      {
+        "id": 44,
+        "current": {
+          "state": "open",
+          "updated_at": "2026-10-07T13:02:55Z"
+        },
+        "prior": {
+          "state": "open",
+          "updated_at": "2026-10-07T13:02:55Z"
+        },
+        "matches": true,
+        "merged": false,
+        "fields": [
+          "state",
+          "updated_at"
+        ]
+      },
+      {
+        "id": 45,
+        "current": {
+          "state": "closed",
+          "updated_at": "2026-11-20T02:22:53Z"
+        },
+        "prior": {
+          "state": "closed",
+          "updated_at": "2026-11-20T02:22:53Z"
+        },
+        "matches": true,
+        "merged": true,
+        "fields": [
+          "state",
+          "updated_at"
+        ]
+      }
+    ],
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/02-bounded-infrastructure-review/supplementary-institutional-intent.json",
+        "git_blob_sha": "09dcd181ba361eb9d09fdc8084b0984387ba76d8",
+        "commit": "d6f8c75802b12b4bf22851f3f9b844a47f2eeac4"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/02-bounded-infrastructure-review/supplementary-institutional-readback.jsonl",
+        "git_blob_sha": "4d694236923a6536ef395f7b37fcab0d5d1957cd",
+        "commit": "d091c55d5385dd5547eb025729018a914314194f"
+      }
+    ],
+    "checkpoint_readback_utc": [
+      "2026-12-22T08:39:44.717Z",
+      "2026-12-22T08:39:56,529885406+00:00"
+    ],
+    "excluded_from_patrol_counts_and_study_units": true
+  }
+}

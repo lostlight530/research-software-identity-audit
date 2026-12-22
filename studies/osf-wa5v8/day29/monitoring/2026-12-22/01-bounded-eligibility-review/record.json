@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "task_day": "DAY_29",
+  "reporting_day": "2026-12-22",
+  "reporting_timezone": "America/Los_Angeles",
+  "base_main": "1c305a02d11855fc62b892caf6c05ea727ebabcd",
+  "authority": {
+    "retained_approved_schema_response": "6afdcc3a7fb0a89b0e3dd7e4",
+    "live_revision_history_status": "HTTP 200 exact OSF JSON list, next null; highest dated approved response matches retained authority; detail read agrees",
+    "exact_locator_attempt": {
+      "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+      "start": "2026-12-22T08:34:19.112695+00:00",
+      "end": "2026-12-22T08:34:24.126088+00:00",
+      "status": 200,
+      "next": null,
+      "records": [
+        {
+          "id": "6afdcc3a7fb0a89b0e3dd7e4",
+          "attrs": {
+            "date_created": "2026-11-18T16:03:06.533991",
+            "date_submitted": "2026-11-18T18:58:21.950303",
+            "date_modified": "2026-11-18T18:58:29.183773",
+            "revision_justification": "This update clarifies the methodological boundaries and operational definitions of the existing preregistered study.\n\nThe revision makes the relationship between the fixed ten-object research corpus, six predefined scholarly-infrastructure layers, and seven operational platforms explicit. It clarifies that OpenAIRE and OpenAlex are separate operational platforms within the same discovery-graph layer.\n\nIt also further specifies the role of Research Software Identity Audit (RSIA) as supporting research-control, evidence, provenance, and reproducibility infrastructure, rather than as an additional research object, operational platform, infrastructure layer, or prospective observation unit.\n\nThese clarifications improve the consistency between the Data collection procedures and Context and additional information sections and the original research contract.\n\nNo changes are made to the five research questions, fixed RS01–RS10 corpus, six infrastructure layers, seven operational platforms, 60 object-layer analytical units per observation point, sampling strategy, observation schedule, measured variables, derived-variable definitions, primary descriptive analyses, inference criteria, missing-data handling, or non-causal interpretation.\n\nNo additional research objects, analytical units, interventions, inferential models, or causal claims are introduced.",
+            "reviews_state": "approved"
+          }
+        },
+        {
+          "id": "6af57c509950cc35b3fe0538",
+          "attrs": {
+            "date_created": "2026-11-12T08:44:00.609632",
+            "date_submitted": "2026-11-12T08:58:50.391026",
+            "date_modified": "2026-11-12T08:58:57.107915",
+            "revision_justification": "This update clarifies the methodological role and research significance of the separately archived Research Software Identity Audit (RSIA) materials.\n\nAdditional descriptions are provided in the Data collection procedures and Context and additional information sections to document how the versioned research infrastructure supports machine-readable research-contract implementation, observation schemas, state and counting rules, evidence retention, provenance verification, correction lineage, archival integrity, and reproducibility.\n\nThe archived software releases document the evolution of the supporting research infrastructure. They are not additional research-software objects, prospective observations, or independent research findings.\n\nNo changes are made to the five research questions, fixed RS01–RS10 corpus, six predefined scholarly-infrastructure layers, 60 object-layer units per scheduled observation point, sampling strategy, observation schedule, primary measured variables, derived-variable definitions, primary descriptive analyses, inference criteria, missing-data handling, or non-causal interpretation.\n\nThe previously approved secondary exploratory/post hoc analysis provisions remain unchanged. No additional sample objects, analytical units, interventions, inferential models, or causal claims are introduced.",
+            "reviews_state": "approved"
+          }
+        },
+        {
+          "id": "6ac4c12fed97b8b77ce88a9c",
+          "attrs": {
+            "date_created": "2026-10-06T09:36:47.653316",
+            "date_submitted": "2026-10-06T09:58:52.719704",
+            "date_modified": "2026-10-06T09:59:27.955055",
+            "revision_justification": "Added links to supporting research materials and clarified their descriptions. No changes were made to the preregistered study design, hypotheses, sampling, or analysis plan.",
+            "reviews_state": "approved"
+          }
+        },
+        {
+          "id": "6ac3ae5e6da32e3d0576ed72",
+          "attrs": {
+            "date_created": "2026-10-05T14:04:14.757212",
+            "date_submitted": null,
+            "date_modified": "2026-10-05T14:06:00.148012",
+            "revision_justification": "",
+            "reviews_state": "approved"
+          }
+        }
+      ]
+    },
+    "exact_detail_attempt": {
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/",
+      "start": "2026-12-22T08:34:19.114209+00:00",
+      "end": "2026-12-22T08:34:23.636369+00:00",
+      "status": 200,
+      "next": null,
+      "records": [
+        {
+          "id": "6afdcc3a7fb0a89b0e3dd7e4",
+          "attrs": {
+            "date_created": "2026-11-18T16:03:06.533991",
+            "date_submitted": "2026-11-18T18:58:21.950303",
+            "date_modified": "2026-11-18T18:58:29.183773",
+            "revision_justification": "This update clarifies the methodological boundaries and operational definitions of the existing preregistered study.\n\nThe revision makes the relationship between the fixed ten-object research corpus, six predefined scholarly-infrastructure layers, and seven operational platforms explicit. It clarifies that OpenAIRE and OpenAlex are separate operational platforms within the same discovery-graph layer.\n\nIt also further specifies the role of Research Software Identity Audit (RSIA) as supporting research-control, evidence, provenance, and reproducibility infrastructure, rather than as an additional research object, operational platform, infrastructure layer, or prospective observation unit.\n\nThese clarifications improve the consistency between the Data collection procedures and Context and additional information sections and the original research contract.\n\nNo changes are made to the five research questions, fixed RS01–RS10 corpus, six infrastructure layers, seven operational platforms, 60 object-layer analytical units per observation point, sampling strategy, observation schedule, measured variables, derived-variable definitions, primary descriptive analyses, inference criteria, missing-data handling, or non-causal interpretation.\n\nNo additional research objects, analytical units, interventions, inferential models, or causal claims are introduced.",
+            "reviews_state": "approved"
+          }
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/01-bounded-eligibility-review/precollection-declaration.json",
+      "git_blob_sha": "dc61131328f974847f3e3dde0ab97806a1ac2552",
+      "commit": "9e897d12240bcc63dec19197a8e024807d3bc616"
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/01-bounded-eligibility-review/batch-01.jsonl",
+      "git_blob_sha": "1fe7badb011c7c0294713dac2a38234ae7abd8d2",
+      "commit": "405f446d8d5695fd188e1e99934f10fb086c9987"
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/01-bounded-eligibility-review/batch-02.jsonl",
+      "git_blob_sha": "6daaae595c05ba998b43081a066214ba96da40df",
+      "commit": "c40ecf27a37038508bbbd65458949f3aeb626280"
+    }
+  ],
+  "checkpoint_readback_utc": [
+    "2026-12-22T08:35:10.016376967+00:00",
+    "2026-12-22T08:36:14,623139182+00:00",
+    "2026-12-22T08:36:21,892374797+00:00"
+  ],
+  "actual_acquisition_window_utc": [
+    "2026-12-22T08:35:50.110765+00:00",
+    "2026-12-22T08:36:18.473856+00:00"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-22T16:35:50.110765+08:00",
+    "2026-12-22T16:36:18.473856+08:00"
+  ],
+  "bounded_requests": 10,
+  "successful_requests": 10,
+  "distinct_release_ids": 100,
+  "pagination_complete_lists": 10,
+  "comparison": {
+    "prior": [
+      {
+        "path": "studies/osf-wa5v8/day28/evidence/2026-12-21/01-bounded-eligibility-review/batch-01.jsonl",
+        "git_blob_sha": "cd7eb3c3dda88b67a76503f11ba52af61f1433be",
+        "commit": "1c305a02d11855fc62b892caf6c05ea727ebabcd"
+      },
+      {
+        "path": "studies/osf-wa5v8/day28/evidence/2026-12-21/01-bounded-eligibility-review/batch-02.jsonl",
+        "git_blob_sha": "81ac12f7391fe35ad9b0ebf75db4147b13f3744e",
+        "commit": "1c305a02d11855fc62b892caf6c05ea727ebabcd"
+      },
+      {
+        "path": "studies/osf-wa5v8/day28/monitoring/2026-12-21/01-bounded-eligibility-review/record.json",
+        "git_blob_sha": "cbd1cac6cd247a6aa2bc8323f53e081cce970830",
+        "commit": "1c305a02d11855fc62b892caf6c05ea727ebabcd"
+      }
+    ],
+    "comparable_fields": [
+      "id",
+      "tag_name",
+      "published_at"
+    ],
+    "matching_repositories": 10,
+    "matching_ids": [
+      "RS01",
+      "RS02",
+      "RS03",
+      "RS04",
+      "RS05",
+      "RS06",
+      "RS07",
+      "RS08",
+      "RS09",
+      "RS10"
+    ],
+    "added_release_ids": [],
+    "missing_release_ids": [],
+    "mismatches": [],
+    "d20_visible": 10
+  },
+  "original_dataset_inclusion": {
+    "first_eligible_event": "UNRESOLVED",
+    "schedule": "NOT_VERIFIED_APPLICABLE",
+    "schedule_source": {
+      "path": "schedule/README.md",
+      "git_blob_sha": "60eb0ccdeb75700690d77a9be9eeabfab88f5de8",
+      "commit": "1c305a02d11855fc62b892caf6c05ea727ebabcd"
+    },
+    "prospective_cells_added": 0,
+    "reason": "No validated eligible trigger plus predeclared applicable timepoint; monitoring is separate research."
+  },
+  "scientific_disposition": "NO_MATERIAL_CHANGE",
+  "limitations": "Bounded first-page exact historic Release identities; draft and prerelease fields were additionally retained today. Do not infer intervening states, eligibility or catch-up observations. HTTP status and selected public source fields retained; raw body bytes not retained. CONTROL excluded."
+}
