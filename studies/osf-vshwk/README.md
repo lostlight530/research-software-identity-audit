@@ -100,6 +100,7 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 26 | 2026-12-19 | [Report](day26/README.md) · [Summary](day26/summary.json) | Fresh documented full-scope Cycle; 22 primary attempts; route deviation retained |
 | 27 | 2026-12-20 | [Report](day27/README.md) · [Summary](day27/summary.json) | Independent 22-locator review; retrieval, links and execution kept separate |
 | 28 | 2026-12-21 | [Report](day28/README.md) · [Summary](day28/summary.json) | Independent 22-endpoint review; source executions and WorkflowHub evidence separated |
+| 29 | 2026-12-22 | [Report](day29/README.md) · [Summary](day29/summary.json) | Independent 22-endpoint Cycle; 32 canonical cycles cumulatively |
 
 The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
 
