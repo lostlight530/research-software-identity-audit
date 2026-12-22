@@ -216,3 +216,9 @@ Replayed all 29 prior canonical indexes from the pinned base plus the 22 new row
 ### Pacific Day 28 retained-index replay
 
 [Day 28](cycle-2026-12-21-pst-01/README.md). 22/22 attempts: 10 complete, 8 partial, 4 endpoint errors. 6 verified direct endpoint links. The two source repositories each showed a fresh successful scheduled run; the two Zenodo searches rendered “Internal server error” and the two OpenAIRE locators rendered “No static resource search/software.” Cumulative ledger: 31 Cycles and 682 known primary rows.
+
+### Pacific Day 29 retained-index replay
+
+[Day 29 canonical cycle](cycle-2026-12-22-pst-01/README.md) · [Daily report](../day29/README.md). 22/22 exact manifest endpoint attempts: ENDPOINT_ERROR=6, RESPONSE_COMPLETE=14, RESPONSE_PARTIAL=2. Relationships: RECORD_FOUND_LINK_UNVERIFIED=6, UNRESOLVED=6, VERIFIED_DIRECT_LINK=10. Both source workflow lists retained actual scheduled run metadata; no WorkflowHub v9 execution link established. Full replay: 32 canonical cycles / 704 known primary rows.
+
+Cumulative retrieval: {"ENDPOINT_ERROR": 182, "RESPONSE_COMPLETE": 73, "RESPONSE_PARTIAL": 449}. Cumulative relationships: {"NOT_ASSESSED": 13, "RECORD_FOUND_LINK_UNVERIFIED": 141, "UNRESOLVED": 428, "VERIFIED_DIRECT_LINK": 122}. Full replay of all 32 canonical indexes; unknown historical attempts remain excluded, not zero.

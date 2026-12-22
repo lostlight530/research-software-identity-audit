@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0",
+  "record_class": "daily_research_package",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "diagnostic_observation",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  },
+  "reporting_timezone": "America/Los_Angeles",
+  "task_day": "DAY_29",
+  "reporting_day": "2026-12-22",
+  "compiled_at_utc": "2026-12-22T08:40:46.821081+00:00",
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "BOUNDED_RELEASE_DIAGNOSTIC_PLUS_INDEPENDENT_INFRASTRUCTURE_PATROL",
+    "work_scope": "Independent fixed-ten Release diagnostic and separate administrative 45-locator representative patrol; CONTROL is never RS11.",
+    "results": "10/10 requests, 100 distinct visible Release IDs, 10/10 ordered ID/tag/published_at projections identical to corrected Day 28; 0 added and 0 missing IDs; D20 visible in 10/10. First eligible post-registration event remains unadjudicated from these fields alone; schedule directory contains only the existing README, no applicable predeclared timepoint verified. Zero prospective cells admitted; this independent diagnostic was executed, not a prospective acquisition.\n\n45 scoped primary rows (7 representative core, 34 supplementary, 4 institutional; 42 distinct exact URLs); ACCESS_BLOCKED=9, ENDPOINT_ERROR=5, NOT_FOUND_AT_QUERIED_ENDPOINT=2, RESPONSE_PARTIAL=29. All four primary institutional reads returned HTTP 403; separately declared connector readback verified 4/4 state + updated_at unchanged. Source maintenance preflight: 11 repos (CONTROL distinct), 11/11 Git main readbacks, 8/11 exact API/Git head agreements, all 11 visible open PR lists empty, 121 selected root template blobs independently matched. No object-platform census or prospective admission.\n\nPatrol UTC: 2026-12-22T08:37:06.769675+00:00 — 2026-12-22T08:38:51.424938+00:00.\n\nRepresentative identity/usage findings (not scientific inclusion): Zenodo records 24683532 and 24112453 expose the same concept DOI 10.5281/zenodo.22790907 and family views/downloads 709/18 (unique 596/17), not two independent family totals; per-version views/downloads 23/1 and 23/1, unique views 19 and 23 respectively. DataCite exact 10.5281/zenodo.24683532 resolves to the Zenodo DOI URL; OpenAlex query for that version returned concept DOI 10.5281/zenodo.22790907 (software type), not exact version discovery. OpenAlex A5151904252 returned works_count=38 and cited_by_count=3, not adoption. Repeated same Software Heritage locator had 503 primary core response and later supplementary 200 with visit 5, full status and snapshot c39fd67022b9c856bff295ac334446f84100afe4; retain both separately, do not backfill the first failure. SciCrunch/RRID Portal/NIF expose SCR_029105 (same identifier, not three independent software objects); bio.tools returns version 0.4.0, Emerging. ORCID selected works include CONTROL version DOI 10.5281/zenodo.25446011; no full release/DOI/usage census or institution acceptance claim.",
+    "comparison": {
+      "interpretation": "Day 28 corrected historical Release field overlay used only for comparison. Day 22 patrol is the last same-panel retained canonical package. Different source transports are not provider transitions.",
+      "source_records": [
+        {
+          "path": "studies/osf-wa5v8/day28/evidence/2026-12-21/01-bounded-eligibility-review/batch-01.jsonl",
+          "git_blob_sha": "cd7eb3c3dda88b67a76503f11ba52af61f1433be",
+          "commit": "1c305a02d11855fc62b892caf6c05ea727ebabcd"
+        },
+        {
+          "path": "studies/osf-wa5v8/day28/evidence/2026-12-21/01-bounded-eligibility-review/batch-02.jsonl",
+          "git_blob_sha": "81ac12f7391fe35ad9b0ebf75db4147b13f3744e",
+          "commit": "1c305a02d11855fc62b892caf6c05ea727ebabcd"
+        },
+        {
+          "path": "studies/osf-wa5v8/day28/monitoring/2026-12-21/01-bounded-eligibility-review/record.json",
+          "git_blob_sha": "cbd1cac6cd247a6aa2bc8323f53e081cce970830",
+          "commit": "1c305a02d11855fc62b892caf6c05ea727ebabcd"
+        },
+        {
+          "path": "studies/osf-wa5v8/day22/monitoring/2026-12-15/02-bounded-infrastructure-review/record.json",
+          "git_blob_sha": "65679697bb562eef4675c4cc8c70a34addac0584",
+          "commit": "1c305a02d11855fc62b892caf6c05ea727ebabcd"
+        }
+      ]
+    },
+    "limitations": "Bounded first-page exact historic Release identities; draft and prerelease fields were additionally retained today. Do not infer intervening states, eligibility or catch-up observations. HTTP status and selected public source fields retained; raw body bytes not retained. CONTROL excluded. Representative scopes, no universal identity/adoption or usage conclusion. Direct HTTP selected metadata vs prior indirect projections; observed response class changes are not provider changes. No full object-platform census. Record conditions and execution linkage remain scope-specific. Standard documents and alternate mirrors are not software instances or independent records. Primary and secondary institutional attempts are counted separately.",
+    "acquisition": {
+      "actual_acquisition_window_utc": [
+        "2026-12-22T08:35:50.110765+00:00",
+        "2026-12-22T08:36:18.473856+00:00"
+      ],
+      "actual_acquisition_window_shanghai": [
+        "2026-12-22T16:35:50.110765+08:00",
+        "2026-12-22T16:36:18.473856+08:00"
+      ],
+      "new_acquisition_by_alignment": false,
+      "original_review_count": 2,
+      "window_note": "Actual acquisition requests, excludes authority preflight and Git custody checks; the separate patrol window is retained in its own record."
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/01-bounded-eligibility-review/record.json",
+        "git_blob_sha": "77d5ba2495f4a1c153c6e8301aae609c16472573",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/02-bounded-infrastructure-review/record.json",
+        "git_blob_sha": "109ee77c06bb47aaa413f5e20549eefe37d644e0",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/01-bounded-eligibility-review/README.md",
+        "git_blob_sha": "01725f952e6c95f328ad64a6bf89943d39523cd0",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/01-bounded-eligibility-review/batch-01.jsonl",
+        "git_blob_sha": "1fe7badb011c7c0294713dac2a38234ae7abd8d2",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/01-bounded-eligibility-review/batch-02.jsonl",
+        "git_blob_sha": "6daaae595c05ba998b43081a066214ba96da40df",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/02-bounded-infrastructure-review/README.md",
+        "git_blob_sha": "655598387ab093c4bc7258b2ff83381b8787afff",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/02-bounded-infrastructure-review/batch-01.jsonl",
+        "git_blob_sha": "c200a089b85a64b33bae3ef6e26de16f2c6517a8",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/02-bounded-infrastructure-review/batch-02.jsonl",
+        "git_blob_sha": "74cab1d12cec718ce27b401a97389e80c3cd3835",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/02-bounded-infrastructure-review/batch-03.jsonl",
+        "git_blob_sha": "4014c82335358c0c5c67c50bb18bf0189b9c13a9",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/02-bounded-infrastructure-review/batch-04.jsonl",
+        "git_blob_sha": "7e2fc308b214bd7856c997c32af2cfb99ea44d7e",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/02-bounded-infrastructure-review/batch-05.jsonl",
+        "git_blob_sha": "f4b9ce8fc74139890ab5c24d20060f4263bcdf5f",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/02-bounded-infrastructure-review/batch-06.jsonl",
+        "git_blob_sha": "cb921a5516b21f45d06d91097b0c82084cc83202",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/02-bounded-infrastructure-review/supplementary-institutional-readback.jsonl",
+        "git_blob_sha": "4d694236923a6536ef395f7b37fcab0d5d1957cd",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/01-bounded-eligibility-review/README.md",
+        "git_blob_sha": "c4acc4c3c21d21ac05dcfee66dc95fde2a6c653c",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/01-bounded-eligibility-review/precollection-declaration.json",
+        "git_blob_sha": "dc61131328f974847f3e3dde0ab97806a1ac2552",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/01-bounded-eligibility-review/record.json",
+        "git_blob_sha": "77d5ba2495f4a1c153c6e8301aae609c16472573",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/02-bounded-infrastructure-review/README.md",
+        "git_blob_sha": "fcebf59777e804d2238794faf9fc0c731a7e8002",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/02-bounded-infrastructure-review/precollection-declaration.json",
+        "git_blob_sha": "7b1337b4cfb83e5a045c6e0fa684f323e60c1589",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/02-bounded-infrastructure-review/record.json",
+        "git_blob_sha": "109ee77c06bb47aaa413f5e20549eefe37d644e0",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/02-bounded-infrastructure-review/supplementary-institutional-intent.json",
+        "git_blob_sha": "09dcd181ba361eb9d09fdc8084b0984387ba76d8",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      },
+      {
+        "path": "studies/osf-wa5v8/day29/monitoring/README.md",
+        "git_blob_sha": "bf9d43b1ce97926e48369b114a0d300e4f9f5513",
+        "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+      }
+    ],
+    "original_presentation": [],
+    "aligned_at_utc": null,
+    "source_commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+  },
+  "prospective_cells_added": 0,
+  "administrative_patrol": {
+    "record": {
+      "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/02-bounded-infrastructure-review/record.json",
+      "git_blob_sha": "109ee77c06bb47aaa413f5e20549eefe37d644e0",
+      "commit": "0bd4692e7b8d9977ba92ae523974887ffae71a1e"
+    },
+    "actual_acquisition_window_utc": [
+      "2026-12-22T08:37:06.769675+00:00",
+      "2026-12-22T08:38:51.424938+00:00"
+    ]
+  }
+}
