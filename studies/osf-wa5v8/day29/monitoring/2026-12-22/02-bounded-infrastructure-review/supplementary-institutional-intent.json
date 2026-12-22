@@ -1,0 +1,33 @@
+{
+  "record_class": "SUPPLEMENTARY_ADMINISTRATIVE_READBACK",
+  "declared_at_utc": "2026-12-22T08:39:37.583Z",
+  "base_checkpoint": "855584f4f91bd84c2425416043ebdeb3f11c3d2a",
+  "reporting_day": "2026-12-22",
+  "scope": "Separate owner-authorized institutional state read via connected GitHub after four public HTTP 403 primary receipts. Do not replace the primary attempt or count as a study endpoint, scientific unit or full census. Four exact GitHub issues/PRs only; selected fields, opaque connector response, one attempt each.",
+  "locators": [
+    {
+      "id": 42,
+      "repo": "research-software-directory/RSD-as-a-service",
+      "kind": "issue",
+      "number": 1870
+    },
+    {
+      "id": 43,
+      "repo": "research-software-directory/RSD-as-a-service",
+      "kind": "issue",
+      "number": 1871
+    },
+    {
+      "id": 44,
+      "repo": "rseng/software",
+      "kind": "pr",
+      "number": 498
+    },
+    {
+      "id": 45,
+      "repo": "lostlight530/epistemic-pipeline",
+      "kind": "pr",
+      "number": 261
+    }
+  ]
+}
