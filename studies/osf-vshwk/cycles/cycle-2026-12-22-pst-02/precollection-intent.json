@@ -1,0 +1,542 @@
+{
+  "schema_version": "1.0",
+  "record_class": "INDEPENDENT_FULL_SCOPE_REVIEW",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "project_id": "490",
+  "task_day": "DAY_29",
+  "reporting_day": {
+    "date": "2026-12-22",
+    "timezone": "America/Los_Angeles"
+  },
+  "reporting_timezone": "America/Los_Angeles",
+  "cycle_id": "cycle-2026-12-22-pst-02",
+  "declared_at_utc": "2026-12-23T07:24:28.750760+00:00",
+  "declared_at_shanghai": "2026-12-23T15:24:28.750760+08:00",
+  "declared_at_pacific": "2026-12-22T23:24:28.750760-08:00",
+  "initiation_reason": "Owner-directed documented full-scope review after the previous Day 29 cycle and intervening maintenance of the upstream repositories, specifically reassess source head, execution and unresolved relationship evidence; not a date trigger.",
+  "latest_approved_schema_response": "6afdcc7108de91a0f0cefd6c",
+  "manifest": {
+    "path": "studies/osf-vshwk/contract/endpoints-v1.json",
+    "version": 1,
+    "git_blob_sha": "d34e53993100b54da870c4808e4cd441bd90c10f",
+    "expected_endpoints": 22,
+    "endpoint_manifest": [
+      {
+        "endpoint_id": "L1-A-head",
+        "layer": "L1_source_repository",
+        "platform": "GitHub",
+        "method": "GET",
+        "url": "https://api.github.com/repos/lostlight530/welcome-to-github/commits/main",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "repository main commit",
+        "identity_verification_rule": "exact owner/repo and returned SHA; registered commit preserved as different historical anchor",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L1-A-workflow",
+        "layer": "L1_source_repository",
+        "platform": "GitHub",
+        "method": "GET",
+        "url": "https://api.github.com/repos/lostlight530/welcome-to-github/contents/.github/workflows/nexus-life-cycle.yml?ref=main",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "workflow definition content/blob",
+        "identity_verification_rule": "exact path and exact source SHA; presence does not prove execution",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L1-B-head",
+        "layer": "L1_source_repository",
+        "platform": "GitHub",
+        "method": "GET",
+        "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/commits/main",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "repository main commit",
+        "identity_verification_rule": "exact owner/repo and returned SHA; registered commit preserved as different historical anchor",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L1-B-workflow",
+        "layer": "L1_source_repository",
+        "platform": "GitHub",
+        "method": "GET",
+        "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/contents/.github/workflows/nexus-life-cycle.yml?ref=main",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "workflow definition content/blob",
+        "identity_verification_rule": "exact path and exact source SHA; presence does not prove execution",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L2-A-version9",
+        "layer": "L2_workflow_registry",
+        "platform": "WorkflowHub",
+        "method": "GET",
+        "url": "https://workflowhub.org/workflows/2332?version=9",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "workflow 2332/2334 at v9",
+        "identity_verification_rule": "exact record and requested version, DOI and documented commit link",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L2-B-version9",
+        "layer": "L2_workflow_registry",
+        "platform": "WorkflowHub",
+        "method": "GET",
+        "url": "https://workflowhub.org/workflows/2334?version=9",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "workflow 2332/2334 at v9",
+        "identity_verification_rule": "exact record and requested version, DOI and documented commit link",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L2-shared-project490",
+        "layer": "L2_workflow_registry",
+        "platform": "WorkflowHub",
+        "method": "GET",
+        "url": "https://workflowhub.org/projects/490",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "shared",
+        "expected_record_type": "project page and membership",
+        "identity_verification_rule": "project identity 490, both focal workflow IDs; share source ONCE, reference in both nested analyses",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L3-A-zenodo-search",
+        "layer": "L3_archival_repository",
+        "platform": "Zenodo",
+        "method": "GET",
+        "url": "https://zenodo.org/api/records?q=10.48546%2Fworkflowhub.workflow.2332.9&size=25",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "candidate archival search results",
+        "identity_verification_rule": "strict direct DOI/source/provenance check; empty result does not establish global absence",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": "candidate-only query not proof of an archive of the workflow; no inferred concept DOI"
+      },
+      {
+        "endpoint_id": "L3-B-zenodo-search",
+        "layer": "L3_archival_repository",
+        "platform": "Zenodo",
+        "method": "GET",
+        "url": "https://zenodo.org/api/records?q=10.48546%2Fworkflowhub.workflow.2334.9&size=25",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "candidate archival search results",
+        "identity_verification_rule": "strict direct DOI/source/provenance check; empty result does not establish global absence",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": "candidate-only query not proof of an archive of the workflow; no inferred concept DOI"
+      },
+      {
+        "endpoint_id": "L4-A-datacite",
+        "layer": "L4_identifier_registration_resolution",
+        "platform": "DataCite",
+        "method": "GET",
+        "url": "https://api.datacite.org/dois/10.48546%2Fworkflowhub.workflow.2332.9",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "DataCite DOI metadata",
+        "identity_verification_rule": "exact DOI metadata, registration agency/type and related identifiers, not adoption",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L4-A-doi-resolve",
+        "layer": "L4_identifier_registration_resolution",
+        "platform": "DOI resolver",
+        "method": "GET",
+        "url": "https://doi.org/10.48546/workflowhub.workflow.2332.9",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "redirect or landing page",
+        "identity_verification_rule": "exact DOI request; preserve resolver target only if observed",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L4-B-datacite",
+        "layer": "L4_identifier_registration_resolution",
+        "platform": "DataCite",
+        "method": "GET",
+        "url": "https://api.datacite.org/dois/10.48546%2Fworkflowhub.workflow.2334.9",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "DataCite DOI metadata",
+        "identity_verification_rule": "exact DOI metadata, registration agency/type and related identifiers, not adoption",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L4-B-doi-resolve",
+        "layer": "L4_identifier_registration_resolution",
+        "platform": "DOI resolver",
+        "method": "GET",
+        "url": "https://doi.org/10.48546/workflowhub.workflow.2334.9",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "redirect or landing page",
+        "identity_verification_rule": "exact DOI request; preserve resolver target only if observed",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L5-A-swh-visit",
+        "layer": "L5_source_preservation",
+        "platform": "Software Heritage",
+        "method": "GET",
+        "url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/lostlight530/welcome-to-github/visit/latest/",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "origin latest visit structured record",
+        "identity_verification_rule": "must be actual structured visit response, NOT example/documentation",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": "failed origin lookup does not establish no archived origin"
+      },
+      {
+        "endpoint_id": "L5-B-swh-visit",
+        "layer": "L5_source_preservation",
+        "platform": "Software Heritage",
+        "method": "GET",
+        "url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/lostlight530/zero-entropy-lab/visit/latest/",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "origin latest visit structured record",
+        "identity_verification_rule": "must be actual structured visit response, NOT example/documentation",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": "failed origin lookup does not establish no archived origin"
+      },
+      {
+        "endpoint_id": "L6-A-actions",
+        "layer": "L6_testing_monitoring_execution",
+        "platform": "GitHub Actions",
+        "method": "GET",
+        "url": "https://api.github.com/repos/lostlight530/welcome-to-github/actions/workflows/nexus-life-cycle.yml/runs?per_page=20",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "workflow-run list",
+        "identity_verification_rule": "workflow name/path, run id/attempt, event, SHA, status/conclusion; CodeQL/unrelated runs excluded",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": "must not infer success from workflow definition; no authorizing workflow dispatch"
+      },
+      {
+        "endpoint_id": "L6-B-actions",
+        "layer": "L6_testing_monitoring_execution",
+        "platform": "GitHub Actions",
+        "method": "GET",
+        "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/actions/workflows/nexus-life-cycle.yml/runs?per_page=20",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "workflow-run list",
+        "identity_verification_rule": "workflow name/path, run id/attempt, event, SHA, status/conclusion; CodeQL/unrelated runs excluded",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": "must not infer success from workflow definition; no authorizing workflow dispatch"
+      },
+      {
+        "endpoint_id": "L7-shared-orcid-works",
+        "layer": "L7_researcher_attribution",
+        "platform": "ORCID",
+        "method": "GET",
+        "url": "https://pub.orcid.org/v3.0/0009-0001-3617-0832/works",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "shared_candidate",
+        "expected_record_type": "public researcher works",
+        "identity_verification_rule": "only direct DOI/source assertion linking author to specific lineage; ORCID profile alone does not establish a work relation",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": "public candidate; do not infer ORCID match from same display name"
+      },
+      {
+        "endpoint_id": "L8-A-openaire",
+        "layer": "L8_discovery_aggregation",
+        "platform": "OpenAIRE",
+        "method": "GET",
+        "url": "https://api.openaire.eu/search/software?doi=10.48546%2Fworkflowhub.workflow.2332.9&format=json",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "DOI-keyed discovery results",
+        "identity_verification_rule": "exact DOI in actual result and record type; connector failure is UNKNOWN",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L8-A-openalex",
+        "layer": "L8_discovery_aggregation",
+        "platform": "OpenAlex",
+        "method": "GET",
+        "url": "https://api.openalex.org/works/https://doi.org/10.48546/workflowhub.workflow.2332.9",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "A",
+        "expected_record_type": "DOI-keyed Work lookup",
+        "identity_verification_rule": "exact DOI and type, no assumption that Work equals source software",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L8-B-openaire",
+        "layer": "L8_discovery_aggregation",
+        "platform": "OpenAIRE",
+        "method": "GET",
+        "url": "https://api.openaire.eu/search/software?doi=10.48546%2Fworkflowhub.workflow.2334.9&format=json",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "DOI-keyed discovery results",
+        "identity_verification_rule": "exact DOI in actual result and record type; connector failure is UNKNOWN",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      },
+      {
+        "endpoint_id": "L8-B-openalex",
+        "layer": "L8_discovery_aggregation",
+        "platform": "OpenAlex",
+        "method": "GET",
+        "url": "https://api.openalex.org/works/https://doi.org/10.48546/workflowhub.workflow.2334.9",
+        "query_parameters": "fixed as encoded in url; no unrecorded query expansion",
+        "scope": "B",
+        "expected_record_type": "DOI-keyed Work lookup",
+        "identity_verification_rule": "exact DOI and type, no assumption that Work equals source software",
+        "access": "public read only",
+        "pagination": {
+          "policy": "single page bounded; mark incomplete if response advertises additional pages",
+          "page_limit": 1
+        },
+        "retention": "actual connector result or documented error, returned source fields, UTC retrieval window, source locator, body hash only where actual bytes available",
+        "notes": ""
+      }
+    ]
+  },
+  "study_units": {
+    "project_case_count": 1,
+    "project_layer_bundles": 8,
+    "nested_lineage_layer_bundles": 16,
+    "independent_statistical_samples_not_16": true
+  },
+  "lineages": [
+    2332,
+    2334
+  ],
+  "acquisition_rule": "Same locators and transport as preceding Day 29 cycle: direct public HTTPS GET with urllib, bounded response up to 2 MiB, selected exact public fields and status/final URL, no raw body custody claim, no retries or fallback. Only literal retained evidence supports verified linkage.",
+  "checkpoint_plan": "Three serial bounded batches (8/8/6), each persisted in GitHub and verified before next. Remote branch commit/blob readback is required before each next batch.",
+  "prior_preflight": {
+    "authority_status": "HTTP 200 list and detail, next null, latest approved response unchanged",
+    "authority": {
+      "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+      "start": "2026-12-23T07:23:46.487708+00:00",
+      "status": 200,
+      "next": null,
+      "records": [
+        {
+          "id": "6afdcc7108de91a0f0cefd6c",
+          "attrs": {
+            "date_created": "2026-11-18T16:04:01.534701",
+            "date_submitted": "2026-11-18T18:58:20.050020",
+            "date_modified": "2026-11-18T18:58:27.281343",
+            "reviews_state": "approved",
+            "revision_justification": "This amendment updates the focal research case, sampling frame, data collection procedures, observation units, and longitudinal observation protocol.\n\nThe original registration specified the Life Science Knowledge Workflow represented by WorkflowHub record 2347, version 2, as its focal case. Following further examination of the relevant public scholarly infrastructure records, the amended study focuses on the NEXUS CORTEX Research Workflows project (WorkflowHub Project 490), which contains two repository-specific workflow lineages associated with welcome-to-github and zero-entropy-lab.\n\nThe two focal workflow records are:\n\n- WorkflowHub record 2332, version 9, associated with welcome-to-github.\n- WorkflowHub record 2334, version 9, associated with zero-entropy-lab.\n\nThese records belong to the same WorkflowHub project while preserving distinct source repositories, workflow identities, version histories, source revisions, and provenance relationships.\n\nThe revised research design treats the two workflow lineages as a predefined paired set of embedded components within one bounded project-level case. They are not treated as two independent research studies, independent project-level cases, or independent statistical populations.\n\nThe eight predefined scholarly-infrastructure layers remain unchanged. The amendment clarifies the project-level sampling frame, the two lineage-specific identity anchors, source-version reconciliation, endpoint selection, evidence-retention procedures, observation units, and repeated observation-cycle protocol.\n\nThe observation protocol does not impose fixed calendar dates, predetermined intervals, or a predetermined number of observation waves. Each complete observation cycle applies the same predefined collection and verification procedures to both workflow lineages across all eight infrastructure layers. Actual retrieval timestamps, observation-cycle boundaries, and reasons for initiating each cycle will be retained.\n\nThe original WorkflowHub record 2347 and its historical observations remain identifiable as part of the original registration history. They will not be retrospectively rewritten, reclassified, or included as primary observations of the amended focal case.\n\nHistorical evidence associated with the two NEXUS CORTEX workflow lineages will also remain distinguishable from the prospective observations collected under the amended protocol.\n\nThe amendment introduces no experimental intervention, causal interpretation, population-level generalization, or inferential statistical model. Its purpose is to establish a consistent, reproducible, and auditable research contract for observing the two predefined workflow lineages within their shared scholarly-infrastructure project.1. Overview — Research questions or hypotheses\n\n2. Overview — Explanation of foreknowledge and managing unintended influences\n\n3. Research Design — Additional blinding during research or analysis\n\n4. Research Design — Study design\n\n5. Sampling — Data collection procedures\n\n6. Sampling — Sample size\n\n7. Sampling — Sample size rationale\n\n8. Sampling — Starting and stopping rules\n\n9. Variables — Manipulated variables\n\n10. Variables — Measured variables\n\n11. Variables — Indices\n\n12. Analysis Plan — Statistical models\n\n13. Analysis Plan — Data inclusion and exclusion\n\n14. Analysis Plan — Missing data\n\n15. Analysis Plan — Other planned analysis\n\n16. Other — Context and additional information"
+          }
+        },
+        {
+          "id": "6af56f49221ba1b47e9f7490",
+          "attrs": {
+            "date_created": "2026-11-12T07:48:25.060708",
+            "date_submitted": null,
+            "date_modified": "2026-11-12T07:50:13.564685",
+            "reviews_state": "approved",
+            "revision_justification": ""
+          }
+        }
+      ],
+      "end": "2026-12-23T07:23:50.140338+00:00"
+    },
+    "prior_cycle": "cycle-2026-12-22-pst-01"
+  },
+  "status": "INITIATED_PENDING_COLLECTION",
+  "collection_started": false,
+  "observation_records_at_intent_time": 0,
+  "protocol_clock_zones": [
+    "UTC",
+    "Asia/Shanghai"
+  ],
+  "manifest_ref": "studies/osf-vshwk/contract/endpoints-v1.json",
+  "manifest_version": 1,
+  "manifest_git_blob_sha": "d34e53993100b54da870c4808e4cd441bd90c10f",
+  "case_project_id": 490,
+  "lineage_details": [
+    {
+      "id": "A",
+      "workflowhub_record": "2332",
+      "version": 9,
+      "doi": "10.48546/workflowhub.workflow.2332.9"
+    },
+    {
+      "id": "B",
+      "workflowhub_record": "2334",
+      "version": 9,
+      "doi": "10.48546/workflowhub.workflow.2334.9"
+    }
+  ],
+  "base_main": "50f06a7a4a30ebadb68c949a18d531a06b0e122d",
+  "authority_source_list": {
+    "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+    "start": "2026-12-23T07:23:46.487708+00:00",
+    "status": 200,
+    "next": null,
+    "records": [
+      {
+        "id": "6afdcc7108de91a0f0cefd6c",
+        "attrs": {
+          "date_created": "2026-11-18T16:04:01.534701",
+          "date_submitted": "2026-11-18T18:58:20.050020",
+          "date_modified": "2026-11-18T18:58:27.281343",
+          "reviews_state": "approved",
+          "revision_justification": "This amendment updates the focal research case, sampling frame, data collection procedures, observation units, and longitudinal observation protocol.\n\nThe original registration specified the Life Science Knowledge Workflow represented by WorkflowHub record 2347, version 2, as its focal case. Following further examination of the relevant public scholarly infrastructure records, the amended study focuses on the NEXUS CORTEX Research Workflows project (WorkflowHub Project 490), which contains two repository-specific workflow lineages associated with welcome-to-github and zero-entropy-lab.\n\nThe two focal workflow records are:\n\n- WorkflowHub record 2332, version 9, associated with welcome-to-github.\n- WorkflowHub record 2334, version 9, associated with zero-entropy-lab.\n\nThese records belong to the same WorkflowHub project while preserving distinct source repositories, workflow identities, version histories, source revisions, and provenance relationships.\n\nThe revised research design treats the two workflow lineages as a predefined paired set of embedded components within one bounded project-level case. They are not treated as two independent research studies, independent project-level cases, or independent statistical populations.\n\nThe eight predefined scholarly-infrastructure layers remain unchanged. The amendment clarifies the project-level sampling frame, the two lineage-specific identity anchors, source-version reconciliation, endpoint selection, evidence-retention procedures, observation units, and repeated observation-cycle protocol.\n\nThe observation protocol does not impose fixed calendar dates, predetermined intervals, or a predetermined number of observation waves. Each complete observation cycle applies the same predefined collection and verification procedures to both workflow lineages across all eight infrastructure layers. Actual retrieval timestamps, observation-cycle boundaries, and reasons for initiating each cycle will be retained.\n\nThe original WorkflowHub record 2347 and its historical observations remain identifiable as part of the original registration history. They will not be retrospectively rewritten, reclassified, or included as primary observations of the amended focal case.\n\nHistorical evidence associated with the two NEXUS CORTEX workflow lineages will also remain distinguishable from the prospective observations collected under the amended protocol.\n\nThe amendment introduces no experimental intervention, causal interpretation, population-level generalization, or inferential statistical model. Its purpose is to establish a consistent, reproducible, and auditable research contract for observing the two predefined workflow lineages within their shared scholarly-infrastructure project.1. Overview — Research questions or hypotheses\n\n2. Overview — Explanation of foreknowledge and managing unintended influences\n\n3. Research Design — Additional blinding during research or analysis\n\n4. Research Design — Study design\n\n5. Sampling — Data collection procedures\n\n6. Sampling — Sample size\n\n7. Sampling — Sample size rationale\n\n8. Sampling — Starting and stopping rules\n\n9. Variables — Manipulated variables\n\n10. Variables — Measured variables\n\n11. Variables — Indices\n\n12. Analysis Plan — Statistical models\n\n13. Analysis Plan — Data inclusion and exclusion\n\n14. Analysis Plan — Missing data\n\n15. Analysis Plan — Other planned analysis\n\n16. Other — Context and additional information"
+        }
+      },
+      {
+        "id": "6af56f49221ba1b47e9f7490",
+        "attrs": {
+          "date_created": "2026-11-12T07:48:25.060708",
+          "date_submitted": null,
+          "date_modified": "2026-11-12T07:50:13.564685",
+          "reviews_state": "approved",
+          "revision_justification": ""
+        }
+      }
+    ],
+    "end": "2026-12-23T07:23:50.140338+00:00"
+  },
+  "authority_source_detail": {
+    "url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+    "start": "2026-12-23T07:23:46.488393+00:00",
+    "status": 200,
+    "next": null,
+    "records": [
+      {
+        "id": "6afdcc7108de91a0f0cefd6c",
+        "attrs": {
+          "date_created": "2026-11-18T16:04:01.534701",
+          "date_submitted": "2026-11-18T18:58:20.050020",
+          "date_modified": "2026-11-18T18:58:27.281343",
+          "reviews_state": "approved",
+          "revision_justification": "This amendment updates the focal research case, sampling frame, data collection procedures, observation units, and longitudinal observation protocol.\n\nThe original registration specified the Life Science Knowledge Workflow represented by WorkflowHub record 2347, version 2, as its focal case. Following further examination of the relevant public scholarly infrastructure records, the amended study focuses on the NEXUS CORTEX Research Workflows project (WorkflowHub Project 490), which contains two repository-specific workflow lineages associated with welcome-to-github and zero-entropy-lab.\n\nThe two focal workflow records are:\n\n- WorkflowHub record 2332, version 9, associated with welcome-to-github.\n- WorkflowHub record 2334, version 9, associated with zero-entropy-lab.\n\nThese records belong to the same WorkflowHub project while preserving distinct source repositories, workflow identities, version histories, source revisions, and provenance relationships.\n\nThe revised research design treats the two workflow lineages as a predefined paired set of embedded components within one bounded project-level case. They are not treated as two independent research studies, independent project-level cases, or independent statistical populations.\n\nThe eight predefined scholarly-infrastructure layers remain unchanged. The amendment clarifies the project-level sampling frame, the two lineage-specific identity anchors, source-version reconciliation, endpoint selection, evidence-retention procedures, observation units, and repeated observation-cycle protocol.\n\nThe observation protocol does not impose fixed calendar dates, predetermined intervals, or a predetermined number of observation waves. Each complete observation cycle applies the same predefined collection and verification procedures to both workflow lineages across all eight infrastructure layers. Actual retrieval timestamps, observation-cycle boundaries, and reasons for initiating each cycle will be retained.\n\nThe original WorkflowHub record 2347 and its historical observations remain identifiable as part of the original registration history. They will not be retrospectively rewritten, reclassified, or included as primary observations of the amended focal case.\n\nHistorical evidence associated with the two NEXUS CORTEX workflow lineages will also remain distinguishable from the prospective observations collected under the amended protocol.\n\nThe amendment introduces no experimental intervention, causal interpretation, population-level generalization, or inferential statistical model. Its purpose is to establish a consistent, reproducible, and auditable research contract for observing the two predefined workflow lineages within their shared scholarly-infrastructure project.1. Overview — Research questions or hypotheses\n\n2. Overview — Explanation of foreknowledge and managing unintended influences\n\n3. Research Design — Additional blinding during research or analysis\n\n4. Research Design — Study design\n\n5. Sampling — Data collection procedures\n\n6. Sampling — Sample size\n\n7. Sampling — Sample size rationale\n\n8. Sampling — Starting and stopping rules\n\n9. Variables — Manipulated variables\n\n10. Variables — Measured variables\n\n11. Variables — Indices\n\n12. Analysis Plan — Statistical models\n\n13. Analysis Plan — Data inclusion and exclusion\n\n14. Analysis Plan — Missing data\n\n15. Analysis Plan — Other planned analysis\n\n16. Other — Context and additional information"
+        }
+      }
+    ],
+    "end": "2026-12-23T07:23:49.804248+00:00"
+  }
+}
