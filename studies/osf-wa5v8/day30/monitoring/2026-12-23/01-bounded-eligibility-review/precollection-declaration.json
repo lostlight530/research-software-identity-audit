@@ -1,0 +1,196 @@
+{
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_30",
+  "reporting_day": "2026-12-23",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-12-23T08:16:54.029181+00:00",
+  "base_main": "a83d1de64048aa6c44569d048c6b899a6331c17a",
+  "scope": "Owner-directed new independent Day 30 bounded diagnostic review: compare fixed ten Release identity fields with immediate Day 29 recheck, test first eligible trigger and applicable predeclared Schedule. Reporting date is attribution only; no schedule backfill.",
+  "authority": {
+    "retained_approved_schema_response": "6afdcc3a7fb0a89b0e3dd7e4",
+    "live_revision_history_status": "Live revision census PARTIAL/UNKNOWN; latest prior approved authority retained from Day29; failed requests do not establish absence of later amendments",
+    "exact_locator_attempt": {
+      "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+      "start": "2026-12-23T08:16:20.214254+00:00",
+      "status": null,
+      "error": "The read operation timed out",
+      "end": "2026-12-23T08:16:54.013342+00:00"
+    },
+    "detail": {
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/",
+      "start": "2026-12-23T08:16:20.216889+00:00",
+      "status": null,
+      "error": "The read operation timed out",
+      "end": "2026-12-23T08:16:54.024334+00:00"
+    },
+    "first_authority_attempts": [
+      {
+        "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+        "start": "2026-12-23T08:15:47.957701+00:00",
+        "status": null,
+        "error": "The read operation timed out",
+        "end": "2026-12-23T08:16:06.614045+00:00"
+      },
+      {
+        "url": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/",
+        "start": "2026-12-23T08:15:47.964959+00:00",
+        "status": 200,
+        "next": null,
+        "records": [
+          {
+            "id": "6afdcc3a7fb0a89b0e3dd7e4",
+            "attrs": {
+              "date_created": "2026-11-18T16:03:06.533991",
+              "date_submitted": "2026-11-18T18:58:21.950303",
+              "date_modified": "2026-11-18T18:58:29.183773",
+              "revision_justification": "This update clarifies the methodological boundaries and operational definitions of the existing preregistered study.\n\nThe revision makes the relationship between the fixed ten-object research corpus, six predefined scholarly-infrastructure layers, and seven operational platforms explicit. It clarifies that OpenAIRE and OpenAlex are separate operational platforms within the same discovery-graph layer.\n\nIt also further specifies the role of Research Software Identity Audit (RSIA) as supporting research-control, evidence, provenance, and reproducibility infrastructure, rather than as an additional research object, operational platform, infrastructure layer, or prospective observation unit.\n\nThese clarifications improve the consistency between the Data collection procedures and Context and additional information sections and the original research contract.\n\nNo changes are made to the five research questions, fixed RS01–RS10 corpus, six infrastructure layers, seven operational platforms, 60 object-layer analytical units per observation point, sampling strategy, observation schedule, measured variables, derived-variable definitions, primary descriptive analyses, inference criteria, missing-data handling, or non-causal interpretation.\n\nNo additional research objects, analytical units, interventions, inferential models, or causal claims are introduced.",
+              "reviews_state": "approved"
+            }
+          }
+        ],
+        "end": "2026-12-23T08:16:00.324790+00:00"
+      }
+    ]
+  },
+  "corpus": {
+    "path": "corpus/object-manifest.csv",
+    "git_blob_sha": "e2460da8f01ae33b85856be614c30bbff4a6e215",
+    "objects": [
+      {
+        "object_id": "RS01",
+        "software_family": "welcome-to-github",
+        "source_repository": "https://github.com/lostlight530/welcome-to-github",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS02",
+        "software_family": "zero-entropy-lab",
+        "source_repository": "https://github.com/lostlight530/zero-entropy-lab",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS03",
+        "software_family": "Axiom-0",
+        "source_repository": "https://github.com/lostlight530/Axiom-0",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS04",
+        "software_family": "reflective-continuum",
+        "source_repository": "https://github.com/lostlight530/reflective-continuum",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS05",
+        "software_family": "agent-foundations",
+        "source_repository": "https://github.com/lostlight530/agent-foundations",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS06",
+        "software_family": "auto-doc-engine",
+        "source_repository": "https://github.com/lostlight530/auto-doc-engine",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS07",
+        "software_family": "epistemic-pipeline",
+        "source_repository": "https://github.com/lostlight530/epistemic-pipeline",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS08",
+        "software_family": "sci-render-kit",
+        "source_repository": "https://github.com/lostlight530/sci-render-kit",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS09",
+        "software_family": "china-agentic-observatory",
+        "source_repository": "https://github.com/lostlight530/china-agentic-observatory",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS10",
+        "software_family": "agentic-frontier-observatory",
+        "source_repository": "https://github.com/lostlight530/agentic-frontier-observatory",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      }
+    ]
+  },
+  "locators": [
+    {
+      "object_id": "RS01",
+      "repository": "welcome-to-github",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS02",
+      "repository": "zero-entropy-lab",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS03",
+      "repository": "Axiom-0",
+      "url": "https://api.github.com/repos/lostlight530/Axiom-0/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS04",
+      "repository": "reflective-continuum",
+      "url": "https://api.github.com/repos/lostlight530/reflective-continuum/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS05",
+      "repository": "agent-foundations",
+      "url": "https://api.github.com/repos/lostlight530/agent-foundations/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS06",
+      "repository": "auto-doc-engine",
+      "url": "https://api.github.com/repos/lostlight530/auto-doc-engine/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS07",
+      "repository": "epistemic-pipeline",
+      "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS08",
+      "repository": "sci-render-kit",
+      "url": "https://api.github.com/repos/lostlight530/sci-render-kit/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS09",
+      "repository": "china-agentic-observatory",
+      "url": "https://api.github.com/repos/lostlight530/china-agentic-observatory/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS10",
+      "repository": "agentic-frontier-observatory",
+      "url": "https://api.github.com/repos/lostlight530/agentic-frontier-observatory/releases?per_page=100&page=1"
+    }
+  ],
+  "transport": "Direct public HTTPS GET exact URLs with bounded urllib client; JSON selected fields retained; no raw provider byte custody claimed; HTTP status and final URL recorded when exposed; no fallback or retry; one request per locator; record pagination.",
+  "checkpoint_plan": "Two independent serial batches of five; commit/read-back SQLite-free exact JSONL projection each before next. Remote branch commit/blob readback is required before each next batch.",
+  "comparator": {
+    "commit": "a83d1de64048aa6c44569d048c6b899a6331c17a",
+    "paths": [
+      "studies/osf-wa5v8/day29/evidence/2026-12-22/03-bounded-eligibility-review/batch-01.jsonl",
+      "studies/osf-wa5v8/day29/evidence/2026-12-22/03-bounded-eligibility-review/batch-02.jsonl"
+    ]
+  },
+  "declared_at_shanghai": "2026-12-23T16:16:54.029181+08:00",
+  "declared_at_pacific": "2026-12-23T00:16:54.029181-08:00"
+}
