@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0",
+  "study": "OSF_5B329",
+  "record_class": "BOUNDED_INFRASTRUCTURE_MONITORING",
+  "task_day": "DAY_29",
+  "reporting_day": "2026-12-22",
+  "reporting_timezone": "America/Los_Angeles",
+  "scientific_disposition": "BOUNDED_REVIEW_EXECUTED_WITH_LIMITATIONS",
+  "counts_are_not_study_units": true,
+  "actual_acquisition_window_utc": [
+    "2026-12-23T07:26:09.586367+00:00",
+    "2026-12-23T07:27:41.605616+00:00"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-23T15:26:09.586367+08:00",
+    "2026-12-23T15:27:41.605616+08:00"
+  ],
+  "core_supplementary_interactions": {
+    "CORE_REPRESENTATIVE": 7,
+    "SUPPLEMENTARY_SURFACE": 34,
+    "INSTITUTIONAL_INTERACTION": 4
+  },
+  "distinct_primary_rows": 45,
+  "distinct_exact_urls": 42,
+  "transport_outcomes": {
+    "RESPONSE_COMPLETE": 1,
+    "RESPONSE_PARTIAL": 28,
+    "ENDPOINT_ERROR": 5,
+    "ACCESS_BLOCKED": 7,
+    "NOT_FOUND_AT_QUERIED_ENDPOINT": 3,
+    "RATE_LIMITED": 1
+  },
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/04-bounded-infrastructure-review/precollection-declaration.json",
+      "git_blob_sha": "ce0ae2ff8aef38a5c71c33d428232ef420a56786",
+      "commit": "3d91b42e735961a8eef5b4cd1dc15dcfa0dae750"
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/04-bounded-infrastructure-review/batch-01.jsonl",
+      "git_blob_sha": "51717f64406188c5af264e76e7798c0c4d64acd3",
+      "commit": "993b3cd997c9297700741c4e08b78793840da8a3",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/04-bounded-infrastructure-review/batch-02.jsonl",
+      "git_blob_sha": "c1997b741c3d31fa4566e6959da5935efc6f56e8",
+      "commit": "178cbcfa2974ecb527284044d0b9c0a3acedd80a",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/04-bounded-infrastructure-review/batch-03.jsonl",
+      "git_blob_sha": "b6282e55d9ba64ff27d9724ab299b5829eabf1da",
+      "commit": "a2eebdadd4fe946ba3593b636c601f1763a2f1f4",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/04-bounded-infrastructure-review/batch-04.jsonl",
+      "git_blob_sha": "ef213b69f9992754d6ca78bf247d61d7256fb11e",
+      "commit": "8aaa320892fccffc431eb2096466d7fa27b41aab",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/04-bounded-infrastructure-review/batch-05.jsonl",
+      "git_blob_sha": "a7bcb8ecc14e741b847b173eef60710088454dde",
+      "commit": "08fbf55b10b2b1bdf1d6d178a8d8aee6931e7165",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/04-bounded-infrastructure-review/batch-06.jsonl",
+      "git_blob_sha": "34d452aeab1ecbddbd39d77d3997f0113f0f5a2d",
+      "commit": "bbf6b6ae33a172d26ad201d4a153b896bf9b288b",
+      "rows": 5
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/04-bounded-infrastructure-review/supplementary-institutional-intent.json",
+      "git_blob_sha": "84f2813442eb5d5d3a7fee109b160869e9ec1d9b",
+      "commit": "bf8792865ffc4f35725fd2ec06b85d0e52118c08"
+    },
+    {
+      "path": "studies/osf-wa5v8/day29/evidence/2026-12-22/04-bounded-infrastructure-review/supplementary-institutional-readback.jsonl",
+      "git_blob_sha": "00239fc456982d1e790fae73a1bba595041946fd",
+      "commit": "2077a2f5cb774537ebec46461b9949289a8abe81"
+    }
+  ],
+  "checkpoint_readback_utc": [
+    "2026-12-23T07:24:43.284Z",
+    "2026-12-23T07:26:21.236Z",
+    "2026-12-23T07:26:49.896Z",
+    "2026-12-23T07:27:02.236Z",
+    "2026-12-23T07:27:11.033Z",
+    "2026-12-23T07:27:37.662Z",
+    "2026-12-23T07:27:45.012Z",
+    "2026-12-23T07:27:54.665Z",
+    "2026-12-23T07:28:03.652Z"
+  ],
+  "comparison": {
+    "prior_record": {
+      "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/02-bounded-infrastructure-review/record.json",
+      "git_blob_sha": "109ee77c06bb47aaa413f5e20549eefe37d644e0",
+      "commit": "50f06a7a4a30ebadb68c949a18d531a06b0e122d"
+    },
+    "institutional_shared_fields": [
+      {
+        "id": 42,
+        "prior": {
+          "state": "closed",
+          "updated_at": "2026-10-16T12:11:19Z"
+        },
+        "current": {
+          "state": "closed",
+          "updated_at": "2026-10-16T12:11:19Z"
+        },
+        "matches": true
+      },
+      {
+        "id": 43,
+        "prior": {
+          "state": "closed",
+          "updated_at": "2026-11-16T14:13:33Z"
+        },
+        "current": {
+          "state": "closed",
+          "updated_at": "2026-11-16T14:13:33Z"
+        },
+        "matches": true
+      },
+      {
+        "id": 44,
+        "prior": {
+          "state": "open",
+          "updated_at": "2026-10-07T13:02:55Z"
+        },
+        "current": {
+          "state": "open",
+          "updated_at": "2026-10-07T13:02:55Z"
+        },
+        "matches": true
+      },
+      {
+        "id": 45,
+        "prior": {
+          "state": "closed",
+          "updated_at": "2026-11-20T02:22:53Z"
+        },
+        "current": {
+          "state": "closed",
+          "updated_at": "2026-11-20T02:22:53Z"
+        },
+        "matches": true
+      }
+    ],
+    "prior_family_stats": {
+      "views": 709,
+      "downloads": 18,
+      "unique_views": 596,
+      "unique_downloads": 17
+    },
+    "current_family_stats": {
+      "views": 711,
+      "downloads": 19,
+      "unique_views": 598,
+      "unique_downloads": 18
+    },
+    "family_fields_match_between_records": true,
+    "exact_locator_status_changes": [
+      {
+        "id": 6,
+        "prior": 503,
+        "current": 200
+      },
+      {
+        "id": 15,
+        "prior": 403,
+        "current": 200
+      },
+      {
+        "id": 35,
+        "prior": 200,
+        "current": 429
+      },
+      {
+        "id": 37,
+        "prior": 403,
+        "current": 200
+      },
+      {
+        "id": 38,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 40,
+        "prior": 200,
+        "current": 404
+      }
+    ]
+  },
+  "limitations": "Representative exact selected fields, not full census. Collector projection and HTTP response classifications do not establish provider state changes; no raw bodies retained.",
+  "supplementary_institutional": {
+    "rows": 4,
+    "successful_connector_reads": 4,
+    "not_primary_attempts": true
+  }
+}
