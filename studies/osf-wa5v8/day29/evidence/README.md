@@ -13,7 +13,7 @@
 - [batch-05.jsonl](2026-12-22/02-bounded-infrastructure-review/batch-05.jsonl) · blob `f4b9ce8fc74139890ab5c24d20060f4263bcdf5f` · commit `0ab2ebbc60fb080ae5592377cdfd0b6a51c34b7f`
 - [batch-06.jsonl](2026-12-22/02-bounded-infrastructure-review/batch-06.jsonl) · blob `cb921a5516b21f45d06d91097b0c82084cc83202` · commit `0ab2ebbc60fb080ae5592377cdfd0b6a51c34b7f`
 - [supplementary-institutional-readback.jsonl](2026-12-22/02-bounded-infrastructure-review/supplementary-institutional-readback.jsonl) · blob `4d694236923a6536ef395f7b37fcab0d5d1957cd` · commit `0ab2ebbc60fb080ae5592377cdfd0b6a51c34b7f`
-- [README.md](2026-12-22/03-bounded-eligibility-review/README.md) · blob `cd7afae6b672309438b9bcc6ad79ab492ea0c77c` · commit `0ab2ebbc60fb080ae5592377cdfd0b6a51c34b7f`
+- [README.md](2026-12-22/03-bounded-eligibility-review/README.md) · blob `ed4d7add56ca5a8e09712600bae0787c05c1b877` · current tracked navigation; prior pinned blob `cd7afae6b672309438b9bcc6ad79ab492ea0c77c` at `0ab2ebbc60fb080ae5592377cdfd0b6a51c34b7f`
 - [batch-01.jsonl](2026-12-22/03-bounded-eligibility-review/batch-01.jsonl) · blob `e3ca4be28f32b6d31fd9f95bd2ffff934c3505e1` · commit `0ab2ebbc60fb080ae5592377cdfd0b6a51c34b7f`
 - [batch-02.jsonl](2026-12-22/03-bounded-eligibility-review/batch-02.jsonl) · blob `a99fb2762330252cc485ffa95e0f7686ad11c225` · commit `0ab2ebbc60fb080ae5592377cdfd0b6a51c34b7f`
 - [README.md](2026-12-22/04-bounded-infrastructure-review/README.md) · blob `d0a80a58c3e80593b0e9f55d62c69272d9646afd` · commit `0ab2ebbc60fb080ae5592377cdfd0b6a51c34b7f`
