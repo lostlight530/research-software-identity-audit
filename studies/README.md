@@ -69,7 +69,7 @@ Each completed daily workspace contains a substantive report, machine-readable s
 | **Day 26** | 2026-12-19 | [Day 26](osf-wa5v8/day26/README.md) — bounded diagnostics, zero prospective cells | [Day 26](osf-vshwk/day26/README.md) — separately declared [22-endpoint Cycle](osf-vshwk/cycles/cycle-2026-12-19-pst-01/README.md) | Distinct scopes, attempts and evidence custody |
 | **Day 27** | 2026-12-20 | [Day 27](osf-wa5v8/day27/README.md) — fresh fixed-ten Release diagnostic | [Day 27](osf-vshwk/day27/README.md) — separately declared full-manifest Cycle | Distinct acquisition scopes and evidence custody |
 | **Day 28** | 2026-12-21 | [Day 28](osf-wa5v8/day28/README.md) — fresh fixed-ten Release diagnostic | [Day 28](osf-vshwk/day28/README.md) — documented full-manifest Cycle | Separate scopes and retained checkpoints |
-| **Day 29** | 2026-12-22 | [Day 29](osf-wa5v8/day29/README.md) — fixed-ten diagnostic and distinct patrol | [Day 29](osf-vshwk/day29/README.md) — independent full-scope Cycle | Separate declarations and checkpoint custody |
+| **Day 29** | 2026-12-22 | [Day 29](osf-wa5v8/day29/README.md) — two fixed-ten diagnostics and two distinct patrols | [Day 29](osf-vshwk/day29/README.md) — two independent full-scope Cycles | Separate declarations and checkpoint custody |
 
 **2026-11-26 Pacific — earlier separate review (original task-day label unassigned; indexed under Day 3):** [Startup gate review](governance/startup-gate-review-2026-11-26.json) retains release candidates for Study 1 (zero prospective cells added) and Study 2 event evidence. Study 2 [capture attempt 01](osf-vshwk/capture-gaps/2026-11-26-pst-01/README.md) remains blocked with unknown attempt count. The [independent cycle 02](osf-vshwk/cycles/cycle-2026-11-26-pst-02/README.md) retains 22/22 new attempt receipts (4 complete expected identity-field responses, 14 partial, 4 errors); dated extractor representations do not establish fresh origin state.
 
@@ -109,7 +109,7 @@ Each completed daily workspace contains a substantive report, machine-readable s
 | 26 | 2026-12-19 | [Day 26](osf-wa5v8/day26/README.md) · Bounded ten-repository Release diagnostic | [Day 26](osf-vshwk/day26/README.md) · 1 Cycle(s); 22 rows (0 complete / 15 partial / 7 errors) |
 | 27 | 2026-12-20 | [Day 27](osf-wa5v8/day27/README.md) · Bounded ten-repository Release diagnostic; ten newly visible D20 IDs | [Day 27](osf-vshwk/day27/README.md) · 1 Cycle(s); 22 rows (13 complete / 5 partial / 4 errors) |
 | 28 | 2026-12-21 | [Day 28](osf-wa5v8/day28/README.md) · 100 visible IDs, unchanged on compared fields | [Day 28](osf-vshwk/day28/README.md) · 1 Cycle, 22 endpoints (10 complete / 8 partial / 4 errors) |
-| 29 | 2026-12-22 | [Day 29](osf-wa5v8/day29/README.md) · Independent diagnostics, no prospective admission | [Day 29](osf-vshwk/day29/README.md) · 1 Cycle / 22 primary endpoints |
+| 29 | 2026-12-22 | [Day 29](osf-wa5v8/day29/README.md) · Independent diagnostics, no prospective admission | [Day 29](osf-vshwk/day29/README.md) · 2 Cycles / 44 primary endpoints |
 
 Rows come from both owning daily summaries and the canonical Study 2 outcome indexes. Dates without a retained Cycle are not evidence that no attempts took place. Source clocks and historical captures remain unchanged; no external request belongs to this reconciliation.
 
