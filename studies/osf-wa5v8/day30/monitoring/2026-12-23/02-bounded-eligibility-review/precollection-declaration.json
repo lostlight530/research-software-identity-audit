@@ -1,0 +1,222 @@
+{
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_30",
+  "reporting_day": "2026-12-23",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-12-24T04:27:16.479594+00:00",
+  "base_main": "6aa403239b3431f506ead549eaff68f9797c32f8",
+  "scope": "Owner-directed Beijing Dec24 independent bounded fixed-ten Release identity eligibility review, remaining Pacific Day 30. Prior Day30 review is retained; verify current release lists and eligibility/schedule separately. No date-only prospective inclusion.",
+  "authority": {
+    "retained_approved_schema_response": "6afdcc3a7fb0a89b0e3dd7e4",
+    "live_revision_history_status": "200, complete visible schema response list and detail, latest approved ID unchanged",
+    "exact_locator_attempt": {
+      "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+      "start": "2026-12-24T04:26:43.766145+00:00",
+      "status": 200,
+      "next": null,
+      "records": [
+        {
+          "id": "6afdcc3a7fb0a89b0e3dd7e4",
+          "attrs": {
+            "date_created": "2026-11-18T16:03:06.533991",
+            "date_submitted": "2026-11-18T18:58:21.950303",
+            "date_modified": "2026-11-18T18:58:29.183773",
+            "revision_justification": "This update clarifies the methodological boundaries and operational definitions of the existing preregistered study.\n\nThe revision makes the relationship between the fixed ten-object research corpus, six predefined scholarly-infrastructure layers, and seven operational platforms explicit. It clarifies that OpenAIRE and OpenAlex are separate operational platforms within the same discovery-graph layer.\n\nIt also further specifies the role of Research Software Identity Audit (RSIA) as supporting research-control, evidence, provenance, and reproducibility infrastructure, rather than as an additional research object, operational platform, infrastructure layer, or prospective observation unit.\n\nThese clarifications improve the consistency between the Data collection procedures and Context and additional information sections and the original research contract.\n\nNo changes are made to the five research questions, fixed RS01\u2013RS10 corpus, six infrastructure layers, seven operational platforms, 60 object-layer analytical units per observation point, sampling strategy, observation schedule, measured variables, derived-variable definitions, primary descriptive analyses, inference criteria, missing-data handling, or non-causal interpretation.\n\nNo additional research objects, analytical units, interventions, inferential models, or causal claims are introduced.",
+            "reviews_state": "approved"
+          }
+        },
+        {
+          "id": "6af57c509950cc35b3fe0538",
+          "attrs": {
+            "date_created": "2026-11-12T08:44:00.609632",
+            "date_submitted": "2026-11-12T08:58:50.391026",
+            "date_modified": "2026-11-12T08:58:57.107915",
+            "revision_justification": "This update clarifies the methodological role and research significance of the separately archived Research Software Identity Audit (RSIA) materials.\n\nAdditional descriptions are provided in the Data collection procedures and Context and additional information sections to document how the versioned research infrastructure supports machine-readable research-contract implementation, observation schemas, state and counting rules, evidence retention, provenance verification, correction lineage, archival integrity, and reproducibility.\n\nThe archived software releases document the evolution of the supporting research infrastructure. They are not additional research-software objects, prospective observations, or independent research findings.\n\nNo changes are made to the five research questions, fixed RS01\u2013RS10 corpus, six predefined scholarly-infrastructure layers, 60 object-layer units per scheduled observation point, sampling strategy, observation schedule, primary measured variables, derived-variable definitions, primary descriptive analyses, inference criteria, missing-data handling, or non-causal interpretation.\n\nThe previously approved secondary exploratory/post hoc analysis provisions remain unchanged. No additional sample objects, analytical units, interventions, inferential models, or causal claims are introduced.",
+            "reviews_state": "approved"
+          }
+        },
+        {
+          "id": "6ac4c12fed97b8b77ce88a9c",
+          "attrs": {
+            "date_created": "2026-10-06T09:36:47.653316",
+            "date_submitted": "2026-10-06T09:58:52.719704",
+            "date_modified": "2026-10-06T09:59:27.955055",
+            "revision_justification": "Added links to supporting research materials and clarified their descriptions. No changes were made to the preregistered study design, hypotheses, sampling, or analysis plan.",
+            "reviews_state": "approved"
+          }
+        },
+        {
+          "id": "6ac3ae5e6da32e3d0576ed72",
+          "attrs": {
+            "date_created": "2026-10-05T14:04:14.757212",
+            "date_submitted": null,
+            "date_modified": "2026-10-05T14:06:00.148012",
+            "revision_justification": "",
+            "reviews_state": "approved"
+          }
+        }
+      ],
+      "end": "2026-12-24T04:26:47.030203+00:00"
+    },
+    "detail": {
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/",
+      "start": "2026-12-24T04:26:43.772214+00:00",
+      "status": 200,
+      "next": null,
+      "records": [
+        {
+          "id": "6afdcc3a7fb0a89b0e3dd7e4",
+          "attrs": {
+            "date_created": "2026-11-18T16:03:06.533991",
+            "date_submitted": "2026-11-18T18:58:21.950303",
+            "date_modified": "2026-11-18T18:58:29.183773",
+            "revision_justification": "This update clarifies the methodological boundaries and operational definitions of the existing preregistered study.\n\nThe revision makes the relationship between the fixed ten-object research corpus, six predefined scholarly-infrastructure layers, and seven operational platforms explicit. It clarifies that OpenAIRE and OpenAlex are separate operational platforms within the same discovery-graph layer.\n\nIt also further specifies the role of Research Software Identity Audit (RSIA) as supporting research-control, evidence, provenance, and reproducibility infrastructure, rather than as an additional research object, operational platform, infrastructure layer, or prospective observation unit.\n\nThese clarifications improve the consistency between the Data collection procedures and Context and additional information sections and the original research contract.\n\nNo changes are made to the five research questions, fixed RS01\u2013RS10 corpus, six infrastructure layers, seven operational platforms, 60 object-layer analytical units per observation point, sampling strategy, observation schedule, measured variables, derived-variable definitions, primary descriptive analyses, inference criteria, missing-data handling, or non-causal interpretation.\n\nNo additional research objects, analytical units, interventions, inferential models, or causal claims are introduced.",
+            "reviews_state": "approved"
+          }
+        }
+      ],
+      "end": "2026-12-24T04:26:46.821803+00:00"
+    }
+  },
+  "corpus": {
+    "path": "corpus/object-manifest.csv",
+    "git_blob_sha": "e2460da8f01ae33b85856be614c30bbff4a6e215",
+    "objects": [
+      {
+        "object_id": "RS01",
+        "software_family": "welcome-to-github",
+        "source_repository": "https://github.com/lostlight530/welcome-to-github",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS02",
+        "software_family": "zero-entropy-lab",
+        "source_repository": "https://github.com/lostlight530/zero-entropy-lab",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS03",
+        "software_family": "Axiom-0",
+        "source_repository": "https://github.com/lostlight530/Axiom-0",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS04",
+        "software_family": "reflective-continuum",
+        "source_repository": "https://github.com/lostlight530/reflective-continuum",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS05",
+        "software_family": "agent-foundations",
+        "source_repository": "https://github.com/lostlight530/agent-foundations",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS06",
+        "software_family": "auto-doc-engine",
+        "source_repository": "https://github.com/lostlight530/auto-doc-engine",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS07",
+        "software_family": "epistemic-pipeline",
+        "source_repository": "https://github.com/lostlight530/epistemic-pipeline",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS08",
+        "software_family": "sci-render-kit",
+        "source_repository": "https://github.com/lostlight530/sci-render-kit",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS09",
+        "software_family": "china-agentic-observatory",
+        "source_repository": "https://github.com/lostlight530/china-agentic-observatory",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      },
+      {
+        "object_id": "RS10",
+        "software_family": "agentic-frontier-observatory",
+        "source_repository": "https://github.com/lostlight530/agentic-frontier-observatory",
+        "corpus_role": "preregistered_sample",
+        "status": "fixed"
+      }
+    ]
+  },
+  "locators": [
+    {
+      "object_id": "RS01",
+      "repository": "welcome-to-github",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS02",
+      "repository": "zero-entropy-lab",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS03",
+      "repository": "Axiom-0",
+      "url": "https://api.github.com/repos/lostlight530/Axiom-0/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS04",
+      "repository": "reflective-continuum",
+      "url": "https://api.github.com/repos/lostlight530/reflective-continuum/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS05",
+      "repository": "agent-foundations",
+      "url": "https://api.github.com/repos/lostlight530/agent-foundations/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS06",
+      "repository": "auto-doc-engine",
+      "url": "https://api.github.com/repos/lostlight530/auto-doc-engine/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS07",
+      "repository": "epistemic-pipeline",
+      "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS08",
+      "repository": "sci-render-kit",
+      "url": "https://api.github.com/repos/lostlight530/sci-render-kit/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS09",
+      "repository": "china-agentic-observatory",
+      "url": "https://api.github.com/repos/lostlight530/china-agentic-observatory/releases?per_page=100&page=1"
+    },
+    {
+      "object_id": "RS10",
+      "repository": "agentic-frontier-observatory",
+      "url": "https://api.github.com/repos/lostlight530/agentic-frontier-observatory/releases?per_page=100&page=1"
+    }
+  ],
+  "transport": "Direct public HTTPS GET with urllib, bounded 2 MiB, actual selected fields, status and pagination. One attempt per locator, no fallback/retry.",
+  "checkpoint_plan": "Two serial batches of five, publish and read back immutable remote commit/path/blob before next.",
+  "comparator": {
+    "commit": "6aa403239b3431f506ead549eaff68f9797c32f8",
+    "paths": [
+      "studies/osf-wa5v8/day30/evidence/2026-12-23/01-bounded-eligibility-review/batch-01.jsonl",
+      "studies/osf-wa5v8/day30/evidence/2026-12-23/01-bounded-eligibility-review/batch-02.jsonl"
+    ]
+  },
+  "declared_at_shanghai": "2026-12-24T12:27:16.479594+08:00",
+  "declared_at_pacific": "2026-12-23T20:27:16.479594-08:00"
+}
