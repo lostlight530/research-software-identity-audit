@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "task_day": "DAY_31",
+  "reporting_day": "2026-12-24",
+  "reporting_timezone": "America/Los_Angeles",
+  "base_main": "ba9339184f8970afbbafb7a26e720ec8354a2637",
+  "authority": {
+    "retained_approved_schema_response": "6afdcc3a7fb0a89b0e3dd7e4",
+    "live_revision_history_status": "UNKNOWN: direct OSF revision list timed out at the actual clock recorded below; Day30 retained latest approved authority, no inference of no further approved revision.",
+    "exact_locator_attempt": {
+      "key": "s1list",
+      "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+      "start": "2026-12-24T14:30:44.256133+00:00",
+      "error": "<urlopen error timed out>",
+      "error_type": "URLError",
+      "end": "2026-12-24T14:30:59.299961+00:00"
+    }
+  },
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day31/monitoring/2026-12-24/01-bounded-eligibility-review/precollection-declaration.json",
+      "git_blob_sha": "7c6f686673ade0955d83f2568996c3ef97d1c5ad",
+      "commit": "d60f0c0e98c0cf8a1a081f38c6ead22c6460b3ae"
+    },
+    {
+      "path": "studies/osf-wa5v8/day31/evidence/2026-12-24/01-bounded-eligibility-review/batch-01.jsonl",
+      "git_blob_sha": "53e28ead69bf52e57444927c62f425fe865f91d4",
+      "commit": "3a15ef2eca77cb39a2ec119627213d768e01bb4f"
+    },
+    {
+      "path": "studies/osf-wa5v8/day31/evidence/2026-12-24/01-bounded-eligibility-review/batch-02.jsonl",
+      "git_blob_sha": "f0ada2e083401d197dd2a47b2992536785f1f4fc",
+      "commit": "b485bf3cb0f340118f86264626291afea4d92daa"
+    }
+  ],
+  "checkpoint_readback_utc": [
+    "2026-12-24T14:32:06.547Z",
+    "2026-12-24T14:32:17.903Z"
+  ],
+  "actual_acquisition_window_utc": [
+    "2026-12-24T14:31:54.010Z",
+    "2026-12-24T14:32:15.091Z"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-24T22:31:54.010+08:00",
+    "2026-12-24T22:32:15.091+08:00"
+  ],
+  "bounded_requests": 10,
+  "successful_requests": 10,
+  "distinct_release_ids": 100,
+  "pagination_complete_lists": 0,
+  "unknown_pagination_lists": 10,
+  "comparison": {
+    "prior": "studies/osf-wa5v8/day30/monitoring/2026-12-23/02-bounded-eligibility-review/record.json",
+    "comparable_fields": [
+      "id",
+      "tag_name",
+      "published_at",
+      "draft",
+      "prerelease"
+    ],
+    "matching_repositories": 10,
+    "matching_ids": 100,
+    "added_release_ids": [],
+    "missing_release_ids": [],
+    "mismatches": []
+  },
+  "original_dataset_inclusion": {
+    "first_eligible_event": "UNADJUDICATED",
+    "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT_ESTABLISHED",
+    "schedule_source": "schedule/README.md",
+    "prospective_cells_added": 0,
+    "reason": "Bounded release visibility diagnostic only. No new visible IDs; frozen eligibility rule and applicable Schedule not established. No retrospective timepoint."
+  },
+  "scientific_disposition": "NO_MATERIAL_CHANGE_IN_COMPARABLE_VISIBLE_RELEASE_PROJECTIONS",
+  "limitations": "GitHub connector JSON representation retained as selected public Release fields, not provider bytes or HTTP headers. No exhaustive pagination assertion. OSF revision list attempted and timed out; retain last observed approved authority with freshness unknown. No seven-platform or broad 45-locator patrol repeated in this review, no intervening-state inference, and no control sample. Day30 patrol previously closed separately.",
+  "correction_history": []
+}

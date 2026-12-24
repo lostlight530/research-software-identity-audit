@@ -1,0 +1,7 @@
+# Bounded eligibility review — Pacific Day 31
+
+Owner-directed independent diagnostic as declared before collection. 10/10 exact GitHub Release list locators returned connector JSON representations; 100 distinct visible Release IDs. All ten ordered five-field projections match the second Day 30 review, with no new/missing visible IDs; unknown pagination headers prevent provider-complete list claims. This is evidence of no material change in compared fields only. First eligible event remains unadjudicated; no applicable Schedule; zero prospective cells.
+
+Actual acquisition UTC 2026-12-24T14:31:54.010Z — 2026-12-24T14:32:15.091Z (Shanghai 2026-12-24T22:31:54.010+08:00 — 2026-12-24T22:32:15.091+08:00). Intent committed and read back at `d60f0c0e98c0cf8a1a081f38c6ead22c6460b3ae`. Two receipt checkpoints verified before the next batch. GitHub connector JSON representation retained as selected public Release fields, not provider bytes or HTTP headers. No exhaustive pagination assertion. OSF revision list attempted and timed out; retain last observed approved authority with freshness unknown. No seven-platform or broad 45-locator patrol repeated in this review, no intervening-state inference, and no control sample. Day30 patrol previously closed separately.
+
+[Intent](precollection-declaration.json) · [Record](record.json) · [Evidence](../../../evidence/2026-12-24/01-bounded-eligibility-review/README.md)
