@@ -12,8 +12,10 @@ Owner-directed documented full-scope research review; single independent Cycle w
 
 ## Evidence and provenance
 
-Actual UTC 2026-12-24T14:33:02.737Z — 2026-12-24T14:35:53.815601+00:00; Shanghai 2026-12-24T22:33:02.737+08:00 — 2026-12-24T22:35:53.815+08:00. Canonical source snapshot `4bf0d9539cf9ca1e4875358d8de4292c3550c3c8`. [Cycle 01](../cycles/cycle-2026-12-24-pst-01/README.md) · [Machine summary](summary.json) · [Evidence index](evidence/README.md) · [Previous day](../day30/README.md)
+Actual UTC 2026-12-24T14:33:02.737Z — 2026-12-24T14:35:53.815601+00:00; Shanghai 2026-12-24T22:33:02.737+08:00 — 2026-12-24T22:35:53.815+08:00. Canonical source snapshot `4a0c3d67a85fe2e592049ea4462284dc5990a0b7`. [Cycle 01](../cycles/cycle-2026-12-24-pst-01/README.md) · [Machine summary](summary.json) · [Evidence index](evidence/README.md) · [Previous day](../day30/README.md)
 
 ## Limitations and disposition
 
 Exact locators declared; connector JSON representations for GitHub and direct HTTPS selected fields elsewhere; not provider-origin bodies. Two workflow connector responses exposed textual YAML, but our parser expected JSON and retained only error message, original representation not retained; no source existence or absence conclusion. Two Actions requests were connector refusals (400 not allowed), no provider request inferred and not retried. Current OSF list/detail timed out; last approved authority retained with freshness unknown. No independent registered version execution. Record-condition flags not assessed.
+
+Derived Cycle summary normalized UTC envelope to milliseconds under the existing validator; the original per-attempt receipt clocks and source bytes are unchanged. Superseded branch presentation pins retained in the machine summary.

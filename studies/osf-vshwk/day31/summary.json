@@ -33,7 +33,7 @@
     "acquisition": {
       "actual_acquisition_window_utc": [
         "2026-12-24T14:33:02.737Z",
-        "2026-12-24T14:35:53.815601+00:00"
+        "2026-12-24T14:35:53.815Z"
       ],
       "actual_acquisition_window_shanghai": [
         "2026-12-24T22:33:02.737+08:00",
@@ -46,60 +46,76 @@
     "source_records": [
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-24-pst-01/cycle-summary.json",
-        "git_blob_sha": "e952949ff93d57344ba3ac97e89098347a2eea08",
-        "commit": "4bf0d9539cf9ca1e4875358d8de4292c3550c3c8"
+        "git_blob_sha": "10a4f9abd4bf93c0c3a04d6066ff1093b298986c",
+        "commit": "4a0c3d67a85fe2e592049ea4462284dc5990a0b7"
       }
     ],
     "source_inventory": [
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-24-pst-01/cycle-summary.json",
-        "git_blob_sha": "e952949ff93d57344ba3ac97e89098347a2eea08",
-        "commit": "4bf0d9539cf9ca1e4875358d8de4292c3550c3c8"
+        "git_blob_sha": "10a4f9abd4bf93c0c3a04d6066ff1093b298986c",
+        "commit": "4a0c3d67a85fe2e592049ea4462284dc5990a0b7"
       },
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-24-pst-01/endpoint-outcome-index.jsonl",
         "git_blob_sha": "88549ad3ea12938b354b09fc5fbfeac3e33754b4",
-        "commit": "4bf0d9539cf9ca1e4875358d8de4292c3550c3c8"
+        "commit": "4a0c3d67a85fe2e592049ea4462284dc5990a0b7"
       },
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-24-pst-01/evidence/batch-01.jsonl",
         "git_blob_sha": "d1a4da797255bf09e4fa532c0f2285ce84e86dea",
-        "commit": "4bf0d9539cf9ca1e4875358d8de4292c3550c3c8"
+        "commit": "4a0c3d67a85fe2e592049ea4462284dc5990a0b7"
       },
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-24-pst-01/evidence/batch-02.jsonl",
         "git_blob_sha": "509b76b4cbcb8cf95d36aa1dd757bf774fb2f0ab",
-        "commit": "4bf0d9539cf9ca1e4875358d8de4292c3550c3c8"
+        "commit": "4a0c3d67a85fe2e592049ea4462284dc5990a0b7"
       },
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-24-pst-01/evidence/batch-03.jsonl",
         "git_blob_sha": "50b31688d65bf64db99ae262fd19986494cd1d9c",
-        "commit": "4bf0d9539cf9ca1e4875358d8de4292c3550c3c8"
+        "commit": "4a0c3d67a85fe2e592049ea4462284dc5990a0b7"
       },
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-24-pst-01/evidence/batch-04.jsonl",
         "git_blob_sha": "51aebf918af35bdd17abff397c2d124ac7227518",
-        "commit": "4bf0d9539cf9ca1e4875358d8de4292c3550c3c8"
+        "commit": "4a0c3d67a85fe2e592049ea4462284dc5990a0b7"
       },
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-24-pst-01/evidence/README.md",
-        "git_blob_sha": "76ea53d2e937ca7beb3a1a5c449e20d05ff73f8e",
-        "commit": "4bf0d9539cf9ca1e4875358d8de4292c3550c3c8"
+        "git_blob_sha": "85684a5a37403fec95d59cbb03ed844d0f5b5619",
+        "commit": "4a0c3d67a85fe2e592049ea4462284dc5990a0b7"
       },
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-24-pst-01/precollection-intent.json",
         "git_blob_sha": "b640d90da1a73a075737a182644700a2bbfe8dd8",
-        "commit": "4bf0d9539cf9ca1e4875358d8de4292c3550c3c8"
+        "commit": "4a0c3d67a85fe2e592049ea4462284dc5990a0b7"
       },
       {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-24-pst-01/README.md",
-        "git_blob_sha": "8a22e32670f7fdfa8d475f1c12ea076ac2c5f5a5",
-        "commit": "4bf0d9539cf9ca1e4875358d8de4292c3550c3c8"
+        "git_blob_sha": "2ba595d3bd20e99a5afd807538b5682f2a55dde9",
+        "commit": "4a0c3d67a85fe2e592049ea4462284dc5990a0b7"
       }
     ],
-    "original_presentation": [],
-    "aligned_at_utc": null,
-    "source_commit": "4bf0d9539cf9ca1e4875358d8de4292c3550c3c8"
+    "original_presentation": [
+      {
+        "path": "studies/osf-vshwk/day31/README.md",
+        "git_blob_sha": "9c7626bb2e3547ef5478dc9a385ceacd9fe2f673",
+        "commit": "ebb96f9e15e7fd1af0184bb7f7807f27f87b639f"
+      },
+      {
+        "path": "studies/osf-vshwk/day31/summary.json",
+        "git_blob_sha": "285c9f6ea73fbccd23f390dfb2ab10d2b59e6256",
+        "commit": "ebb96f9e15e7fd1af0184bb7f7807f27f87b639f"
+      },
+      {
+        "path": "studies/osf-vshwk/day31/evidence/README.md",
+        "git_blob_sha": "7273318b5a90ed2f576ea7f795d8570fcccdf930",
+        "commit": "ebb96f9e15e7fd1af0184bb7f7807f27f87b639f"
+      }
+    ],
+    "aligned_at_utc": "2026-12-24T14:38:49.726Z",
+    "source_commit": "4a0c3d67a85fe2e592049ea4462284dc5990a0b7"
   },
   "independent_cycles": [
     {
@@ -118,7 +134,7 @@
       },
       "capture_window_utc": [
         "2026-12-24T14:33:02.737Z",
-        "2026-12-24T14:35:53.815601+00:00"
+        "2026-12-24T14:35:53.815Z"
       ],
       "per_layer_classification": [
         {
@@ -479,7 +495,7 @@
       "disposition": "CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS",
       "summary": {
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-24-pst-01/cycle-summary.json",
-        "git_blob_sha": "e952949ff93d57344ba3ac97e89098347a2eea08",
+        "git_blob_sha": "10a4f9abd4bf93c0c3a04d6066ff1093b298986c",
         "commit": null
       }
     }
@@ -487,7 +503,7 @@
   "primary_endpoint_attempts": 22,
   "actual_acquisition_window_utc": [
     "2026-12-24T14:33:02.737Z",
-    "2026-12-24T14:35:53.815601+00:00"
+    "2026-12-24T14:35:53.815Z"
   ],
   "cumulative": {
     "cycles": 36,
