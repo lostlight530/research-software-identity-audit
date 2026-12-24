@@ -102,6 +102,7 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 28 | 2026-12-21 | [Report](day28/README.md) · [Summary](day28/summary.json) | Independent 22-endpoint review; source executions and WorkflowHub evidence separated |
 | 29 | 2026-12-22 | [Report](day29/README.md) · [Summary](day29/summary.json) | Two independent 22-endpoint Cycles; 33 canonical cycles / 726 known primary rows cumulatively |
 | 30 | 2026-12-23 | [Report](day30/README.md) · [Summary](day30/summary.json) | Two independent 22-endpoint Cycles; 35 canonical cycles / 770 known primary rows cumulatively |
+| 31 | 2026-12-24 | [Report](day31/README.md) · [Summary](day31/summary.json) | One independent 22-locator Cycle; 36 canonical cycles / 792 known primary rows cumulatively |
 
 The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
 
@@ -214,3 +215,6 @@ Manifest v1 stays immutable. Any transport change for L3/L6 (e.g. a collector th
 **Day 22 — 2026-12-15 Pacific:** [Report](day22/README.md) · [Summary](day22/summary.json) · [Later independent Cycle](cycles/cycle-2026-12-15-pst-01/README.md). Earlier trigger review remains a non-Cycle event; later 22 primary attempts bring cumulative known coverage to 27 Cycles / 594 rows.
 
 **Day 25 — 2026-12-18 Pacific:** [Report](day25/README.md) · [Summary](day25/summary.json) · [Cycle](cycles/cycle-2026-12-18-pst-01/README.md). 22 exact locators attempted, 18 partial representations and 4 errors. Relationships: 1 direct Project 490 membership, 14 found-unverified, 7 unresolved. Cumulative 28 Cycles and 616 known rows. Actual primary reads took place on December 19 Asia/Shanghai.
+
+
+**Pacific Day 31 — 2026-12-24:** [Report](day31/README.md) · [Cycle](cycles/cycle-2026-12-24-pst-01/README.md). 22/22 locator rows retained (tool/transport attempts, not 22 proven provider GETs). 4 complete / 0 partial / 18 errors, 2 direct / 2 found-unverified / 18 unresolved. 5 HTTP errors, 9 transport timeouts, 2 collector YAML parser errors and 2 connector refusals; direct DataCite B and ORCID DOI links. Both current source heads advanced. No verified source run or independent WorkflowHub v9 execution on this review. Cumulative 36 Cycles / 792 rows, 119 complete / 461 partial / 212 errors; 154 direct / 167 found-unverified / 458 unresolved / 13 not assessed. OSF revision list and detail retrieval timed out; retain previous approved anchor, current freshness unknown.
