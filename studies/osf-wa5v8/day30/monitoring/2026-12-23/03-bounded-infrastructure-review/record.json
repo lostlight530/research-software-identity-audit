@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0",
+  "study": "OSF_5B329",
+  "record_class": "BOUNDED_INFRASTRUCTURE_MONITORING",
+  "task_day": "DAY_30",
+  "reporting_day": "2026-12-23",
+  "reporting_timezone": "America/Los_Angeles",
+  "scientific_disposition": "BOUNDED_REVIEW_EXECUTED_WITH_LIMITATIONS",
+  "counts_are_not_study_units": true,
+  "actual_acquisition_window_utc": [
+    "2026-12-24T04:38:04.523659+00:00",
+    "2026-12-24T04:42:35.798349+00:00"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-24T12:38:04.523659+08:00",
+    "2026-12-24T12:42:35.798349+08:00"
+  ],
+  "core_supplementary_interactions": {
+    "CORE_REPRESENTATIVE": 7,
+    "SUPPLEMENTARY_SURFACE": 34,
+    "INSTITUTIONAL_INTERACTION": 4
+  },
+  "distinct_primary_rows": 45,
+  "distinct_exact_urls": 42,
+  "transport_outcomes": {
+    "ACCESS_BLOCKED": 4,
+    "RESPONSE_PARTIAL": 17,
+    "ENDPOINT_ERROR": 23,
+    "NOT_FOUND_AT_QUERIED_ENDPOINT": 1
+  },
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day30/monitoring/2026-12-23/03-bounded-infrastructure-review/precollection-declaration.json",
+      "git_blob_sha": "1f0980395c3000296a233881e1842bab0c2da980",
+      "commit": "e2439b2779ff13578799a2023c52c05224cecaf6"
+    },
+    {
+      "path": "studies/osf-wa5v8/day30/evidence/2026-12-23/03-bounded-infrastructure-review/batch-01.jsonl",
+      "git_blob_sha": "b3cf2611c61550a195c9ddac9602488e2a1990fc",
+      "commit": "95bacc15bafe2f838138d1b1654adc249be7021e",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day30/evidence/2026-12-23/03-bounded-infrastructure-review/batch-02.jsonl",
+      "git_blob_sha": "8851f6874b20b8afbfbfed610282f190e26df098",
+      "commit": "2689b412bd4dee8b3bbbe64b93553bb593457201",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day30/evidence/2026-12-23/03-bounded-infrastructure-review/batch-03.jsonl",
+      "git_blob_sha": "225eb9df0abbd7b47295eb0d43b02f09d05d49ae",
+      "commit": "1686320bd05e2194da6f8a1952af8be42a627b00",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day30/evidence/2026-12-23/03-bounded-infrastructure-review/batch-04.jsonl",
+      "git_blob_sha": "f6c4baa9b9e4391d124f77278a4177bf6198219c",
+      "commit": "a55319c481fa5752eddc391e41dea5ff24bde719",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day30/evidence/2026-12-23/03-bounded-infrastructure-review/batch-05.jsonl",
+      "git_blob_sha": "0f8f02f07379274fed65a748ddf3ff3dfa8ee528",
+      "commit": "101e1476f93e000f3fab025607f76239a6afb4a1",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day30/evidence/2026-12-23/03-bounded-infrastructure-review/batch-06.jsonl",
+      "git_blob_sha": "3a16721d4b7303042766480f8c4334c8036d277b",
+      "commit": "cc2b768321c0c85b3a773baf7b80d94efac62931",
+      "rows": 5
+    },
+    {
+      "path": "studies/osf-wa5v8/day30/monitoring/2026-12-23/03-bounded-infrastructure-review/supplementary-institutional-intent.json",
+      "git_blob_sha": "773b3d6fb217b6fe0bb14c9d3ea7047f1621af2b",
+      "commit": "4d73aa817d16392ec4efb841289dc58b2e9fe7fe"
+    },
+    {
+      "path": "studies/osf-wa5v8/day30/evidence/2026-12-23/03-bounded-infrastructure-review/supplementary-institutional-readback.jsonl",
+      "git_blob_sha": "9a545e43a5703f1b727c28671f7b44eedbb33c00",
+      "commit": "7984e3dc9372d8b676f7c64ef468816f27944ffd",
+      "rows": 4
+    }
+  ],
+  "checkpoint_readback_utc": [
+    "2026-12-24T04:37:54.225Z",
+    "2026-12-24T04:38:38.730Z",
+    "2026-12-24T04:39:32.756Z",
+    "2026-12-24T04:40:11.539Z",
+    "2026-12-24T04:41:13.631Z",
+    "2026-12-24T04:42:08.519Z",
+    "2026-12-24T04:42:39.123Z",
+    "2026-12-24T04:42:46.600Z",
+    "2026-12-24T04:42:55.496Z"
+  ],
+  "comparison": {
+    "prior_record": {
+      "path": "studies/osf-wa5v8/day29/monitoring/2026-12-22/04-bounded-infrastructure-review/record.json",
+      "git_blob_sha": "0a6209c1bba85efc75046c1c83af05c4337697e4",
+      "commit": "6aa403239b3431f506ead549eaff68f9797c32f8"
+    },
+    "institutional_shared_fields": [
+      {
+        "id": 42,
+        "prior": {
+          "state": "closed",
+          "updated_at": "2026-10-16T12:11:19Z"
+        },
+        "current": {
+          "state": "closed",
+          "updated_at": "2026-10-16T12:11:19Z"
+        },
+        "matches": true
+      },
+      {
+        "id": 43,
+        "prior": {
+          "state": "closed",
+          "updated_at": "2026-11-16T14:13:33Z"
+        },
+        "current": {
+          "state": "closed",
+          "updated_at": "2026-11-16T14:13:33Z"
+        },
+        "matches": true
+      },
+      {
+        "id": 44,
+        "prior": {
+          "state": "open",
+          "updated_at": "2026-10-07T13:02:55Z"
+        },
+        "current": {
+          "state": "open",
+          "updated_at": "2026-10-07T13:02:55Z"
+        },
+        "matches": true
+      },
+      {
+        "id": 45,
+        "prior": {
+          "state": "closed",
+          "updated_at": "2026-11-20T02:22:53Z"
+        },
+        "current": {
+          "state": "closed",
+          "updated_at": "2026-11-20T02:22:53Z"
+        },
+        "matches": true
+      }
+    ],
+    "prior_family_stats": {
+      "views": 711,
+      "downloads": 19,
+      "unique_views": 598,
+      "unique_downloads": 18
+    },
+    "current_family_stats": {
+      "views": 713,
+      "downloads": 20,
+      "unique_views": 600,
+      "unique_downloads": 19
+    },
+    "family_fields_match_between_records": true,
+    "conceptdoi": "10.5281/zenodo.22790907",
+    "version_views": [
+      23,
+      23
+    ],
+    "exact_locator_status_changes": [
+      {
+        "id": 1,
+        "prior": 200,
+        "current": 403
+      },
+      {
+        "id": 9,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 10,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 11,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 12,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 13,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 15,
+        "prior": 200,
+        "current": 403
+      },
+      {
+        "id": 20,
+        "prior": 403,
+        "current": null
+      },
+      {
+        "id": 26,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 28,
+        "prior": 404,
+        "current": null
+      },
+      {
+        "id": 29,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 33,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 34,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 35,
+        "prior": 429,
+        "current": 200
+      },
+      {
+        "id": 36,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 37,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 40,
+        "prior": 404,
+        "current": 200
+      },
+      {
+        "id": 41,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 42,
+        "prior": 403,
+        "current": null
+      },
+      {
+        "id": 43,
+        "prior": 403,
+        "current": null
+      },
+      {
+        "id": 44,
+        "prior": 403,
+        "current": null
+      },
+      {
+        "id": 45,
+        "prior": 403,
+        "current": null
+      }
+    ],
+    "additional_selected_observations": {
+      "openalex_returned_doi": "https://doi.org/10.5281/zenodo.22790907",
+      "software_heritage_core_visit": {
+        "date": "2026-11-29T21:04:30.062000+00:00",
+        "origin": "https://github.com/lostlight530/welcome-to-github",
+        "snapshot": "c39fd67022b9c856bff295ac334446f84100afe4",
+        "status": "full",
+        "type": "git",
+        "visit": 5
+      },
+      "software_heritage_supplementary_transport": "ENDPOINT_ERROR",
+      "orcid_visible_groups": 21,
+      "bio_tools_transport": "ENDPOINT_ERROR",
+      "openalex_author_transport": "ENDPOINT_ERROR",
+      "rrid_excerpts_retained_ids": [
+        16,
+        17,
+        19
+      ]
+    }
+  },
+  "limitations": "Representative selected public fields only; no retained raw provider bodies. No full object-platform census, no inferred global absence or real adoption, no prospective units. Exact locator comparability applies only to same returned fields; transport differences and reduced projection granularity are not external state changes. Unavailable author, bio.tools and supplementary capture remain unknown.",
+  "supplementary_institutional": {
+    "rows": 4,
+    "successful_connector_reads": 4,
+    "not_primary_attempts": true
+  }
+}

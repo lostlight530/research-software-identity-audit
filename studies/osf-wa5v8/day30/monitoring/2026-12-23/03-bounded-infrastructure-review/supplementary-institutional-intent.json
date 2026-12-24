@@ -1,0 +1,50 @@
+{
+  "record_class": "SUPPLEMENTARY_INSTITUTIONAL_READBACK",
+  "study": "OSF_5B329",
+  "task_day": "DAY_30",
+  "reporting_day": "2026-12-23",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-12-24T04:42:43.538Z",
+  "scope": "Separate connector representation for four institutional locators after original direct requests ended in transport errors; preserves primary failures, no replacement or inference of institutional acceptance. Not an extra Study1 unit.",
+  "prior_primary_checkpoint": "cc2b768321c0c85b3a773baf7b80d94efac62931",
+  "locators": [
+    {
+      "id": 42,
+      "kind": "INSTITUTIONAL_INTERACTION",
+      "surface": "GitHub",
+      "surface_row": null,
+      "object_id": null,
+      "url": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1870",
+      "predeclared": true
+    },
+    {
+      "id": 43,
+      "kind": "INSTITUTIONAL_INTERACTION",
+      "surface": "GitHub",
+      "surface_row": null,
+      "object_id": null,
+      "url": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1871",
+      "predeclared": true
+    },
+    {
+      "id": 44,
+      "kind": "INSTITUTIONAL_INTERACTION",
+      "surface": "GitHub",
+      "surface_row": null,
+      "object_id": null,
+      "url": "https://api.github.com/repos/rseng/software/pulls/498",
+      "predeclared": true
+    },
+    {
+      "id": 45,
+      "kind": "INSTITUTIONAL_INTERACTION",
+      "surface": "GitHub",
+      "surface_row": null,
+      "object_id": null,
+      "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/pulls/261",
+      "predeclared": true
+    }
+  ],
+  "transport": "Authorized GitHub connector, HTTP status and original provider bytes unavailable",
+  "checkpoint_plan": "One batch, remote commit and byte readback before interpretation"
+}
