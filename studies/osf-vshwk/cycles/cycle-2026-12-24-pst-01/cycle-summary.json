@@ -26,7 +26,7 @@
   ],
   "capture_window_utc": [
     "2026-12-24T14:33:02.737Z",
-    "2026-12-24T14:35:53.815601+00:00"
+    "2026-12-24T14:35:53.815Z"
   ],
   "capture_window_shanghai": [
     "2026-12-24T22:33:02.737+08:00",
@@ -593,5 +593,12 @@
       "NOT_ASSESSED": 13
     }
   },
-  "cumulative_method": "Offline replay of all 35 prior canonical indexes (770 known rows) and added 22 distinct manifest ID rows from four fully retained receipts; historical unknown custody remains excluded, not zero."
+  "cumulative_method": "Offline replay of all 35 prior canonical indexes (770 known rows) and added 22 distinct manifest ID rows from four fully retained receipts; historical unknown custody remains excluded, not zero.",
+  "capture_window_note": "Summary UTC envelope normalized to milliseconds for the existing structural validator; original per-attempt UTC clocks and retained batch/index bytes remain unchanged.",
+  "presentation_correction": {
+    "prior_summary_commit": "4bf0d9539cf9ca1e4875358d8de4292c3550c3c8",
+    "prior_summary_blob": "e952949ff93d57344ba3ac97e89098347a2eea08",
+    "corrected_at_utc": "2026-12-24T14:38:37.360Z",
+    "reason": "Existing validator requires normalized millisecond UTC strings; source clocks and comparison counts unchanged."
+  }
 }
