@@ -13,7 +13,7 @@
   "reporting_timezone": "America/Los_Angeles",
   "task_day": "DAY_30",
   "reporting_day": "2026-12-23",
-  "compiled_at_utc": "2026-12-24T04:31:57.945301+00:00",
+  "compiled_at_utc": "2026-12-24T04:35:28.786Z",
   "daily_package": {
     "format_version": "1.0",
     "status": "BOUNDED_ELIGIBILITY_DIAGNOSTIC_NO_MATERIAL_CHANGE",
@@ -34,7 +34,7 @@
         }
       ]
     },
-    "limitations": "Selected public fields only, not raw provider bytes; initial OSF revision census timeout retained, later complete list does not backfill it. No broad infrastructure census or intervening-state inference. CONTROL excluded.",
+    "limitations": "Selected public fields only, not raw provider bytes; initial OSF revision census timeout retained, later complete list does not backfill it. No broad infrastructure census or intervening-state inference. CONTROL excluded. Post-merge independent custody review found the second record's source references pointed to the first capture; corrected by binding the second declaration and its original two checkpoint commits, preserving initial merged record and summary pins; no new acquisition or scientific change.",
     "acquisition": {
       "actual_acquisition_window_utc": [
         "2026-12-23T08:17:43.960942+00:00",
@@ -56,8 +56,8 @@
       },
       {
         "path": "studies/osf-wa5v8/day30/monitoring/2026-12-23/02-bounded-eligibility-review/record.json",
-        "git_blob_sha": "105aa59e0c3109d47f0ddd593cc6383dc37a2660",
-        "commit": "fe89fde3a46eed5e3c4b90039276586c5a12aece"
+        "git_blob_sha": "df151a30cdee343cd777a09ce1f5719a2883b37c",
+        "commit": "d6353ab4b05fb0e33c8b5aba410a11a4ae3206f5"
       }
     ],
     "source_inventory": [
@@ -118,8 +118,8 @@
       },
       {
         "path": "studies/osf-wa5v8/day30/monitoring/2026-12-23/02-bounded-eligibility-review/record.json",
-        "git_blob_sha": "105aa59e0c3109d47f0ddd593cc6383dc37a2660",
-        "commit": "fe89fde3a46eed5e3c4b90039276586c5a12aece"
+        "git_blob_sha": "df151a30cdee343cd777a09ce1f5719a2883b37c",
+        "commit": "d6353ab4b05fb0e33c8b5aba410a11a4ae3206f5"
       },
       {
         "path": "studies/osf-wa5v8/day30/monitoring/README.md",
@@ -142,10 +142,20 @@
         "path": "studies/osf-wa5v8/day30/evidence/README.md",
         "git_blob_sha": "a7181104330dd3f5e3d91c16658bd207d71abb0b",
         "commit": "6aa403239b3431f506ead549eaff68f9797c32f8"
+      },
+      {
+        "path": "studies/osf-wa5v8/day30/summary.json",
+        "git_blob_sha": "b3014d73d1ae96d80ef3c47989390023845ce718",
+        "commit": "63183b313ab8d00490392172376a3c6a307f2cd1"
+      },
+      {
+        "path": "studies/osf-wa5v8/day30/evidence/README.md",
+        "git_blob_sha": "64d6bc04ed9da9de15c8b983fde1a0c32b0d60d6",
+        "commit": "63183b313ab8d00490392172376a3c6a307f2cd1"
       }
     ],
-    "aligned_at_utc": "2026-12-24T04:32:16.357177+00:00",
-    "source_commit": "fe89fde3a46eed5e3c4b90039276586c5a12aece"
+    "aligned_at_utc": "2026-12-24T04:35:28.786Z",
+    "source_commit": "d6353ab4b05fb0e33c8b5aba410a11a4ae3206f5"
   },
   "prospective_cells_added": 0
 }

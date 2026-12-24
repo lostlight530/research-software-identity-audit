@@ -81,19 +81,19 @@
   },
   "source_records": [
     {
-      "path": "studies/osf-wa5v8/day30/monitoring/2026-12-23/01-bounded-eligibility-review/precollection-declaration.json",
-      "git_blob_sha": "32511c5cee5ee74895ce6775850e58f973106f6e",
-      "commit": "fb1929a8a70aa5456dec734987db295fff7e3aa4"
+      "path": "studies/osf-wa5v8/day30/monitoring/2026-12-23/02-bounded-eligibility-review/precollection-declaration.json",
+      "git_blob_sha": "5c1d50009ae2237c517cb6df0d4e936f541bc0cd",
+      "commit": "5f1548a65523f32cb427c45d6628743ab354b627"
     },
     {
-      "path": "studies/osf-wa5v8/day30/evidence/2026-12-23/01-bounded-eligibility-review/batch-01.jsonl",
-      "git_blob_sha": "60ed6d80df808ff10d7c269d848ac399e679a2ff",
-      "commit": "934c2bdf5fe12e7ebcb9d71a9ffcd313d3ac36a6"
+      "path": "studies/osf-wa5v8/day30/evidence/2026-12-23/02-bounded-eligibility-review/batch-01.jsonl",
+      "git_blob_sha": "8730a511a724bc96b184f7852939dfb0c8d25142",
+      "commit": "91305747dc417b52e0515316493436282da18bf2"
     },
     {
-      "path": "studies/osf-wa5v8/day30/evidence/2026-12-23/01-bounded-eligibility-review/batch-02.jsonl",
-      "git_blob_sha": "dd7c2c4ba1bfaee53f8c76ffb83bd0e93a2ccaad",
-      "commit": "3e15ca95c10e176b27de53a48ae4bfe7a28a27f3"
+      "path": "studies/osf-wa5v8/day30/evidence/2026-12-23/02-bounded-eligibility-review/batch-02.jsonl",
+      "git_blob_sha": "23199fb7a9f75013c7650438f57b6dda38a90df3",
+      "commit": "010631ab9c6c371e898457cda5f04ae63c2ff72f"
     }
   ],
   "checkpoint_readback_utc": [
@@ -144,5 +144,18 @@
     "reason": "No adjudicated eligible trigger plus applicable predeclared timepoint; no retrospective enrollment."
   },
   "scientific_disposition": "NO_MATERIAL_CHANGE",
-  "limitations": "Exact selected public Release fields only; no raw body custody, intervening-state inference or full seven-platform census. Live OSF revision list and detail both returned 200, no next page; latest approved ID unchanged. Historical Day30 first-read timeout retained."
+  "limitations": "Exact selected public Release fields only; no raw body custody, intervening-state inference or full seven-platform census. Live OSF revision list and detail both returned 200, no next page; latest approved ID unchanged. Historical Day30 first-read timeout retained.",
+  "correction_history": [
+    {
+      "correction_at_utc": "2026-12-24T04:35:28.786Z",
+      "scope": "SOURCE_REFERENCE_RECONCILIATION_ONLY",
+      "original_record": {
+        "path": "studies/osf-wa5v8/day30/monitoring/2026-12-23/02-bounded-eligibility-review/record.json",
+        "commit": "63183b313ab8d00490392172376a3c6a307f2cd1",
+        "git_blob_sha": "105aa59e0c3109d47f0ddd593cc6383dc37a2660"
+      },
+      "reason": "Post-merge independent review found the second Day 30 diagnostic's source_records retained the first diagnostic's references. The original record is preserved at its exact merged commit/blob. This correction links the second declaration and two actual retained batch commits; the first diagnostic remains independently cited as comparison.prior.",
+      "verification": "Independent fixed Git object and source-field recomputation: 10/10 release lists, 100 distinct IDs per review; five comparable fields equal; no new or missing IDs. No new acquisition or changes to scientific disposition, timestamps, original dataset inclusion or raw selected-field evidence."
+    }
+  ]
 }
