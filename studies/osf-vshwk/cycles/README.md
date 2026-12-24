@@ -61,6 +61,7 @@ All retained canonical cycle summaries are enumerated below, separate from the b
 | 29 | 2026-12-22 | [cycle-2026-12-22-pst-01](cycle-2026-12-22-pst-01/README.md) | v1 | 22/22 | 14 / 2 / 6 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 | 29 | 2026-12-22 | [cycle-2026-12-22-pst-02](cycle-2026-12-22-pst-02/README.md) | v1 | 22/22 | 14 / 4 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 | 30 | 2026-12-23 | [cycle-2026-12-23-pst-01](cycle-2026-12-23-pst-01/README.md) | v1 | 22/22 | 14 / 4 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
+| 30 | 2026-12-23 | [cycle-2026-12-23-pst-02](cycle-2026-12-23-pst-02/README.md) | v1 | 22/22 | 14 / 4 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 
 **Full retained index replay, Day 0–26 (2026-12-20 UTC / Asia/Shanghai, still Day 26 Pacific):** 29 canonical cycles and 638 known primary endpoint rows. Retrieval: 36 complete / 434 partial / 168 endpoint errors. Relationships: 99 direct / 114 found with link unverified / 412 unresolved / 13 not assessed. Counts come from canonical normalized endpoint indexes, not raw transport-batch labels or supplementary trials. Each cycle contains exactly 22 unique declared endpoint IDs; no capture-gap attempt count is inferred. The index rows above repair an omission in the [prior ledger presentation](https://github.com/lostlight530/research-software-identity-audit/blob/efba3e52bcb827d4609f0f826a8de45ed3d6b9a7/studies/osf-vshwk/cycles/README.md): Days 25 and 26 were already recorded below and in the canonical packages, but were missing from the table. No new Cycle, endpoint attempt, version-9 execution claim or provider-state verification.
 
@@ -238,3 +239,9 @@ Cumulative retrieval: {"ENDPOINT_ERROR": 186, "RESPONSE_COMPLETE": 87, "RESPONSE
 [Cycle 01](cycle-2026-12-23-pst-01/README.md) · [Day 30 report](../day30/README.md). 22/22 exact manifest endpoint attempts: 14 complete / 4 partial / 4 endpoint errors; 10 direct links / 8 found-unverified / 4 unresolved. All outcome pairs match Day 29 repeat. Both source heads, workflow definition blobs, SWH snapshots and the latest source Actions run IDs match the comparator; B Actions total_count decreased 560 to 559, not evidence of a deleted run without exhaustive reconciliation. Source workflow execution is not independently reproduced registered WorkflowHub v9. Cumulative full replay: 34 canonical Cycles / 748 known primary rows.
 
 Cumulative retrieval: {"ENDPOINT_ERROR": 190, "RESPONSE_COMPLETE": 101, "RESPONSE_PARTIAL": 457}. Cumulative relationships: {"NOT_ASSESSED": 13, "RECORD_FOUND_LINK_UNVERIFIED": 157, "UNRESOLVED": 436, "VERIFIED_DIRECT_LINK": 142}. All 34 canonical indexes replayed; unknown historical attempts excluded, not zero. Live revision census unknown, prior approved authority retained.
+
+### Pacific Day 30 independent repeat — 2026-12-24 UTC
+
+[Cycle 02](cycle-2026-12-23-pst-02/README.md) · [Day 30 report](../day30/README.md). 22/22 exact attempts, 14 complete / 4 partial / 4 errors; 10 direct / 8 found-unverified / 4 unresolved. New source Actions runs retained, not registered-version execution; live OSF list and detail returned 200, unchanged approved ID. Full canonical replay 35 Cycles / 770 known rows.
+
+Cumulative retrieval: {"ENDPOINT_ERROR": 194, "RESPONSE_COMPLETE": 115, "RESPONSE_PARTIAL": 461}. Relationships: {"NOT_ASSESSED": 13, "RECORD_FOUND_LINK_UNVERIFIED": 165, "UNRESOLVED": 440, "VERIFIED_DIRECT_LINK": 152}. Unknown historical custody remains excluded, not zero.
