@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.0",
+  "study": "OSF_5B329",
+  "record_class": "BOUNDED_INFRASTRUCTURE_MONITORING",
+  "task_day": "DAY_32",
+  "reporting_day": "2026-12-25",
+  "reporting_timezone": "America/Los_Angeles",
+  "scientific_disposition": "BOUNDED_REVIEW_EXECUTED_WITH_LIMITATIONS",
+  "counts_are_not_study_units": true,
+  "actual_acquisition_window_utc": [
+    "2026-12-25T15:49:03.644686+00:00",
+    "2026-12-25T15:51:53.047864+00:00"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-25T23:49:03.644+08:00",
+    "2026-12-25T23:51:53.047+08:00"
+  ],
+  "core_supplementary_interactions": {
+    "CORE_REPRESENTATIVE": 7,
+    "SUPPLEMENTARY_SURFACE": 34,
+    "INSTITUTIONAL_INTERACTION": 4
+  },
+  "distinct_primary_rows": 45,
+  "distinct_exact_urls": 42,
+  "transport_outcomes": {
+    "ACCESS_BLOCKED": 7,
+    "RESPONSE_PARTIAL": 13,
+    "ENDPOINT_ERROR": 23,
+    "NOT_FOUND_AT_QUERIED_ENDPOINT": 2
+  },
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day32/monitoring/2026-12-25/02-bounded-infrastructure-review/precollection-declaration.json",
+      "git_blob_sha": "099fddea65c7613394a8ca12d70407ede11f1631",
+      "commit": "955dcc36be29d6cfb4d708868e4a10309aafd65b"
+    },
+    {
+      "path": "studies/osf-wa5v8/day32/evidence/2026-12-25/02-bounded-infrastructure-review/batch-01.jsonl",
+      "commit": "81db8c403a0b03d6a527d7d373275d175bfcf973",
+      "git_blob_sha": "9dad9b6914e98de00ab1ce600d8e7fe470784af2",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day32/evidence/2026-12-25/02-bounded-infrastructure-review/batch-02.jsonl",
+      "commit": "68f9d2fb223da9c8768337e29cb36aea7c95b66c",
+      "git_blob_sha": "f099d998a3e03c84009ee0313cfc6d969fb76232",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day32/evidence/2026-12-25/02-bounded-infrastructure-review/batch-03.jsonl",
+      "commit": "7c512a78ee8af7b59d505b2fa8fffbc79411c2fc",
+      "git_blob_sha": "becd86617426e2d153369e411e2cde2116664569",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day32/evidence/2026-12-25/02-bounded-infrastructure-review/batch-04.jsonl",
+      "commit": "9a76fbedb59291a92dfd7f811d11ed2bead55554",
+      "git_blob_sha": "c4be405a9e15893165f0e6373b24e3db5e480886",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day32/evidence/2026-12-25/02-bounded-infrastructure-review/batch-05.jsonl",
+      "commit": "526b50055905e7aaf9c0ef41e373eb3c7bab225d",
+      "git_blob_sha": "0185fcfe5967b47a53b0a8651e01a5d7a6c05493",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day32/evidence/2026-12-25/02-bounded-infrastructure-review/batch-06.jsonl",
+      "commit": "d8d62f2ff41cf81709ff8ceb5b58388a34b38dca",
+      "git_blob_sha": "ad1af30368f252701b332c1471a0695bc26607bf",
+      "rows": 5
+    }
+  ],
+  "checkpoint_readback_scope": "Declaration exact content read back 15:48:35.863Z before first primary source. Every batch exact content read back by commit/path/blob before next batch. Exact individual readback timestamps not separately retained; next batch start supplies chronological upper bound, not a measured readback timestamp.",
+  "comparison": {
+    "prior_record": {
+      "path": "studies/osf-wa5v8/day30/monitoring/2026-12-23/03-bounded-infrastructure-review/record.json",
+      "git_blob_sha": "5ff52576b5b43c3dd82c2a8d0383b3772f538a0a",
+      "commit": "94b69ad121b444e0a518c79c8cb44ba292de2d72"
+    },
+    "prior_family_stats": {
+      "downloads": 20,
+      "unique_downloads": 19,
+      "unique_views": 600,
+      "version_downloads": 1,
+      "version_unique_downloads": 1,
+      "version_unique_views": 19,
+      "version_views": 23,
+      "views": 713
+    },
+    "current_family_stats": {
+      "downloads": 20,
+      "unique_downloads": 19,
+      "unique_views": 607,
+      "version_downloads": 1,
+      "version_unique_downloads": 1,
+      "version_unique_views": 19,
+      "version_views": 23,
+      "views": 720
+    },
+    "family_fields_match_between_records": "UNKNOWN_SECOND_LOCATOR_TIMEOUT",
+    "conceptdoi": "10.5281/zenodo.22790907",
+    "exact_locator_status_changes": [
+      {
+        "id": 6,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 7,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 8,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 9,
+        "prior": null,
+        "current": 200
+      },
+      {
+        "id": 10,
+        "prior": null,
+        "current": 200
+      },
+      {
+        "id": 11,
+        "prior": null,
+        "current": 200
+      },
+      {
+        "id": 12,
+        "prior": null,
+        "current": 200
+      },
+      {
+        "id": 13,
+        "prior": null,
+        "current": 200
+      },
+      {
+        "id": 15,
+        "prior": 403,
+        "current": null
+      },
+      {
+        "id": 17,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 18,
+        "prior": 503,
+        "current": null
+      },
+      {
+        "id": 19,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 20,
+        "prior": null,
+        "current": 403
+      },
+      {
+        "id": 22,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 24,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 25,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 27,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 30,
+        "prior": 405,
+        "current": null
+      },
+      {
+        "id": 32,
+        "prior": 403,
+        "current": null
+      },
+      {
+        "id": 35,
+        "prior": 200,
+        "current": null
+      },
+      {
+        "id": 38,
+        "prior": null,
+        "current": 200
+      },
+      {
+        "id": 40,
+        "prior": 200,
+        "current": 404
+      },
+      {
+        "id": 41,
+        "prior": null,
+        "current": 200
+      },
+      {
+        "id": 42,
+        "prior": null,
+        "current": 403
+      },
+      {
+        "id": 43,
+        "prior": null,
+        "current": 403
+      },
+      {
+        "id": 44,
+        "prior": null,
+        "current": 403
+      },
+      {
+        "id": 45,
+        "prior": null,
+        "current": 403
+      }
+    ],
+    "additional_selected_observations": {
+      "openalex_returned_doi": "https://doi.org/10.5281/zenodo.22790907",
+      "software_heritage_core_transport": "ENDPOINT_ERROR",
+      "orcid_core_transport": "ENDPOINT_ERROR",
+      "orcid_supplementary_projection": {
+        "body_prefix": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<activities:works path=\"/0009-0001-3617-0832/works\" xmlns:internal=\"http://www.orcid.org/ns/internal\" xm",
+        "projection_status": "NO_STRUCTURED_PARSER"
+      },
+      "rrid_focal_locator": 16,
+      "bio_tools_transport": "RESPONSE_PARTIAL",
+      "rsd_transport": "RESPONSE_PARTIAL",
+      "institutional_state": "UNKNOWN_ALL_PRIMARY_ACCESS_BLOCKED"
+    }
+  },
+  "limitations": "Direct public HTTPS selected field projection; no raw provider body retained, no complete provider record or independent external validation. Same exact locators do not imply identical returned representations: ORCID XML prefix differs from prior parsed JSON; unknown group count not zero. Generic excerpts, page titles and links do not verify relationship/record conditions. Timeouts are transport errors, 403 access blocked, 404 exact queried endpoint only; no global absence or intervening-state inference. No policy-denied fallback. No Study2 Cycle or prospective units added.",
+  "supplementary_institutional": {
+    "rows": 0,
+    "not_executed": "No fallback after all primary access-blocked responses"
+  }
+}
