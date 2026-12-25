@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_32",
+  "reporting_day": "2026-12-25",
+  "reporting_timezone": "America/Los_Angeles",
+  "base_main": "82ba2c6a96fb1f05a97cbe525bfd71e4beb6dfd0",
+  "authority": {
+    "retained_approved_schema_response": "6afdcc3a7fb0a89b0e3dd7e4",
+    "live_revision_history_status": "HTTP 200 revision list, no next page, latest approved unchanged; detail retrieval timeout. Retain prior approved authority; selected list fields not provider bytes.",
+    "exact_locator_attempts": [
+      {
+        "reg": "5b329",
+        "kind": "list",
+        "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+        "start": "2026-12-25T08:30:20.147015+00:00",
+        "end": "2026-12-25T08:30:31.815216+00:00",
+        "http_status": 200,
+        "links_next": null,
+        "records": [
+          {
+            "id": "6afdcc3a7fb0a89b0e3dd7e4",
+            "date_submitted": "2026-11-18T18:58:21.950303",
+            "date_modified": "2026-11-18T18:58:29.183773",
+            "reviews_state": "approved"
+          },
+          {
+            "id": "6af57c509950cc35b3fe0538",
+            "date_submitted": "2026-11-12T08:58:50.391026",
+            "date_modified": "2026-11-12T08:58:57.107915",
+            "reviews_state": "approved"
+          },
+          {
+            "id": "6ac4c12fed97b8b77ce88a9c",
+            "date_submitted": "2026-10-06T09:58:52.719704",
+            "date_modified": "2026-10-06T09:59:27.955055",
+            "reviews_state": "approved"
+          },
+          {
+            "id": "6ac3ae5e6da32e3d0576ed72",
+            "date_submitted": null,
+            "date_modified": "2026-10-05T14:06:00.148012",
+            "reviews_state": "approved"
+          }
+        ]
+      },
+      {
+        "reg": "5b329",
+        "kind": "detail",
+        "url": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/",
+        "start": "2026-12-25T08:30:31.815314+00:00",
+        "end": "2026-12-25T08:30:43.828525+00:00",
+        "error": "<urlopen error timed out>",
+        "error_type": "URLError"
+      }
+    ]
+  },
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day32/monitoring/2026-12-25/01-bounded-eligibility-review/precollection-declaration.json",
+      "git_blob_sha": "1608d5008122c1abdede086f94ef223f6de4af6e",
+      "commit": "67ea297959acf7531b72bff0693a81aa8c82fcf1"
+    },
+    {
+      "path": "studies/osf-wa5v8/day32/evidence/2026-12-25/01-bounded-eligibility-review/batch-01.jsonl",
+      "git_blob_sha": "c10d9c4f21d6ad48071c4e4f63da524406897387",
+      "commit": "ea208aecec9de275f7ab314d8d210670981aa976"
+    },
+    {
+      "path": "studies/osf-wa5v8/day32/evidence/2026-12-25/01-bounded-eligibility-review/batch-02.jsonl",
+      "git_blob_sha": "55f82ed7019bae00e6017b8f846ce3382f5c105c",
+      "commit": "bfb107d2b9433d17f021d6f241e02d2247ae56fc"
+    }
+  ],
+  "checkpoint_readback_utc": [
+    "2026-12-25T08:32:04.008Z",
+    "2026-12-25T08:32:07.686Z"
+  ],
+  "actual_acquisition_window_utc": [
+    "2026-12-25T08:32:00.588Z",
+    "2026-12-25T08:32:04.517Z"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-25T16:32:00.588+08:00",
+    "2026-12-25T16:32:04.517+08:00"
+  ],
+  "bounded_requests": 10,
+  "successful_requests": 10,
+  "distinct_release_ids": 100,
+  "pagination_complete_lists": 0,
+  "unknown_pagination_lists": 10,
+  "comparison": {
+    "prior": "studies/osf-wa5v8/day31/monitoring/2026-12-24/01-bounded-eligibility-review/record.json",
+    "comparable_fields": [
+      "id",
+      "tag_name",
+      "published_at",
+      "draft",
+      "prerelease"
+    ],
+    "matching_repositories": 10,
+    "matching_ids": 100,
+    "added_release_ids": [],
+    "missing_release_ids": [],
+    "mismatches": []
+  },
+  "original_dataset_inclusion": {
+    "first_eligible_event": "UNADJUDICATED",
+    "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT_ESTABLISHED",
+    "schedule_source": "schedule/README.md",
+    "prospective_cells_added": 0,
+    "reason": "No new visible Release IDs in bounded projection; no established eligible event or Schedule."
+  },
+  "scientific_disposition": "NO_MATERIAL_CHANGE_IN_COMPARABLE_VISIBLE_RELEASE_PROJECTIONS",
+  "limitations": "Ten bounded GitHub connector Release lists; selected fields only, no provider bytes or pagination headers. All ten ordered five-field projections match Day31 with 100 distinct IDs. First eligible release remains unadjudicated, no applicable predeclared schedule, zero prospective cells. No broad seven-platform/45-locator patrol repeated; last Day30 patrol is separate. OSF list freshness confirmed within returned no-next-page revision list, detail retrieval timed out.",
+  "correction_history": []
+}

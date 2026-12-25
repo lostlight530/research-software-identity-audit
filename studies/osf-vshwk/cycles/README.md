@@ -63,6 +63,7 @@ All retained canonical cycle summaries are enumerated below, separate from the b
 | 30 | 2026-12-23 | [cycle-2026-12-23-pst-01](cycle-2026-12-23-pst-01/README.md) | v1 | 22/22 | 14 / 4 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 | 30 | 2026-12-23 | [cycle-2026-12-23-pst-02](cycle-2026-12-23-pst-02/README.md) | v1 | 22/22 | 14 / 4 / 4 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 | 31 | 2026-12-24 | [cycle-2026-12-24-pst-01](cycle-2026-12-24-pst-01/README.md) | v1 | 22/22 | 4 / 0 / 18 | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
+| 32 | 2026-12-25 | [cycle-2026-12-25-pst-01](cycle-2026-12-25-pst-01/README.md) | v1 | 22/22 | 0 complete / 0 partial / 18 errors + 4 access blocked | `CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS` |
 
 **Full retained index replay, Day 0–26 (2026-12-20 UTC / Asia/Shanghai, still Day 26 Pacific):** 29 canonical cycles and 638 known primary endpoint rows. Retrieval: 36 complete / 434 partial / 168 endpoint errors. Relationships: 99 direct / 114 found with link unverified / 412 unresolved / 13 not assessed. Counts come from canonical normalized endpoint indexes, not raw transport-batch labels or supplementary trials. Each cycle contains exactly 22 unique declared endpoint IDs; no capture-gap attempt count is inferred. The index rows above repair an omission in the [prior ledger presentation](https://github.com/lostlight530/research-software-identity-audit/blob/efba3e52bcb827d4609f0f826a8de45ed3d6b9a7/studies/osf-vshwk/cycles/README.md): Days 25 and 26 were already recorded below and in the canonical packages, but were missing from the table. No new Cycle, endpoint attempt, version-9 execution claim or provider-state verification.
 
@@ -251,3 +252,10 @@ Cumulative retrieval: {"ENDPOINT_ERROR": 194, "RESPONSE_COMPLETE": 115, "RESPONS
 ### Pacific Day 31 documented independent full-scope review
 
 [Cycle 01](cycle-2026-12-24-pst-01/README.md) · [Day 31 report](../day31/README.md). 22/22 locator rows retained (tool/transport attempts, not 22 proven provider GETs). 4 complete / 0 partial / 18 errors, 2 direct / 2 found-unverified / 18 unresolved. 5 HTTP errors, 9 transport timeouts, 2 collector YAML parser errors and 2 connector refusals; direct DataCite B and ORCID DOI links. Both current source heads advanced. No verified source run or independent WorkflowHub v9 execution on this review. Cumulative 36 Cycles / 792 rows, 119 complete / 461 partial / 212 errors; 154 direct / 167 found-unverified / 458 unresolved / 13 not assessed. Cumulative derives from replay of all 35 prior canonical indexes plus the new 22 retained rows. Unknown historical custody remains excluded, not zero.
+
+
+### Pacific Day 32 documented independent full-scope review
+
+[Cycle 01](cycle-2026-12-25-pst-01/README.md) · [Day 32 report](../day32/README.md). 22 exact locators attempted by direct HTTPS, 4 GitHub HTTP403 (access blocked), 2 WorkflowHub HTTP503, 16 transport timeouts. No primary responses with usable identity fields, all 22 relationships unresolved, not global absence and no inference of changed public relationships or registered-v9 execution. New source main from separately observed maintenance signal is not this cycle's recovered source response. No retry/fallback. Both list and detail clocks preserved; latest approved ID unchanged in list, detail timeout. No condition flags assessed.
+
+Cumulative retrieval: {"RESPONSE_COMPLETE":119,"RESPONSE_PARTIAL":461,"ENDPOINT_ERROR":230,"ACCESS_BLOCKED":4}. Relationships: {"VERIFIED_DIRECT_LINK":154,"RECORD_FOUND_LINK_UNVERIFIED":167,"UNRESOLVED":480,"NOT_ASSESSED":13}. 37 canonical Cycles / 814 known rows. Unknown custody excluded, not zero. Incremental reconciliation against prior validated replay.

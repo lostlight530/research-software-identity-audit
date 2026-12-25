@@ -54,6 +54,7 @@ First primary acquisition: `2026-11-23T16:13:17.652Z` to `2026-11-23T16:24:26.42
 | 29 | 2026-12-22 | [Report](day29/README.md) · [Summary](day29/summary.json) | Two fixed-ten diagnostics plus two separately declared representative patrols; no prospective admission |
 | 30 | 2026-12-23 | [Report](day30/README.md) · [Summary](day30/summary.json) | Two independent fixed-ten eligibility diagnostics and a separate bounded infrastructure patrol (45 primary attempts); no prospective admission |
 | 31 | 2026-12-24 | [Report](day31/README.md) · [Summary](day31/summary.json) | Bounded eligibility diagnostic; 100 visible IDs matched; no prospective admission |
+| 32 | 2026-12-25 | [Report](day32/README.md) · [Summary](day32/summary.json) | Bounded eligibility diagnostic; 100 visible IDs unchanged; no prospective admission |
 
 **Day 0–26 retained-record reconciliation (2026-12-20 UTC / Asia/Shanghai, still Day 26 Pacific):** All 27 day packages resolve once to the Study 1 record and its Pacific date. Twenty-one daily summaries report a positive original-review count; their counters sum to 35, including separately scoped infrastructure reviews and gates where the source summary groups them. This is navigation and retained-work accounting, not 35 independent Study 1 observations. Day 1 is governance only; Days 9–10 and 17 do not establish original daily acquisition; Days 23–24 report historical replay or custody work, not fresh provider reads. See the separate original-dataset accounting below. [Replay baseline](https://github.com/lostlight530/research-software-identity-audit/blob/b55d3cb1aaa404674388f7c085d2d750710e025d/studies/osf-wa5v8/README.md).
 
@@ -168,3 +169,6 @@ Daily summaries, the [daily workspace index](#daily-workspace-index) and the [sh
 
 
 **Pacific Day 31 — 2026-12-24:** [Report](day31/README.md) · [Summary](day31/summary.json). Ten exact Release list connector representations; 100 distinct visible IDs and ten ordered five-field projections unchanged from Day 30 second diagnostic. No HTTP pagination header retained, no provider-complete census claim, first eligible event unadjudicated, no applicable Schedule established, zero prospective cells. Live OSF revision-list retrieval timed out; last approved authority retained, freshness unknown. The preceding Day30 broad patrol was not repeated.
+
+
+**Pacific Day 32 — 2026-12-25:** [Report](day32/README.md) · [Summary](day32/summary.json). Ten bounded GitHub connector Release lists; selected fields only, no provider bytes or pagination headers. All ten ordered five-field projections match Day31 with 100 distinct IDs. First eligible release remains unadjudicated, no applicable predeclared schedule, zero prospective cells. No broad seven-platform/45-locator patrol repeated; last Day30 patrol is separate. OSF list freshness confirmed within returned no-next-page revision list, detail retrieval timed out.
