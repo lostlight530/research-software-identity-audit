@@ -430,29 +430,45 @@
     2332,
     2334
   ],
-  "acquisition_rule": "Declared transport-only deviation: exact immutable manifest GitHub locators via GitHub connector JSON representation; all other exact locators by direct bounded public HTTPS GET (15s timeout, <=2 MiB read, no retry/fallback). Retain selected public fields only, actual clocks, status when exposed and effective URL, not raw bytes. Do not infer pagination completeness when header unavailable or classify provider state from tool denial.",
+  "acquisition_rule": "Direct HTTPS GET same exact manifest locators, one bounded request per endpoint, no retries. GitHub head and workflow content direct HTTPS to avoid prior parsing error, not fallback after refusal; selected fields, HTTP metadata where observed, no raw body hash or provider-byte claim. No manifest change. Four sequential durable batches of at most six, commit and readback before next. Timeout 12s, <=2 MiB read per response; selected returned fields.",
   "checkpoint_plan": "Four serial batches of manifest endpoint rows 6/6/5/5, each remote commit/blob content read back before next; acquisition custody no overlap.",
   "prior_preflight": {
-    "authority_status": "UNKNOWN current revision history and known response detail due to timeout; prior approved response retained from preceding Day30 live 200",
+    "authority_status": "HTTP 200 revision list, no next page, latest approved unchanged; detail retrieval timeout. Retain prior approved authority.",
     "authority": [
       {
-        "key": "s2list",
+        "reg": "vshwk",
+        "kind": "list",
         "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
-        "start": "2026-12-24T14:30:44.257383+00:00",
-        "error": "<urlopen error timed out>",
-        "error_type": "URLError",
-        "end": "2026-12-24T14:30:59.300524+00:00"
+        "start": "2026-12-25T08:30:43.828729+00:00",
+        "end": "2026-12-25T08:30:46.023469+00:00",
+        "http_status": 200,
+        "links_next": null,
+        "records": [
+          {
+            "id": "6afdcc7108de91a0f0cefd6c",
+            "date_submitted": "2026-11-18T18:58:20.050020",
+            "date_modified": "2026-11-18T18:58:27.281343",
+            "reviews_state": "approved"
+          },
+          {
+            "id": "6af56f49221ba1b47e9f7490",
+            "date_submitted": null,
+            "date_modified": "2026-11-12T07:50:13.564685",
+            "reviews_state": "approved"
+          }
+        ]
       },
       {
-        "key": "s2detail",
+        "reg": "vshwk",
+        "kind": "detail",
         "url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
-        "start": "2026-12-24T14:30:44.258183+00:00",
+        "start": "2026-12-25T08:30:46.023562+00:00",
+        "end": "2026-12-25T08:30:58.040388+00:00",
         "error": "<urlopen error timed out>",
-        "error_type": "URLError",
-        "end": "2026-12-24T14:30:59.300711+00:00"
+        "error_type": "URLError"
       }
     ],
-    "prior_cycle": "cycle-2026-12-23-pst-02"
+    "prior_cycle": "cycle-2026-12-24-pst-01"
   },
   "status": "INITIATED_PENDING_COLLECTION",
   "collection_started": false,
@@ -479,39 +495,71 @@
       "doi": "10.48546/workflowhub.workflow.2334.9"
     }
   ],
-  "base_main": "ba9339184f8970afbbafb7a26e720ec8354a2637",
+  "base_main": "82ba2c6a96fb1f05a97cbe525bfd71e4beb6dfd0",
   "authority_source_list": {
-    "key": "s2list",
+    "reg": "vshwk",
+    "kind": "list",
     "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
-    "start": "2026-12-24T14:30:44.257383+00:00",
-    "error": "<urlopen error timed out>",
-    "error_type": "URLError",
-    "end": "2026-12-24T14:30:59.300524+00:00"
+    "start": "2026-12-25T08:30:43.828729+00:00",
+    "end": "2026-12-25T08:30:46.023469+00:00",
+    "http_status": 200,
+    "links_next": null,
+    "records": [
+      {
+        "id": "6afdcc7108de91a0f0cefd6c",
+        "date_submitted": "2026-11-18T18:58:20.050020",
+        "date_modified": "2026-11-18T18:58:27.281343",
+        "reviews_state": "approved"
+      },
+      {
+        "id": "6af56f49221ba1b47e9f7490",
+        "date_submitted": null,
+        "date_modified": "2026-11-12T07:50:13.564685",
+        "reviews_state": "approved"
+      }
+    ]
   },
   "authority_source_detail": {
-    "key": "s2detail",
+    "reg": "vshwk",
+    "kind": "detail",
     "url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
-    "start": "2026-12-24T14:30:44.258183+00:00",
+    "start": "2026-12-25T08:30:46.023562+00:00",
+    "end": "2026-12-25T08:30:58.040388+00:00",
     "error": "<urlopen error timed out>",
-    "error_type": "URLError",
-    "end": "2026-12-24T14:30:59.300711+00:00"
+    "error_type": "URLError"
   },
   "first_authority_attempts": [
     {
-      "key": "s2list",
+      "reg": "vshwk",
+      "kind": "list",
       "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
-      "start": "2026-12-24T14:30:44.257383+00:00",
-      "error": "<urlopen error timed out>",
-      "error_type": "URLError",
-      "end": "2026-12-24T14:30:59.300524+00:00"
+      "start": "2026-12-25T08:30:43.828729+00:00",
+      "end": "2026-12-25T08:30:46.023469+00:00",
+      "http_status": 200,
+      "links_next": null,
+      "records": [
+        {
+          "id": "6afdcc7108de91a0f0cefd6c",
+          "date_submitted": "2026-11-18T18:58:20.050020",
+          "date_modified": "2026-11-18T18:58:27.281343",
+          "reviews_state": "approved"
+        },
+        {
+          "id": "6af56f49221ba1b47e9f7490",
+          "date_submitted": null,
+          "date_modified": "2026-11-12T07:50:13.564685",
+          "reviews_state": "approved"
+        }
+      ]
     },
     {
-      "key": "s2detail",
+      "reg": "vshwk",
+      "kind": "detail",
       "url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
-      "start": "2026-12-24T14:30:44.258183+00:00",
+      "start": "2026-12-25T08:30:46.023562+00:00",
+      "end": "2026-12-25T08:30:58.040388+00:00",
       "error": "<urlopen error timed out>",
-      "error_type": "URLError",
-      "end": "2026-12-24T14:30:59.300711+00:00"
+      "error_type": "URLError"
     }
   ],
   "authority": {
@@ -552,5 +600,12 @@
       }
     ]
   },
-  "transport": "Direct HTTPS GET same exact manifest locators, one bounded request per endpoint, no retries. GitHub head and workflow content direct HTTPS to avoid prior parsing error, not fallback after refusal; selected fields, HTTP metadata where observed, no raw body hash or provider-byte claim. No manifest change. Four sequential durable batches of at most six, commit and readback before next."
+  "transport": "Direct HTTPS GET same exact manifest locators, one bounded request per endpoint, no retries. GitHub head and workflow content direct HTTPS to avoid prior parsing error, not fallback after refusal; selected fields, HTTP metadata where observed, no raw body hash or provider-byte claim. No manifest change. Four sequential durable batches of at most six, commit and readback before next.",
+  "correction_history": [
+    {
+      "superseded_intent_commit": "67ea297959acf7531b72bff0693a81aa8c82fcf1",
+      "corrected_at_utc": "2026-12-25T08:31:45.312Z",
+      "reason": "Remove inherited Day31 authority and base pointers and align acquisition_rule with the new direct-HTTPS transport before the first primary request; no collection began under the superseded declaration."
+    }
+  ]
 }
