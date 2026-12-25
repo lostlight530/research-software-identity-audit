@@ -103,6 +103,7 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 29 | 2026-12-22 | [Report](day29/README.md) · [Summary](day29/summary.json) | Two independent 22-endpoint Cycles; 33 canonical cycles / 726 known primary rows cumulatively |
 | 30 | 2026-12-23 | [Report](day30/README.md) · [Summary](day30/summary.json) | Two independent 22-endpoint Cycles; 35 canonical cycles / 770 known primary rows cumulatively |
 | 31 | 2026-12-24 | [Report](day31/README.md) · [Summary](day31/summary.json) | One independent 22-locator Cycle; 36 canonical cycles / 792 known primary rows cumulatively |
+| 32 | 2026-12-25 | [Report](day32/README.md) · [Summary](day32/summary.json) | One independent 22-locator Cycle; 37 canonical cycles / 814 known primary rows cumulatively |
 
 The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
 
@@ -218,3 +219,6 @@ Manifest v1 stays immutable. Any transport change for L3/L6 (e.g. a collector th
 
 
 **Pacific Day 31 — 2026-12-24:** [Report](day31/README.md) · [Cycle](cycles/cycle-2026-12-24-pst-01/README.md). 22/22 locator rows retained (tool/transport attempts, not 22 proven provider GETs). 4 complete / 0 partial / 18 errors, 2 direct / 2 found-unverified / 18 unresolved. 5 HTTP errors, 9 transport timeouts, 2 collector YAML parser errors and 2 connector refusals; direct DataCite B and ORCID DOI links. Both current source heads advanced. No verified source run or independent WorkflowHub v9 execution on this review. Cumulative 36 Cycles / 792 rows, 119 complete / 461 partial / 212 errors; 154 direct / 167 found-unverified / 458 unresolved / 13 not assessed. OSF revision list and detail retrieval timed out; retain previous approved anchor, current freshness unknown.
+
+
+**Pacific Day 32 — 2026-12-25:** [Report](day32/README.md) · [Cycle](cycles/cycle-2026-12-25-pst-01/README.md). 22 exact locators attempted by direct HTTPS, 4 GitHub HTTP403 (access blocked), 2 WorkflowHub HTTP503, 16 transport timeouts. No primary responses with usable identity fields, all 22 relationships unresolved, not global absence and no inference of changed public relationships or registered-v9 execution. New source main from separately observed maintenance signal is not this cycle's recovered source response. No retry/fallback. Both list and detail clocks preserved; latest approved ID unchanged in list, detail timeout. No condition flags assessed. Cumulative 37 cycles / 814 known rows (119 complete / 461 partial / 230 errors / 4 access blocked; 154 direct / 167 found-unverified / 480 unresolved / 13 not assessed).
