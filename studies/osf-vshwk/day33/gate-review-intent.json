@@ -1,0 +1,42 @@
+{
+  "record_class": "BOUNDED_TRIGGER_REVIEW_INTENT_NOT_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_33",
+  "reporting_day": "2026-12-26",
+  "reporting_timezone": "America/Los_Angeles",
+  "base_main": "17c0cd3e958d8ef7ccf782918f1801ba8b8b0051",
+  "declared_at_utc": "2026-12-26T16:44:17.245Z",
+  "retained_authority": "6afdcc7108de91a0f0cefd6c",
+  "authority_checks": {
+    "list": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+    "detail": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+    "observed_call_utc": [
+      "2026-12-26T16:41:30.750Z",
+      "2026-12-26T16:41:30.983Z"
+    ],
+    "status": "WEB_TOOL_UNAVAILABLE; live revision freshness unknown"
+  },
+  "manifest_version": 1,
+  "manifest_path": "studies/osf-vshwk/contract/endpoints-v1.json",
+  "manifest_blob": "d34e53993100b54da870c4808e4cd441bd90c10f",
+  "case_project_id": 490,
+  "lineages": [
+    2332,
+    2334
+  ],
+  "scope": "Review two live Git main refs as a bounded maintenance trigger signal only. Compare Day32 year-end governance source heads. Earlier current-day focal workflow-run-list reads returned connector unsupported 400: retain as failed trigger coverage; do not retry or substitute. No full-scope cycle requested for this gate, no scientific endpoint acquisitions, no calendar-triggered Cycle.",
+  "locators": [
+    {
+      "lineage": "A",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/ref/heads/main",
+      "prior_head": "56de339395d6b7c2573a389ee562bf1458a25ea4"
+    },
+    {
+      "lineage": "B",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/ref/heads/main",
+      "prior_head": "948fffda3d8b648781bfe84368b7868c83b7a059"
+    }
+  ],
+  "checkpoint_plan": "One bounded two-ref batch, commit exact selected response fields and read back before presentation."
+}
