@@ -31,12 +31,14 @@ Registered source commits are historical identity anchors:
 - A: `1c71b0d983021fd8fbcf6cc8cd2ccbbe7d0d6d2a`
 - B: `5b360ed531812107cdd8fc1d26c808dcb393a4b8`
 
+The v9 records and source commits are fixed historical identity anchors, not a filter requiring all subsequent observations or executions to use those commits. Later source revisions, releases, workflow versions, metadata and actual lifecycle runs are distinct time-stamped states. A repository-level software DOI, archival record or ORCID attribution must not be attributed to a specific workflow merely by repository ownership or name; require a direct identifier, explicit relation, version/source reference or reproducible provenance path.
+
 WorkflowHub 2347 v2 is historical context, not a current primary lineage. Historical record 2337 is not a third primary lineage and is contextual only where direct provenance supports it.
 
 ## Units and denominators
 
 - Independent project-level case: **1**
-- Predefined infrastructure layers: **8**
+- Predefined functional scholarly-infrastructure analysis dimensions: **8** (not a WorkflowHub hierarchy or eight mutually exclusive platforms; a service may expose different evidence classes)
 - Project-layer-cycle bundles: **1 × 8 = 8** per complete cycle
 - Nested lineage-layer evidence bundles: **2 × 8 = 16** per complete cycle
 - The 16 nested bundles are repeated descriptive evidence within one case, not 16 independent subjects

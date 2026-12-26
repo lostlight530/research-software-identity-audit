@@ -150,6 +150,26 @@ Rows come from both owning daily summaries and the canonical Study 2 outcome ind
 - Timing: event- or documented-review-initiated cycles; no predetermined calendar interval, fixed wave count, or fixed end date
 - Full entrypoint: [Study 2 contract, scope crosswalk, cycle ledger and Cycle 01 report](osf-vshwk/README.md)
 
+## Independent mechanisms and reporting boundaries
+
+For the dated independent registration histories and year-end governance baseline see [dual OSF study evolution](governance/osf-study-evolution-2026-12-26.md).
+
+**2026-12-26 UTC / Asia-Shanghai (Pacific Day 32), documentation alignment only:** compared the owner-supplied updated 5b329 and VSHWK registration Overview texts with the previously retained approved responses `6afdcc3a7fb0a89b0e3dd7e4` and `6afdcc7108de91a0f0cefd6c`, their independent templates and manifest. The supplied texts are not a new live provider receipt or revision-history census. The latest retained revision-list/detail results, including failed detail requests, remain as recorded. No OSF amendment, new acquisition, cycle, Schedule or scientific reclassification is made here.
+
+| Boundary | Study 1 — software identity propagation | Study 2 — workflow identity and provenance |
+| --- | --- | --- |
+| Registered case | Fixed ten software families RS01–RS10 | One WorkflowHub Project 490 with two embedded repository-specific workflow lineages, A 2332 v9 and B 2334 v9 |
+| Scientific unit | Object × layer × eligible scheduled observation timepoint; 60 units | Project × functional infrastructure layer × cycle; 8 project-layer bundles, 16 nested lineage-layer bundles, not independent samples |
+| Collection scope | Seven operational platforms across six layers; at most 70 platform checks per eligible timepoint | Twenty-two locator checks in immutable manifest v1 across eight functional dimensions, not eight levels of WorkflowHub or twenty-two samples |
+| Timing | First eligible post-registration release and applicable predefined timepoint; independently report diagnostics | Relevant public-infrastructure event or documented full-scope review, with its own precollection declaration; no fixed wave count |
+| Evidence | Software family/version identity, propagation order/latency, comparable fields, aggregation, state transitions | Exact lineage/project relations, historical anchors and subsequent source states, registration, preservation, execution, attribution and discovery |
+
+**No ideal-start requirement:** these independent studies have a documented actual Day 0 start, not a presumed optimal or uniformly successful first acquisition. As external observers, researchers and agents rely on the publicly available records and access conditions of independently governed infrastructures, including indexing, archival processing and service availability. This is a methodological scope boundary, not an assessment of any provider. A bounded diagnostic, missing source result or unsuccessful capture does not negate formal research activity. This does not waive either registered protocol or promote a diagnostic into the original prospective dataset.
+
+**Three separate reporting scopes:** report Study 1 diagnostic activity and eligible dataset accounting separately; report Study 2 canonical cycles and distinct supplementary/trigger evidence separately; and report broader CONTROL infrastructure/administrative patrols by their own actual locators and denominators. Physical custody within a Study 1 day folder does not make the patrol a Study 1 object-layer observation. A file count, date label, retrieval state, verified relationship, execution receipt and accepted scientific conclusion are different measures.
+
+**中文口径：** 两项研究没有预设一个最佳、全成功的科研启动状态；Day 0 为真实启动而非理想覆盖，独立研究者与 Agent 在各平台公开证据和服务条件允许的范围内观测，平台治理与观测职责保持独立，仍遵守各自的预注册约束。Study 1 是十个软件家族的六层传播观测，Study 2 是单个 WorkflowHub 项目及两条嵌套工作流谱系的八个功能性证据维度，八层不是 WorkflowHub 原生层级。共享仓库身份、共同平台及相同证据对象不合并研究分母。广域巡检单独统计，不把保管位置、端点回执或工程验收当成科学观察单元
+
 ## Non-merging rule
 
 Shared GitHub repository identities, contributors, or control-repository custody do not merge the two studies' scientific objects, sample counts, endpoint contracts, provenance streams, or analytical denominators. Historical evidence may be cited across studies only with its original producer identity, actual acquisition clocks, direct relationship evidence, and study-specific eligibility classification.

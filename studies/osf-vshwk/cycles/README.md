@@ -259,3 +259,22 @@ Cumulative retrieval: {"ENDPOINT_ERROR": 194, "RESPONSE_COMPLETE": 115, "RESPONS
 [Cycle 01](cycle-2026-12-25-pst-01/README.md) · [Day 32 report](../day32/README.md). 22 exact locators attempted by direct HTTPS, 4 GitHub HTTP403 (access blocked), 2 WorkflowHub HTTP503, 16 transport timeouts. No primary responses with usable identity fields, all 22 relationships unresolved, not global absence and no inference of changed public relationships or registered-v9 execution. New source main from separately observed maintenance signal is not this cycle's recovered source response. No retry/fallback. Both list and detail clocks preserved; latest approved ID unchanged in list, detail timeout. No condition flags assessed.
 
 Cumulative retrieval: {"RESPONSE_COMPLETE":119,"RESPONSE_PARTIAL":461,"ENDPOINT_ERROR":230,"ACCESS_BLOCKED":4}. Relationships: {"VERIFIED_DIRECT_LINK":154,"RECORD_FOUND_LINK_UNVERIFIED":167,"UNRESOLVED":480,"NOT_ASSESSED":13}. 37 canonical Cycles / 814 known rows. Unknown custody excluded, not zero. Incremental reconciliation against prior validated replay.
+
+
+### Day 0–32 independent retained-index replay — 2026-12-26
+
+Offline review at [pinned main e0e9576](https://github.com/lostlight530/research-software-identity-audit/tree/e0e9576f5f125b1e7b3a170b6368d12e26b89f0b/studies/osf-vshwk/cycles): 37 canonical outcome indexes, each with 22 unique manifest-v1 endpoint IDs, 814 known rows referencing 141 distinct primary source paths; all referenced blob identities match the pinned tree. Unknown custody gaps are excluded, not assigned zero. No new collection, source execution, Cycle, correction of original classifications or new manifest. Counts are derived from the existing endpoint indexes and describe historical recorded states, not a contemporaneous provider census.
+
+| Functional infrastructure dimension | Endpoint rows | Direct link | Found, link unverified | Unresolved | Not assessed |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| L1 Source repository | 148 | 52 | 40 | 56 | 0 |
+| L2 Workflow registry | 111 | 31 | 34 | 46 | 0 |
+| L3 Archival repository | 74 | 0 | 0 | 72 | 2 |
+| L4 Identifier registration and resolution | 148 | 44 | 21 | 83 | 0 |
+| L5 Source preservation | 74 | 0 | 18 | 52 | 4 |
+| L6 Testing, monitoring and execution | 74 | 0 | 17 | 55 | 2 |
+| L7 Researcher attribution | 37 | 6 | 11 | 19 | 1 |
+| L8 Discovery and aggregation | 148 | 21 | 26 | 97 | 4 |
+| Total | 814 | 154 | 167 | 480 | 13 |
+
+The 154 direct-link rows occur across 14 distinct manifest endpoint IDs over repeated cycles; they are not 154 unique relationships or independent findings. Layer 6's lack of a directly verified primary-index relationship does not negate independently retained subsequent source-workflow run evidence, nor does a source run reproduce the registered v9 workflow by implication. Keep supplementary execution receipts, primary endpoint classifications, historical registered identity anchors and later live source states separately attributable. Changes in access or collection transport do not by themselves establish an external infrastructure-state transition.

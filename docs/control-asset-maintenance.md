@@ -106,3 +106,8 @@ The fresh pinned [main tree](https://github.com/lostlight530/research-software-i
 ### Same-Pacific-day repeat maintenance inspection — 2026-12-23 UTC
 
 Pinned main [50f06a7](https://github.com/lostlight530/research-software-identity-audit/tree/50f06a7a4a30ebadb68c949a18d531a06b0e122d) has 2200 tracked paths and 24 exact-byte duplicate groups (50 paths). The scoped offline baseline checks passed; duplicate byte identity alone does not establish obsolete ownership. The [Cycle index](../studies/osf-vshwk/cycles/README.md#cycle-index) omitted existing Day 28 and first Day 29 records from its table despite having dated narrative entries; restored these two navigation rows from canonical records and added the new Cycle 02. The shared and study-local Day 29 entrypoints now distinguish the four Study 1 diagnostic/patrol scopes from the two Study 2 Cycles. Existing dated scientific evidence and archived bytes remain unchanged; exact source checkpoints and superseded presentations are pinned. No change to contracts, corpus, manifest, schedule, release, external platform or study denominator. No general completeness or external link claim.
+
+
+### Year-end OSF alignment — 2026-12-26
+
+See the [independent dual-study evolution and governance baseline](../studies/governance/osf-study-evolution-2026-12-26.md) for the eleven-repository maintenance readback and both registration histories. The owner-supplied Overview texts are compared with retained authority, not substituted for it. The annual documentation alignment is distinct from scientific closure; no historical source, registered condition, schema, release or manifest is modified.

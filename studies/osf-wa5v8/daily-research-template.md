@@ -37,6 +37,8 @@ Derive operational Day N from the [shared Pacific reporting calendar](../README.
 - Preserve every planned unit, including failed, partial, rate-limited, missing, and unresolved states
 - OpenAIRE and OpenAlex are separate platforms mapped to the single discovery_graph layer
 
+For propagation latency, ordering, comparable-field consistency, aggregation recurrence, state transitions and failure frequencies, use only the registered measured fields and eligible timepoints for primary prospective analyses. Diagnostic comparisons and separately declared patrols retain their own denominators and evidence classes; never convert an unknown or unreviewed inclusion field to zero merely to complete the daily report.
+
 Use the existing [observation batch template](../../templates/observation-batch.template.yaml), [observation record template](../../templates/observation-record.template.json), and [evidence record template](../../templates/evidence-record.template.yaml). Do not create a second schema in this Markdown file.
 
 ## 4. Daily entry — copy only after the review
@@ -51,7 +53,7 @@ Use the existing [observation batch template](../../templates/observation-batch.
 - Bounded batch plan, verified checkpoint commits and retained receipt identities:
 - Interrupted batch/error and separately declared continuation, if applicable; unknown original attempts:
 - Retained authority ID, revision-history retrieval and freshness limitation:
-- Wider infrastructure coverage, if separately executed (core representatives / full object-platform checks / supplementary surfaces / institutional interactions; not prospective units):
+- Separate broader infrastructure patrol reference, if executed (scope, actual locator count and clocks in its own record; do not include its rows in Study 1 observation or review totals):
 - Actual source acquisition window (UTC):
 - Asia/Shanghai equivalent:
 - Daily record path:
