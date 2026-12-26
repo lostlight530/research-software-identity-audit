@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_33",
+  "reporting_day": "2026-12-26",
+  "reporting_timezone": "America/Los_Angeles",
+  "base_main": "17c0cd3e958d8ef7ccf782918f1801ba8b8b0051",
+  "authority": {
+    "retained_approved_schema_response": "6afdcc3a7fb0a89b0e3dd7e4",
+    "live_revision_history_status": "Web extraction tool reported both exact OSF list and approved-detail locators inaccessible; live revision freshness unknown. Retain approved dated authority, not a new provider response.",
+    "exact_locator_attempts": [
+      {
+        "reg": "5b329",
+        "kind": "list",
+        "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+        "start": "2026-12-26T16:41:30.750Z",
+        "end": "2026-12-26T16:41:30.983Z",
+        "error_type": "WEB_TOOL_UNAVAILABLE",
+        "error": "URL not accessible via this tool; individual timing unavailable; shared call envelope."
+      },
+      {
+        "reg": "5b329",
+        "kind": "detail",
+        "url": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/",
+        "start": "2026-12-26T16:41:30.750Z",
+        "end": "2026-12-26T16:41:30.983Z",
+        "error_type": "WEB_TOOL_UNAVAILABLE",
+        "error": "URL not accessible via this tool; individual timing unavailable; shared call envelope."
+      }
+    ]
+  },
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day33/monitoring/2026-12-26/01-bounded-eligibility-review/precollection-declaration.json",
+      "git_blob_sha": "c09d27119ddc2837295d06af93be17a1cf4016cb",
+      "commit": "90c36e3bed83d6f9a26ff1c53f69426510f90754"
+    },
+    {
+      "path": "studies/osf-wa5v8/day33/evidence/2026-12-26/01-bounded-eligibility-review/batch-01.jsonl",
+      "git_blob_sha": "5becc49de49d665e4b72d2871208c2d61fc60079",
+      "commit": "308bf4588696019f84c0b628d8e36acd888cddcf"
+    },
+    {
+      "path": "studies/osf-wa5v8/day33/evidence/2026-12-26/01-bounded-eligibility-review/batch-02.jsonl",
+      "git_blob_sha": "902a96f5f28885ede9d75190f8d0bf7548aa214d",
+      "commit": "f3a3e763ae634bf0f50c17d87c93b69b5d37d94d"
+    }
+  ],
+  "checkpoint_readback_utc": [
+    "2026-12-26T16:41:51.927Z",
+    "2026-12-26T16:42:09.351Z",
+    "2026-12-26T16:42:26.746Z"
+  ],
+  "actual_acquisition_window_utc": [
+    "2026-12-26T16:41:58.388Z",
+    "2026-12-26T16:42:14.880Z"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-27T00:41:58.388+08:00",
+    "2026-12-27T00:42:14.880+08:00"
+  ],
+  "bounded_requests": 10,
+  "successful_requests": 10,
+  "distinct_release_ids": 100,
+  "pagination_complete_lists": 0,
+  "unknown_pagination_lists": 10,
+  "comparison": {
+    "prior": "studies/osf-wa5v8/day32/monitoring/2026-12-25/01-bounded-eligibility-review/record.json",
+    "comparable_fields": [
+      "id",
+      "tag_name",
+      "published_at",
+      "draft",
+      "prerelease"
+    ],
+    "matching_repositories": 10,
+    "matching_ids": 100,
+    "added_release_ids": [],
+    "missing_release_ids": [],
+    "mismatches": []
+  },
+  "original_dataset_inclusion": {
+    "first_eligible_event": "UNADJUDICATED",
+    "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT_ESTABLISHED",
+    "schedule_source": "schedule/README.md",
+    "prospective_cells_added": 0,
+    "reason": "No new visible Release ID in comparable bounded projection; no established eligibility or Schedule."
+  },
+  "scientific_disposition": "NO_MATERIAL_CHANGE_IN_COMPARABLE_VISIBLE_RELEASE_PROJECTIONS",
+  "limitations": "Ten exact GitHub connector Release-list locators, selected fields only. Provider raw bytes and pagination headers unavailable. All ten ordered five-field projections match Day32, 100 distinct visible IDs. No new visible ID, no first eligible event adjudicated or applicable predeclared schedule; zero prospective cells added. This is a bounded diagnostic, separate from administrative patrol; OSF live revision freshness unknown after exact list/detail extractor failures.",
+  "correction_history": []
+}

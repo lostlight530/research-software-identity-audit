@@ -1,0 +1,92 @@
+{
+  "record_class": "BOUNDED_TRIGGER_GATE_REVIEW_NOT_PROSPECTIVE_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_33",
+  "reporting_day": "2026-12-26",
+  "reporting_timezone": "America/Los_Angeles",
+  "base_main": "17c0cd3e958d8ef7ccf782918f1801ba8b8b0051",
+  "declared_at_utc": "2026-12-26T16:44:17.245Z",
+  "retained_authority": "6afdcc7108de91a0f0cefd6c",
+  "authority_checks": {
+    "list": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+    "detail": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+    "observed_call_utc": [
+      "2026-12-26T16:41:30.750Z",
+      "2026-12-26T16:41:30.983Z"
+    ],
+    "status": "WEB_TOOL_UNAVAILABLE; live revision freshness unknown"
+  },
+  "manifest_version": 1,
+  "manifest_path": "studies/osf-vshwk/contract/endpoints-v1.json",
+  "manifest_blob": "d34e53993100b54da870c4808e4cd441bd90c10f",
+  "case_project_id": 490,
+  "lineages": [
+    2332,
+    2334
+  ],
+  "scope": "Review two live Git main refs as a bounded maintenance trigger signal only. Compare Day32 year-end governance source heads. Earlier current-day focal workflow-run-list reads returned connector unsupported 400: retain as failed trigger coverage; do not retry or substitute. No full-scope cycle requested for this gate, no scientific endpoint acquisitions, no calendar-triggered Cycle.",
+  "locators": [
+    {
+      "lineage": "A",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/ref/heads/main",
+      "prior_head": "56de339395d6b7c2573a389ee562bf1458a25ea4"
+    },
+    {
+      "lineage": "B",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/ref/heads/main",
+      "prior_head": "948fffda3d8b648781bfe84368b7868c83b7a059"
+    }
+  ],
+  "checkpoint_plan": "One bounded two-ref batch, commit exact selected response fields and read back before presentation.",
+  "source_records": [
+    {
+      "path": "studies/osf-vshwk/day33/gate-review-intent.json",
+      "git_blob_sha": "207eb96e37e14203c215dc021adc49e691cba381",
+      "commit": "441dda5233ce8a69a8f816db0413c08eb9559348"
+    }
+  ],
+  "rows": [
+    {
+      "lineage": "A",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/ref/heads/main",
+      "prior_head": "56de339395d6b7c2573a389ee562bf1458a25ea4",
+      "attempt_start_utc": "2026-12-26T16:44:33.594Z",
+      "attempt_end_utc": "2026-12-26T16:44:34.070Z",
+      "connector_result": "SUCCESS",
+      "head_sha": "56de339395d6b7c2573a389ee562bf1458a25ea4",
+      "head_equal_prior": true,
+      "provider_body_retained": false
+    },
+    {
+      "lineage": "B",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/ref/heads/main",
+      "prior_head": "948fffda3d8b648781bfe84368b7868c83b7a059",
+      "attempt_start_utc": "2026-12-26T16:44:33.595Z",
+      "attempt_end_utc": "2026-12-26T16:44:33.947Z",
+      "connector_result": "SUCCESS",
+      "head_sha": "948fffda3d8b648781bfe84368b7868c83b7a059",
+      "head_equal_prior": true,
+      "provider_body_retained": false
+    }
+  ],
+  "source_window_utc": [
+    "2026-12-26T16:44:33.594Z",
+    "2026-12-26T16:44:34.070Z"
+  ],
+  "focal_workflow_runs": {
+    "status": "NOT_VERIFIED",
+    "earlier_same_day_attempts": "Two connector unsupported URL 400 responses on exact named workflow runs endpoint; no retry or fallback.",
+    "locators": [
+      "https://api.github.com/repos/lostlight530/welcome-to-github/actions/workflows/nexus-life-cycle.yml/runs?per_page=5",
+      "https://api.github.com/repos/lostlight530/zero-entropy-lab/actions/workflows/nexus-life-cycle.yml/runs?per_page=5"
+    ]
+  },
+  "cycle_initiated": false,
+  "primary_endpoint_attempts": 0,
+  "project_layer_bundles_added": 0,
+  "nested_lineage_layer_bundles_added": 0,
+  "disposition": "NO_CYCLE_INITIATED",
+  "reason": "Two source main refs match prior Day32 governance baseline; focal workflow run freshness unknown and other trigger classes unassessed. No positive trigger was established within gate; not a documented full-scope cycle review.",
+  "limits": "Gate observations not primary Cycle rows and not global absence. No registered-v9 execution claim."
+}

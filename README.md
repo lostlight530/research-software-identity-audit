@@ -57,6 +57,7 @@ Both studies have formal OSF preregistrations and retained approved schema-respo
 
 Pacific Day 31 (2026-12-24) [Study 1](studies/osf-wa5v8/day31/README.md) and [Study 2](studies/osf-vshwk/day31/README.md) retained actual timed-out OSF revision retrievals. Current revision freshness remains unknown; the last observed approved anchors remain authoritative, not an assertion that no later revision exists.
 Pacific Day 32 (2026-12-25) [Study 1](studies/osf-wa5v8/day32/README.md) and [Study 2](studies/osf-vshwk/day32/README.md) retained separate OSF revision-list requests returning HTTP 200, no next page, and unchanged latest approved response IDs. Both exact detail requests timed out; retained authority remains in force, detail freshness unknown. This does not backfill Day 31 failures.
+Pacific Day 33 (2026-12-26) [Study 1](studies/osf-wa5v8/day33/README.md) and [Study 2](studies/osf-vshwk/day33/README.md) separately retained exact OSF list/detail locator extraction errors; no new provider-origin revision representation was recovered. Last retained approved authority remains the working anchor; its live freshness is unknown.
 
 | Study | OSF public Project | OSF Study Registration | Current approved schema response | Current registered frame |
 | --- | --- | --- | --- | --- |

@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "record_class": "daily_research_package",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "formal_prospective_cycle",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  },
+  "reporting_timezone": "America/Los_Angeles",
+  "task_day": "DAY_33",
+  "reporting_day": "2026-12-26",
+  "compiled_at_utc": "2026-12-26T16:46:19.599Z",
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "NO_CYCLE_INITIATED",
+    "work_scope": "Independent bounded gate review, two current source refs compared to Day32 governance baseline, not full-scope Cycle.",
+    "results": "Two source main refs match prior Day32 governance baseline; focal workflow run freshness unknown and other trigger classes unassessed. No positive trigger was established within gate; not a documented full-scope cycle review.",
+    "comparison": {
+      "interpretation": "Both head refs unchanged versus Day32 maintenance baseline; unresolved run freshness and other trigger classes, no global no-event claim.",
+      "source_records": [
+        {
+          "path": "studies/governance/osf-study-evolution-2026-12-26.md",
+          "git_blob_sha": "e7ba03863829674703ca35d1ac4b0ea9a994d1d4",
+          "commit": "17c0cd3e958d8ef7ccf782918f1801ba8b8b0051"
+        }
+      ]
+    },
+    "limitations": "Gate observations not primary Cycle rows and not global absence. No registered-v9 execution claim. Two connector unsupported URL 400 responses on exact named workflow runs endpoint; no retry or fallback. OSF list and detail web tool inaccessible; live authority freshness unknown.",
+    "acquisition": {
+      "actual_acquisition_window_utc": null,
+      "actual_acquisition_window_shanghai": null,
+      "new_acquisition_by_alignment": false,
+      "original_review_count": 0,
+      "window_note": "No primary Cycle acquisition; separate two-ref trigger observation window retained in gate-review record."
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-vshwk/day33/gate-review-2026-12-26-pst-01.json",
+        "git_blob_sha": "ec7c0afcf1cca45dcf1a8749e3ac62be092d083a",
+        "commit": "576f6bab9d3938130ae2217cd926e2de78064d4c"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/osf-vshwk/day33/gate-review-2026-12-26-pst-01.json",
+        "git_blob_sha": "ec7c0afcf1cca45dcf1a8749e3ac62be092d083a",
+        "commit": "576f6bab9d3938130ae2217cd926e2de78064d4c"
+      },
+      {
+        "path": "studies/osf-vshwk/day33/gate-review-intent.json",
+        "git_blob_sha": "207eb96e37e14203c215dc021adc49e691cba381",
+        "commit": "576f6bab9d3938130ae2217cd926e2de78064d4c"
+      }
+    ],
+    "original_presentation": [],
+    "aligned_at_utc": null,
+    "source_commit": "576f6bab9d3938130ae2217cd926e2de78064d4c"
+  },
+  "independent_cycles": [],
+  "scoped_gate": {
+    "source": {
+      "path": "studies/osf-vshwk/day33/gate-review-2026-12-26-pst-01.json",
+      "git_blob_sha": "ec7c0afcf1cca45dcf1a8749e3ac62be092d083a",
+      "commit": "576f6bab9d3938130ae2217cd926e2de78064d4c"
+    },
+    "source_window_utc": [
+      "2026-12-26T16:44:33.594Z",
+      "2026-12-26T16:44:34.070Z"
+    ],
+    "disposition": "NO_CYCLE_INITIATED",
+    "cycle_initiated": false,
+    "primary_endpoint_attempts": 0,
+    "project_layer_bundles_added": 0,
+    "nested_lineage_layer_bundles_added": 0,
+    "reason": "Two source main refs match prior Day32 governance baseline; focal workflow run freshness unknown and other trigger classes unassessed. No positive trigger was established within gate; not a documented full-scope cycle review.",
+    "limits": "Gate observations not primary Cycle rows and not global absence. No registered-v9 execution claim."
+  }
+}

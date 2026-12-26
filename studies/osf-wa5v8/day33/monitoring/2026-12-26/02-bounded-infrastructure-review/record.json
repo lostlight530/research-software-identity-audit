@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "study": "OSF_5B329",
+  "record_class": "BOUNDED_INFRASTRUCTURE_MONITORING",
+  "task_day": "DAY_33",
+  "reporting_day": "2026-12-26",
+  "reporting_timezone": "America/Los_Angeles",
+  "scientific_disposition": "BOUNDED_REVIEW_EXECUTED_WITH_LIMITATIONS",
+  "counts_are_not_study_units": true,
+  "actual_acquisition_window_utc": [
+    "2026-12-26T16:43:37.053Z",
+    "2026-12-26T16:43:48.452Z"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-27T00:43:37.053+08:00",
+    "2026-12-27T00:43:48.452+08:00"
+  ],
+  "core_supplementary_interactions": {
+    "CORE_REPRESENTATIVE": 7,
+    "SUPPLEMENTARY_SURFACE": 34,
+    "INSTITUTIONAL_INTERACTION": 4
+  },
+  "distinct_primary_rows": 45,
+  "distinct_exact_urls": 42,
+  "transport_outcomes": {
+    "RESPONSE_PARTIAL": 7,
+    "ENDPOINT_ERROR": 38
+  },
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day33/monitoring/2026-12-26/02-bounded-infrastructure-review/precollection-declaration.json",
+      "git_blob_sha": "63b475807442c53b151881ec1857d6e578ceceb7",
+      "commit": "0b15842e1184f460ce8bf9d7f86c6572de1c7c7e"
+    },
+    {
+      "path": "studies/osf-wa5v8/day33/evidence/2026-12-26/02-bounded-infrastructure-review/batch-01.jsonl",
+      "git_blob_sha": "e82f902a8daa8b87866ccbb609b17487ce6e4351",
+      "commit": "d427198e7fe794d238bec6c7062f126e7c0c72e1",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day33/evidence/2026-12-26/02-bounded-infrastructure-review/batch-02.jsonl",
+      "git_blob_sha": "152fce684aa92b0cd2ed9ed2126ee96c527480b3",
+      "commit": "a1de205b253d5292f9befd3e04621b71983e1f68",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day33/evidence/2026-12-26/02-bounded-infrastructure-review/batch-03.jsonl",
+      "git_blob_sha": "ab288087b5a2d51bf9be160b11c75fc7c5d7206e",
+      "commit": "53bc6e5182c2399699b65ab4191ecf5ffe4fea7f",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day33/evidence/2026-12-26/02-bounded-infrastructure-review/batch-04.jsonl",
+      "git_blob_sha": "e3bcef65f3bc8aae5aba2916a5a99429838b276c",
+      "commit": "64e6123be12412212230fc9763e7868ae66f9c0b",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day33/evidence/2026-12-26/02-bounded-infrastructure-review/batch-05.jsonl",
+      "git_blob_sha": "f727c366c3ab7a19b1aa353fc34d64b376bda867",
+      "commit": "f498ef1a0c754cdd412d61c1fe28c1aa79eb5f64",
+      "rows": 8
+    },
+    {
+      "path": "studies/osf-wa5v8/day33/evidence/2026-12-26/02-bounded-infrastructure-review/batch-06.jsonl",
+      "git_blob_sha": "453e1c70c2c1c0e929cf7c4d3a585073060e6552",
+      "commit": "0879fbfc9681856f2cb7ce84939070043d3cb8c0",
+      "rows": 5
+    }
+  ],
+  "checkpoint_readback_scope": "Declaration read back before acquisition; each of six batches exact content read back and head matched before next.",
+  "checkpoint_readback_utc": [
+    "2026-12-26T16:43:17.385Z",
+    "2026-12-26T16:43:39.151Z",
+    "2026-12-26T16:43:40.920Z",
+    "2026-12-26T16:43:43.667Z",
+    "2026-12-26T16:43:46.090Z",
+    "2026-12-26T16:43:48.169Z",
+    "2026-12-26T16:43:51.125Z"
+  ],
+  "comparison": {
+    "prior_record": {
+      "path": "studies/osf-wa5v8/day32/monitoring/2026-12-25/02-bounded-infrastructure-review/record.json",
+      "git_blob_sha": "f7c7e3cd41f04b3be83636b6b4f0ad9178997ebb",
+      "commit": "17c0cd3e958d8ef7ccf782918f1801ba8b8b0051"
+    },
+    "status": "TRANSPORT_REPRESENTATION_CHANGED_NOT_COMPARABLE",
+    "current_family_stats": "UNKNOWN",
+    "current_institutional_state": "UNKNOWN",
+    "positive_literal_only": "WorkflowHub 2332 title and version 9 (latest) returned by extractor; RSD and standards titles. Not provider-origin identity or execution verification."
+  },
+  "limitations": "Same 45 scoped locators as Day32 but explicitly changed to web extractor representation. No provider HTTP status, raw provider bytes or synchronized provider census. Seven retrieved titles/excerpts only; 38 tool-level errors, not provider failures or object absence. No comparable current Zenodo/OpenAlex/DataCite counter/identity measurement; four institutional rows error, current institutional state unknown. No fallback, retry, approved-source or prospective claim.",
+  "supplementary_institutional": {
+    "rows": 0,
+    "not_executed": "No alternate or fallback transport."
+  }
+}
