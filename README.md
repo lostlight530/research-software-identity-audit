@@ -13,6 +13,8 @@ This repository is the shared operational, evidence, provenance, and reproducibi
 
 The studies share this CONTROL repository only as a governance and evidence-custody location. Shared repository ownership does not merge their scientific objects, sample frames, observation records, or denominators.
 
+The [independent mechanisms and reporting boundaries](studies/README.md#independent-mechanisms-and-reporting-boundaries) distinguish fixed-ten software-family propagation, paired workflow-lineage relationship observation, and separate CONTROL infrastructure patrols. No ideal all-success starting state is presumed: both studies actually started on Day 0 under public-source access constraints, while their registered inclusion and evidence rules remain unchanged.
+
 > **Important:** This repository is not RS11, not a third WorkflowHub lineage, and not an additional research sample in either study.
 
 ## Start here — documentation and repository navigation

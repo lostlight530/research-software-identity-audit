@@ -39,7 +39,7 @@ The daily gate disposition is workflow bookkeeping, not a new research-state tax
 - **One independent project-level case:** WorkflowHub Project 490
 - **Lineage A:** welcome-to-github, WorkflowHub record 2332 v9, DOI 10.48546/workflowhub.workflow.2332.9
 - **Lineage B:** zero-entropy-lab, WorkflowHub record 2334 v9, DOI 10.48546/workflowhub.workflow.2334.9
-- **Analytical scope:** 8 predefined infrastructure layers
+- **Analytical scope:** 8 predefined functional scholarly-infrastructure dimensions, not WorkflowHub platform levels or eight independent subjects
 - **Per complete cycle:** 8 project-layer bundles and 16 nested lineage-layer evidence bundles
 - The 16 nested bundles are repeated descriptive evidence within one case, **not 16 independent samples**
 - **Manifest v1:** 22 endpoint locators across the eight layers; endpoint checks are collection granularity, not research sample size
@@ -55,6 +55,8 @@ The daily gate disposition is workflow bookkeeping, not a new research-state tax
 | L7 Researcher attribution | 1 |
 | L8 Discovery and aggregation | 4 |
 | **Total** | **22** |
+
+The v9 DOI/source commits listed in the [study case](README.md#current-approved-research-case) are historical anchors. Record subsequent source commits, workflow versions, registration states and genuine lifecycle runs separately; require an exact relation to the project or lineage, not merely a matching repository name. A repository archive or an author work entry does not automatically archive or identify the focal workflow. Fixed evidence may be cited with its original clocks and scope, never counted as a new retrieval.
 
 Capture shared Project 490 (`shared`) and shared ORCID (`shared_candidate`) evidence once. Reference both scopes in both lineage analyses without duplicating the underlying source record. Check each nested bundle's endpoint IDs against manifest v1; a correct bundle count alone does not establish reference completeness. Keep the original summary pinned when correcting derived references.
 
@@ -93,7 +95,7 @@ Capture shared Project 490 (`shared`) and shared ORCID (`shared_candidate`) evid
 - Actual first source acquisition (UTC):
 - Actual last source acquisition (UTC):
 - Asia/Shanghai equivalent:
-- Expected endpoints: 22
+- Expected endpoints (from the declared manifest version; v1 = 22):
 - Primary endpoint attempts:
 - Explicit NOT_QUERIED rows and reasons:
 - Explicit NOT_APPLICABLE rows and reasons:
@@ -112,7 +114,7 @@ Capture shared Project 490 (`shared`) and shared ORCID (`shared_candidate`) evid
 1. **Endpoint retrieval:** RESPONSE_COMPLETE, RESPONSE_PARTIAL, NOT_FOUND_AT_QUERIED_ENDPOINT, RATE_LIMITED, ACCESS_BLOCKED, ENDPOINT_ERROR, NOT_QUERIED, NOT_APPLICABLE
 2. **Relationship verification:** VERIFIED_DIRECT_LINK, RECORD_FOUND_LINK_UNVERIFIED, UNRESOLVED, CONFLICT, NOT_ASSESSED, NOT_APPLICABLE
 3. **Record-condition flags:** STALE_METADATA, DUPLICATE_REPRESENTATION, CONFLICTING_METADATA; if the source does not serialize flags, record NOT_SERIALIZED / NOT_ASSESSED, not zero
-4. **Testing / monitoring / execution:** retain exact workflow identity, run ID, triggering event, source revision, status, conclusion, and artifacts separately. A workflow definition or schedule declaration does not prove execution.
+4. **Testing / monitoring / execution:** retain exact workflow identity, run ID, attempt, triggering event, source revision, status, conclusion, and artifacts separately. Identify subsequent genuine lifecycle executions on their actual revisions; registered-v9 reproduction, later execution and registry testing/monitoring are distinct claims. Capture supplementary run evidence with its own provenance, not as primary endpoint recovery. A workflow definition or schedule declaration does not prove execution.
 
 ### Bounded disposition and next work
 

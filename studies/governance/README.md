@@ -2,6 +2,8 @@
 
 This is the shared governance namespace for [Study 1](../osf-wa5v8/README.md) and [Study 2](../osf-vshwk/README.md). The [study entrypoint](../README.md) owns current reporting-day navigation. This directory is **not a third study, new scientific observation, prospective timepoint, cycle or protocol authority**.
 
+[2026-12-26 dual OSF study evolution and year-end governance baseline](osf-study-evolution-2026-12-26.md) — independent registration histories, mechanisms, actual starts, evidence boundaries and dated eleven-repository maintenance readback; not formal research closure.
+
 ## Retained records
 
 | Record | Purpose | Original source |

@@ -45,7 +45,7 @@ The protocol has no fixed calendar interval, predetermined wave count, or fixed 
 - Keep only focal public identifiers and necessary verification fields; document excerpting/redaction and do not retain unrelated public-work entries or private/sensitive incidental material.
 - At most one researcher-initiated retry for transient 5xx / timeout / rate-limit cases; respect visible `Retry-After`; if the intermediary hides the provider response, record opaque transport and do not claim retry compliance
 - Capture shared Project 490 (`shared`) and ORCID (`shared_candidate`) evidence once; reference both scopes in both lineage analyses without multiplying the underlying record. Validate derived endpoint-reference sets against the declared manifest, not only the count of sixteen nested bundles
-- Do not infer workflow execution from a file, registry card, or schedule declaration; require exact workflow identity, run ID, source revision, event, conclusion and associated evidence
+- Do not infer workflow execution from a file, registry card, or schedule declaration; require exact focal workflow identity, Run ID/attempt, actual source revision, event, status/conclusion and associated evidence. Distinguish a later lifecycle execution from independent reproduction of a registered v9 revision; neither absence of v9 execution evidence nor a manifest endpoint error establishes absence of subsequent executions. Supplementary execution evidence retains its own source and is not primary endpoint recovery
 
 ## After acquisition
 
@@ -74,7 +74,7 @@ The protocol has no fixed calendar interval, predetermined wave count, or fixed 
 
 ## Interpretation rules
 
-- 1 project case × 8 layers = 8 project-layer bundles
+- 1 project case × 8 functional infrastructure dimensions = 8 project-layer bundles; these dimensions are not WorkflowHub platform levels
 - 2 lineages × 8 layers = 16 nested lineage-layer bundles, not independent samples
 - Endpoint count is collection granularity, not sample size
 - `RESPONSE_COMPLETE` does not by itself mean identity verified

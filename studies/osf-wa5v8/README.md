@@ -60,7 +60,17 @@ First primary acquisition: `2026-11-23T16:13:17.652Z` to `2026-11-23T16:24:26.42
 
 **中文核对：** Day 0–26 共 27 个日包，原有纪要中 21 天报告了原始复核，计数合计 35，含部分日包单列的巡检与门控，不能当作 35 次独立 Study 1 观测；各日原预注册前瞻数据新增均为零，Day 23–24 为历史证据复核，不认作当日新采集
 
+### Day 0–32 retained scope replay — 2026-12-26
+
+Offline at [main e0e9576](https://github.com/lostlight530/research-software-identity-audit/tree/e0e9576f5f125b1e7b3a170b6368d12e26b89f0b/studies/osf-wa5v8), all 33 daily machine summaries resolve once, 27 report a positive original-review count, and six retain governance, retrospective presentation or no verified new acquisition. Their reported counters sum to 47, a mixed retained-work bookkeeping count (including some separately scoped patrols/gates), not a count of Study 1 scientific observations. The 49 monitoring `record.json` paths are classified by existing directory role: 22 explicitly named release eligibility diagnostic/gate records, 15 periodic/release-propagation/final diagnostic records, 11 separately named infrastructure reviews, and one supplementary failure-custody reconciliation. These are file roles, not unique execution identities or scientific units; a mixed periodic report may itself contain separately scoped subrecords. Do not add the patrols or correction to a prospective denominator.
+
+The independently retained comparable Release projections changed from 80 visible IDs / 50 date-screened candidates (Day 7), to 90 / 60 (Day 18), to 100 / 70 (Day 27); on Days 31–32 all ten projections match on 100 IDs and the five retained fields, with pagination completeness unknown. The earliest visible date-screened candidate is Welcome Release 412628982, not an adjudicated first eligible release. No eligible event or schedule is newly assessed by this offline review.
+
+中文：33 个日包、27 天报告有复核、47 为纪要混合计数；49 个监测 record.json 为文件职责统计，22 适格诊断或门控、15 周期传播等诊断、11 独立巡检、1 失败保管补充，不等于科研观察次数。各采集通道、窗口、分母与证据等级保持独立
+
 ## Original-dataset inclusion accounting
+
+**Day 0–32 retained accounting (2026-12-26 offline):** 31 of the 33 daily summaries explicitly retain zero added prospective cells (including the nested Day 21 field). Day 27 and Day 28 omit the optional inclusion field; do not fill their missing fields with zero. At the pinned baseline, both `observations/raw/` and `observations/derived/` contain only their README files and `schedule/` contains only its README. No admitted prospective timepoint or cell is present in the canonical prospective trees. This is a repository custody/admission statement, not a global claim that no scientific observation exists. The original 27-summary snapshot below remains historical.
 
 **Day 0–26 retained accounting:** The 27 daily summaries report zero additions, including Day 21 under `prospective_dataset.new_cells`. Day 26 did not establish an eligible trigger or a declared timepoint in this scope. These fields are not part of diagnostic status, performance or completion. The approved [timing and retention rules](../../schedule/README.md) are unchanged; no observations are reclassified.
 
