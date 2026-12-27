@@ -74,6 +74,7 @@ Each completed daily workspace contains a substantive report, machine-readable s
 | **Day 31** | 2026-12-24 | [Day 31](osf-wa5v8/day31/README.md) — bounded eligibility diagnostic | [Day 31](osf-vshwk/day31/README.md) — one independent full-scope Cycle | Separate declarations and verified evidence checkpoints; no prospective admission in Study 1 |
 | **Day 32** | 2026-12-25 | [Day 32](osf-wa5v8/day32/README.md) — bounded eligibility diagnostic + separate 45-locator patrol | [Day 32](osf-vshwk/day32/README.md) — independent full-scope Cycle with unresolved results | Separate declared scopes and durable checkpoints; no prospective admission |
 | **Day 33** | 2026-12-26 | [Day 33](osf-wa5v8/day33/README.md) — bounded Release diagnostic + separate 45-locator administrative patrol | [Day 33](osf-vshwk/day33/README.md) — bounded trigger review, no Cycle initiated | Distinct scopes; 100 visible IDs unchanged, no prospective admission |
+| **Day 34** | 2026-12-27 | [Day 34](osf-wa5v8/day34/README.md) — independent bounded release diagnostic | [Day 34](osf-vshwk/day34/README.md) — source trigger gate and independent Cycle 38 | Distinct scope, 100 visible Release IDs unchanged; 22 new primary Cycle rows |
 
 **2026-11-26 Pacific — earlier separate review (original task-day label unassigned; indexed under Day 3):** [Startup gate review](governance/startup-gate-review-2026-11-26.json) retains release candidates for Study 1 (zero prospective cells added) and Study 2 event evidence. Study 2 [capture attempt 01](osf-vshwk/capture-gaps/2026-11-26-pst-01/README.md) remains blocked with unknown attempt count. The [independent cycle 02](osf-vshwk/cycles/cycle-2026-11-26-pst-02/README.md) retains 22/22 new attempt receipts (4 complete expected identity-field responses, 14 partial, 4 errors); dated extractor representations do not establish fresh origin state.
 
@@ -118,6 +119,7 @@ Each completed daily workspace contains a substantive report, machine-readable s
 | 31 | 2026-12-24 | [Day 31](osf-wa5v8/day31/README.md) · 100 visible Release IDs matched, no prospective admission | [Day 31](osf-vshwk/day31/README.md) · 1 Cycle / 22 accounted locators (4 complete / 0 partial / 18 errors) |
 | 32 | 2026-12-25 | [Day 32](osf-wa5v8/day32/README.md) · 100 visible Release IDs matched; separate 45-locator patrol, no prospective admission | [Day 32](osf-vshwk/day32/README.md) · 1 Cycle / 22 attempted (4 blocked / 18 errors) |
 | 33 | 2026-12-26 | [Day 33](osf-wa5v8/day33/README.md) · 100 visible IDs unchanged; separate 45-locator patrol, 7 partial / 38 extractor errors | [Day 33](osf-vshwk/day33/README.md) · no Cycle initiated in bounded trigger review |
+| 34 | 2026-12-27 | [Day 34](osf-wa5v8/day34/README.md) · 100 visible IDs unchanged, no prospective admission | [Day 34](osf-vshwk/day34/README.md) · Cycle 38, 22/22 attempted; 38 Cycles / 836 known rows |
 
 Rows come from both owning daily summaries and the canonical Study 2 outcome indexes. Dates without a retained Cycle are not evidence that no attempts took place. Source clocks and historical captures remain unchanged; no external request belongs to this reconciliation.
 

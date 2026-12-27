@@ -1,0 +1,39 @@
+{
+  "record_class": "BOUNDED_TRIGGER_GATE_CONTINUATION_INTENT_NOT_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_34",
+  "reporting_day": "2026-12-27",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-12-27T09:04:39.858Z",
+  "original_intent": {
+    "path": "studies/osf-vshwk/day34/gate-review-intent.json",
+    "git_blob_sha": "c1b8547892c1239fe36846d820cf91277c19f342",
+    "commit": "ae96b696237a73dd533ed2f60d303fb3c4cfb3b0"
+  },
+  "interruption": {
+    "description": "First attempted two-ref gate processing aborted before retention while parsing the prior workflow contents response as JSON; the tool returned YAML text beginning 'name: NEXUS'. Retained exact raw response, selected ref and individual clocks unavailable; no attempt count asserted beyond the first lineage flow having begun. No results reused in continuation.",
+    "error": "SyntaxError: Unexpected token 'a', \"name: NEXUS\"... is not valid JSON",
+    "actual_original_window_utc": null
+  },
+  "scope": "Distinct continuation of the same bounded source trigger gate. Read two declared ref locators again and exact prior/current pinned workflow path using github_fetch_file, which returns declared blob SHA and UTF-8 representation. No Cycle or additional endpoint collection; no provider byte verification inference.",
+  "locators": [
+    {
+      "lineage": "A",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/ref/heads/main",
+      "prior_head": "56de339395d6b7c2573a389ee562bf1458a25ea4",
+      "workflow_path": ".github/workflows/nexus-life-cycle.yml",
+      "previous_workflow_locator": "https://api.github.com/repos/lostlight530/welcome-to-github/contents/.github/workflows/nexus-life-cycle.yml?ref=56de339395d6b7c2573a389ee562bf1458a25ea4",
+      "current_workflow_locator_template": "https://api.github.com/repos/lostlight530/welcome-to-github/contents/.github/workflows/nexus-life-cycle.yml?ref={observed_head}"
+    },
+    {
+      "lineage": "B",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/ref/heads/main",
+      "prior_head": "948fffda3d8b648781bfe84368b7868c83b7a059",
+      "workflow_path": ".github/workflows/nexus-life-cycle.yml",
+      "previous_workflow_locator": "https://api.github.com/repos/lostlight530/zero-entropy-lab/contents/.github/workflows/nexus-life-cycle.yml?ref=948fffda3d8b648781bfe84368b7868c83b7a059",
+      "current_workflow_locator_template": "https://api.github.com/repos/lostlight530/zero-entropy-lab/contents/.github/workflows/nexus-life-cycle.yml?ref={observed_head}"
+    }
+  ],
+  "checkpoint_plan": "Retain all continuation rows and actual clocks; commit and read back before synthesis. Prior interrupted activity remains uncounted and unknown."
+}

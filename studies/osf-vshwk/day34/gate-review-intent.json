@@ -1,0 +1,48 @@
+{
+  "record_class": "BOUNDED_TRIGGER_REVIEW_INTENT_NOT_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_34",
+  "reporting_day": "2026-12-27",
+  "reporting_timezone": "America/Los_Angeles",
+  "base_main": "99767bd027d75fcbf36486fe5811cbd6c9d7638c",
+  "declared_at_utc": "2026-12-27T09:03:16.374Z",
+  "retained_authority": "6afdcc7108de91a0f0cefd6c",
+  "authority_checks": {
+    "list": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+    "detail": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+    "observed_call_utc": [
+      "2026-12-27T09:02:45.967Z",
+      "2026-12-27T09:02:46.219Z"
+    ],
+    "status": "WEB_TOOL_UNAVAILABLE; live revision freshness unknown"
+  },
+  "manifest_version": 1,
+  "manifest_path": "studies/osf-vshwk/contract/endpoints-v1.json",
+  "manifest_blob": "d34e53993100b54da870c4808e4cd441bd90c10f",
+  "case_project_id": 490,
+  "lineages": [
+    2332,
+    2334
+  ],
+  "scope": "Independent bounded source trigger review: compare two source refs and exact lifecycle workflow file identities at prior and current pinned refs. Current-day maintenance reports identify candidate source changes, not a registered WorkflowHub version or actual lifecycle execution. No full-scope review or scientific endpoint acquisition in this gate. Reassess whether exact workflow change constitutes relevant public-infrastructure event, not calendar trigger.",
+  "locators": [
+    {
+      "lineage": "A",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/ref/heads/main",
+      "prior_head": "56de339395d6b7c2573a389ee562bf1458a25ea4",
+      "workflow_path": ".github/workflows/nexus-life-cycle.yml",
+      "previous_workflow_locator": "https://api.github.com/repos/lostlight530/welcome-to-github/contents/.github/workflows/nexus-life-cycle.yml?ref=56de339395d6b7c2573a389ee562bf1458a25ea4",
+      "current_workflow_locator_template": "https://api.github.com/repos/lostlight530/welcome-to-github/contents/.github/workflows/nexus-life-cycle.yml?ref={observed_head}"
+    },
+    {
+      "lineage": "B",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/ref/heads/main",
+      "prior_head": "948fffda3d8b648781bfe84368b7868c83b7a059",
+      "workflow_path": ".github/workflows/nexus-life-cycle.yml",
+      "previous_workflow_locator": "https://api.github.com/repos/lostlight530/zero-entropy-lab/contents/.github/workflows/nexus-life-cycle.yml?ref=948fffda3d8b648781bfe84368b7868c83b7a059",
+      "current_workflow_locator_template": "https://api.github.com/repos/lostlight530/zero-entropy-lab/contents/.github/workflows/nexus-life-cycle.yml?ref={observed_head}"
+    }
+  ],
+  "checkpoint_plan": "One bounded two-ref batch and two fixed prior/current lifecycle workflow blob comparisons, retain exact source fields and clock; commit and read back before presentation or commissioning a separate Cycle."
+}
