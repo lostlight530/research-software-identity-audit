@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "task_day": "DAY_34",
+  "reporting_day": "2026-12-27",
+  "reporting_timezone": "America/Los_Angeles",
+  "base_main": "99767bd027d75fcbf36486fe5811cbd6c9d7638c",
+  "authority": {
+    "retained_approved_schema_response": "6afdcc3a7fb0a89b0e3dd7e4",
+    "live_revision_history_status": "Web extraction tool reported both exact OSF list and approved-detail locators inaccessible; live revision freshness unknown. Retain approved dated authority, not a new provider response.",
+    "exact_locator_attempts": [
+      {
+        "reg": "5b329",
+        "kind": "list",
+        "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/",
+        "start": "2026-12-27T09:02:45.967Z",
+        "end": "2026-12-27T09:02:46.219Z",
+        "error_type": "WEB_TOOL_UNAVAILABLE",
+        "error": "URL not accessible via this tool; individual timing unavailable; shared call envelope."
+      },
+      {
+        "reg": "5b329",
+        "kind": "detail",
+        "url": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/",
+        "start": "2026-12-27T09:02:45.967Z",
+        "end": "2026-12-27T09:02:46.219Z",
+        "error_type": "WEB_TOOL_UNAVAILABLE",
+        "error": "URL not accessible via this tool; individual timing unavailable; shared call envelope."
+      }
+    ]
+  },
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day34/monitoring/2026-12-27/01-bounded-eligibility-review/precollection-declaration.json",
+      "git_blob_sha": "bdc8051d35447a6b00cae7c69de8b5d7f8521ed0",
+      "commit": "ae96b696237a73dd533ed2f60d303fb3c4cfb3b0"
+    },
+    {
+      "path": "studies/osf-wa5v8/day34/evidence/2026-12-27/01-bounded-eligibility-review/batch-01.jsonl",
+      "git_blob_sha": "3415f79aec1f3cddbe6a6ba6e8b500c4b0dffb60",
+      "commit": "f22cce68ac84ed6257f0dd65438e2aa1e9b7d1b7"
+    },
+    {
+      "path": "studies/osf-wa5v8/day34/evidence/2026-12-27/01-bounded-eligibility-review/batch-02.jsonl",
+      "git_blob_sha": "5522423a187dc2f6e449dfef61eedaf23498856a",
+      "commit": "8814fa705e5d616ecd8294bc1b7a7e085dffc745"
+    }
+  ],
+  "checkpoint_readback_utc": [
+    "2026-12-27T09:03:21.803Z",
+    "2026-12-27T09:03:50.992Z",
+    "2026-12-27T09:04:15.658Z"
+  ],
+  "actual_acquisition_window_utc": [
+    "2026-12-27T09:03:45.358Z",
+    "2026-12-27T09:04:12.791Z"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-27T17:03:45.358+08:00",
+    "2026-12-27T17:04:12.791+08:00"
+  ],
+  "bounded_requests": 10,
+  "successful_requests": 10,
+  "distinct_release_ids": 100,
+  "pagination_complete_lists": 0,
+  "unknown_pagination_lists": 10,
+  "comparison": {
+    "prior": "studies/osf-wa5v8/day33/monitoring/2026-12-26/01-bounded-eligibility-review/record.json",
+    "comparable_fields": [
+      "id",
+      "tag_name",
+      "published_at",
+      "draft",
+      "prerelease"
+    ],
+    "matching_repositories": 10,
+    "matching_ids": 100,
+    "added_release_ids": [],
+    "missing_release_ids": [],
+    "mismatches": []
+  },
+  "original_dataset_inclusion": {
+    "first_eligible_event": "UNADJUDICATED",
+    "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT_ESTABLISHED",
+    "schedule_source": "schedule/README.md",
+    "prospective_cells_added": 0,
+    "reason": "No new visible Release ID in comparable bounded projection; no established eligibility or Schedule."
+  },
+  "scientific_disposition": "NO_MATERIAL_CHANGE_IN_COMPARABLE_VISIBLE_RELEASE_PROJECTIONS",
+  "limitations": "Ten exact GitHub connector Release-list locators, selected five fields only. Provider raw bytes and pagination headers unavailable. All ten ordered projections match Day33, 100 distinct visible IDs, no new visible Release ID; eligibility and schedule remain unadjudicated/not established; zero prospective cells added. No repeat administrative patrol; live OSF revision freshness unknown.",
+  "correction_history": []
+}
