@@ -1,0 +1,96 @@
+{
+  "record_class": "BOUNDED_TRIGGER_GATE_REVIEW_NOT_PROSPECTIVE_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_35",
+  "reporting_day": "2026-12-28",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-12-28T16:41:56.814Z",
+  "prior_gate_receipt": {
+    "path": "studies/osf-vshwk/day35/gate-review-2026-12-28-pst-01.json",
+    "git_blob_sha": "697b48f98ed253f66c1d64ec07c1af69495f5d42",
+    "commit": "c259ddb4363e6912d685f095c041272eced1ec8a"
+  },
+  "original_attempt_state": "CAPTURE_CUSTODY_GAP",
+  "source_records": [
+    {
+      "path": "studies/osf-vshwk/day35/gate-review-2026-12-28-pst-01-recovery-intent.json",
+      "git_blob_sha": "aff61d54778d68544280826f5724fb4c5ca47056",
+      "commit": "003e8f90a5af95d77e03afc7e0824d1613cf4b56"
+    }
+  ],
+  "rows": [
+    {
+      "lineage": "A",
+      "items": [
+        {
+          "which": "prior",
+          "ref": "ca92d84f627c9c00afeadf92db7be4167bd36991",
+          "commit_sha": "ca92d84f627c9c00afeadf92db7be4167bd36991",
+          "tree_sha": "dc464f6a96cc06689de2997fab0c35a5b9456865",
+          "tree_truncated": false,
+          "workflow_path": ".github/workflows/nexus-life-cycle.yml",
+          "git_blob_sha": "210fb966a7666645bb5222bee136b3af773c28c5",
+          "started_at_utc": "2026-12-28T16:42:10.804Z",
+          "completed_at_utc": "2026-12-28T16:42:12.233Z",
+          "status": "SUCCESS",
+          "provider_body_retained": false
+        },
+        {
+          "which": "current",
+          "ref": "716e3cc5507916e22560615cdb5c341ff2778d57",
+          "commit_sha": "716e3cc5507916e22560615cdb5c341ff2778d57",
+          "tree_sha": "82d08e21cda52604d8c7678e26fa20738187bc85",
+          "tree_truncated": false,
+          "workflow_path": ".github/workflows/nexus-life-cycle.yml",
+          "git_blob_sha": "210fb966a7666645bb5222bee136b3af773c28c5",
+          "started_at_utc": "2026-12-28T16:42:12.233Z",
+          "completed_at_utc": "2026-12-28T16:42:13.157Z",
+          "status": "SUCCESS",
+          "provider_body_retained": false
+        }
+      ],
+      "workflow_blob_changed": false
+    },
+    {
+      "lineage": "B",
+      "items": [
+        {
+          "which": "prior",
+          "ref": "9dfe24cf02fc177fbc33f3deff4148826d5e463b",
+          "commit_sha": "9dfe24cf02fc177fbc33f3deff4148826d5e463b",
+          "tree_sha": "db43c50a8a24f9187425964ffa2fb0d9107df1f9",
+          "tree_truncated": false,
+          "workflow_path": ".github/workflows/nexus-life-cycle.yml",
+          "git_blob_sha": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
+          "started_at_utc": "2026-12-28T16:42:13.157Z",
+          "completed_at_utc": "2026-12-28T16:42:14.778Z",
+          "status": "SUCCESS",
+          "provider_body_retained": false
+        },
+        {
+          "which": "current",
+          "ref": "20bf892df2109ecf5f250df7213e0eaad9838f03",
+          "commit_sha": "20bf892df2109ecf5f250df7213e0eaad9838f03",
+          "tree_sha": "79d31802113bf3592eca2e733353ee42e3791284",
+          "tree_truncated": false,
+          "workflow_path": ".github/workflows/nexus-life-cycle.yml",
+          "git_blob_sha": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
+          "started_at_utc": "2026-12-28T16:42:14.778Z",
+          "completed_at_utc": "2026-12-28T16:42:15.844Z",
+          "status": "SUCCESS",
+          "provider_body_retained": false
+        }
+      ],
+      "workflow_blob_changed": false
+    }
+  ],
+  "source_window_utc": [
+    "2026-12-28T16:42:10.804Z",
+    "2026-12-28T16:42:15.844Z"
+  ],
+  "disposition": "NO_CYCLE_INITIATED",
+  "cycle_initiated": false,
+  "primary_endpoint_attempts": 0,
+  "reason": "Focal blob comparison via separately predeclared fixed Git tree paths; initial parser-path failure and interrupted continuation remain retained. Current external running state and authority freshness unknown."
+}
