@@ -13,23 +13,28 @@
   "reporting_timezone": "America/Los_Angeles",
   "task_day": "DAY_34",
   "reporting_day": "2026-12-27",
-  "compiled_at_utc": "2026-12-27T09:12:32.880Z",
+  "compiled_at_utc": "2026-12-28T07:41:07.805Z",
   "daily_package": {
     "format_version": "1.0",
     "status": "CYCLE_ATTEMPTS_CLOSED_WITH_UNRESOLVED_RESULTS",
-    "work_scope": "An independent bounded source trigger gate with interrupted first attempt and declared continuation, followed by independently authorized and predeclared Cycle 38; primary attempts exclude gate.",
-    "results": "22 independent exact manifest locators attempted, 10 complete, 1 partial, 11 errors; 4 direct, 7 found-unverified, 11 unresolved. GitHub head/workflow connector fields, DataCite exact DOI metadata (destination URLs literal workflowhub.eu), SWH origin visits/snapshots (repository-level, predate current refs), ORCID four focal put-code candidates in a bounded representation, and OpenAlex exact DOI works returned. WorkflowHub and DOI resolvers returned 503, Zenodo 500, OpenAIRE 405; named Actions requests returned connector unsupported-URL errors, not provider HTTP status. Current source workflow definitions do not prove execution of registered v9. No fallback, retries, external writes, inferred source absence or provider body hashes. Live OSF revision freshness unknown; retained approved authority used. Mixed declared transport differs from prior direct HTTPS, no provider trend inferred.",
+    "work_scope": "An independent bounded source trigger gate with interrupted first attempt and declared continuation, followed by independently authorized and predeclared Cycle 38; primary attempts exclude gate. Independent additional bounded trigger recheck with its own declaration and durable receipt.",
+    "results": "22 independent exact manifest locators attempted, 10 complete, 1 partial, 11 errors; 4 direct, 7 found-unverified, 11 unresolved. GitHub head/workflow connector fields, DataCite exact DOI metadata (destination URLs literal workflowhub.eu), SWH origin visits/snapshots (repository-level, predate current refs), ORCID four focal put-code candidates in a bounded representation, and OpenAlex exact DOI works returned. WorkflowHub and DOI resolvers returned 503, Zenodo 500, OpenAIRE 405; named Actions requests returned connector unsupported-URL errors, not provider HTTP status. Current source workflow definitions do not prove execution of registered v9. No fallback, retries, external writes, inferred source absence or provider body hashes. Live OSF revision freshness unknown; retained approved authority used. Mixed declared transport differs from prior direct HTTPS, no provider trend inferred. Independent same-Pacific-Day-34 recheck on Asia/Shanghai 2026-12-28: both live source heads moved, but exact focal workflow definition blobs and Python 3.13 lines remain unchanged against the Cycle 38 comparator. No new focal source event established in this bounded gate; no Cycle 39 initiated. Both exact OSF authority locators unavailable to web tool; current approved revision freshness and focal execution remain unknown.",
     "comparison": {
-      "interpretation": "Both focal workflow definitions changed Python 3.10 to 3.13; separate Cycle 38 recovered 10 complete and 1 partial representations, with mixed transport compared to prior Cycle. No provider trend or v9 execution inference.",
+      "interpretation": "Both focal workflow definitions changed Python 3.10 to 3.13; separate Cycle 38 recovered 10 complete and 1 partial representations, with mixed transport compared to prior Cycle. No provider trend or v9 execution inference. Independent same-Pacific-Day-34 recheck on Asia/Shanghai 2026-12-28: both live source heads moved, but exact focal workflow definition blobs and Python 3.13 lines remain unchanged against the Cycle 38 comparator. No new focal source event established in this bounded gate; no Cycle 39 initiated. Both exact OSF authority locators unavailable to web tool; current approved revision freshness and focal execution remain unknown.",
       "source_records": [
         {
           "path": "studies/osf-vshwk/cycles/cycle-2026-12-25-pst-01/cycle-summary.json",
           "git_blob_sha": "2b2fdbb80250634f6149776382c8f030e41c6a62",
           "commit": "99767bd027d75fcbf36486fe5811cbd6c9d7638c"
+        },
+        {
+          "path": "studies/osf-vshwk/day34/gate-review-2026-12-27-pst-01.json",
+          "git_blob_sha": "8654d02fded28fe4647993f65c95e43e8ba54055",
+          "commit": "7497a9bf3f6be01e1931e785c4d39ae6898312cc"
         }
       ]
     },
-    "limitations": "22 independent exact manifest locators attempted, 10 complete, 1 partial, 11 errors; 4 direct, 7 found-unverified, 11 unresolved. GitHub head/workflow connector fields, DataCite exact DOI metadata (destination URLs literal workflowhub.eu), SWH origin visits/snapshots (repository-level, predate current refs), ORCID four focal put-code candidates in a bounded representation, and OpenAlex exact DOI works returned. WorkflowHub and DOI resolvers returned 503, Zenodo 500, OpenAIRE 405; named Actions requests returned connector unsupported-URL errors, not provider HTTP status. Current source workflow definitions do not prove execution of registered v9. No fallback, retries, external writes, inferred source absence or provider body hashes. Live OSF revision freshness unknown; retained approved authority used. Mixed declared transport differs from prior direct HTTPS, no provider trend inferred. Both exact focal source workflow paths and ref identities changed; connector selected file metadata and Python version lines are retained, not provider raw bytes. This is a relevant source-infrastructure event, not a WorkflowHub version update, registered-v9 execution or full Cycle. The first attempt was interrupted by a parser representation error; original precise clocks/count not recoverable. Separate continuation was predeclared and read back. Live authority freshness and focal run freshness remain unknown.",
+    "limitations": "22 independent exact manifest locators attempted, 10 complete, 1 partial, 11 errors; 4 direct, 7 found-unverified, 11 unresolved. GitHub head/workflow connector fields, DataCite exact DOI metadata (destination URLs literal workflowhub.eu), SWH origin visits/snapshots (repository-level, predate current refs), ORCID four focal put-code candidates in a bounded representation, and OpenAlex exact DOI works returned. WorkflowHub and DOI resolvers returned 503, Zenodo 500, OpenAIRE 405; named Actions requests returned connector unsupported-URL errors, not provider HTTP status. Current source workflow definitions do not prove execution of registered v9. No fallback, retries, external writes, inferred source absence or provider body hashes. Live OSF revision freshness unknown; retained approved authority used. Mixed declared transport differs from prior direct HTTPS, no provider trend inferred. Both exact focal source workflow paths and ref identities changed; connector selected file metadata and Python version lines are retained, not provider raw bytes. This is a relevant source-infrastructure event, not a WorkflowHub version update, registered-v9 execution or full Cycle. The first attempt was interrupted by a parser representation error; original precise clocks/count not recoverable. Separate continuation was predeclared and read back. Live authority freshness and focal run freshness remain unknown. Independent same-Pacific-Day-34 recheck on Asia/Shanghai 2026-12-28: both live source heads moved, but exact focal workflow definition blobs and Python 3.13 lines remain unchanged against the Cycle 38 comparator. No new focal source event established in this bounded gate; no Cycle 39 initiated. Both exact OSF authority locators unavailable to web tool; current approved revision freshness and focal execution remain unknown.",
     "acquisition": {
       "actual_acquisition_window_utc": [
         "2026-12-27T09:08:49.825Z",
@@ -41,7 +46,7 @@
       ],
       "new_acquisition_by_alignment": false,
       "original_review_count": 1,
-      "window_note": "Primary Cycle acquisition window only; trigger gate continuation and interrupted first attempt separately retained."
+      "window_note": "Primary Cycle acquisition window only; trigger gate continuation and interrupted first attempt separately retained. Additional gate source window is independently retained and excluded from primary Cycle acquisition."
     },
     "source_records": [
       {
@@ -53,6 +58,11 @@
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-27-pst-01/cycle-summary.json",
         "git_blob_sha": "32aec700bd3386f41428acdf14c7e07e13ba9042",
         "commit": "641150ec1467269ff47f49d4327e282f8a43081a"
+      },
+      {
+        "path": "studies/osf-vshwk/day34/gate-recheck-2026-12-28-cst-01.json",
+        "git_blob_sha": "c227268b07c2885a5b70bb20abf6da30400f827f",
+        "commit": "0013855beb1e89a29f70f0c953388b089ca8e896"
       }
     ],
     "source_inventory": [
@@ -115,11 +125,37 @@
         "path": "studies/osf-vshwk/cycles/cycle-2026-12-27-pst-01/evidence/README.md",
         "git_blob_sha": "d2ced0e45f1c76c7a3ba0011290b337d9597070f",
         "commit": "641150ec1467269ff47f49d4327e282f8a43081a"
+      },
+      {
+        "path": "studies/osf-vshwk/day34/gate-recheck-2026-12-28-cst-01-intent.json",
+        "git_blob_sha": "f7d05a8c4be9285ee6ccc5d41e9e242bff8d40ef",
+        "commit": "765b2b0f2d9b181eede11df25761884ed36abfc6"
+      },
+      {
+        "path": "studies/osf-vshwk/day34/gate-recheck-2026-12-28-cst-01.json",
+        "git_blob_sha": "c227268b07c2885a5b70bb20abf6da30400f827f",
+        "commit": "0013855beb1e89a29f70f0c953388b089ca8e896"
       }
     ],
-    "original_presentation": [],
-    "aligned_at_utc": null,
-    "source_commit": "641150ec1467269ff47f49d4327e282f8a43081a"
+    "original_presentation": [
+      {
+        "path": "studies/osf-vshwk/day34/README.md",
+        "git_blob_sha": "8274345c083674d12574cabecfa832aa04e4e630",
+        "commit": "7497a9bf3f6be01e1931e785c4d39ae6898312cc"
+      },
+      {
+        "path": "studies/osf-vshwk/day34/summary.json",
+        "git_blob_sha": "ee4545bdb7171c1d1c2fdd0eebb2dfe691e143dc",
+        "commit": "7497a9bf3f6be01e1931e785c4d39ae6898312cc"
+      },
+      {
+        "path": "studies/osf-vshwk/day34/evidence/README.md",
+        "git_blob_sha": "205fea032a853e8d1997eb47020d6995e6531181",
+        "commit": "7497a9bf3f6be01e1931e785c4d39ae6898312cc"
+      }
+    ],
+    "aligned_at_utc": "2026-12-28T07:41:07.805Z",
+    "source_commit": "0013855beb1e89a29f70f0c953388b089ca8e896"
   },
   "independent_cycles": [
     {
@@ -547,5 +583,34 @@
       "UNRESOLVED": 491,
       "NOT_ASSESSED": 13
     }
-  }
+  },
+  "supplementary_gate_rechecks": [
+    {
+      "source": {
+        "path": "studies/osf-vshwk/day34/gate-recheck-2026-12-28-cst-01.json",
+        "git_blob_sha": "c227268b07c2885a5b70bb20abf6da30400f827f",
+        "commit": "0013855beb1e89a29f70f0c953388b089ca8e896"
+      },
+      "intent": {
+        "path": "studies/osf-vshwk/day34/gate-recheck-2026-12-28-cst-01-intent.json",
+        "git_blob_sha": "f7d05a8c4be9285ee6ccc5d41e9e242bff8d40ef",
+        "commit": "765b2b0f2d9b181eede11df25761884ed36abfc6"
+      },
+      "source_window_utc": [
+        "2026-12-28T07:40:08.353Z",
+        "2026-12-28T07:40:10.605Z"
+      ],
+      "authority_window_utc": [
+        "2026-12-28T07:40:01.196Z",
+        "2026-12-28T07:40:01.500Z"
+      ],
+      "disposition": "NO_CYCLE_INITIATED",
+      "cycle_initiated": false,
+      "primary_endpoint_attempts": 0,
+      "project_layer_bundles_added": 0,
+      "nested_lineage_layer_bundles_added": 0,
+      "reason": "Both live main refs changed, but exact focal workflow blobs and Python 3.13 lines are unchanged relative to Cycle 38's gate comparator. Ref movement alone does not establish a relevant focal infrastructure event; no separately commissioned full-scope review was declared in this gate.",
+      "limits": "Gate scope only; workflow run and external registry freshness unknown. Selected GitHub connector metadata and file lines, not provider raw bytes. OSF live revision history unavailable, retained approved authority used. Neither source absence nor registered-v9 execution inferred."
+    }
+  ]
 }

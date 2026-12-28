@@ -15,6 +15,11 @@
 - [studies/osf-vshwk/cycles/cycle-2026-12-27-pst-01/README.md](../../cycles/cycle-2026-12-27-pst-01/README.md) · blob `b2d8b12f4d43686734bdda831d6fe3e8d662509e` · checkpoint `641150ec1467269ff47f49d4327e282f8a43081a`
 - [studies/osf-vshwk/cycles/cycle-2026-12-27-pst-01/evidence/README.md](../../cycles/cycle-2026-12-27-pst-01/evidence/README.md) · blob `d2ced0e45f1c76c7a3ba0011290b337d9597070f` · checkpoint `641150ec1467269ff47f49d4327e282f8a43081a`
 
+- [studies/osf-vshwk/day34/gate-recheck-2026-12-28-cst-01-intent.json](../gate-recheck-2026-12-28-cst-01-intent.json) · blob `f7d05a8c4be9285ee6ccc5d41e9e242bff8d40ef` · checkpoint `765b2b0f2d9b181eede11df25761884ed36abfc6`
+- [studies/osf-vshwk/day34/gate-recheck-2026-12-28-cst-01.json](../gate-recheck-2026-12-28-cst-01.json) · blob `c227268b07c2885a5b70bb20abf6da30400f827f` · checkpoint `0013855beb1e89a29f70f0c953388b089ca8e896`
+
 ## Scope and limitations
 
 Selected representations and actual errors; no provider-origin body hash is asserted. Presentation does not create new primary acquisition or a Cycle.
+
+The supplemental gate was acquired independently of Cycle 38 and does not change its canonical primary accounting. The two existing authority locators returned web-tool errors; no inferred provider response status.
