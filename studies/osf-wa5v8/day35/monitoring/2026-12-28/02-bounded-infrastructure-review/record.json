@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "study": "OSF_5B329",
+  "record_class": "BOUNDED_INFRASTRUCTURE_MONITORING",
+  "task_day": "DAY_35",
+  "reporting_day": "2026-12-28",
+  "reporting_timezone": "America/Los_Angeles",
+  "scientific_disposition": "BOUNDED_REVIEW_EXECUTED_WITH_LIMITATIONS",
+  "counts_are_not_study_units": true,
+  "actual_acquisition_window_utc": [
+    "2026-12-28T16:42:30.515Z",
+    "2026-12-28T16:42:57.494Z"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-29T00:42:30.515+08:00",
+    "2026-12-29T00:42:57.494+08:00"
+  ],
+  "core_supplementary_interactions": {
+    "CORE_REPRESENTATIVE": 7,
+    "SUPPLEMENTARY_SURFACE": 34,
+    "INSTITUTIONAL_INTERACTION": 4
+  },
+  "distinct_primary_rows": 45,
+  "distinct_exact_urls": 42,
+  "transport_outcomes": {
+    "RESPONSE_PARTIAL": 6,
+    "ENDPOINT_ERROR": 39
+  },
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day35/monitoring/2026-12-28/02-bounded-infrastructure-review/precollection-declaration.json",
+      "git_blob_sha": "bf414c130a57d30bdcb6fd6369b80bcadc2e66fa",
+      "commit": "db3c84e2def7ac9414438eb5a35c147528a4e93b"
+    },
+    {
+      "path": "studies/osf-wa5v8/day35/evidence/2026-12-28/02-bounded-infrastructure-review/batch-01.jsonl",
+      "git_blob_sha": "52c1bb83a3c9ce849805fca69bcb2c677bdb41c4",
+      "commit": "e4e4f6501aeb7df413332bebd3193dc08a6b17ab"
+    },
+    {
+      "path": "studies/osf-wa5v8/day35/evidence/2026-12-28/02-bounded-infrastructure-review/batch-02.jsonl",
+      "git_blob_sha": "3baf2e4bb259482b82a128145ce96aabb4559ed1",
+      "commit": "03f4131d3a8c8172b378354b35bbe3c23f6d084c"
+    },
+    {
+      "path": "studies/osf-wa5v8/day35/evidence/2026-12-28/02-bounded-infrastructure-review/batch-03.jsonl",
+      "git_blob_sha": "9d7da0ef394e341da6b5e74b3c79db7a187f1bf8",
+      "commit": "93bdc5a32476f61d1f0f523ae1bc3ae4b89bb8a2"
+    },
+    {
+      "path": "studies/osf-wa5v8/day35/evidence/2026-12-28/02-bounded-infrastructure-review/batch-04.jsonl",
+      "git_blob_sha": "2223eccd49821afd0c66741efdc35b60abf7f728",
+      "commit": "486bec572b7457e2ebca5f8d2e76ff76b49ae154"
+    },
+    {
+      "path": "studies/osf-wa5v8/day35/evidence/2026-12-28/02-bounded-infrastructure-review/batch-05.jsonl",
+      "git_blob_sha": "e9ba6e4c6008507f133c52297ec198b6ed867343",
+      "commit": "069c4b5154dd9d60d57dd4612199bc3d1bad2b08"
+    },
+    {
+      "path": "studies/osf-wa5v8/day35/evidence/2026-12-28/02-bounded-infrastructure-review/batch-06.jsonl",
+      "git_blob_sha": "8b4e93a5491c99df0a01e8d0fe797f1ce01d2ed3",
+      "commit": "bcac859db8a5fd4d94b117f527db42b696422f3d"
+    }
+  ],
+  "checkpoint_readback_scope": "Declaration read back before acquisition; six separate batches committed and each exact content read back before further batch.",
+  "checkpoint_readback_utc": [
+    "2026-12-28T16:40:11.272Z",
+    "2026-12-28T16:42:35.583Z",
+    "2026-12-28T16:42:41.709Z",
+    "2026-12-28T16:42:46.754Z",
+    "2026-12-28T16:42:52.859Z",
+    "2026-12-28T16:42:57.140Z",
+    "2026-12-28T16:43:01.852Z"
+  ],
+  "comparison": {
+    "prior_record": {
+      "path": "studies/osf-wa5v8/day33/monitoring/2026-12-26/02-bounded-infrastructure-review/record.json",
+      "git_blob_sha": "8f64bc04b0b0b49f9338593536448d86a5f11354",
+      "commit": "3a0a462206243f6903fc5ace1319de9191dfbfb3"
+    },
+    "status": "BOUNDED_EXTRACTOR_AVAILABILITY_COMPARISON_ONLY",
+    "current_family_stats": "UNKNOWN",
+    "current_institutional_state": "UNKNOWN",
+    "positive_literal_only": "Helmholtz RSD, RSIA RSD, nfdi.software, CWL Viewer, RO-Crate and CFF titles/excerpts only; no provider-origin identity or execution verification."
+  },
+  "limitations": "Same 45 locators as Day33; 6 partial web extractor representations, 39 tool-level errors, not provider failures or object absence. No current exact Zenodo/OpenAlex/DataCite counters; all four institutional rows unavailable. No retry or fallback, no provider raw bytes, full census or new prospective observations.",
+  "supplementary_institutional": {
+    "rows": 0,
+    "not_executed": "No alternate/fallback transport."
+  }
+}
