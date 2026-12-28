@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "record_class": "daily_research_package",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "formal_prospective_cycle",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  },
+  "reporting_timezone": "America/Los_Angeles",
+  "task_day": "DAY_35",
+  "reporting_day": "2026-12-28",
+  "compiled_at_utc": "2026-12-28T16:45:02.862Z",
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "BOUNDED_TRIGGER_REVIEW_WITH_CUSTODY_GAP_AND_RECOVERY",
+    "work_scope": "Independent focal trigger gate and separately declared fixed-ref recovery, not a Cycle.",
+    "results": "Initial two-ref review returned source refs and selected Python 3.13 lines, but contents representation did not yield parsed focal blob IDs. A separately declared fixed-tree continuation then failed before source checkpoint custody (collector TypeError, exact attempt counts and clocks unavailable). A new declared recovery verified all four pinned commit/tree/path identities: both focal workflow blobs match their prior counterparts. No new qualifying focal workflow change in this bounded gate; no Cycle 39 initiated. Cumulative 38 Cycles / 836 known primary rows unchanged.",
+    "comparison": {
+      "interpretation": "Both matched exact focal Git blob identity against prior Day34 refs; no positive qualifying focal event in bounded review. No primary Cycle raised.",
+      "source_records": [
+        {
+          "path": "studies/osf-vshwk/day34/gate-recheck-2026-12-28-cst-01.json",
+          "git_blob_sha": "c227268b07c2885a5b70bb20abf6da30400f827f",
+          "commit": "3a0a462206243f6903fc5ace1319de9191dfbfb3"
+        }
+      ]
+    },
+    "limitations": "Initial partial and custody-gap attempts preserved separately. Recovery is fixed-object comparison, not recreation of missing earlier acquisition. Current registered-v9 execution, external registry state, other trigger classes and live OSF revision freshness remain unknown; no primary endpoint attempts or new project/nested bundles.",
+    "acquisition": {
+      "actual_acquisition_window_utc": null,
+      "actual_acquisition_window_shanghai": null,
+      "new_acquisition_by_alignment": false,
+      "original_review_count": 0,
+      "window_note": "No primary Cycle acquisition; separate initial gate and fresh fixed-ref recovery intervals in own receipts; first continuation exact acquisition remains unknown."
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-vshwk/day35/gate-review-2026-12-28-pst-01-recovery.json",
+        "git_blob_sha": "3fe164027985f76b6250a57b6bd2940adeee48c0",
+        "commit": "30723c9ed1778c719fde26ef9ca9106c1b624b07"
+      },
+      {
+        "path": "studies/osf-vshwk/day35/gate-review-2026-12-28-pst-01.json",
+        "git_blob_sha": "697b48f98ed253f66c1d64ec07c1af69495f5d42",
+        "commit": "30723c9ed1778c719fde26ef9ca9106c1b624b07"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/osf-vshwk/day35/gate-review-2026-12-28-pst-01-continuation-intent.json",
+        "git_blob_sha": "8071536f632925db40f9c0703c3a98be464995da",
+        "commit": "30723c9ed1778c719fde26ef9ca9106c1b624b07"
+      },
+      {
+        "path": "studies/osf-vshwk/day35/gate-review-2026-12-28-pst-01-intent.json",
+        "git_blob_sha": "b86d83fc546e9d517d67c8877e0a53dd1115fb16",
+        "commit": "30723c9ed1778c719fde26ef9ca9106c1b624b07"
+      },
+      {
+        "path": "studies/osf-vshwk/day35/gate-review-2026-12-28-pst-01-recovery-intent.json",
+        "git_blob_sha": "aff61d54778d68544280826f5724fb4c5ca47056",
+        "commit": "30723c9ed1778c719fde26ef9ca9106c1b624b07"
+      },
+      {
+        "path": "studies/osf-vshwk/day35/gate-review-2026-12-28-pst-01-recovery.json",
+        "git_blob_sha": "3fe164027985f76b6250a57b6bd2940adeee48c0",
+        "commit": "30723c9ed1778c719fde26ef9ca9106c1b624b07"
+      },
+      {
+        "path": "studies/osf-vshwk/day35/gate-review-2026-12-28-pst-01.json",
+        "git_blob_sha": "697b48f98ed253f66c1d64ec07c1af69495f5d42",
+        "commit": "30723c9ed1778c719fde26ef9ca9106c1b624b07"
+      }
+    ],
+    "original_presentation": [],
+    "aligned_at_utc": null,
+    "source_commit": "30723c9ed1778c719fde26ef9ca9106c1b624b07"
+  },
+  "independent_cycles": [],
+  "scoped_gate": {
+    "source": {
+      "path": "studies/osf-vshwk/day35/gate-review-2026-12-28-pst-01-recovery.json",
+      "git_blob_sha": "3fe164027985f76b6250a57b6bd2940adeee48c0",
+      "commit": "30723c9ed1778c719fde26ef9ca9106c1b624b07"
+    },
+    "source_window_utc": [
+      "2026-12-28T16:42:10.804Z",
+      "2026-12-28T16:42:15.844Z"
+    ],
+    "disposition": "NO_CYCLE_INITIATED",
+    "cycle_initiated": false,
+    "primary_endpoint_attempts": 0,
+    "project_layer_bundles_added": 0,
+    "nested_lineage_layer_bundles_added": 0,
+    "reason": "Focal blob comparison via separately predeclared fixed Git tree paths; initial parser-path failure and interrupted continuation remain retained. Current external running state and authority freshness unknown.",
+    "limits": "Initial partial and custody-gap attempts preserved separately. Recovery is fixed-object comparison, not recreation of missing earlier acquisition. Current registered-v9 execution, external registry state, other trigger classes and live OSF revision freshness remain unknown; no primary endpoint attempts or new project/nested bundles."
+  },
+  "primary_endpoint_attempts": 0,
+  "actual_acquisition_window_utc": null,
+  "cumulative": {
+    "cycles": 38,
+    "known_primary_rows": 836,
+    "retrieval": {
+      "RESPONSE_COMPLETE": 129,
+      "RESPONSE_PARTIAL": 462,
+      "ENDPOINT_ERROR": 241,
+      "ACCESS_BLOCKED": 4
+    },
+    "relationships": {
+      "VERIFIED_DIRECT_LINK": 158,
+      "RECORD_FOUND_LINK_UNVERIFIED": 174,
+      "UNRESOLVED": 491,
+      "NOT_ASSESSED": 13
+    }
+  }
+}
