@@ -1,0 +1,150 @@
+{
+  "record_class": "BOUNDED_TRIGGER_GATE_REVIEW_NOT_PROSPECTIVE_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_34",
+  "reporting_day": "2026-12-27",
+  "reporting_timezone": "America/Los_Angeles",
+  "shanghai_calendar_date": "2026-12-28",
+  "base_main": "7497a9bf3f6be01e1931e785c4d39ae6898312cc",
+  "declared_at_utc": "2026-12-28T07:39:53.799Z",
+  "retained_authority": "6afdcc7108de91a0f0cefd6c",
+  "authority_checks": {
+    "list": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+    "detail": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+    "observed_call_utc": [
+      "2026-12-28T07:40:01.196Z",
+      "2026-12-28T07:40:01.500Z"
+    ],
+    "status": "WEB_TOOL_UNAVAILABLE; live revision freshness unknown",
+    "representation": "Internal Error ()\n【turn468546086view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://api.osf.io/v2/registrations/vshwk/schema_responses/\",\"lineno\":null}); \nURL https://api.osf.io/v2/registrations/vshwk/schema_responses/ is not accessible via this tool.\n--------------------------------------------------------------------------------\nInternal Error ()\n【turn468546086view1】 [wordlim: 200] Source: open({\"ref_id\":\"https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/\",\"lineno\":null}); \nURL https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/ is not accessible via this tool."
+  },
+  "manifest_version": 1,
+  "manifest_path": "studies/osf-vshwk/contract/endpoints-v1.json",
+  "manifest_blob": "d34e53993100b54da870c4808e4cd441bd90c10f",
+  "case_project_id": 490,
+  "lineages": [
+    2332,
+    2334
+  ],
+  "scope": "Independently commissioned same-Pacific-day trigger recheck after Cycle 38, on Asia/Shanghai 2026-12-28. Compare live public source refs and exact focal workflow blobs against the two Cycle 38 retained refs. Review authority list and detail. Do not initiate a Cycle solely for calendar or ref movement; no full endpoint acquisition in this gate.",
+  "source_records": [
+    {
+      "path": "studies/osf-vshwk/day34/gate-recheck-2026-12-28-cst-01-intent.json",
+      "git_blob_sha": "f7d05a8c4be9285ee6ccc5d41e9e242bff8d40ef",
+      "commit": "765b2b0f2d9b181eede11df25761884ed36abfc6"
+    }
+  ],
+  "source_window_utc": [
+    "2026-12-28T07:40:08.353Z",
+    "2026-12-28T07:40:10.605Z"
+  ],
+  "rows": [
+    {
+      "lineage": "A",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/ref/heads/main",
+      "prior_head": "bcb32ed8c5c2d99dfd3dc46c87a4a94d5d237343",
+      "attempt_start_utc": "2026-12-28T07:40:08.353Z",
+      "attempt_end_utc": "2026-12-28T07:40:08.730Z",
+      "connector_result": "SUCCESS",
+      "observed_head": "ca92d84f627c9c00afeadf92db7be4167bd36991",
+      "tool_error": null,
+      "provider_body_retained": false,
+      "http_status_as_received": null,
+      "workflow_comparison": [
+        {
+          "which": "prior",
+          "repository": "lostlight530/welcome-to-github",
+          "path": ".github/workflows/nexus-life-cycle.yml",
+          "ref": "bcb32ed8c5c2d99dfd3dc46c87a4a94d5d237343",
+          "attempt_start_utc": "2026-12-28T07:40:08.731Z",
+          "attempt_end_utc": "2026-12-28T07:40:09.201Z",
+          "connector_result": "SUCCESS",
+          "git_blob_sha": "210fb966a7666645bb5222bee136b3af773c28c5",
+          "tool_error": null,
+          "provider_raw_bytes_retained": false,
+          "representation": "GitHub connector UTF-8 file representation; selected blob identity and Python version",
+          "python_version_lines": [
+            "python-version: '3.13'",
+            "python-version: '3.13'"
+          ]
+        },
+        {
+          "which": "current",
+          "repository": "lostlight530/welcome-to-github",
+          "path": ".github/workflows/nexus-life-cycle.yml",
+          "ref": "ca92d84f627c9c00afeadf92db7be4167bd36991",
+          "attempt_start_utc": "2026-12-28T07:40:09.201Z",
+          "attempt_end_utc": "2026-12-28T07:40:09.581Z",
+          "connector_result": "SUCCESS",
+          "git_blob_sha": "210fb966a7666645bb5222bee136b3af773c28c5",
+          "tool_error": null,
+          "provider_raw_bytes_retained": false,
+          "representation": "GitHub connector UTF-8 file representation; selected blob identity and Python version",
+          "python_version_lines": [
+            "python-version: '3.13'",
+            "python-version: '3.13'"
+          ]
+        }
+      ],
+      "workflow_blob_changed": false
+    },
+    {
+      "lineage": "B",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/ref/heads/main",
+      "prior_head": "e06317e848e69004bf0810fcf4774bc5dce1dfbb",
+      "attempt_start_utc": "2026-12-28T07:40:09.581Z",
+      "attempt_end_utc": "2026-12-28T07:40:09.916Z",
+      "connector_result": "SUCCESS",
+      "observed_head": "9dfe24cf02fc177fbc33f3deff4148826d5e463b",
+      "tool_error": null,
+      "provider_body_retained": false,
+      "http_status_as_received": null,
+      "workflow_comparison": [
+        {
+          "which": "prior",
+          "repository": "lostlight530/zero-entropy-lab",
+          "path": ".github/workflows/nexus-life-cycle.yml",
+          "ref": "e06317e848e69004bf0810fcf4774bc5dce1dfbb",
+          "attempt_start_utc": "2026-12-28T07:40:09.916Z",
+          "attempt_end_utc": "2026-12-28T07:40:10.320Z",
+          "connector_result": "SUCCESS",
+          "git_blob_sha": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
+          "tool_error": null,
+          "provider_raw_bytes_retained": false,
+          "representation": "GitHub connector UTF-8 file representation; selected blob identity and Python version",
+          "python_version_lines": [
+            "python-version: '3.13'",
+            "python-version: '3.13'"
+          ]
+        },
+        {
+          "which": "current",
+          "repository": "lostlight530/zero-entropy-lab",
+          "path": ".github/workflows/nexus-life-cycle.yml",
+          "ref": "9dfe24cf02fc177fbc33f3deff4148826d5e463b",
+          "attempt_start_utc": "2026-12-28T07:40:10.320Z",
+          "attempt_end_utc": "2026-12-28T07:40:10.605Z",
+          "connector_result": "SUCCESS",
+          "git_blob_sha": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
+          "tool_error": null,
+          "provider_raw_bytes_retained": false,
+          "representation": "GitHub connector UTF-8 file representation; selected blob identity and Python version",
+          "python_version_lines": [
+            "python-version: '3.13'",
+            "python-version: '3.13'"
+          ]
+        }
+      ],
+      "workflow_blob_changed": false
+    }
+  ],
+  "disposition": "NO_CYCLE_INITIATED",
+  "previous_cycle": "cycle-2026-12-27-pst-01",
+  "cycle_initiated": false,
+  "primary_endpoint_attempts": 0,
+  "project_layer_bundles_added": 0,
+  "nested_lineage_layer_bundles_added": 0,
+  "reason": "Both live main refs changed, but exact focal workflow blobs and Python 3.13 lines are unchanged relative to Cycle 38's gate comparator. Ref movement alone does not establish a relevant focal infrastructure event; no separately commissioned full-scope review was declared in this gate.",
+  "limits": "Gate scope only; workflow run and external registry freshness unknown. Selected GitHub connector metadata and file lines, not provider raw bytes. OSF live revision history unavailable, retained approved authority used. Neither source absence nor registered-v9 execution inferred."
+}
