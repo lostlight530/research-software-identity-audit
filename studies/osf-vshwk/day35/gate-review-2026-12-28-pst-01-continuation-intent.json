@@ -1,0 +1,33 @@
+{
+  "record_class": "BOUNDED_TRIGGER_GATE_REVIEW_NOT_PROSPECTIVE_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_35",
+  "reporting_day": "2026-12-28",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-12-28T16:41:22.728Z",
+  "retained_authority": "6afdcc7108de91a0f0cefd6c",
+  "prior_gate_receipt": {
+    "path": "studies/osf-vshwk/day35/gate-review-2026-12-28-pst-01.json",
+    "git_blob_sha": "697b48f98ed253f66c1d64ec07c1af69495f5d42",
+    "commit": "c259ddb4363e6912d685f095c041272eced1ec8a"
+  },
+  "scope": "Separate bounded continuation: initial contents connector representation did not yield parsed blob SHA although raw selected Python lines were returned. Preserve initial partial outcome. Read exact pinned prior/current commit trees via supported Git data connector paths to compare focal workflow blob identity; no new primary Cycle or provider raw bytes claim.",
+  "locators": [
+    {
+      "lineage": "A",
+      "repository": "lostlight530/welcome-to-github",
+      "prior_ref": "ca92d84f627c9c00afeadf92db7be4167bd36991",
+      "current_ref": "716e3cc5507916e22560615cdb5c341ff2778d57",
+      "path": ".github/workflows/nexus-life-cycle.yml"
+    },
+    {
+      "lineage": "B",
+      "repository": "lostlight530/zero-entropy-lab",
+      "prior_ref": "9dfe24cf02fc177fbc33f3deff4148826d5e463b",
+      "current_ref": "20bf892df2109ecf5f250df7213e0eaad9838f03",
+      "path": ".github/workflows/nexus-life-cycle.yml"
+    }
+  ],
+  "checkpoint_plan": "Read each pinned commit and tree once, retain actual outcomes, commit and read back separately before daily presentation."
+}
