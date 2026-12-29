@@ -44,6 +44,23 @@ The October 10 version DOI was registered at DataCite on `2026-10-10T15:45:48Z`;
 
 **Software author:** lightlost — [ORCID `0009-0001-3617-0832`](https://orcid.org/0009-0001-3617-0832).
 
+## Evidence strength and citation choice / 证据等级与引用选择
+
+Use a citation locator that matches the claim, and retain the result of stronger verification separately from the citation itself. The existing records contain contrasting cases:
+
+| Claim type | Existing dated evidence | What can be cited | What the evidence does not establish |
+| --- | --- | --- | --- |
+| Identity of a study design | [November 26 pairing crosswalk](../studies/governance/osf-object-pairing-crosswalk-2026-11-26.md): two approved Schema Response identities and two distinct Project–Registration pairs | Registration DOI for the plan; Project DOI for project-level context | Metadata descriptions do not amend a protocol, and four DOI records do not mean four studies |
+| Registry-level exact-version match | December 21 dated entries in [identifiers.yaml](identifiers.yaml): `v2026.12.20`, DOI `10.5281/zenodo.25446011`, and its concept relation | Exact version DOI for that software archive | External ZIP bytes were not obtained or replayed in that review |
+| Byte-level inspection | [October 18 independent archive check](../history/diagnostics/2026-10-18/03-independent-research-verification/README.md): 1,392,684-byte ZIP, locally recomputed MD5 matching provider metadata; embedded October 10 citation fields | October 18 version DOI `10.5281/zenodo.23446162` for the inspected archive; fixed live-main commit for corrected metadata | Matching archive bytes do not imply that embedded metadata is current, executable behavior was tested, or scientific results were accepted |
+| Discovery aggregation | [November 15 interface crosswalk](../history/documentation/scholarly-reviews/maintainer-interface-crosswalk-2026-11-15.md): WorkflowHub version DOI `2332.8` and `2332.9` resolve to the same OpenAlex Work ID, whose canonical DOI remains `2332.8` | The individually registered version DOI for each version; Work ID only for the discovery representation | A shared Work ID does not establish identical archived bytes or interchangeable citation identity |
+
+The November 15 direct-query cohort (102 DOI keys) and separately supplied author-filter facet (103) are not aligned populations: the former contains 79 Zenodo/21 WorkflowHub/2 OSF keys, the latter reports 78/21/4. A difference of one in totals is not a known one-record membership difference. A valid set comparison requires complete matched query membership and source clocks, not merely equal or nearly equal counts.
+
+中文：以主张粒度选择引用对象，研究设计采用 Registration DOI，项目介绍采用 Project DOI，软件家族采用 concept DOI，实际引用归档采用 version DOI；10 月 18 日既有回执核对了下载字节与嵌入元数据，但不证明通过执行或科学验收；12 月 21 日则是登记层身份对账而非字节级复验；11 月 15 日同一 OpenAlex Work 对应两个不同 WorkflowHub 版本标识，不能据此替换 DOI；不同检索总体的数量差不能代替集合成员差
+
+This is a synthesis of the retained dated records, not a new provider query, DOI allocation, study amendment, capture of archive bytes, or scientific observation.
+
 ## Archived metadata discrepancy — not silently repaired
 
 The October 10 `v2026.10-evidence-reconciliation` immutable GitHub tag was published with `CITATION.cff` and `codemeta.json` still describing the **previous October 6 version**. The version identity and registered DOI above were separately verified against the actual GitHub Release, [Zenodo record](https://zenodo.org/api/records/23284570) and [DataCite registration](https://api.datacite.org/dois/10.5281/zenodo.23284570).
