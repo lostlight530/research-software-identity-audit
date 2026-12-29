@@ -23,12 +23,13 @@
       "started_at_utc": "2026-12-29T08:34:33.830Z",
       "completed_at_utc": "2026-12-29T08:34:34.982Z",
       "current_head": "ff76ba8189f75b3def640f9db8adf00317be19f2",
-      "current_tree": "ff76ba8189f75b3def640f9db8adf00317be19f2",
+      "current_tree": "c01424dffaedcf3a9624e2c3efff4674f069bc2e",
       "current_workflow_blob": "210fb966a7666645bb5222bee136b3af773c28c5",
       "workflow_blob_changed": false,
       "status": "SUCCESS",
       "provider_body_retained": false,
-      "error": null
+      "error": null,
+      "tree_representation_returned_sha": "ff76ba8189f75b3def640f9db8adf00317be19f2"
     },
     {
       "lineage": "B",
@@ -40,12 +41,13 @@
       "started_at_utc": "2026-12-29T08:34:33.830Z",
       "completed_at_utc": "2026-12-29T08:34:34.806Z",
       "current_head": "9932ba91dccf9fed8741e261eb06a05ad78f3ec0",
-      "current_tree": "9932ba91dccf9fed8741e261eb06a05ad78f3ec0",
+      "current_tree": "928cc67b5a4c7e89024b7a48ec6e7b39c061969f",
       "current_workflow_blob": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
       "workflow_blob_changed": false,
       "status": "SUCCESS",
       "provider_body_retained": false,
-      "error": null
+      "error": null,
+      "tree_representation_returned_sha": "9932ba91dccf9fed8741e261eb06a05ad78f3ec0"
     }
   ],
   "authority_attempts": [
@@ -76,5 +78,16 @@
   ],
   "disposition": "NO_CYCLE_INITIATED",
   "cycle_initiated": false,
-  "primary_endpoint_attempts": 0
+  "primary_endpoint_attempts": 0,
+  "correction_history": [
+    {
+      "original_record": {
+        "path": "studies/osf-vshwk/day36/gate-review-2026-12-29-pst-01.json",
+        "git_blob_sha": "321d0c8c565c10287a9e229a7d1f18e98ed2a551",
+        "commit": "a7844b455e435052fc83e406838b013140b38485"
+      },
+      "reason": "Tree endpoint representation returned commit alias in sha; fixed commit metadata read identifies canonical Git tree SHA, while exact observed workflow blob and original receipt remain unchanged.",
+      "corrected_at_utc": "2026-12-29T08:35:13.303Z"
+    }
+  ]
 }
