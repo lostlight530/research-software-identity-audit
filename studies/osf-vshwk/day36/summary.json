@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "record_class": "daily_research_package",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "formal_prospective_cycle",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  },
+  "reporting_timezone": "America/Los_Angeles",
+  "task_day": "DAY_36",
+  "reporting_day": "2026-12-29",
+  "compiled_at_utc": "2026-12-29T08:35:49.919Z",
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "BOUNDED_TRIGGER_REVIEW_NO_CYCLE",
+    "work_scope": "Independent bounded focal trigger gate, not primary Cycle.",
+    "results": "Both focal workflow blobs match Day35 current counterparts. Two authority locators unavailable. No qualifying focal change in this bounded gate, no Cycle 39; 38 Cycles / 836 known rows remain. Corrected connector tree identity from fixed commit metadata, preserving original receipt.",
+    "comparison": {
+      "interpretation": "Both workflow blobs match prior current counterparts; no positive focal event established.",
+      "source_records": [
+        {
+          "path": "studies/osf-vshwk/day35/summary.json",
+          "git_blob_sha": "0e88e2fd3d1c901e6dbb68dbb23327286f2c0881",
+          "commit": "ec3cea8e39e5c2a402928fea54edbdc360bd9e50"
+        }
+      ]
+    },
+    "limitations": "Bounded focal gate only; no primary endpoint attempts or new project/nested bundles. Current registered-v9 execution, external registry state, other trigger classes and live OSF revision freshness remain unknown.",
+    "acquisition": {
+      "actual_acquisition_window_utc": null,
+      "actual_acquisition_window_shanghai": null,
+      "new_acquisition_by_alignment": false,
+      "original_review_count": 0,
+      "window_note": "No primary Cycle acquisition; gate has own actual clocks."
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-vshwk/day36/gate-review-2026-12-29-pst-01.json",
+        "git_blob_sha": "1dc48ea1dd69c73cc5da0317d747baa18944b734",
+        "commit": "412ef57bab5e36ecfe4d21380901fa6fc380aac2"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/osf-vshwk/day36/gate-review-2026-12-29-pst-01-intent.json",
+        "git_blob_sha": "ec00e223ad9ae40cc1c9872b4a1c0723008f0ae1",
+        "commit": "85099e83b9435b9292447d22da802fd19b8b4078"
+      },
+      {
+        "path": "studies/osf-vshwk/day36/gate-review-2026-12-29-pst-01.json",
+        "git_blob_sha": "1dc48ea1dd69c73cc5da0317d747baa18944b734",
+        "commit": "412ef57bab5e36ecfe4d21380901fa6fc380aac2"
+      }
+    ],
+    "original_presentation": [],
+    "aligned_at_utc": null,
+    "source_commit": "412ef57bab5e36ecfe4d21380901fa6fc380aac2"
+  },
+  "independent_cycles": [],
+  "scoped_gate": {
+    "source": {
+      "path": "studies/osf-vshwk/day36/gate-review-2026-12-29-pst-01.json",
+      "git_blob_sha": "1dc48ea1dd69c73cc5da0317d747baa18944b734",
+      "commit": "412ef57bab5e36ecfe4d21380901fa6fc380aac2"
+    },
+    "source_window_utc": [
+      "2026-12-29T08:34:33.830Z",
+      "2026-12-29T08:34:34.982Z"
+    ],
+    "disposition": "NO_CYCLE_INITIATED",
+    "cycle_initiated": false,
+    "primary_endpoint_attempts": 0,
+    "project_layer_bundles_added": 0,
+    "nested_lineage_layer_bundles_added": 0,
+    "reason": "Both fixed focal workflow blobs unchanged from Day35; no full Cycle acquired.",
+    "limits": "Bounded focal gate only; no primary endpoint attempts or new project/nested bundles. Current registered-v9 execution, external registry state, other trigger classes and live OSF revision freshness remain unknown."
+  },
+  "primary_endpoint_attempts": 0,
+  "actual_acquisition_window_utc": null,
+  "cumulative": {
+    "cycles": 38,
+    "known_primary_rows": 836,
+    "retrieval": {
+      "RESPONSE_COMPLETE": 129,
+      "RESPONSE_PARTIAL": 462,
+      "ENDPOINT_ERROR": 241,
+      "ACCESS_BLOCKED": 4
+    },
+    "relationships": {
+      "VERIFIED_DIRECT_LINK": 158,
+      "RECORD_FOUND_LINK_UNVERIFIED": 174,
+      "UNRESOLVED": 491,
+      "NOT_ASSESSED": 13
+    }
+  }
+}
