@@ -1,0 +1,54 @@
+{
+  "record_class": "BOUNDED_TRIGGER_GATE_REVIEW_NOT_PROSPECTIVE_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_36",
+  "reporting_day": "2026-12-29",
+  "reporting_timezone": "America/Los_Angeles",
+  "base_main": "ec3cea8e39e5c2a402928fea54edbdc360bd9e50",
+  "retained_authority": "6afdcc7108de91a0f0cefd6c",
+  "manifest_version": 1,
+  "manifest_path": "studies/osf-vshwk/contract/endpoints-v1.json",
+  "manifest_blob": "d34e53993100b54da870c4808e4cd441bd90c10f",
+  "case_project_id": 490,
+  "lineages": [
+    2332,
+    2334
+  ],
+  "scope": "Independently commissioned Day36 focal source gate after Day35 fixed-ref recovery; compare exact workflow definition identities with Day35 current refs; no cycle triggered by ref/date alone or by this bounded gate.",
+  "authority_locators": [
+    "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+    "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/"
+  ],
+  "locators": [
+    {
+      "lineage": "A",
+      "repository": "lostlight530/welcome-to-github",
+      "ref_locator": "https://api.github.com/repos/lostlight530/welcome-to-github/git/ref/heads/main",
+      "prior_head": "716e3cc5507916e22560615cdb5c341ff2778d57",
+      "prior_workflow_blob": "210fb966a7666645bb5222bee136b3af773c28c5",
+      "workflow_path": ".github/workflows/nexus-life-cycle.yml"
+    },
+    {
+      "lineage": "B",
+      "repository": "lostlight530/zero-entropy-lab",
+      "ref_locator": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/ref/heads/main",
+      "prior_head": "20bf892df2109ecf5f250df7213e0eaad9838f03",
+      "prior_workflow_blob": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
+      "workflow_path": ".github/workflows/nexus-life-cycle.yml"
+    }
+  ],
+  "checkpoint_plan": "One bounded independent two-ref and focal workflow identity gate, plus authority locator readback. Commit and read back exact results before derived presentation or any separate Cycle declaration. Preserve UTC and Asia/Shanghai time; no provider body hashes unless actual bytes retained.",
+  "transport": "GitHub selected public connector fields for the two refs and focal workflow blobs, web read for two exact OSF authority locators; failures retained and no silent substitutions.",
+  "comparison": {
+    "path": "studies/osf-vshwk/day35/gate-review-2026-12-28-pst-01-recovery.json",
+    "git_blob_sha": "3fe164027985f76b6250a57b6bd2940adeee48c0",
+    "commit": "30723c9ed1778c719fde26ef9ca9106c1b624b07"
+  },
+  "cycle_initiated": false,
+  "collection_started": false,
+  "shanghai_calendar_date": "2026-12-29",
+  "declared_at_utc": "2026-12-29T08:33:41.294Z",
+  "declared_at_shanghai": "2026-12-29T16:33:41.294+08:00",
+  "declared_at_pacific": "2026-12-29T00:33:41.294-08:00"
+}
