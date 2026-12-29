@@ -1,0 +1,93 @@
+{
+  "record_class": "BOUNDED_TRIGGER_GATE_REVIEW_NOT_PROSPECTIVE_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_36",
+  "reporting_day": "2026-12-29",
+  "reporting_timezone": "America/Los_Angeles",
+  "source_records": [
+    {
+      "path": "studies/osf-vshwk/day36/gate-review-2026-12-29-pst-01-intent.json",
+      "git_blob_sha": "ec00e223ad9ae40cc1c9872b4a1c0723008f0ae1",
+      "commit": "85099e83b9435b9292447d22da802fd19b8b4078"
+    }
+  ],
+  "rows": [
+    {
+      "lineage": "A",
+      "repository": "lostlight530/welcome-to-github",
+      "ref_locator": "https://api.github.com/repos/lostlight530/welcome-to-github/git/ref/heads/main",
+      "prior_head": "716e3cc5507916e22560615cdb5c341ff2778d57",
+      "prior_workflow_blob": "210fb966a7666645bb5222bee136b3af773c28c5",
+      "workflow_path": ".github/workflows/nexus-life-cycle.yml",
+      "started_at_utc": "2026-12-29T08:34:33.830Z",
+      "completed_at_utc": "2026-12-29T08:34:34.982Z",
+      "current_head": "ff76ba8189f75b3def640f9db8adf00317be19f2",
+      "current_tree": "c01424dffaedcf3a9624e2c3efff4674f069bc2e",
+      "current_workflow_blob": "210fb966a7666645bb5222bee136b3af773c28c5",
+      "workflow_blob_changed": false,
+      "status": "SUCCESS",
+      "provider_body_retained": false,
+      "error": null,
+      "tree_representation_returned_sha": "ff76ba8189f75b3def640f9db8adf00317be19f2"
+    },
+    {
+      "lineage": "B",
+      "repository": "lostlight530/zero-entropy-lab",
+      "ref_locator": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/ref/heads/main",
+      "prior_head": "20bf892df2109ecf5f250df7213e0eaad9838f03",
+      "prior_workflow_blob": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
+      "workflow_path": ".github/workflows/nexus-life-cycle.yml",
+      "started_at_utc": "2026-12-29T08:34:33.830Z",
+      "completed_at_utc": "2026-12-29T08:34:34.806Z",
+      "current_head": "9932ba91dccf9fed8741e261eb06a05ad78f3ec0",
+      "current_tree": "928cc67b5a4c7e89024b7a48ec6e7b39c061969f",
+      "current_workflow_blob": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
+      "workflow_blob_changed": false,
+      "status": "SUCCESS",
+      "provider_body_retained": false,
+      "error": null,
+      "tree_representation_returned_sha": "9932ba91dccf9fed8741e261eb06a05ad78f3ec0"
+    }
+  ],
+  "authority_attempts": [
+    {
+      "study": "OSF_VSHWK",
+      "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+      "started_at_utc": "2026-12-29T08:34:34.983Z",
+      "completed_at_utc": "2026-12-29T08:34:35.210Z",
+      "excerpt": "Internal Error ()\n【turn334116023view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://api.osf.io/v2/registrations/vshwk/schema_responses/\",\"lineno\":null}); \nURL https://api.osf.io/v2/registrations/vshwk/schema_responses/ is not accessible via this tool.",
+      "provider_body_retained": false,
+      "status": "LIVE_REVISION_FRESHNESS_NOT_ESTABLISHED",
+      "http_status_as_received": null
+    },
+    {
+      "study": "OSF_VSHWK",
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+      "started_at_utc": "2026-12-29T08:34:34.983Z",
+      "completed_at_utc": "2026-12-29T08:34:35.190Z",
+      "excerpt": "Internal Error ()\n【turn732168846view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/\",\"lineno\":null}); \nURL https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/ is not accessible via this tool.",
+      "provider_body_retained": false,
+      "status": "LIVE_REVISION_FRESHNESS_NOT_ESTABLISHED",
+      "http_status_as_received": null
+    }
+  ],
+  "source_window_utc": [
+    "2026-12-29T08:34:33.830Z",
+    "2026-12-29T08:34:34.982Z"
+  ],
+  "disposition": "NO_CYCLE_INITIATED",
+  "cycle_initiated": false,
+  "primary_endpoint_attempts": 0,
+  "correction_history": [
+    {
+      "original_record": {
+        "path": "studies/osf-vshwk/day36/gate-review-2026-12-29-pst-01.json",
+        "git_blob_sha": "321d0c8c565c10287a9e229a7d1f18e98ed2a551",
+        "commit": "a7844b455e435052fc83e406838b013140b38485"
+      },
+      "reason": "Tree endpoint representation returned commit alias in sha; fixed commit metadata read identifies canonical Git tree SHA, while exact observed workflow blob and original receipt remain unchanged.",
+      "corrected_at_utc": "2026-12-29T08:35:13.303Z"
+    }
+  ]
+}
