@@ -1,0 +1,38 @@
+{
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "task_day": "DAY_37",
+  "reporting_day": "2026-12-30",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-30T16:26:00.413Z",
+  "actual_acquisition_window_utc": [
+    "2026-12-30T16:22:36.789589+00:00",
+    "2026-12-30T16:23:00.221648+00:00"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-31T00:22:36.789+08:00",
+    "2026-12-31T00:23:00.221+08:00"
+  ],
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day37/monitoring/2026-12-30/01-bounded-release-recheck/precollection-declaration.json",
+      "git_blob_sha": "ab43d4886124f43b36700aa4899a695f26982c32"
+    },
+    {
+      "path": "studies/osf-wa5v8/day37/evidence/2026-12-30/01-bounded-release-recheck/batch-01.jsonl",
+      "git_blob_sha": "0a9c853a4a20cb052007634d68d18a9ac7015a72"
+    }
+  ],
+  "results": "Ten fixed Release lists could not be retrieved: six HTTP 403 with rate remaining zero and four transport timeouts; current visible Release count and five-field comparison UNKNOWN. OSF 5b329 revision list/detail returned HTTP 200, four approved responses and no next page; latest approved 6afdcc3a7fb0a89b0e3dd7e4 unchanged. No eligible event adjudication or Schedule established; zero prospective cells added.",
+  "locator_dispositions": {
+    "200": 2,
+    "403": 6,
+    "TRANSPORT_ERROR": 4
+  },
+  "prospective_cells_added": 0,
+  "limitations": "Selected public fields only, no provider body retained; no retries or alternative provider. Unavailable states are not absence or zero.",
+  "known_current_release_ids": null,
+  "eligible_event": "UNADJUDICATED",
+  "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT_ESTABLISHED",
+  "authority_latest_approved": "6afdcc3a7fb0a89b0e3dd7e4"
+}
