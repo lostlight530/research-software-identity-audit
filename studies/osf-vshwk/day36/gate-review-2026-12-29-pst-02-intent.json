@@ -1,0 +1,39 @@
+{
+  "record_class": "BOUNDED_TRIGGER_GATE_REVIEW_NOT_PROSPECTIVE_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_36",
+  "reporting_day": "2026-12-29",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-12-30T07:58:15.805130+00:00",
+  "base_main": "7ca6e2317b10ab4fd7d389e19a7a09d42ca6e3ac",
+  "manifest_version": 1,
+  "scope": "Second Day36 bounded focal gate, exact commit/tree and definition at fixed refs; independent OSF authority list/detail recheck. Not a Cycle.",
+  "locators": [
+    {
+      "id": "s2-authority-0",
+      "group": "authority",
+      "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/"
+    },
+    {
+      "id": "s2-authority-1",
+      "group": "authority",
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/"
+    },
+    {
+      "id": "gate-A",
+      "group": "gate",
+      "repo": "lostlight530/welcome-to-github",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/ref/heads/main",
+      "path": ".github/workflows/nexus-life-cycle.yml"
+    },
+    {
+      "id": "gate-B",
+      "group": "gate",
+      "repo": "lostlight530/zero-entropy-lab",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/ref/heads/main",
+      "path": ".github/workflows/nexus-life-cycle.yml"
+    }
+  ],
+  "declaration_custody": "Local isolated declaration preceded acquisition; repository publication follows actual acquisition."
+}

@@ -1,0 +1,39 @@
+{
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "task_day": "DAY_36",
+  "reporting_day": "2026-12-29",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-30T08:01:32.231106+00:00",
+  "actual_acquisition_window_utc": [
+    "2026-12-30T07:58:15.822481+00:00",
+    "2026-12-30T07:58:21.832143+00:00"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-30T15:58:15.822481+08:00",
+    "2026-12-30T15:58:21.832143+08:00"
+  ],
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day36/monitoring/2026-12-29/03-bounded-release-recheck/precollection-declaration.json",
+      "git_blob_sha": "c58b15bc69cb0531dbf288d17d18e1a502fd8d16"
+    },
+    {
+      "path": "studies/osf-wa5v8/day36/evidence/2026-12-29/03-bounded-release-recheck/batch-01.jsonl",
+      "git_blob_sha": "dce514605cd0b7bf5adafb7ebae4f493fa79de25"
+    },
+    {
+      "path": "studies/osf-wa5v8/day36/evidence/2026-12-29/03-bounded-release-recheck/batch-02.jsonl",
+      "git_blob_sha": "227903a19b8a5b3fb21e7a24654c3b14feff8bf6"
+    }
+  ],
+  "results": "10/10 Release lists HTTP 200, 10/10 no next-page link, 100 distinct IDs; all ten complete ordered five-field projections match the earlier Day36 bounded projection. Both exact OSF list/detail requests 200; retained approved response unchanged, no next page.",
+  "limitations": "Direct HTTP retrieval and selected public fields only; full response bodies were obtained temporarily for this diagnostic, not included in the repository. HTTP 200 does not establish semantic completeness, relationship verification, or adoption. No substitute requests or retries; no new prospective observation.",
+  "distinct_release_ids": 100,
+  "pagination_complete_lists": 10,
+  "five_field_matches": 10,
+  "prospective_cells_added": 0,
+  "eligible_event": "UNADJUDICATED",
+  "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT_ESTABLISHED",
+  "authority_latest_approved": "6afdcc3a7fb0a89b0e3dd7e4"
+}

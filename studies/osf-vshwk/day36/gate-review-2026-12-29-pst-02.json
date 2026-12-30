@@ -1,0 +1,191 @@
+{
+  "record_class": "BOUNDED_TRIGGER_GATE_REVIEW_NOT_PROSPECTIVE_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_36",
+  "reporting_day": "2026-12-29",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-30T08:01:32.231106+00:00",
+  "source_records": [
+    {
+      "path": "studies/osf-vshwk/day36/gate-review-2026-12-29-pst-02-intent.json",
+      "git_blob_sha": "82e957c0686140a9c48c87994c18c7fdadb687e0"
+    }
+  ],
+  "rows": [
+    {
+      "id": "gate-A",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/ref/heads/main",
+      "start_utc": "2026-12-30T07:58:21.373708+00:00",
+      "http_status": 200,
+      "error": null,
+      "effective_url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/ref/heads/main",
+      "link": null,
+      "content_type": "application/json; charset=utf-8",
+      "rate_remaining": "12",
+      "end_utc": "2026-12-30T07:58:24.011530+00:00",
+      "bytes": 358,
+      "json_read": true,
+      "group": "gate",
+      "head": "9f2006b5a047766b33499d89f1bb80fafb2db5f9",
+      "commit_attempt": {
+        "id": "gate-A-commit",
+        "url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/commits/9f2006b5a047766b33499d89f1bb80fafb2db5f9",
+        "start_utc": "2026-12-30T07:58:24.011937+00:00",
+        "http_status": 200,
+        "error": null,
+        "effective_url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/commits/9f2006b5a047766b33499d89f1bb80fafb2db5f9",
+        "link": null,
+        "content_type": "application/json; charset=utf-8",
+        "rate_remaining": "11",
+        "end_utc": "2026-12-30T07:58:25.630047+00:00",
+        "bytes": 2813,
+        "json_read": true,
+        "provider_body_retained_in_repository": false,
+        "capture_class": "DIRECT_HTTP_SELECTED_FIELDS"
+      },
+      "tree": "62cd3ef92108fa98df335d25e0a60bb453541018",
+      "workflow_attempt": {
+        "id": "gate-A-workflow",
+        "url": "https://api.github.com/repos/lostlight530/welcome-to-github/contents/.github/workflows/nexus-life-cycle.yml?ref=9f2006b5a047766b33499d89f1bb80fafb2db5f9",
+        "start_utc": "2026-12-30T07:58:25.630353+00:00",
+        "http_status": 200,
+        "error": null,
+        "effective_url": "https://api.github.com/repos/lostlight530/welcome-to-github/contents/.github/workflows/nexus-life-cycle.yml?ref=9f2006b5a047766b33499d89f1bb80fafb2db5f9",
+        "link": null,
+        "content_type": "application/json; charset=utf-8",
+        "rate_remaining": "8",
+        "end_utc": "2026-12-30T07:58:27.725727+00:00",
+        "bytes": 18752,
+        "json_read": true,
+        "provider_body_retained_in_repository": false,
+        "capture_class": "DIRECT_HTTP_SELECTED_FIELDS"
+      },
+      "workflow_blob": "210fb966a7666645bb5222bee136b3af773c28c5",
+      "gate_completed_at_utc": "2026-12-30T07:58:27.725727+00:00",
+      "workflow_blob_changed": false,
+      "provider_body_retained_in_repository": false,
+      "capture_class": "DIRECT_HTTP_SELECTED_FIELDS"
+    },
+    {
+      "id": "gate-B",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/ref/heads/main",
+      "start_utc": "2026-12-30T07:58:21.376064+00:00",
+      "http_status": 200,
+      "error": null,
+      "effective_url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/ref/heads/main",
+      "link": null,
+      "content_type": "application/json; charset=utf-8",
+      "rate_remaining": "13",
+      "end_utc": "2026-12-30T07:58:24.032140+00:00",
+      "bytes": 356,
+      "json_read": true,
+      "group": "gate",
+      "head": "9e03ad9b3f07af5251e1abd558654db01b5345bf",
+      "commit_attempt": {
+        "id": "gate-B-commit",
+        "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/commits/9e03ad9b3f07af5251e1abd558654db01b5345bf",
+        "start_utc": "2026-12-30T07:58:24.032455+00:00",
+        "http_status": 200,
+        "error": null,
+        "effective_url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/commits/9e03ad9b3f07af5251e1abd558654db01b5345bf",
+        "link": null,
+        "content_type": "application/json; charset=utf-8",
+        "rate_remaining": "10",
+        "end_utc": "2026-12-30T07:58:25.735598+00:00",
+        "bytes": 2822,
+        "json_read": true,
+        "provider_body_retained_in_repository": false,
+        "capture_class": "DIRECT_HTTP_SELECTED_FIELDS"
+      },
+      "tree": "ab19be81c85e07fcfc880590e92a71fc276c5360",
+      "workflow_attempt": {
+        "id": "gate-B-workflow",
+        "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/contents/.github/workflows/nexus-life-cycle.yml?ref=9e03ad9b3f07af5251e1abd558654db01b5345bf",
+        "start_utc": "2026-12-30T07:58:25.735856+00:00",
+        "http_status": 200,
+        "error": null,
+        "effective_url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/contents/.github/workflows/nexus-life-cycle.yml?ref=9e03ad9b3f07af5251e1abd558654db01b5345bf",
+        "link": null,
+        "content_type": "application/json; charset=utf-8",
+        "rate_remaining": "9",
+        "end_utc": "2026-12-30T07:58:27.745321+00:00",
+        "bytes": 19511,
+        "json_read": true,
+        "provider_body_retained_in_repository": false,
+        "capture_class": "DIRECT_HTTP_SELECTED_FIELDS"
+      },
+      "workflow_blob": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
+      "gate_completed_at_utc": "2026-12-30T07:58:27.745321+00:00",
+      "workflow_blob_changed": false,
+      "provider_body_retained_in_repository": false,
+      "capture_class": "DIRECT_HTTP_SELECTED_FIELDS"
+    }
+  ],
+  "authority_attempts": [
+    {
+      "id": "s2-authority-0",
+      "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+      "start_utc": "2026-12-30T07:58:21.323491+00:00",
+      "http_status": 200,
+      "error": null,
+      "effective_url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+      "link": null,
+      "content_type": "application/vnd.api+json; charset=utf-8",
+      "rate_remaining": null,
+      "end_utc": "2026-12-30T07:58:23.805815+00:00",
+      "bytes": 113232,
+      "json_read": true,
+      "group": "authority",
+      "authority_rows": [
+        {
+          "id": "6afdcc7108de91a0f0cefd6c",
+          "reviews_state": "approved",
+          "date_submitted": "2026-11-18T18:58:20.050020"
+        },
+        {
+          "id": "6af56f49221ba1b47e9f7490",
+          "reviews_state": "approved",
+          "date_submitted": null
+        }
+      ],
+      "next": null,
+      "provider_body_retained_in_repository": false,
+      "capture_class": "DIRECT_HTTP_SELECTED_FIELDS"
+    },
+    {
+      "id": "s2-authority-1",
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+      "start_utc": "2026-12-30T07:58:21.328207+00:00",
+      "http_status": 200,
+      "error": null,
+      "effective_url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+      "link": null,
+      "content_type": "application/vnd.api+json; charset=utf-8",
+      "rate_remaining": null,
+      "end_utc": "2026-12-30T07:58:23.685866+00:00",
+      "bytes": 69904,
+      "json_read": true,
+      "group": "authority",
+      "authority_rows": [
+        {
+          "id": "6afdcc7108de91a0f0cefd6c",
+          "reviews_state": "approved",
+          "date_submitted": "2026-11-18T18:58:20.050020"
+        }
+      ],
+      "next": null,
+      "provider_body_retained_in_repository": false,
+      "capture_class": "DIRECT_HTTP_SELECTED_FIELDS"
+    }
+  ],
+  "source_window_utc": [
+    "2026-12-30T07:58:21.323491+00:00",
+    "2026-12-30T07:58:27.745321+00:00"
+  ],
+  "disposition": "NO_CYCLE_INITIATED",
+  "cycle_initiated": false,
+  "primary_endpoint_attempts": 0,
+  "results": "Both current focal workflow blobs unchanged from earlier Day36; head and exact Git tree changed. Both OSF authority list/detail HTTP 200; latest approved response 6afdcc7108de91a0f0cefd6c unchanged, no next page. No positive focal definition change or Cycle initiation established.",
+  "limits": "Focal gate only; no primary Cycle endpoints, project/nested bundles, or current execution proof. Full provider bodies not published; selected fields retained."
+}
