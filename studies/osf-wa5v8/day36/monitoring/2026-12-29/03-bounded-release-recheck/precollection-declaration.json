@@ -1,0 +1,83 @@
+{
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "task_day": "DAY_36",
+  "reporting_day": "2026-12-29",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-12-30T07:58:15.805130+00:00",
+  "base_main": "7ca6e2317b10ab4fd7d389e19a7a09d42ca6e3ac",
+  "scope": "Independent second Day36 fixed-ten Release and OSF authority recheck.",
+  "locators": [
+    {
+      "id": "release-RS01",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/releases?per_page=100&page=1",
+      "repo": "welcome-to-github"
+    },
+    {
+      "id": "release-RS02",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/releases?per_page=100&page=1",
+      "repo": "zero-entropy-lab"
+    },
+    {
+      "id": "release-RS03",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/Axiom-0/releases?per_page=100&page=1",
+      "repo": "Axiom-0"
+    },
+    {
+      "id": "release-RS04",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/reflective-continuum/releases?per_page=100&page=1",
+      "repo": "reflective-continuum"
+    },
+    {
+      "id": "release-RS05",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/agent-foundations/releases?per_page=100&page=1",
+      "repo": "agent-foundations"
+    },
+    {
+      "id": "release-RS06",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/auto-doc-engine/releases?per_page=100&page=1",
+      "repo": "auto-doc-engine"
+    },
+    {
+      "id": "release-RS07",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/releases?per_page=100&page=1",
+      "repo": "epistemic-pipeline"
+    },
+    {
+      "id": "release-RS08",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/sci-render-kit/releases?per_page=100&page=1",
+      "repo": "sci-render-kit"
+    },
+    {
+      "id": "release-RS09",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/china-agentic-observatory/releases?per_page=100&page=1",
+      "repo": "china-agentic-observatory"
+    },
+    {
+      "id": "release-RS10",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/agentic-frontier-observatory/releases?per_page=100&page=1",
+      "repo": "agentic-frontier-observatory"
+    },
+    {
+      "id": "s1-authority-0",
+      "group": "authority",
+      "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/"
+    },
+    {
+      "id": "s1-authority-1",
+      "group": "authority",
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/"
+    }
+  ],
+  "declaration_custody": "Local isolated declaration preceded acquisition; repository publication follows actual acquisition, not a preregistered prospective schedule."
+}

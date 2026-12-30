@@ -19,3 +19,11 @@ Gate UTC 2026-12-29T08:34:33.830Z — 2026-12-29T08:34:34.982Z; correction separ
 ## Limitations and disposition
 
 Bounded focal gate only; no primary endpoint attempts or new project/nested bundles. Current registered-v9 execution, external registry state, other trigger classes and live OSF revision freshness remain unknown.
+
+### Second independent recheck — Pacific 2026-12-29 / Shanghai 2026-12-30
+
+Both current focal workflow blobs unchanged from earlier Day36; head and exact Git tree changed. Both OSF authority list/detail HTTP 200; latest approved response 6afdcc7108de91a0f0cefd6c unchanged, no next page. No positive focal definition change or Cycle initiation established.
+
+No Cycle 39; retained 38 Cycles / 836 endpoint rows unchanged. Earlier extraction errors retained.
+
+[Receipt 1](gate-review-2026-12-29-pst-02.json)

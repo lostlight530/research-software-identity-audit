@@ -1,0 +1,62 @@
+{
+  "record_class": "BOUNDED_ADMINISTRATIVE_INFRASTRUCTURE_PATROL",
+  "study": "OSF_5B329",
+  "task_day": "DAY_36",
+  "reporting_day": "2026-12-29",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-30T08:01:32.231106+00:00",
+  "actual_acquisition_window_utc": [
+    "2026-12-30T07:58:27.747485+00:00",
+    "2026-12-30T07:58:59.029919+00:00"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-30T15:58:27.747485+08:00",
+    "2026-12-30T15:58:59.029919+08:00"
+  ],
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day36/monitoring/2026-12-29/04-bounded-infrastructure-recheck/precollection-declaration.json",
+      "git_blob_sha": "832d8e854d9c3fbcd4f78d3bb2098e6f4a8bef52"
+    },
+    {
+      "path": "studies/osf-wa5v8/day36/evidence/2026-12-29/04-bounded-infrastructure-recheck/batch-01.jsonl",
+      "git_blob_sha": "574a92f7d43adae9978baf9278d2f76891423402"
+    },
+    {
+      "path": "studies/osf-wa5v8/day36/evidence/2026-12-29/04-bounded-infrastructure-recheck/batch-02.jsonl",
+      "git_blob_sha": "2d50b4e081a5ced5e5588879f76f83d898022d8a"
+    },
+    {
+      "path": "studies/osf-wa5v8/day36/evidence/2026-12-29/04-bounded-infrastructure-recheck/batch-03.jsonl",
+      "git_blob_sha": "28c1293fbd9955160bf951d2bb3a153c4bf860ec"
+    },
+    {
+      "path": "studies/osf-wa5v8/day36/evidence/2026-12-29/04-bounded-infrastructure-recheck/batch-04.jsonl",
+      "git_blob_sha": "c4a07c72f7b6f2989a2c2b5dac6af7e465f3d6fd"
+    },
+    {
+      "path": "studies/osf-wa5v8/day36/evidence/2026-12-29/04-bounded-infrastructure-recheck/batch-05.jsonl",
+      "git_blob_sha": "c33199b759e14943f2a043cdae3bf96fe35bfe18"
+    },
+    {
+      "path": "studies/osf-wa5v8/day36/evidence/2026-12-29/04-bounded-infrastructure-recheck/batch-06.jsonl",
+      "git_blob_sha": "54c3a650970449d9e5c0837e1f1a49a4981b3320"
+    }
+  ],
+  "results": "45 declared locator rows / 42 distinct URLs: 34 HTTP 200 (28 JSON, 6 other representations), 3 HTTP 403, 3 HTTP 404, 2 HTTP 405, 2 HTTP 503 and 1 timeout. OpenAlex RS01 lookup returned canonical DOI 10.5281/zenodo.22790907, not the requested 10.5281/zenodo.24683532; not an exact version DOI match.",
+  "limitations": "Direct HTTP retrieval and selected public fields only; full response bodies were obtained temporarily for this diagnostic, not included in the repository. HTTP 200 does not establish semantic completeness, relationship verification, or adoption. No substitute requests or retries; no new prospective observation.",
+  "counts_are_not_study_units": true,
+  "locator_rows": 45,
+  "distinct_urls": 42,
+  "http_status_counts": {
+    "200": 34,
+    "403": 3,
+    "404": 3,
+    "405": 2,
+    "503": 2,
+    "NO_RESPONSE_TIMEOUT": 1
+  },
+  "json_200": 28,
+  "other_200": 6,
+  "prospective_cells_added": 0
+}
