@@ -1,0 +1,53 @@
+{
+  "record_class": "BOUNDED_TRIGGER_GATE_REVIEW_NOT_PROSPECTIVE_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_37",
+  "reporting_day": "2026-12-30",
+  "reporting_timezone": "America/Los_Angeles",
+  "rows": [
+    {
+      "id": "s2-authority-0",
+      "group": "authority",
+      "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+      "start_utc": "2026-12-30T16:23:49.451665+00:00",
+      "end_utc": "2026-12-30T16:23:58.486375+00:00",
+      "http_status": null,
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "id": "s2-authority-1",
+      "group": "authority",
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+      "start_utc": "2026-12-30T16:23:49.453198+00:00",
+      "end_utc": "2026-12-30T16:23:58.486745+00:00",
+      "http_status": null,
+      "error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "id": "gate-A",
+      "group": "gate",
+      "repo": "lostlight530/welcome-to-github",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/ref/heads/main",
+      "path": ".github/workflows/nexus-life-cycle.yml",
+      "start_utc": null,
+      "end_utc": null,
+      "http_status": null,
+      "disposition": "NOT_QUERIED_AFTER_RATE_LIMIT"
+    },
+    {
+      "id": "gate-B",
+      "group": "gate",
+      "repo": "lostlight530/zero-entropy-lab",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/ref/heads/main",
+      "path": ".github/workflows/nexus-life-cycle.yml",
+      "start_utc": null,
+      "end_utc": null,
+      "http_status": null,
+      "disposition": "NOT_QUERIED_AFTER_RATE_LIMIT"
+    }
+  ],
+  "disposition": "NO_CYCLE_INITIATED",
+  "reason": "Authority requests timed out; focal GitHub requests not made after rate exhaustion. No documented full-scope review or positive trigger established. External state and authority freshness unknown.",
+  "primary_endpoint_attempts": 0
+}

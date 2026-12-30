@@ -1,0 +1,34 @@
+{
+  "record_class": "BOUNDED_INFRASTRUCTURE_ADMINISTRATIVE_PATROL",
+  "study": "OSF_5B329",
+  "task_day": "DAY_37",
+  "reporting_day": "2026-12-30",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-30T16:26:00.413Z",
+  "actual_acquisition_window_utc": [
+    "2026-12-30T16:23:58.490348+00:00",
+    "2026-12-30T16:24:43.591626+00:00"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2026-12-31T00:23:58.490+08:00",
+    "2026-12-31T00:24:43.591+08:00"
+  ],
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day37/monitoring/2026-12-30/02-bounded-infrastructure-recheck/precollection-declaration.json",
+      "git_blob_sha": "e789ddd2f73287e92de78cda380d7636eaefd5d5"
+    },
+    {
+      "path": "studies/osf-wa5v8/day37/evidence/2026-12-30/02-bounded-infrastructure-recheck/batch-01.jsonl",
+      "git_blob_sha": "cb192d85ce9b4c741d8a628ad998c6224b780f0b"
+    }
+  ],
+  "results": "Separate administrative infrastructure patrol: 45 declared locators, 38 actual attempts (one HTTP 403, 37 transport errors), seven GitHub locators NOT_QUERIED after rate exhaustion. No provider payload claims or counter comparison; not Study 1 or Study 2 sample inclusion.",
+  "locator_dispositions": {
+    "403": 1,
+    "NOT_QUERIED_AFTER_RATE_LIMIT": 7,
+    "TRANSPORT_ERROR": 37
+  },
+  "prospective_cells_added": 0,
+  "limitations": "Selected public fields only, no provider body retained; no retries or alternative provider. Unavailable states are not absence or zero."
+}
