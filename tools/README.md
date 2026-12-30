@@ -40,7 +40,7 @@ Synthetic regression tests:
 python -B -m unittest discover -s tests -p "test_vshwk_contract.py" -v
 ```
 
-This validator is separate from the Study 1 RS01–RS10 checker. It does not query providers or convert endpoint errors into evidence of absence.
+This validator is separate from the Study 1 RS01–RS10 checker. It does not query providers or convert endpoint errors into evidence of absence. Its structural `PASS` and exit code 0 can coexist with `VSHWK CUSTODY: DEGRADED` and an `incomplete_custody` list: the retained Day 1 cycle `cycle-2026-11-24-pst-01` has unknown endpoint-row count and is not counted as a validated cycle. Contract failure returns 1. Read both dispositions; exit 0 does not establish complete historical custody or scientific acceptance.
 
 
 ## Read-only retained-evidence verification
@@ -80,7 +80,7 @@ The checker is dependency-free and currently verifies:
 - live Zenodo counters cannot be backdated;
 - the public-data handling policy retains its key exclusions.
 
-GitHub Actions currently runs the checker in **advisory mode** on pull requests and pushes to `main`. Contract findings are surfaced as warnings but do not block ordinary repository work during bootstrap/baseline reconciliation. Strict mode is opt-in and should only become the default gate after the baseline/schema have stabilized.
+GitHub Actions runs both modes on pull requests and pushes to `main`: the advisory invocation reports findings, and the separate **strict contract validation** step is also advisory at the workflow level (`continue-on-error: true`). Strict mode returns a nonzero code for contract failures and can be used locally as an explicit hard gate. A successful job does not establish the strict step succeeded; inspect its original outcome in the published advisory summary.
 
 ## Observation semantic preflight (2026-10-25)
 
@@ -290,9 +290,11 @@ scientific evidence consistency remain covered by the existing *advisory*
 checkers, not silently converted into strict enforcement.
 
 The GitHub Actions PR job compares tracked paths at the immutable PR base SHA
-against the candidate checkout with a two-commit shallow checkout; no API
-calls, provider fetches, schedule declarations, releases, or observations are
-performed by the checker. The unit tests run on PR and main push; the new-event
+against the candidate checkout. The workflow now fetches full reachable Git
+history (`fetch-depth: 0`) for historical custody checks and the exact base;
+the entrypoint guard itself reads only the base tree and current tracked paths.
+No API calls, provider fetches, schedule declarations, releases, or observations
+are performed by the checker. The unit tests run on PR and main push; the new-event
 structural check blocks only PRs that introduce an incomplete dated package.
 It does not attest JSON/YAML scientific semantics, origin HTTP response
 authenticity, or the prospective execution schedule.
