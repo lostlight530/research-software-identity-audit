@@ -1,0 +1,83 @@
+{
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "task_day": "DAY_37",
+  "reporting_day": "2026-12-30",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-12-30T16:22:06.029Z",
+  "base_main": "eb71c2a6c3eeb87010e36118f2d8f8d31babe99d",
+  "scope": "Independent Day37 fixed-ten Release diagnostic and OSF authority bounded recheck; not a prospective observation.",
+  "locators": [
+    {
+      "id": "release-RS01",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/releases?per_page=100&page=1",
+      "repo": "welcome-to-github"
+    },
+    {
+      "id": "release-RS02",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/releases?per_page=100&page=1",
+      "repo": "zero-entropy-lab"
+    },
+    {
+      "id": "release-RS03",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/Axiom-0/releases?per_page=100&page=1",
+      "repo": "Axiom-0"
+    },
+    {
+      "id": "release-RS04",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/reflective-continuum/releases?per_page=100&page=1",
+      "repo": "reflective-continuum"
+    },
+    {
+      "id": "release-RS05",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/agent-foundations/releases?per_page=100&page=1",
+      "repo": "agent-foundations"
+    },
+    {
+      "id": "release-RS06",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/auto-doc-engine/releases?per_page=100&page=1",
+      "repo": "auto-doc-engine"
+    },
+    {
+      "id": "release-RS07",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/releases?per_page=100&page=1",
+      "repo": "epistemic-pipeline"
+    },
+    {
+      "id": "release-RS08",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/sci-render-kit/releases?per_page=100&page=1",
+      "repo": "sci-render-kit"
+    },
+    {
+      "id": "release-RS09",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/china-agentic-observatory/releases?per_page=100&page=1",
+      "repo": "china-agentic-observatory"
+    },
+    {
+      "id": "release-RS10",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/agentic-frontier-observatory/releases?per_page=100&page=1",
+      "repo": "agentic-frontier-observatory"
+    },
+    {
+      "id": "s1-authority-0",
+      "group": "authority",
+      "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/"
+    },
+    {
+      "id": "s1-authority-1",
+      "group": "authority",
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/"
+    }
+  ],
+  "declaration_custody": "Remote branch intent must be read back before collection. Direct HTTP select public fields, no substitute or retry; preserve per-locator start/end, status, errors and evidence checkpoints. No production/registry writes."
+}
