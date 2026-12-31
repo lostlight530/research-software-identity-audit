@@ -67,6 +67,8 @@ Pacific Day 38 (2026-12-31) [Study 1](studies/osf-wa5v8/day38/README.md) and [St
 
 Independent post-publication Day38 recheck: [Study 1](studies/osf-wa5v8/day38/README.md) now records 110 visible Release IDs (100 unchanged and ten new year-end versions), ten matching Zenodo metadata records, ten DataCite attempt timeouts; prior diagnostic and patrol preserved. [Study 2](studies/osf-vshwk/day38/README.md) again verifies the two unchanged focal workflow identities; no new Cycle or prospective cells.
 
+Later Day38 [bounded DataCite recheck](studies/osf-wa5v8/day38/monitoring/2026-12-31/04-bounded-datacite-recheck/README.md) on Shanghai January 1 independently recovered all ten exact version DOI locators (10/10 HTTP 200, findable Software, exact concept and repository tag relations). The earlier timeouts remain part of their original attempt; no prospective cell or Cycle 39 was created.
+
 | Study | OSF public Project | OSF Study Registration | Current approved schema response | Current registered frame |
 | --- | --- | --- | --- | --- |
 | **Study 1 — RSIA identity propagation** | [wa5v8](https://osf.io/wa5v8/) · [Project DOI](https://doi.org/10.17605/OSF.IO/WA5V8) | [5b329](https://osf.io/5b329/) · [Registration DOI](https://doi.org/10.17605/OSF.IO/5B329) | [6afdcc3a7fb0a89b0e3dd7e4](https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/) · submitted 2026-11-18 · approved | RS01–RS10; six analytical layers; seven operational platforms; 60 object-layer units per scheduled timepoint; RSIA is supporting research-control/history/evidence/provenance infrastructure, not a sample object |

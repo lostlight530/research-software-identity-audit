@@ -424,3 +424,26 @@ control_release_identity_readback_2026_12_21:
       version_doi: "10.5281/zenodo.25446011"
       datacite_state: "findable"
       datacite_is_version_of_concept: true
+
+# Subsequent CONTROL archival identity reconciliation; independent of study observations.
+control_release_identity_readback_2027_01_01_shanghai:
+  record_class: "control_software_release_metadata_readback"
+  public_representation_acquired_day_utc: "2026-12-31"
+  presentation_date_shanghai: "2027-01-01"
+  release_tag: "v2026.12.31"
+  github_release_published_at_utc: "2026-12-31T08:49:43Z"
+  github_release_api: "https://api.github.com/repos/lostlight530/research-software-identity-audit/releases/tags/v2026.12.31"
+  github_tag_commit: "a52564359d00e53391762829937df19b056fe8ca"
+  zenodo_concept_doi: "10.5281/zenodo.23166490"
+  version_doi: "10.5281/zenodo.25827753"
+  datacite_source: "https://api.datacite.org/dois/10.5281/zenodo.25827753"
+  datacite_http_status: 200
+  datacite_state: "findable"
+  datacite_resource_type_general: "Software"
+  datacite_version: "v2026.12.31"
+  datacite_is_version_of_concept: true
+  zenodo_source: "https://zenodo.org/api/records/25827753"
+  zenodo_http_status: 403
+  archive_bytes_rehashed: false
+  fixed_corpus_membership_effect: "none"
+  study_execution_credit: "none"
