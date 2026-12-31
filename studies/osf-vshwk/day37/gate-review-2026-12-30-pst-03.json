@@ -1,0 +1,74 @@
+{
+  "record_class": "BOUNDED_TRIGGER_GATE_REVIEW_NOT_PROSPECTIVE_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_37",
+  "reporting_day": "2026-12-30",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-31T05:02:13.213Z",
+  "source_records": [
+    {
+      "path": "studies/osf-vshwk/day37/gate-review-2026-12-30-pst-03-intent.json",
+      "git_blob_sha": "ab78eb154fa1590f87f4b98c02dd56d6fa49d6e0"
+    },
+    {
+      "path": "studies/osf-vshwk/day37/gate-review-2026-12-30-pst-02.json",
+      "git_blob_sha": "0f55db1f8d838988ede20ac21c4bdf8ed24602f4"
+    },
+    {
+      "path": "studies/osf-vshwk/day36/gate-review-2026-12-29-pst-02.json",
+      "git_blob_sha": "251c5801758e35fd3f5c53026da7138adc9853d5"
+    }
+  ],
+  "actual_verification_window_utc": [
+    "2026-12-31T05:01:44.724Z",
+    "2026-12-31T05:01:45.488Z"
+  ],
+  "rows": [
+    {
+      "id": "gate-A",
+      "group": "fixed-tree-identity",
+      "repo": "lostlight530/welcome-to-github",
+      "head": "0365d409aeab66f2c041ce8480b1ab7c8dcfb828",
+      "tree": "b2e8f97976abdab61495fe29ac5cdd78acd001c9",
+      "path": ".github/workflows/nexus-life-cycle.yml",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/trees/b2e8f97976abdab61495fe29ac5cdd78acd001c9?recursive=1",
+      "start_utc": "2026-12-31T05:01:44.724Z",
+      "end_utc": "2026-12-31T05:01:45.230Z",
+      "capture_class": "GITHUB_API_CONNECTOR_SELECTED_FIELDS",
+      "http_status": null,
+      "connector_result": "JSON returned",
+      "origin_http_status_headers_observed": false,
+      "provider_body_retained_in_repository": false,
+      "returned_tree": "b2e8f97976abdab61495fe29ac5cdd78acd001c9",
+      "truncated": false,
+      "workflow_blob": "210fb966a7666645bb5222bee136b3af773c28c5",
+      "previous_workflow_blob": "210fb966a7666645bb5222bee136b3af773c28c5",
+      "workflow_blob_changed": false
+    },
+    {
+      "id": "gate-B",
+      "group": "fixed-tree-identity",
+      "repo": "lostlight530/zero-entropy-lab",
+      "head": "cab5acbe3196824500237e2b3d8786a3fef4fc6f",
+      "tree": "d24c7b57d38c6f999f73c54211381c59c25fc17b",
+      "path": ".github/workflows/nexus-life-cycle.yml",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/trees/d24c7b57d38c6f999f73c54211381c59c25fc17b?recursive=1",
+      "start_utc": "2026-12-31T05:01:44.725Z",
+      "end_utc": "2026-12-31T05:01:45.488Z",
+      "capture_class": "GITHUB_API_CONNECTOR_SELECTED_FIELDS",
+      "http_status": null,
+      "connector_result": "JSON returned",
+      "origin_http_status_headers_observed": false,
+      "provider_body_retained_in_repository": false,
+      "returned_tree": "d24c7b57d38c6f999f73c54211381c59c25fc17b",
+      "truncated": false,
+      "workflow_blob": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
+      "previous_workflow_blob": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
+      "workflow_blob_changed": false
+    }
+  ],
+  "disposition": "NO_CYCLE_INITIATED",
+  "reason": "Exact fixed-tree path/blob identities match Day36. Separate previous gate records the extractor limitation and fresh authority state; no primary endpoint recovery or new Cycle.",
+  "primary_endpoint_attempts": 0
+}
