@@ -23,6 +23,10 @@ Study 1 daily folders are navigation/operational workspaces, not automatically s
 
 Shared study governance records belong in `studies/governance/`, not loose at `studies/` root. See the [governance index and exact relocation map](../studies/governance/README.md). Original source-era paths and pinned historical bytes retain their meaning; new presentation references use current paths. No scientific observation or contract change is implied.
 
+## Calendar-year continuity | 2027 年接续
+
+The current `dayN` and `cycle-YYYY-MM-DD-pst-NN` paths are calendar-continuous rather than annual namespaces. Retain all existing 2026 files and archive locations in place. Use 2027 dates only for the actual declared Pacific reporting or cycle date; a late ingestion or correction of an existing 2026 record retains its source identity and date. Day 39 starts on 2027-01-01 Pacific (08:00 UTC / 16:00 Asia/Shanghai). Create complete daily or cycle directories only when supported by actual evidence, using the applicable conventions above. Neither the local year change nor a directory handoff authorizes a new acquisition, prospective inclusion, cycle, or OSF revision.
+
 ## Historical archive paths — no new acquisitions
 
 | Historical path | Former path | Meaning |
