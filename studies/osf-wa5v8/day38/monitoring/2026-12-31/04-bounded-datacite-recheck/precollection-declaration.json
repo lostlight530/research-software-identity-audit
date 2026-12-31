@@ -1,0 +1,93 @@
+{
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "task_day": "DAY_38",
+  "reporting_day": "2026-12-31",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-12-31T16:34:37.631Z",
+  "base_main": "8b788d185549c3b81946ade1f1f0fc02dbcf36dd",
+  "scope": "New Year’s Day Shanghai independent bounded DataCite selected-fields diagnostic for the ten exact prior timed-out year-end version DOI locators. Pacific Day38 still open. Compare exact DOI and version-to-concept relation only; no retrospective Schedule, primary admission or Study2 Cycle.",
+  "locators": [
+    {
+      "id": "datacite-RS01",
+      "group": "identifier",
+      "repo": "welcome-to-github",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25826812",
+      "expected_doi": "10.5281/zenodo.25826812",
+      "expected_concept": 22790907
+    },
+    {
+      "id": "datacite-RS02",
+      "group": "identifier",
+      "repo": "zero-entropy-lab",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25826815",
+      "expected_doi": "10.5281/zenodo.25826815",
+      "expected_concept": 22791081
+    },
+    {
+      "id": "datacite-RS03",
+      "group": "identifier",
+      "repo": "Axiom-0",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25826953",
+      "expected_doi": "10.5281/zenodo.25826953",
+      "expected_concept": 22791103
+    },
+    {
+      "id": "datacite-RS04",
+      "group": "identifier",
+      "repo": "reflective-continuum",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25826964",
+      "expected_doi": "10.5281/zenodo.25826964",
+      "expected_concept": 22791141
+    },
+    {
+      "id": "datacite-RS05",
+      "group": "identifier",
+      "repo": "agent-foundations",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25826918",
+      "expected_doi": "10.5281/zenodo.25826918",
+      "expected_concept": 22791169
+    },
+    {
+      "id": "datacite-RS06",
+      "group": "identifier",
+      "repo": "auto-doc-engine",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25827191",
+      "expected_doi": "10.5281/zenodo.25827191",
+      "expected_concept": 22791404
+    },
+    {
+      "id": "datacite-RS07",
+      "group": "identifier",
+      "repo": "epistemic-pipeline",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25827150",
+      "expected_doi": "10.5281/zenodo.25827150",
+      "expected_concept": 22791463
+    },
+    {
+      "id": "datacite-RS08",
+      "group": "identifier",
+      "repo": "sci-render-kit",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25827168",
+      "expected_doi": "10.5281/zenodo.25827168",
+      "expected_concept": 22791375
+    },
+    {
+      "id": "datacite-RS09",
+      "group": "identifier",
+      "repo": "china-agentic-observatory",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25827086",
+      "expected_doi": "10.5281/zenodo.25827086",
+      "expected_concept": 22791309
+    },
+    {
+      "id": "datacite-RS10",
+      "group": "identifier",
+      "repo": "agentic-frontier-observatory",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25827048",
+      "expected_doi": "10.5281/zenodo.25827048",
+      "expected_concept": 22791334
+    }
+  ],
+  "declaration_custody": "Read back branch intent before direct public HTTP acquisition. One request per declared locator, timeout 18 seconds; retain status, selected DOI/type/state/URL/relatedIdentifiers fields and clocks only; no credentials, full body or retries. Previous timeout outcomes remain unchanged."
+}
