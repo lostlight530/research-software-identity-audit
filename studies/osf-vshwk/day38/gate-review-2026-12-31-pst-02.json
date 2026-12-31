@@ -1,0 +1,74 @@
+{
+  "record_class": "BOUNDED_TRIGGER_GATE_REVIEW_NOT_PROSPECTIVE_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_38",
+  "reporting_day": "2026-12-31",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-31T08:35:05.200Z",
+  "source_records": [
+    {
+      "path": "studies/osf-vshwk/day38/gate-review-2026-12-31-pst-02-intent.json",
+      "git_blob_sha": "5987e6089bf44461efd1e490ee6b4b5c79a9d270"
+    },
+    {
+      "path": "studies/osf-vshwk/day38/gate-review-2026-12-31-pst-01.json",
+      "git_blob_sha": "6e2d9581fa886c520970edb669fbdfa604df3a31"
+    }
+  ],
+  "actual_verification_window_utc": [
+    "2026-12-31T08:33:56.875Z",
+    "2026-12-31T08:33:57.936Z"
+  ],
+  "rows": [
+    {
+      "id": "gate-A",
+      "group": "gate",
+      "repo": "lostlight530/welcome-to-github",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/branches/main",
+      "path": ".github/workflows/nexus-life-cycle.yml",
+      "resolution": "returned commit.commit.tree.sha -> GET /git/trees/{sha}?recursive=1; exact path and returned blob, truncation recorded",
+      "head": "751fb88fd418fd4b0d86c43ecc8a031090dee71d",
+      "tree": "db0309cb65c3110b04276dc4de9ee238717e798c",
+      "tree_url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/trees/db0309cb65c3110b04276dc4de9ee238717e798c?recursive=1",
+      "start_utc": "2026-12-31T08:33:56.875Z",
+      "branch_end_utc": "2026-12-31T08:33:57.270Z",
+      "end_utc": "2026-12-31T08:33:57.749Z",
+      "capture_class": "GITHUB_API_CONNECTOR_SELECTED_FIELDS",
+      "http_status": null,
+      "origin_http_status_headers_observed": false,
+      "provider_body_retained_in_repository": false,
+      "returned_tree": "db0309cb65c3110b04276dc4de9ee238717e798c",
+      "truncated": false,
+      "workflow_blob": "210fb966a7666645bb5222bee136b3af773c28c5",
+      "previous_workflow_blob": "210fb966a7666645bb5222bee136b3af773c28c5",
+      "workflow_blob_changed": false
+    },
+    {
+      "id": "gate-B",
+      "group": "gate",
+      "repo": "lostlight530/zero-entropy-lab",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/branches/main",
+      "path": ".github/workflows/nexus-life-cycle.yml",
+      "resolution": "returned commit.commit.tree.sha -> GET /git/trees/{sha}?recursive=1; exact path and returned blob, truncation recorded",
+      "head": "ac4d1501f665a5e850e65635d6a402b55ecb23e3",
+      "tree": "af34b768bc4fbed5bf41ee42d1658586a0e3f59d",
+      "tree_url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/trees/af34b768bc4fbed5bf41ee42d1658586a0e3f59d?recursive=1",
+      "start_utc": "2026-12-31T08:33:56.875Z",
+      "branch_end_utc": "2026-12-31T08:33:57.299Z",
+      "end_utc": "2026-12-31T08:33:57.936Z",
+      "capture_class": "GITHUB_API_CONNECTOR_SELECTED_FIELDS",
+      "http_status": null,
+      "origin_http_status_headers_observed": false,
+      "provider_body_retained_in_repository": false,
+      "returned_tree": "af34b768bc4fbed5bf41ee42d1658586a0e3f59d",
+      "truncated": false,
+      "workflow_blob": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
+      "previous_workflow_blob": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
+      "workflow_blob_changed": false
+    }
+  ],
+  "disposition": "NO_CYCLE_INITIATED",
+  "reason": "Both focal workflow definitions unchanged at exact nontruncated source trees; the new repository-software Release/Zenodo version identities do not themselves establish changes to the two registered WorkflowHub v9 objects. No full-scope Cycle declared and no positive focal trigger established by this bounded gate. Prior same-day approved authority read retained separately.",
+  "primary_endpoint_attempts": 0
+}
