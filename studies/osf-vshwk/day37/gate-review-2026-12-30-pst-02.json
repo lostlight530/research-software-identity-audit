@@ -1,0 +1,163 @@
+{
+  "record_class": "BOUNDED_TRIGGER_GATE_REVIEW_NOT_PROSPECTIVE_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_37",
+  "reporting_day": "2026-12-30",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-31T05:01:36.003Z",
+  "source_records": [
+    {
+      "path": "studies/osf-vshwk/day37/gate-review-2026-12-30-pst-02-intent.json",
+      "git_blob_sha": "3dd13c868a88bbb2ed864207999da4b5d7965448"
+    }
+  ],
+  "rows": [
+    {
+      "id": "gate-A",
+      "group": "gate",
+      "repo": "lostlight530/welcome-to-github",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/ref/heads/main",
+      "path": ".github/workflows/nexus-life-cycle.yml",
+      "start_utc": "2026-12-31T05:01:12.870Z",
+      "end_utc": "2026-12-31T05:01:13.220Z",
+      "http_status": null,
+      "connector_result": "JSON returned",
+      "capture_class": "GITHUB_API_CONNECTOR_SELECTED_FIELDS",
+      "origin_http_status_headers_observed": false,
+      "provider_body_retained_in_repository": false,
+      "head": "0365d409aeab66f2c041ce8480b1ab7c8dcfb828",
+      "commit_attempt": {
+        "url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/commits/0365d409aeab66f2c041ce8480b1ab7c8dcfb828",
+        "start_utc": "2026-12-31T05:01:13.220Z",
+        "end_utc": "2026-12-31T05:01:13.564Z",
+        "http_status": null,
+        "connector_result": "JSON returned",
+        "capture_class": "GITHUB_API_CONNECTOR_SELECTED_FIELDS",
+        "origin_http_status_headers_observed": false,
+        "provider_body_retained_in_repository": false
+      },
+      "tree": "b2e8f97976abdab61495fe29ac5cdd78acd001c9",
+      "workflow_attempt": {
+        "url": "https://api.github.com/repos/lostlight530/welcome-to-github/contents/.github/workflows/nexus-life-cycle.yml?ref=0365d409aeab66f2c041ce8480b1ab7c8dcfb828",
+        "start_utc": "2026-12-31T05:01:13.564Z",
+        "end_utc": "2026-12-31T05:01:13.799Z",
+        "http_status": null,
+        "connector_error": "SyntaxError: Unexpected token 'a', \"name: NEXUS\"... is not valid JSON",
+        "capture_class": "GITHUB_API_CONNECTOR_SELECTED_FIELDS"
+      },
+      "workflow_blob": null,
+      "gate_completed_at_utc": "2026-12-31T05:01:13.799Z"
+    },
+    {
+      "id": "gate-B",
+      "group": "gate",
+      "repo": "lostlight530/zero-entropy-lab",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/ref/heads/main",
+      "path": ".github/workflows/nexus-life-cycle.yml",
+      "start_utc": "2026-12-31T05:01:12.870Z",
+      "end_utc": "2026-12-31T05:01:13.218Z",
+      "http_status": null,
+      "connector_result": "JSON returned",
+      "capture_class": "GITHUB_API_CONNECTOR_SELECTED_FIELDS",
+      "origin_http_status_headers_observed": false,
+      "provider_body_retained_in_repository": false,
+      "head": "cab5acbe3196824500237e2b3d8786a3fef4fc6f",
+      "commit_attempt": {
+        "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/commits/cab5acbe3196824500237e2b3d8786a3fef4fc6f",
+        "start_utc": "2026-12-31T05:01:13.219Z",
+        "end_utc": "2026-12-31T05:01:13.603Z",
+        "http_status": null,
+        "connector_result": "JSON returned",
+        "capture_class": "GITHUB_API_CONNECTOR_SELECTED_FIELDS",
+        "origin_http_status_headers_observed": false,
+        "provider_body_retained_in_repository": false
+      },
+      "tree": "d24c7b57d38c6f999f73c54211381c59c25fc17b",
+      "workflow_attempt": {
+        "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/contents/.github/workflows/nexus-life-cycle.yml?ref=cab5acbe3196824500237e2b3d8786a3fef4fc6f",
+        "start_utc": "2026-12-31T05:01:13.603Z",
+        "end_utc": "2026-12-31T05:01:13.887Z",
+        "http_status": null,
+        "connector_error": "SyntaxError: Unexpected token 'a', \"name: NEXUS\"... is not valid JSON",
+        "capture_class": "GITHUB_API_CONNECTOR_SELECTED_FIELDS"
+      },
+      "workflow_blob": null,
+      "gate_completed_at_utc": "2026-12-31T05:01:13.887Z"
+    },
+    {
+      "id": "s2-authority-0",
+      "group": "authority",
+      "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+      "start_utc": "2026-12-31T05:01:13.392635+00:00",
+      "capture_class": "DIRECT_HTTP_SELECTED_FIELDS",
+      "provider_body_retained_in_repository": false,
+      "http_status": 200,
+      "bytes": 113232,
+      "effective_url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+      "json_read": true,
+      "data": [
+        {
+          "id": "6afdcc7108de91a0f0cefd6c",
+          "type": "schema-responses",
+          "attributes": {
+            "date_created": "2026-11-18T16:04:01.534701",
+            "date_submitted": "2026-11-18T18:58:20.050020",
+            "date_modified": "2026-11-18T18:58:27.281343",
+            "reviews_state": "approved"
+          }
+        },
+        {
+          "id": "6af56f49221ba1b47e9f7490",
+          "type": "schema-responses",
+          "attributes": {
+            "date_created": "2026-11-12T07:48:25.060708",
+            "date_submitted": null,
+            "date_modified": "2026-11-12T07:50:13.564685",
+            "reviews_state": "approved"
+          }
+        }
+      ],
+      "links": {
+        "first": null,
+        "last": null,
+        "prev": null,
+        "next": null,
+        "meta": {
+          "total": 2,
+          "per_page": 10
+        }
+      },
+      "content_type": "application/vnd.api+json; charset=utf-8",
+      "end_utc": "2026-12-31T05:01:18.616019+00:00"
+    },
+    {
+      "id": "s2-authority-1",
+      "group": "authority",
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+      "start_utc": "2026-12-31T05:01:13.394110+00:00",
+      "capture_class": "DIRECT_HTTP_SELECTED_FIELDS",
+      "provider_body_retained_in_repository": false,
+      "http_status": 200,
+      "bytes": 69904,
+      "effective_url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+      "json_read": true,
+      "data": {
+        "id": "6afdcc7108de91a0f0cefd6c",
+        "type": "schema-responses",
+        "attributes": {
+          "date_created": "2026-11-18T16:04:01.534701",
+          "date_submitted": "2026-11-18T18:58:20.050020",
+          "date_modified": "2026-11-18T18:58:27.281343",
+          "reviews_state": "approved"
+        }
+      },
+      "links": null,
+      "content_type": "application/vnd.api+json; charset=utf-8",
+      "end_utc": "2026-12-31T05:01:18.484863+00:00"
+    }
+  ],
+  "disposition": "NO_CYCLE_INITIATED",
+  "reason": "VSHWK revision list and exact detail directly recovered; connector focal ref and commit tree metadata returned, but workflow contents were text rather than JSON and the extractor failed to obtain the workflow blob. No focal definition change established. No documented full-scope review authorized or initiated.",
+  "primary_endpoint_attempts": 0
+}
