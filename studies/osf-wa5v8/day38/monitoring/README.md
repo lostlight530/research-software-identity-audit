@@ -6,3 +6,4 @@
 No prospective admission; no Study 2 Cycle.
 
 - [03 Post-publication release and archive diagnostic](2026-12-31/03-bounded-postrelease-recheck/README.md) — 110 visible IDs, 100 prior unchanged, ten exact Zenodo records, ten DataCite transport timeouts
+- [04 DataCite exact-identifier follow-up](2026-12-31/04-bounded-datacite-recheck/README.md) — 10 HTTP 200; exact DOI, concept and tagged URL relations match 10/10; earlier 03 timeouts retained
