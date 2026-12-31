@@ -21,6 +21,12 @@ Independently declared post-publication review: ten new public non-draft/non-pre
 
 Actual UTC window: ['2026-12-31T08:33:56.874Z', '2026-12-31T08:34:48.355302+00:00']
 
+### Independent later DataCite recheck (Shanghai New Year's Day)
+
+A later independently predeclared Day38 recheck on Shanghai 2027-01-01 returned HTTP 200 for all ten exact DataCite DOI locators (10/10); all returned DOI identities match, all are findable Software, and all ten IsVersionOf concept DOI and IsSupplementTo tagged GitHub URL relations match the earlier independent Zenodo/new Release pairing. The ten earlier timeouts remain valid observations of that earlier window; this is observed later access recovery, not retrospective repair, complete provider census, or new prospective admission. Zero prospective cells added.
+
+Actual UTC window: ['2026-12-31T16:34:47.976547+00:00', '2026-12-31T16:35:02.619780+00:00']; Shanghai 2027-01-01; Pacific reporting Day38 remains 2026-12-31. [Bounded monitoring record](monitoring/2026-12-31/04-bounded-datacite-recheck/README.md).
+
 ## Evidence and provenance
 
 [Machine summary](summary.json) · [Evidence index](evidence/README.md)
@@ -30,3 +36,5 @@ Actual UTC bounded window(s): ['2026-12-31T08:03:56.290Z', '2026-12-31T08:03:59.
 ## Limitations and disposition
 
 Connector origin HTTP status, headers and bytes are not exposed; Release lists are bounded selected fields, not a complete census. Direct HTTP selected fields and clocks retained, not full response bodies. Unknown and error states are not absence. Patrol is administrative CONTROL, not part of either study denominator. This is the December 31 Pacific as-of checkpoint, not end of the Pacific day or study termination.
+
+Direct DataCite selected fields and per-locator acquisition clocks retained, not full response bodies. No further retries or provider writes. Earlier GitHub/Zenodo results are not reacquired here; original Release pagination remains unknown. Neither first eligible event nor applicable predeclared Schedule is established. Pacific December 31 / Day38 remains open at this cutoff, Shanghai January 1 is not a Day39 trigger. Study 2 unchanged.
