@@ -15,6 +15,12 @@ All ten declared official GitHub connector Release lists returned ten visible ID
 
 Ten current ordered five-field Release projections exactly match the preserved Day37 recovery. The separate patrol compares access outcome classes only.
 
+### Independent post-publication recheck
+
+Independently declared post-publication review: ten new public non-draft/non-prerelease year-end Release IDs (one per fixed object, v2026.12-31-evidence-snapshot) increased the visible set from 100 to 110; all 100 earlier five-field projections remain identical, pagination completeness unknown. Ten exact Zenodo records returned HTTP 200 and their version DOI, concept family and GitHub tag relation matched. All ten exact DataCite queries timed out in this particular research window; status and provider response remain unknown here. This is a new diagnostic, not the first eligible-event adjudication, a retrospective Schedule, or a prospective observation. Zero prospective cells added.
+
+Actual UTC window: ['2026-12-31T08:33:56.874Z', '2026-12-31T08:34:48.355302+00:00']
+
 ## Evidence and provenance
 
 [Machine summary](summary.json) · [Evidence index](evidence/README.md)

@@ -14,6 +14,12 @@ VSHWK list and exact approved revision returned HTTP 200; two approved responses
 
 Both exact focal workflow paths match Day37; 38 canonical Cycle summaries were independently recounted, not re-executed.
 
+### Independent post-publication recheck
+
+Independent post-publication bounded gate: both current exact fixed trees preserve the same focal workflow definitions as the earlier Day38 gate; the new software-family Release and archive objects are not the two registered WorkflowHub v9 DOI objects. No positive focal trigger or documented full-scope Cycle established in this bounded review; no Cycle 39, 38 canonical Cycles / 836 known primary rows remain. Earlier same-day VSHWK authority read remains separate from the current two-ref gate.
+
+Actual UTC window: ['2026-12-31T08:33:56.875Z', '2026-12-31T08:33:57.936Z']
+
 ## Evidence and provenance
 
 [Machine summary](summary.json) · [Evidence index](evidence/README.md)
