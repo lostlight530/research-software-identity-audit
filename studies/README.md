@@ -34,6 +34,14 @@ The [Study 1 Day 0 report](osf-wa5v8/day0/README.md) retains its first primary w
 
 Reporting timezone: `America/Los_Angeles`. Day 0 = 2026-11-23, the formal observation start for both studies; derive Day N from the difference in Pacific local calendar dates, not elapsed 24-hour periods or source acquisition timestamps. Apply the calendar to both independent workspaces; no daily owner reassignment is required. A day can contain an explicitly documented gate, no acquisition, or multiple independent reviews. The calendar never creates scientific units. Preserve original source-era labels, actual UTC / Asia-Shanghai clocks, and unknown reporting dates. The [append-only calendar reconciliation](governance/operational-day-reconciliation-2026-12-01.json) and [path migration](governance/day-package-path-migration-2026-12-01.json) retain earlier owner-label decisions and source identities; these historical records are not current execution instructions.
 
+### Calendar-year transition — 2027 | 2027 年目录接续
+
+The reporting date remains Pacific, not China local midnight. Day 38 (2026-12-31 Pacific) ends at 2027-01-01 08:00 UTC / 16:00 Asia/Shanghai; Day 39 begins at that instant. Keep the original [Study 1 Day 38](osf-wa5v8/day38/README.md) and [Study 2 Day 38](osf-vshwk/day38/README.md) records, without moving them into a year folder or resetting Day and Cycle identities.
+
+The next actual Pacific-day workspaces remain `osf-wa5v8/day39/` and `osf-vshwk/day39/` when their own substantive work is retained; Study 2 opens a new cycle only under its registered initiation rule. The 2027 date changes neither the Study 1 prospective gate nor Study 2's acquisition trigger. The handoff itself creates no observation, evidence package, cycle or schedule.
+
+中文：沿用 Pacific Day 0 的连续日序，2027 年不重置研究身份、周期或归档；日目录随实际记录建立，双方各自依据研究合同执行，不预建空白 Day 39 记录
+
 ## Daily workspace index — both studies, separate records
 
 Each completed daily workspace contains a substantive report, machine-readable summary and complete evidence index using the [common Day 0 onward presentation format](../docs/record-path-conventions.md#daily-package-presentation-format-day-0-onward). Study 1 keeps actual diagnostic packages in its owning day; Study 2 retains canonical cycles under `cycles/`. Comparisons, gate-only and blocked states are explicit; daily reports do not create new source attempts. Day 0's original source-era folder dates and Cycle schema remain intact. Historical navigation-only and subsequent path corrections remain in the retained ledgers above.
