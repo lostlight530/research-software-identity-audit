@@ -1,0 +1,233 @@
+{
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "task_day": "DAY_38",
+  "reporting_day": "2026-12-31",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-12-31T08:33:28.710Z",
+  "base_main": "f22b5ede4eeb5b000d781578f5dd6b2c61b8286c",
+  "scope": "Independently declared post-publication Day38 final bounded fixed-ten release and archival identity diagnostic. Compare current visible Release lists and the ten exact Zenodo/DataCite version DOI records against the earlier Day38 pre-publication evidence. No new retrospective Schedule or prospective dataset admission.",
+  "locators": [
+    {
+      "id": "release-RS01",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/releases?per_page=100&page=1",
+      "repo": "welcome-to-github"
+    },
+    {
+      "id": "zenodo-RS01",
+      "group": "archive",
+      "repo": "welcome-to-github",
+      "url": "https://zenodo.org/api/records/25826812",
+      "expected_doi": "10.5281/zenodo.25826812",
+      "expected_concept": 22790907
+    },
+    {
+      "id": "datacite-RS01",
+      "group": "identifier",
+      "repo": "welcome-to-github",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25826812",
+      "expected_doi": "10.5281/zenodo.25826812",
+      "expected_concept": 22790907
+    },
+    {
+      "id": "release-RS02",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/releases?per_page=100&page=1",
+      "repo": "zero-entropy-lab"
+    },
+    {
+      "id": "zenodo-RS02",
+      "group": "archive",
+      "repo": "zero-entropy-lab",
+      "url": "https://zenodo.org/api/records/25826815",
+      "expected_doi": "10.5281/zenodo.25826815",
+      "expected_concept": 22791081
+    },
+    {
+      "id": "datacite-RS02",
+      "group": "identifier",
+      "repo": "zero-entropy-lab",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25826815",
+      "expected_doi": "10.5281/zenodo.25826815",
+      "expected_concept": 22791081
+    },
+    {
+      "id": "release-RS03",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/Axiom-0/releases?per_page=100&page=1",
+      "repo": "Axiom-0"
+    },
+    {
+      "id": "zenodo-RS03",
+      "group": "archive",
+      "repo": "Axiom-0",
+      "url": "https://zenodo.org/api/records/25826953",
+      "expected_doi": "10.5281/zenodo.25826953",
+      "expected_concept": 22791103
+    },
+    {
+      "id": "datacite-RS03",
+      "group": "identifier",
+      "repo": "Axiom-0",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25826953",
+      "expected_doi": "10.5281/zenodo.25826953",
+      "expected_concept": 22791103
+    },
+    {
+      "id": "release-RS04",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/reflective-continuum/releases?per_page=100&page=1",
+      "repo": "reflective-continuum"
+    },
+    {
+      "id": "zenodo-RS04",
+      "group": "archive",
+      "repo": "reflective-continuum",
+      "url": "https://zenodo.org/api/records/25826964",
+      "expected_doi": "10.5281/zenodo.25826964",
+      "expected_concept": 22791141
+    },
+    {
+      "id": "datacite-RS04",
+      "group": "identifier",
+      "repo": "reflective-continuum",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25826964",
+      "expected_doi": "10.5281/zenodo.25826964",
+      "expected_concept": 22791141
+    },
+    {
+      "id": "release-RS05",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/agent-foundations/releases?per_page=100&page=1",
+      "repo": "agent-foundations"
+    },
+    {
+      "id": "zenodo-RS05",
+      "group": "archive",
+      "repo": "agent-foundations",
+      "url": "https://zenodo.org/api/records/25826918",
+      "expected_doi": "10.5281/zenodo.25826918",
+      "expected_concept": 22791169
+    },
+    {
+      "id": "datacite-RS05",
+      "group": "identifier",
+      "repo": "agent-foundations",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25826918",
+      "expected_doi": "10.5281/zenodo.25826918",
+      "expected_concept": 22791169
+    },
+    {
+      "id": "release-RS06",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/auto-doc-engine/releases?per_page=100&page=1",
+      "repo": "auto-doc-engine"
+    },
+    {
+      "id": "zenodo-RS06",
+      "group": "archive",
+      "repo": "auto-doc-engine",
+      "url": "https://zenodo.org/api/records/25827191",
+      "expected_doi": "10.5281/zenodo.25827191",
+      "expected_concept": 22791404
+    },
+    {
+      "id": "datacite-RS06",
+      "group": "identifier",
+      "repo": "auto-doc-engine",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25827191",
+      "expected_doi": "10.5281/zenodo.25827191",
+      "expected_concept": 22791404
+    },
+    {
+      "id": "release-RS07",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/releases?per_page=100&page=1",
+      "repo": "epistemic-pipeline"
+    },
+    {
+      "id": "zenodo-RS07",
+      "group": "archive",
+      "repo": "epistemic-pipeline",
+      "url": "https://zenodo.org/api/records/25827150",
+      "expected_doi": "10.5281/zenodo.25827150",
+      "expected_concept": 22791463
+    },
+    {
+      "id": "datacite-RS07",
+      "group": "identifier",
+      "repo": "epistemic-pipeline",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25827150",
+      "expected_doi": "10.5281/zenodo.25827150",
+      "expected_concept": 22791463
+    },
+    {
+      "id": "release-RS08",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/sci-render-kit/releases?per_page=100&page=1",
+      "repo": "sci-render-kit"
+    },
+    {
+      "id": "zenodo-RS08",
+      "group": "archive",
+      "repo": "sci-render-kit",
+      "url": "https://zenodo.org/api/records/25827168",
+      "expected_doi": "10.5281/zenodo.25827168",
+      "expected_concept": 22791375
+    },
+    {
+      "id": "datacite-RS08",
+      "group": "identifier",
+      "repo": "sci-render-kit",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25827168",
+      "expected_doi": "10.5281/zenodo.25827168",
+      "expected_concept": 22791375
+    },
+    {
+      "id": "release-RS09",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/china-agentic-observatory/releases?per_page=100&page=1",
+      "repo": "china-agentic-observatory"
+    },
+    {
+      "id": "zenodo-RS09",
+      "group": "archive",
+      "repo": "china-agentic-observatory",
+      "url": "https://zenodo.org/api/records/25827086",
+      "expected_doi": "10.5281/zenodo.25827086",
+      "expected_concept": 22791309
+    },
+    {
+      "id": "datacite-RS09",
+      "group": "identifier",
+      "repo": "china-agentic-observatory",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25827086",
+      "expected_doi": "10.5281/zenodo.25827086",
+      "expected_concept": 22791309
+    },
+    {
+      "id": "release-RS10",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/agentic-frontier-observatory/releases?per_page=100&page=1",
+      "repo": "agentic-frontier-observatory"
+    },
+    {
+      "id": "zenodo-RS10",
+      "group": "archive",
+      "repo": "agentic-frontier-observatory",
+      "url": "https://zenodo.org/api/records/25827048",
+      "expected_doi": "10.5281/zenodo.25827048",
+      "expected_concept": 22791334
+    },
+    {
+      "id": "datacite-RS10",
+      "group": "identifier",
+      "repo": "agentic-frontier-observatory",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.25827048",
+      "expected_doi": "10.5281/zenodo.25827048",
+      "expected_concept": 22791334
+    }
+  ],
+  "declaration_custody": "Read back branch intent before new acquisition. Official GitHub connector selected Release fields (origin status/headers/bytes opaque; no pagination assertion); direct public HTTP selected Zenodo and DataCite metadata (no archive download in this research receipt). No retry/substitution, no external writes. Previous archive-integrity check is separate from this diagnostic; no retrospective promotion."
+}
