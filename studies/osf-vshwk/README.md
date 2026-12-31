@@ -111,6 +111,7 @@ Use the [shared Pacific reporting calendar](../README.md#shared-daily-workspace-
 | 35 | 2026-12-28 | [Report](day35/README.md) · [Summary](day35/summary.json) | Focal trigger gate with retained capture gap and separately declared fixed-tree recovery; no Cycle 39; 38 Cycles / 836 rows retained |
 | 36 | 2026-12-29 | [Report](day36/README.md) · [Summary](day36/summary.json) | Two bounded focal gates; OSF authority verified: both workflow blobs unchanged; no Cycle 39, 38 Cycles / 836 rows |
 | 37 | 2026-12-30 | [Report](day37/README.md) · [Summary](day37/summary.json) | Initial gate limitations retained; separate authority reverified and two fixed-tree workflow identities unchanged; no Cycle 39; 38 Cycles / 836 rows retained |
+| 38 | 2026-12-31 | [Report](day38/README.md) · [Summary](day38/summary.json) | Approved authority and two unchanged fixed-tree workflow identities; 38 Cycles / 836 known rows retained; no Cycle 39 |
 
 The [Day 0–9 retained-record integrity review](reviews/2026-12-03-day0-day9/README.md) audits the existing daily/cycle evidence chain and documents the in-place derived-reference correction; it is not a new study, cycle or substitute daily workspace.
 
