@@ -13,33 +13,45 @@
   "reporting_timezone": "America/Los_Angeles",
   "task_day": "DAY_37",
   "reporting_day": "2026-12-30",
-  "compiled_at_utc": "2026-12-30T16:26:35.066Z",
+  "compiled_at_utc": "2026-12-31T05:02:55.990Z",
   "daily_package": {
     "format_version": "1.0",
-    "status": "BOUNDED_TRIGGER_GATE_WITH_LIMITATIONS_NO_CYCLE",
-    "work_scope": "Independent bounded trigger and authority gate only.",
-    "results": "Two OSF authority requests timed out; two focal GitHub requests were not made after the observed API rate exhaustion. No focal trigger or current authority freshness established; no Cycle 39, 38 canonical Cycles / 836 known primary endpoint records retained. No new endpoint or bundle count.",
+    "status": "BOUNDED_TRIGGER_GATES_RECOVERED_AUTHORITY_AND_FIXED_BLOB_IDENTITY_NO_CYCLE",
+    "work_scope": "Independent bounded trigger and authority gate only. Separate same-day authority recovery and separately declared fixed-tree verification.",
+    "results": "Two OSF authority requests timed out; two focal GitHub requests were not made after the observed API rate exhaustion. No focal trigger or current authority freshness established; no Cycle 39, 38 canonical Cycles / 836 known primary endpoint records retained. No new endpoint or bundle count.\nIndependent afternoon Shanghai follow-up: Separate VSHWK authority requests returned HTTP 200, two approved revision-list responses and no next page; exact approved record 6afdcc7108de91a0f0cefd6c unchanged. The connector returned both focal heads and exact commit-tree identities, but its contents response was text, so the first metadata extractor did not establish a workflow blob. A separately predeclared fixed-tree cross-check established both workflow definition blob identities unchanged from Day36, with neither returned Git tree truncated. No positive focal definition change or documented full-scope Cycle review established; 38 canonical Cycles / 836 known primary endpoint records unchanged.",
     "comparison": {
-      "interpretation": "Day36 had verified unchanged focal workflows; today's focal state not retrieved.",
+      "interpretation": "Prior Day36 current workflow blob identities matched both fixed-tree entries in the separate follow-up. Earlier Day37 failures and subsequent contents extraction errors remain retained; no assumption about all external trigger classes.",
       "source_records": [
         {
           "path": "studies/osf-vshwk/day36/README.md",
           "git_blob_sha": "13f66b44d42554aeb224c99007212b46b4fed98c"
+        },
+        {
+          "path": "studies/osf-vshwk/day36/gate-review-2026-12-29-pst-02.json",
+          "git_blob_sha": "251c5801758e35fd3f5c53026da7138adc9853d5"
         }
       ]
     },
-    "limitations": "Unavailable or not-queried locators are not negative scientific findings. No provider bodies saved; no scheduled prospective units or primary Cycle acquired.",
+    "limitations": "The initial unavailable and not-queried locators were not negative findings. Later connector status/headers/bytes opaque; OSF direct selected fields only. No provider bodies saved; fixed workflow definition identity does not verify execution or all trigger classes. No primary Cycle, primary endpoint attempts or new layer bundles.",
     "acquisition": {
       "actual_acquisition_window_utc": null,
       "actual_acquisition_window_shanghai": null,
       "new_acquisition_by_alignment": false,
       "original_review_count": 0,
-      "window_note": "No primary Cycle acquisition; bounded gate clocks in original receipt."
+      "window_note": "No primary Cycle acquisition; three independent bounded gate/verification source windows retained in separate receipts, not primary acquisition."
     },
     "source_records": [
       {
         "path": "studies/osf-vshwk/day37/gate-review-2026-12-30-pst-01.json",
         "git_blob_sha": "befb6a434d3499d80c398f18319ed230fac10ac4"
+      },
+      {
+        "path": "studies/osf-vshwk/day37/gate-review-2026-12-30-pst-02.json",
+        "git_blob_sha": "0f55db1f8d838988ede20ac21c4bdf8ed24602f4"
+      },
+      {
+        "path": "studies/osf-vshwk/day37/gate-review-2026-12-30-pst-03.json",
+        "git_blob_sha": "d5c62f9ff5bd2a2c141898ddbe23866994967a35"
       }
     ],
     "source_inventory": [
@@ -50,11 +62,43 @@
       {
         "path": "studies/osf-vshwk/day37/gate-review-2026-12-30-pst-01.json",
         "git_blob_sha": "befb6a434d3499d80c398f18319ed230fac10ac4"
+      },
+      {
+        "path": "studies/osf-vshwk/day37/gate-review-2026-12-30-pst-02-intent.json",
+        "git_blob_sha": "3dd13c868a88bbb2ed864207999da4b5d7965448"
+      },
+      {
+        "path": "studies/osf-vshwk/day37/gate-review-2026-12-30-pst-02.json",
+        "git_blob_sha": "0f55db1f8d838988ede20ac21c4bdf8ed24602f4"
+      },
+      {
+        "path": "studies/osf-vshwk/day37/gate-review-2026-12-30-pst-03-intent.json",
+        "git_blob_sha": "ab78eb154fa1590f87f4b98c02dd56d6fa49d6e0"
+      },
+      {
+        "path": "studies/osf-vshwk/day37/gate-review-2026-12-30-pst-03.json",
+        "git_blob_sha": "d5c62f9ff5bd2a2c141898ddbe23866994967a35"
       }
     ],
-    "original_presentation": [],
-    "aligned_at_utc": null,
-    "source_commit": "ac855cb8ee9ffaa64123392e9bd1fef6fae1cfd7"
+    "original_presentation": [
+      {
+        "path": "studies/osf-vshwk/day37/README.md",
+        "git_blob_sha": "92116eeb11834a1fc17b0637970df0054c05a73d",
+        "commit": "f1ecbef2a60dfaafb38e460bb2de43af7c0c802b"
+      },
+      {
+        "path": "studies/osf-vshwk/day37/summary.json",
+        "git_blob_sha": "ff73ab9f4661c8bccd66054a558444c6ff81f707",
+        "commit": "f1ecbef2a60dfaafb38e460bb2de43af7c0c802b"
+      },
+      {
+        "path": "studies/osf-vshwk/day37/evidence/README.md",
+        "git_blob_sha": "82554c284b4f6e75a08ab1366f14c53a5f9668d8",
+        "commit": "f1ecbef2a60dfaafb38e460bb2de43af7c0c802b"
+      }
+    ],
+    "aligned_at_utc": "2026-12-31T05:02:55.990Z",
+    "source_commit": "19d1a16372fb824211e6645d59c4766055bf908d"
   },
   "independent_cycles": [],
   "scoped_gate": {
@@ -73,5 +117,33 @@
     "nested_lineage_layer_bundles_added": 0
   },
   "primary_endpoint_attempts": 0,
-  "actual_acquisition_window_utc": null
+  "actual_acquisition_window_utc": null,
+  "additional_scoped_gates": [
+    {
+      "source": {
+        "path": "studies/osf-vshwk/day37/gate-review-2026-12-30-pst-02.json",
+        "git_blob_sha": "0f55db1f8d838988ede20ac21c4bdf8ed24602f4"
+      },
+      "source_window_utc": [
+        "2026-12-31T05:01:12.870Z",
+        "2026-12-31T05:01:18.616019+00:00"
+      ],
+      "disposition": "NO_CYCLE_INITIATED",
+      "cycle_initiated": false,
+      "primary_endpoint_attempts": 0
+    },
+    {
+      "source": {
+        "path": "studies/osf-vshwk/day37/gate-review-2026-12-30-pst-03.json",
+        "git_blob_sha": "d5c62f9ff5bd2a2c141898ddbe23866994967a35"
+      },
+      "source_window_utc": [
+        "2026-12-31T05:01:44.724Z",
+        "2026-12-31T05:01:45.488Z"
+      ],
+      "disposition": "NO_CYCLE_INITIATED",
+      "cycle_initiated": false,
+      "primary_endpoint_attempts": 0
+    }
+  ]
 }
