@@ -1,0 +1,283 @@
+{
+  "record_class": "BOUNDED_ADMINISTRATIVE_INFRASTRUCTURE_PATROL",
+  "study": "OSF_5B329",
+  "task_day": "DAY_38",
+  "reporting_day": "2026-12-31",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-12-31T08:03:22.279Z",
+  "base_main": "04c56af46a67d836d63421489f192271c022d877",
+  "scope": "Pacific Day38 independently declared 45-locator administrative infrastructure patrol, separate from either scientific denominator.",
+  "locators": [
+    {
+      "id": "patrol-01",
+      "group": "patrol",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/commits/main",
+      "surface": "GitHub"
+    },
+    {
+      "id": "patrol-02",
+      "group": "patrol",
+      "url": "https://zenodo.org/api/records/24683532",
+      "surface": "Zenodo"
+    },
+    {
+      "id": "patrol-03",
+      "group": "patrol",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.24683532",
+      "surface": "DataCite"
+    },
+    {
+      "id": "patrol-04",
+      "group": "patrol",
+      "url": "https://api.openaire.eu/search/software?doi=10.5281%2Fzenodo.24683532&format=json",
+      "surface": "OpenAIRE"
+    },
+    {
+      "id": "patrol-05",
+      "group": "patrol",
+      "url": "https://api.openalex.org/works/https://doi.org/10.5281/zenodo.24683532",
+      "surface": "OpenAlex"
+    },
+    {
+      "id": "patrol-06",
+      "group": "patrol",
+      "url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/lostlight530/welcome-to-github/visit/latest/",
+      "surface": "Software Heritage"
+    },
+    {
+      "id": "patrol-07",
+      "group": "patrol",
+      "url": "https://pub.orcid.org/v3.0/0009-0001-3617-0832/works",
+      "surface": "ORCID"
+    },
+    {
+      "id": "patrol-08",
+      "group": "patrol",
+      "url": "https://workflowhub.eu/workflows/2332",
+      "surface": "WorkflowHub"
+    },
+    {
+      "id": "patrol-09",
+      "group": "patrol",
+      "url": "https://api.lifemonitor.eu/openapi.json",
+      "surface": "LifeMonitor"
+    },
+    {
+      "id": "patrol-10",
+      "group": "patrol",
+      "url": "https://helmholtz.software/",
+      "surface": "Helmholtz RSD"
+    },
+    {
+      "id": "patrol-11",
+      "group": "patrol",
+      "url": "https://research-software-directory.org/software/research-software-identity-audit",
+      "surface": "RSD"
+    },
+    {
+      "id": "patrol-12",
+      "group": "patrol",
+      "url": "https://nfdi.software/",
+      "surface": "nfdi.software"
+    },
+    {
+      "id": "patrol-13",
+      "group": "patrol",
+      "url": "https://bio.tools/api/tool/life-science-protein-file-audit/?format=json",
+      "surface": "bio.tools"
+    },
+    {
+      "id": "patrol-14",
+      "group": "patrol",
+      "url": "https://openebench.bsc.es/monitor/tool/life-science-protein-file-audit",
+      "surface": "OpenEBench"
+    },
+    {
+      "id": "patrol-15",
+      "group": "patrol",
+      "url": "https://api.github.com/repos/rseng/software/pulls/498",
+      "surface": "RSE Encyclopedia"
+    },
+    {
+      "id": "patrol-16",
+      "group": "patrol",
+      "url": "https://scicrunch.org/resolver/RRID:SCR_029105.json",
+      "surface": "SciCrunch"
+    },
+    {
+      "id": "patrol-17",
+      "group": "patrol",
+      "url": "https://rrid.site/resolver/RRID:SCR_029105.json",
+      "surface": "RRID Portal"
+    },
+    {
+      "id": "patrol-18",
+      "group": "patrol",
+      "url": "https://aswg.scicrunch.org/resolver/RRID:SCR_029105.json",
+      "surface": "ScreenIT ASWG"
+    },
+    {
+      "id": "patrol-19",
+      "group": "patrol",
+      "url": "https://neuinfo.org/resolver/RRID:SCR_029105.json",
+      "surface": "NIF"
+    },
+    {
+      "id": "patrol-20",
+      "group": "patrol",
+      "url": "https://dknet.org/data/source/SCR_029105",
+      "surface": "dkNET"
+    },
+    {
+      "id": "patrol-21",
+      "group": "patrol",
+      "url": "https://scicrunch.org/interlex/ilx_0381348",
+      "surface": "InterLex"
+    },
+    {
+      "id": "patrol-22",
+      "group": "patrol",
+      "url": "https://edamontology.org/EDAM.owl",
+      "surface": "EDAM"
+    },
+    {
+      "id": "patrol-23",
+      "group": "patrol",
+      "url": "https://pub.orcid.org/v3.0/0009-0001-3617-0832/works",
+      "surface": "ORCID"
+    },
+    {
+      "id": "patrol-24",
+      "group": "patrol",
+      "url": "https://zenodo.org/api/records/24112453",
+      "surface": "Zenodo"
+    },
+    {
+      "id": "patrol-25",
+      "group": "patrol",
+      "url": "https://api.datacite.org/dois/10.17605/osf.io/5b329",
+      "surface": "DataCite"
+    },
+    {
+      "id": "patrol-26",
+      "group": "patrol",
+      "url": "https://api.osf.io/v2/registrations/5b329/",
+      "surface": "OSF Registration"
+    },
+    {
+      "id": "patrol-27",
+      "group": "patrol",
+      "url": "https://archive.org/metadata/osf-registrations-5b329-v1",
+      "surface": "Internet Archive"
+    },
+    {
+      "id": "patrol-28",
+      "group": "patrol",
+      "url": "https://hal.science/hal-05780132v1",
+      "surface": "HAL"
+    },
+    {
+      "id": "patrol-29",
+      "group": "patrol",
+      "url": "https://api.openalex.org/authors/A5151904252",
+      "surface": "OpenAlex"
+    },
+    {
+      "id": "patrol-30",
+      "group": "patrol",
+      "url": "https://api.openaire.eu/search/software?doi=10.5281%2Fzenodo.23365504&format=json",
+      "surface": "OpenAIRE"
+    },
+    {
+      "id": "patrol-31",
+      "group": "patrol",
+      "url": "https://identifiers.org/rrid:SCR_029105",
+      "surface": "Identifiers.org"
+    },
+    {
+      "id": "patrol-32",
+      "group": "patrol",
+      "url": "https://n2t.net/rrid:SCR_029105",
+      "surface": "N2T"
+    },
+    {
+      "id": "patrol-33",
+      "group": "patrol",
+      "url": "https://bioregistry.io/api/registry/rrid",
+      "surface": "Bioregistry"
+    },
+    {
+      "id": "patrol-34",
+      "group": "patrol",
+      "url": "https://hdl.handle.net/api/handles/10.17605/osf.io/5b329",
+      "surface": "Handle DOI"
+    },
+    {
+      "id": "patrol-35",
+      "group": "patrol",
+      "url": "https://api.crossref.org/works/10.17605/osf.io/5b329/agency",
+      "surface": "Crossref agency"
+    },
+    {
+      "id": "patrol-36",
+      "group": "patrol",
+      "url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/lostlight530/welcome-to-github/visit/latest/",
+      "surface": "Software Heritage"
+    },
+    {
+      "id": "patrol-37",
+      "group": "patrol",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/releases?per_page=100",
+      "surface": "GitHub"
+    },
+    {
+      "id": "patrol-38",
+      "group": "patrol",
+      "url": "https://api.citeas.org/product/https%3A%2F%2Fgithub.com%2Flostlight530%2Fwelcome-to-github",
+      "surface": "CiteAs"
+    },
+    {
+      "id": "patrol-39",
+      "group": "patrol",
+      "url": "https://view.commonwl.org/",
+      "surface": "CWL Viewer"
+    },
+    {
+      "id": "patrol-40",
+      "group": "patrol",
+      "url": "https://w3id.org/ro/crate/1.1",
+      "surface": "RO-Crate"
+    },
+    {
+      "id": "patrol-41",
+      "group": "patrol",
+      "url": "https://citation-file-format.github.io/",
+      "surface": "CFF"
+    },
+    {
+      "id": "patrol-42",
+      "group": "patrol",
+      "url": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1870",
+      "surface": "GitHub"
+    },
+    {
+      "id": "patrol-43",
+      "group": "patrol",
+      "url": "https://api.github.com/repos/research-software-directory/RSD-as-a-service/issues/1871",
+      "surface": "GitHub"
+    },
+    {
+      "id": "patrol-44",
+      "group": "patrol",
+      "url": "https://api.github.com/repos/rseng/software/pulls/498",
+      "surface": "GitHub"
+    },
+    {
+      "id": "patrol-45",
+      "group": "patrol",
+      "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/pulls/261",
+      "surface": "GitHub"
+    }
+  ],
+  "declaration_custody": "Read back branch intent before direct public HTTP GET, one declared attempt per locator with bounded timeout, no retries or substitutions; honor observed GitHub rate exhaustion, retain status and error, selected evidence only."
+}
