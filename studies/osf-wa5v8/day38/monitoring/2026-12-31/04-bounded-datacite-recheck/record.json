@@ -1,0 +1,53 @@
+{
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "task_day": "DAY_38",
+  "reporting_day": "2026-12-31",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-31T16:35:32.624Z",
+  "actual_acquisition_window_utc": [
+    "2026-12-31T16:34:47.976547+00:00",
+    "2026-12-31T16:35:02.619780+00:00"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2027-01-01T00:34:47.976547+08:00",
+    "2027-01-01T00:35:02.619780+08:00"
+  ],
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day38/monitoring/2026-12-31/04-bounded-datacite-recheck/precollection-declaration.json",
+      "git_blob_sha": "5c3fb517e7841a9e59e11919aa939860ce9c5607"
+    },
+    {
+      "path": "studies/osf-wa5v8/day38/evidence/2026-12-31/04-bounded-datacite-recheck/batch-01.jsonl",
+      "git_blob_sha": "9c2bf6f114b1a9a181ee1b9b7ded0d6693039710"
+    }
+  ],
+  "comparison_source_records": [
+    {
+      "path": "studies/osf-wa5v8/day38/monitoring/2026-12-31/03-bounded-postrelease-recheck/precollection-declaration.json",
+      "git_blob_sha": "c0fa67a86336b27dd63398b49811eb108fa38b04"
+    },
+    {
+      "path": "studies/osf-wa5v8/day38/monitoring/2026-12-31/03-bounded-postrelease-recheck/record.json",
+      "git_blob_sha": "26bead6e73f75ed4d7346b9d2cf2f19eddf0277e"
+    },
+    {
+      "path": "studies/osf-wa5v8/day38/evidence/2026-12-31/03-bounded-postrelease-recheck/batch-01.jsonl",
+      "git_blob_sha": "1aa81b76d279ff2cf7c1afc00756570139ca5027"
+    }
+  ],
+  "results": "A later independently predeclared Day38 recheck on Shanghai 2027-01-01 returned HTTP 200 for all ten exact DataCite DOI locators (10/10); all returned DOI identities match, all are findable Software, and all ten IsVersionOf concept DOI and IsSupplementTo tagged GitHub URL relations match the earlier independent Zenodo/new Release pairing. The ten earlier timeouts remain valid observations of that earlier window; this is observed later access recovery, not retrospective repair, complete provider census, or new prospective admission. Zero prospective cells added.",
+  "limitations": "Direct DataCite selected fields and per-locator acquisition clocks retained, not full response bodies. No further retries or provider writes. Earlier GitHub/Zenodo results are not reacquired here; original Release pagination remains unknown. Neither first eligible event nor applicable predeclared Schedule is established. Pacific December 31 / Day38 remains open at this cutoff, Shanghai January 1 is not a Day39 trigger. Study 2 unchanged.",
+  "locator_dispositions": {
+    "DATACITE_HTTP_200": 10
+  },
+  "exact_doi_matches": 10,
+  "findable_software": 10,
+  "concept_version_relation_matches": 10,
+  "github_tag_relation_matches": 10,
+  "prior_locator_timeouts_preserved": 10,
+  "prospective_cells_added": 0,
+  "eligible_event": "UNADJUDICATED",
+  "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT_ESTABLISHED"
+}
