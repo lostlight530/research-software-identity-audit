@@ -13,22 +13,26 @@
   "reporting_timezone": "America/Los_Angeles",
   "task_day": "DAY_38",
   "reporting_day": "2026-12-31",
-  "compiled_at_utc": "2026-12-31T08:05:42.787170+00:00",
+  "compiled_at_utc": "2026-12-31T08:35:50.835011+00:00",
   "daily_package": {
     "format_version": "1.0",
-    "status": "BOUNDED_GATE_YEAR_END_AS_OF_NO_CYCLE",
+    "status": "BOUNDED_YEAR_END_POSTPUBLICATION_GATE_NO_CYCLE",
     "work_scope": "Independent bounded authority and focal source gate only; Pacific year-end as-of.",
-    "results": "VSHWK list and exact approved revision returned HTTP 200; two approved responses, no next page, exact ID 6afdcc7108de91a0f0cefd6c unchanged. Both focal workflow path/blob identities match Day37 in the newly returned untruncated fixed Git trees. No positive focal definition change or documented full-scope Cycle review; no Cycle 39. Offline canonical ledger recount: 38 Cycles, 836 known primary endpoint rows. No new primary endpoint attempt or layer bundle.",
+    "results": "VSHWK list and exact approved revision returned HTTP 200; two approved responses, no next page, exact ID 6afdcc7108de91a0f0cefd6c unchanged. Both focal workflow path/blob identities match Day37 in the newly returned untruncated fixed Git trees. No positive focal definition change or documented full-scope Cycle review; no Cycle 39. Offline canonical ledger recount: 38 Cycles, 836 known primary endpoint rows. No new primary endpoint attempt or layer bundle.\nIndependent post-publication bounded gate: both current exact fixed trees preserve the same focal workflow definitions as the earlier Day38 gate; the new software-family Release and archive objects are not the two registered WorkflowHub v9 DOI objects. No positive focal trigger or documented full-scope Cycle established in this bounded review; no Cycle 39, 38 canonical Cycles / 836 known primary rows remain. Earlier same-day VSHWK authority read remains separate from the current two-ref gate.",
     "comparison": {
-      "interpretation": "Both exact focal workflow paths match Day37; 38 canonical Cycle summaries were independently recounted, not re-executed.",
+      "interpretation": "Both exact focal workflow paths match Day37; 38 canonical Cycle summaries were independently recounted, not re-executed. Both later Day38 exact workflow blob identities match the earlier bounded gate.",
       "source_records": [
         {
           "path": "studies/osf-vshwk/day37/gate-review-2026-12-30-pst-03.json",
           "git_blob_sha": "d5c62f9ff5bd2a2c141898ddbe23866994967a35"
+        },
+        {
+          "path": "studies/osf-vshwk/day38/gate-review-2026-12-31-pst-01.json",
+          "git_blob_sha": "6e2d9581fa886c520970edb669fbdfa604df3a31"
         }
       ]
     },
-    "limitations": "Connector origin HTTP status, headers and bytes are opaque; OSF direct selected fields only. No full provider body retained. Fixed workflow definition identity does not prove run execution, all trigger classes or external linkage. No primary Cycle initiated. The year-end as-of checkpoint does not stop the registered study.",
+    "limitations": "Connector origin HTTP status, headers and bytes are opaque; OSF direct selected fields only. No full provider body retained. Fixed workflow definition identity does not prove run execution, all trigger classes or external linkage. No primary Cycle initiated. The year-end as-of checkpoint does not stop the registered study. A later bounded focal gate repeats exact source identity verification, not current authority census or primary acquisition.",
     "acquisition": {
       "actual_acquisition_window_utc": null,
       "actual_acquisition_window_shanghai": null,
@@ -40,6 +44,10 @@
       {
         "path": "studies/osf-vshwk/day38/gate-review-2026-12-31-pst-01.json",
         "git_blob_sha": "6e2d9581fa886c520970edb669fbdfa604df3a31"
+      },
+      {
+        "path": "studies/osf-vshwk/day38/gate-review-2026-12-31-pst-02.json",
+        "git_blob_sha": "a37d8e634c385dbdf3dc192a7c3131e90c68e1dd"
       }
     ],
     "source_inventory": [
@@ -50,11 +58,35 @@
       {
         "path": "studies/osf-vshwk/day38/gate-review-2026-12-31-pst-01.json",
         "git_blob_sha": "6e2d9581fa886c520970edb669fbdfa604df3a31"
+      },
+      {
+        "path": "studies/osf-vshwk/day38/gate-review-2026-12-31-pst-02-intent.json",
+        "git_blob_sha": "5987e6089bf44461efd1e490ee6b4b5c79a9d270"
+      },
+      {
+        "path": "studies/osf-vshwk/day38/gate-review-2026-12-31-pst-02.json",
+        "git_blob_sha": "a37d8e634c385dbdf3dc192a7c3131e90c68e1dd"
       }
     ],
-    "original_presentation": [],
-    "aligned_at_utc": null,
-    "source_commit": "6a2d90a91cd9dada10dcd803301ba828a88a66ff"
+    "original_presentation": [
+      {
+        "path": "studies/osf-vshwk/day38/README.md",
+        "git_blob_sha": "ba1fba9f3df77639d9a99399a39796681cb544f4",
+        "commit": "f22b5ede4eeb5b000d781578f5dd6b2c61b8286c"
+      },
+      {
+        "path": "studies/osf-vshwk/day38/summary.json",
+        "git_blob_sha": "979c8bfd81f4595cca79120f51544636e45bfa38",
+        "commit": "f22b5ede4eeb5b000d781578f5dd6b2c61b8286c"
+      },
+      {
+        "path": "studies/osf-vshwk/day38/evidence/README.md",
+        "git_blob_sha": "8762cd729a69f0d16eaf4e9a876ed4971f0ed922",
+        "commit": "f22b5ede4eeb5b000d781578f5dd6b2c61b8286c"
+      }
+    ],
+    "aligned_at_utc": "2026-12-31T08:35:50.835011+00:00",
+    "source_commit": "0844d915591380d6789e4c06f66e9b1083ba451e"
   },
   "independent_cycles": [],
   "primary_endpoint_attempts": 0,
@@ -73,5 +105,20 @@
     "primary_endpoint_attempts": 0,
     "project_layer_bundles_added": 0,
     "nested_lineage_layer_bundles_added": 0
-  }
+  },
+  "additional_scoped_gates": [
+    {
+      "source": {
+        "path": "studies/osf-vshwk/day38/gate-review-2026-12-31-pst-02.json",
+        "git_blob_sha": "a37d8e634c385dbdf3dc192a7c3131e90c68e1dd"
+      },
+      "source_window_utc": [
+        "2026-12-31T08:33:56.875Z",
+        "2026-12-31T08:33:57.936Z"
+      ],
+      "disposition": "NO_CYCLE_INITIATED",
+      "cycle_initiated": false,
+      "primary_endpoint_attempts": 0
+    }
+  ]
 }
