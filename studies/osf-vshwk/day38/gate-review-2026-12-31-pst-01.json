@@ -1,0 +1,153 @@
+{
+  "record_class": "BOUNDED_TRIGGER_GATE_REVIEW_NOT_PROSPECTIVE_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_38",
+  "reporting_day": "2026-12-31",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2026-12-31T08:04:37.860Z",
+  "source_records": [
+    {
+      "path": "studies/osf-vshwk/day38/gate-review-2026-12-31-pst-01-intent.json",
+      "git_blob_sha": "a0314b201ce8c8b431df79c61def0d93605caeee"
+    },
+    {
+      "path": "studies/osf-vshwk/day37/gate-review-2026-12-30-pst-03.json",
+      "git_blob_sha": "d5c62f9ff5bd2a2c141898ddbe23866994967a35"
+    }
+  ],
+  "actual_verification_window_utc": [
+    "2026-12-31T08:03:56.290Z",
+    "2026-12-31T08:03:59.798168+00:00"
+  ],
+  "rows": [
+    {
+      "id": "s2-authority-0",
+      "group": "authority",
+      "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+      "start_utc": "2026-12-31T08:03:56.649374+00:00",
+      "capture_class": "DIRECT_HTTP_SELECTED_FIELDS",
+      "provider_body_retained_in_repository": false,
+      "http_status": 200,
+      "error": null,
+      "effective_url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+      "content_type": "application/vnd.api+json; charset=utf-8",
+      "rate_remaining": null,
+      "link": null,
+      "bytes_read": 113232,
+      "body_complete": true,
+      "json_read": true,
+      "data": [
+        {
+          "id": "6afdcc7108de91a0f0cefd6c",
+          "type": "schema-responses",
+          "attributes": {
+            "date_created": "2026-11-18T16:04:01.534701",
+            "date_submitted": "2026-11-18T18:58:20.050020",
+            "date_modified": "2026-11-18T18:58:27.281343",
+            "reviews_state": "approved"
+          }
+        },
+        {
+          "id": "6af56f49221ba1b47e9f7490",
+          "type": "schema-responses",
+          "attributes": {
+            "date_created": "2026-11-12T07:48:25.060708",
+            "date_submitted": null,
+            "date_modified": "2026-11-12T07:50:13.564685",
+            "reviews_state": "approved"
+          }
+        }
+      ],
+      "links": {
+        "first": null,
+        "last": null,
+        "prev": null,
+        "next": null,
+        "meta": {
+          "total": 2,
+          "per_page": 10
+        }
+      },
+      "end_utc": "2026-12-31T08:03:59.437637+00:00"
+    },
+    {
+      "id": "s2-authority-1",
+      "group": "authority",
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+      "start_utc": "2026-12-31T08:03:56.650626+00:00",
+      "capture_class": "DIRECT_HTTP_SELECTED_FIELDS",
+      "provider_body_retained_in_repository": false,
+      "http_status": 200,
+      "error": null,
+      "effective_url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+      "content_type": "application/vnd.api+json; charset=utf-8",
+      "rate_remaining": null,
+      "link": null,
+      "bytes_read": 69904,
+      "body_complete": true,
+      "json_read": true,
+      "data": {
+        "id": "6afdcc7108de91a0f0cefd6c",
+        "type": "schema-responses",
+        "attributes": {
+          "date_created": "2026-11-18T16:04:01.534701",
+          "date_submitted": "2026-11-18T18:58:20.050020",
+          "date_modified": "2026-11-18T18:58:27.281343",
+          "reviews_state": "approved"
+        }
+      },
+      "links": null,
+      "end_utc": "2026-12-31T08:03:59.798168+00:00"
+    },
+    {
+      "id": "gate-A",
+      "group": "gate",
+      "repo": "lostlight530/welcome-to-github",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/branches/main",
+      "path": ".github/workflows/nexus-life-cycle.yml",
+      "resolution": "returned commit.commit.tree.sha -> GET /git/trees/{sha}?recursive=1; exact path and returned blob, truncation recorded",
+      "head": "751fb88fd418fd4b0d86c43ecc8a031090dee71d",
+      "tree": "db0309cb65c3110b04276dc4de9ee238717e798c",
+      "tree_url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/trees/db0309cb65c3110b04276dc4de9ee238717e798c?recursive=1",
+      "start_utc": "2026-12-31T08:03:56.290Z",
+      "branch_end_utc": "2026-12-31T08:03:56.724Z",
+      "end_utc": "2026-12-31T08:03:57.388Z",
+      "capture_class": "GITHUB_API_CONNECTOR_SELECTED_FIELDS",
+      "http_status": null,
+      "origin_http_status_headers_observed": false,
+      "provider_body_retained_in_repository": false,
+      "returned_tree": "db0309cb65c3110b04276dc4de9ee238717e798c",
+      "truncated": false,
+      "workflow_blob": "210fb966a7666645bb5222bee136b3af773c28c5",
+      "previous_workflow_blob": "210fb966a7666645bb5222bee136b3af773c28c5",
+      "workflow_blob_changed": false
+    },
+    {
+      "id": "gate-B",
+      "group": "gate",
+      "repo": "lostlight530/zero-entropy-lab",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/branches/main",
+      "path": ".github/workflows/nexus-life-cycle.yml",
+      "resolution": "returned commit.commit.tree.sha -> GET /git/trees/{sha}?recursive=1; exact path and returned blob, truncation recorded",
+      "head": "ac4d1501f665a5e850e65635d6a402b55ecb23e3",
+      "tree": "af34b768bc4fbed5bf41ee42d1658586a0e3f59d",
+      "tree_url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/trees/af34b768bc4fbed5bf41ee42d1658586a0e3f59d?recursive=1",
+      "start_utc": "2026-12-31T08:03:56.290Z",
+      "branch_end_utc": "2026-12-31T08:03:56.724Z",
+      "end_utc": "2026-12-31T08:03:57.582Z",
+      "capture_class": "GITHUB_API_CONNECTOR_SELECTED_FIELDS",
+      "http_status": null,
+      "origin_http_status_headers_observed": false,
+      "provider_body_retained_in_repository": false,
+      "returned_tree": "af34b768bc4fbed5bf41ee42d1658586a0e3f59d",
+      "truncated": false,
+      "workflow_blob": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
+      "previous_workflow_blob": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
+      "workflow_blob_changed": false
+    }
+  ],
+  "disposition": "NO_CYCLE_INITIATED",
+  "reason": "Both exact focal workflow identities unchanged at returned complete Git trees, VSHWK list and exact approved revision returned HTTP 200. No documented full-scope Cycle review was declared. No assertion about untested trigger classes.",
+  "primary_endpoint_attempts": 0
+}
