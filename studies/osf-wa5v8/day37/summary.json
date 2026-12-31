@@ -13,34 +13,42 @@
   "reporting_timezone": "America/Los_Angeles",
   "task_day": "DAY_37",
   "reporting_day": "2026-12-30",
-  "compiled_at_utc": "2026-12-30T16:26:35.066Z",
+  "compiled_at_utc": "2026-12-31T05:02:55.990Z",
   "daily_package": {
     "format_version": "1.0",
-    "status": "BOUNDED_DIAGNOSTIC_AND_PATROL_ACCESS_LIMITATIONS",
-    "work_scope": "Fixed-ten Release diagnostic and independently declared separate administrative patrol.",
-    "results": "Ten fixed Release lists could not be retrieved: six HTTP 403 with rate remaining zero and four transport timeouts; current visible Release count and five-field comparison UNKNOWN. OSF 5b329 revision list/detail returned HTTP 200, four approved responses and no next page; latest approved 6afdcc3a7fb0a89b0e3dd7e4 unchanged. No eligible event adjudication or Schedule established; zero prospective cells added.\nSeparate administrative infrastructure patrol: 45 declared locators, 38 actual attempts (one HTTP 403, 37 transport errors), seven GitHub locators NOT_QUERIED after rate exhaustion. No provider payload claims or counter comparison; not Study 1 or Study 2 sample inclusion.",
+    "status": "BOUNDED_DIAGNOSTIC_AND_PATROL_WITH_RECOVERED_VISIBLE_RELEASE_PROJECTIONS",
+    "work_scope": "Fixed-ten Release diagnostic and independently declared separate administrative patrol. Independent same-Pacific-day bounded Release recovery; no new patrol.",
+    "results": "Ten fixed Release lists could not be retrieved: six HTTP 403 with rate remaining zero and four transport timeouts; current visible Release count and five-field comparison UNKNOWN. OSF 5b329 revision list/detail returned HTTP 200, four approved responses and no next page; latest approved 6afdcc3a7fb0a89b0e3dd7e4 unchanged. No eligible event adjudication or Schedule established; zero prospective cells added.\nSeparate administrative infrastructure patrol: 45 declared locators, 38 actual attempts (one HTTP 403, 37 transport errors), seven GitHub locators NOT_QUERIED after rate exhaustion. No provider payload claims or counter comparison; not Study 1 or Study 2 sample inclusion.\nIndependent afternoon Shanghai follow-up: Ten declared official GitHub Release-list connector requests returned 100 distinct visible Release IDs (10 per repository), and all ten returned ordered five-field projections match the last successful Day36 report; provider HTTP headers are opaque, so pagination completeness is UNKNOWN. Study 1 OSF revision list and exact detail both returned HTTP 200, four approved responses and no next page; approved ID 6afdcc3a7fb0a89b0e3dd7e4 unchanged. The prior Day37 direct HTTP failures remain retained as independent outcomes. No eligible event adjudication or Schedule established; zero prospective cells added.",
     "comparison": {
-      "interpretation": "Day36 retained 100 visible Releases; no current list comparison possible.",
+      "interpretation": "Initial Day37 direct HTTP failure preserved. Follow-up returned the same ten bounded ordered five-field projections (100 visible IDs) as the last successful Day36 diagnostic; pagination completeness remains unverified by connector metadata.",
       "source_records": [
         {
           "path": "studies/osf-wa5v8/day36/README.md",
           "git_blob_sha": "7fa622f9dd38b95354ff5944882909074ea7d097"
+        },
+        {
+          "path": "studies/osf-wa5v8/day36/evidence/2026-12-29/03-bounded-release-recheck/batch-01.jsonl",
+          "git_blob_sha": "dce514605cd0b7bf5adafb7ebae4f493fa79de25"
+        },
+        {
+          "path": "studies/osf-wa5v8/day36/evidence/2026-12-29/03-bounded-release-recheck/batch-02.jsonl",
+          "git_blob_sha": "227903a19b8a5b3fb21e7a24654c3b14feff8bf6"
         }
       ]
     },
-    "limitations": "Unavailable or not-queried locators are not negative scientific findings. No provider bodies saved; no scheduled prospective units or primary Cycle acquired.",
+    "limitations": "The initial direct failures and separately scoped patrol remain limited. Follow-up GitHub connector HTTP status/headers/bytes opaque, OSF direct selected fields only; no provider bodies retained. Unavailable or not-queried locators are not absence. No scheduled prospective units or Study 2 Cycle acquired.",
     "acquisition": {
       "actual_acquisition_window_utc": [
         "2026-12-30T16:22:36.789589+00:00",
-        "2026-12-30T16:24:43.591626+00:00"
+        "2026-12-31T05:01:18.397887+00:00"
       ],
       "actual_acquisition_window_shanghai": [
         "2026-12-31T00:22:36.789+08:00",
-        "2026-12-31T00:24:43.591+08:00"
+        "2026-12-31T13:01:18.397+08:00"
       ],
       "new_acquisition_by_alignment": false,
-      "original_review_count": 2,
-      "window_note": "Envelope of two separate bounded acquisitions; not continuous."
+      "original_review_count": 3,
+      "window_note": "Envelope of three separate bounded acquisitions, including separate patrol; not continuous. No new acquisition by presentation alignment."
     },
     "source_records": [
       {
@@ -50,6 +58,10 @@
       {
         "path": "studies/osf-wa5v8/day37/monitoring/2026-12-30/02-bounded-infrastructure-recheck/record.json",
         "git_blob_sha": "1c83cfef68e050658e5ccdf47a18a80df821bcb8"
+      },
+      {
+        "path": "studies/osf-wa5v8/day37/monitoring/2026-12-30/03-bounded-release-recheck/record.json",
+        "git_blob_sha": "15b56c5b4c2dd8aa7aa254788dfbf3ac0ff8f30c"
       }
     ],
     "source_inventory": [
@@ -94,16 +106,158 @@
         "git_blob_sha": "6762b7b8e61be18176c96df3439abbaa6cbd5f2d"
       },
       {
+        "path": "studies/osf-wa5v8/day37/monitoring/2026-12-30/03-bounded-release-recheck/precollection-declaration.json",
+        "git_blob_sha": "e938c6aa041a587e77fb904f901aaa16377962be"
+      },
+      {
+        "path": "studies/osf-wa5v8/day37/evidence/2026-12-30/03-bounded-release-recheck/batch-01.jsonl",
+        "git_blob_sha": "25d3465c97cb9e4f12e18339fdb025478788d2f4"
+      },
+      {
+        "path": "studies/osf-wa5v8/day37/monitoring/2026-12-30/03-bounded-release-recheck/record.json",
+        "git_blob_sha": "15b56c5b4c2dd8aa7aa254788dfbf3ac0ff8f30c"
+      },
+      {
+        "path": "studies/osf-wa5v8/day37/monitoring/2026-12-30/03-bounded-release-recheck/README.md",
+        "git_blob_sha": "028aa5d40c8486adb042aae931f638d5406d7ca9"
+      },
+      {
+        "path": "studies/osf-wa5v8/day37/evidence/2026-12-30/03-bounded-release-recheck/README.md",
+        "git_blob_sha": "e76d92fcd1c03e0ccbdc7d9c9e470e047387247d"
+      },
+      {
         "path": "studies/osf-wa5v8/day37/monitoring/README.md",
-        "git_blob_sha": "7805f84658ff8bc73537dad6989a66e4df470b23"
+        "git_blob_sha": "131f0a9bf6ab8c9c5f4be4c9cf82c967181322f4"
       }
     ],
-    "original_presentation": [],
-    "aligned_at_utc": null,
-    "source_commit": "ac855cb8ee9ffaa64123392e9bd1fef6fae1cfd7"
+    "original_presentation": [
+      {
+        "path": "studies/osf-wa5v8/day37/README.md",
+        "git_blob_sha": "cfe4f0a9424f02d1977f38f59143240d0356a421",
+        "commit": "f1ecbef2a60dfaafb38e460bb2de43af7c0c802b"
+      },
+      {
+        "path": "studies/osf-wa5v8/day37/summary.json",
+        "git_blob_sha": "84d11cc9d203e86df76bea02e2937a808d85297c",
+        "commit": "f1ecbef2a60dfaafb38e460bb2de43af7c0c802b"
+      },
+      {
+        "path": "studies/osf-wa5v8/day37/evidence/README.md",
+        "git_blob_sha": "2ae5fa6fc72a24fa00230af92dc21285e133a805",
+        "commit": "f1ecbef2a60dfaafb38e460bb2de43af7c0c802b"
+      },
+      {
+        "path": "studies/osf-wa5v8/day37/monitoring/README.md",
+        "git_blob_sha": "7805f84658ff8bc73537dad6989a66e4df470b23",
+        "commit": "f1ecbef2a60dfaafb38e460bb2de43af7c0c802b"
+      }
+    ],
+    "aligned_at_utc": "2026-12-31T05:02:55.990Z",
+    "source_commit": "19d1a16372fb824211e6645d59c4766055bf908d"
   },
   "prospective_cells_added": 0,
   "eligible_event": "UNADJUDICATED",
   "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT_ESTABLISHED",
-  "current_release_ids": null
+  "current_release_ids": [
+    489754786,
+    476327951,
+    463328424,
+    452284344,
+    440481746,
+    429207433,
+    412628982,
+    403023685,
+    400309244,
+    389746525,
+    489754740,
+    476327852,
+    463328306,
+    452284304,
+    440481832,
+    429207959,
+    412630124,
+    403023708,
+    400309172,
+    389750794,
+    489754517,
+    476327897,
+    463328053,
+    452284242,
+    440482032,
+    429207905,
+    412629617,
+    403023727,
+    400314185,
+    389751629,
+    489754585,
+    476327764,
+    463327955,
+    452284266,
+    440481909,
+    429207799,
+    412630422,
+    403023749,
+    400314078,
+    389752555,
+    489754687,
+    476327668,
+    463327771,
+    452284386,
+    440482096,
+    429207740,
+    412629718,
+    403023761,
+    400314257,
+    389753815,
+    489757060,
+    476327435,
+    463327550,
+    452284206,
+    440482316,
+    429207502,
+    412629124,
+    403023837,
+    400322533,
+    389760637,
+    489757000,
+    476327497,
+    463327376,
+    452284140,
+    440482387,
+    429207557,
+    412629265,
+    403023854,
+    400322647,
+    389761788,
+    489756962,
+    476327551,
+    463327008,
+    452284169,
+    440482444,
+    429208315,
+    412629447,
+    403023881,
+    400322703,
+    389759739,
+    489754437,
+    476322291,
+    463327181,
+    452284114,
+    440482230,
+    429207673,
+    412630016,
+    403023788,
+    400317364,
+    389757851,
+    489754384,
+    476325243,
+    463327089,
+    452284405,
+    440482155,
+    429207619,
+    412629902,
+    403023806,
+    400317396,
+    389758532
+  ]
 }

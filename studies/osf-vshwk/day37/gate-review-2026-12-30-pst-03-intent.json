@@ -1,0 +1,33 @@
+{
+  "record_class": "BOUNDED_TRIGGER_GATE_REVIEW_NOT_PROSPECTIVE_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_37",
+  "reporting_day": "2026-12-30",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2026-12-31T05:01:36.003Z",
+  "base_main": "f1ecbef2a60dfaafb38e460bb2de43af7c0c802b",
+  "manifest_version": 1,
+  "scope": "Independent fixed-tree workflow blob cross-check following the Day37 preceding gate's text/metadata extraction limitation. This is separately declared supplementary bounded verification, not a retry of the original contents request nor a Cycle.",
+  "locators": [
+    {
+      "id": "gate-A",
+      "group": "fixed-tree-identity",
+      "repo": "lostlight530/welcome-to-github",
+      "head": "0365d409aeab66f2c041ce8480b1ab7c8dcfb828",
+      "tree": "b2e8f97976abdab61495fe29ac5cdd78acd001c9",
+      "path": ".github/workflows/nexus-life-cycle.yml",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/trees/b2e8f97976abdab61495fe29ac5cdd78acd001c9?recursive=1"
+    },
+    {
+      "id": "gate-B",
+      "group": "fixed-tree-identity",
+      "repo": "lostlight530/zero-entropy-lab",
+      "head": "cab5acbe3196824500237e2b3d8786a3fef4fc6f",
+      "tree": "d24c7b57d38c6f999f73c54211381c59c25fc17b",
+      "path": ".github/workflows/nexus-life-cycle.yml",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/trees/d24c7b57d38c6f999f73c54211381c59c25fc17b?recursive=1"
+    }
+  ],
+  "declaration_custody": "Commit and read back this distinct tree-verification intent and the previous gate receipt before invoking exact Git tree locators via official GitHub connector. Preserve returned tree SHA, truncation field, path blob SHA and invocation clocks. No external HTTP status or raw origin bytes asserted. No Cycle or original attempt recovery."
+}
