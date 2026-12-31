@@ -37,8 +37,11 @@ The repository Zenodo badge intentionally points to this concept DOI. It does no
 | [`v2026.11-nov15-identity-reconciliation`](https://github.com/lostlight530/research-software-identity-audit/releases/tag/v2026.11-nov15-identity-reconciliation) | 2026-11-15T15:55:57Z | [`10.5281/zenodo.24249720`](https://doi.org/10.5281/zenodo.24249720) |
 | [`v2026.12-dec10-day16-governance-reconciliation`](https://github.com/lostlight530/research-software-identity-audit/releases/tag/v2026.12-dec10-day16-governance-reconciliation) | 2026-12-10T08:14:39Z | [`10.5281/zenodo.25039788`](https://doi.org/10.5281/zenodo.25039788) |
 | [`v2026.12.20`](https://github.com/lostlight530/research-software-identity-audit/releases/tag/v2026.12.20) | 2026-12-20T09:35:46Z | [`10.5281/zenodo.25446011`](https://doi.org/10.5281/zenodo.25446011) |
+| [`v2026.12.31`](https://github.com/lostlight530/research-software-identity-audit/releases/tag/v2026.12.31) | 2026-12-31T08:49:43Z | [`10.5281/zenodo.25827753`](https://doi.org/10.5281/zenodo.25827753) |
 
 This table indexes the six release identities in the December 1 GitHub release-list review and the two subsequent December release identities documented in the [December 21 readback](identifiers.yaml). The November 15 row is supported by the November 26 retained registry representations; the two December rows have their own dated GitHub, Zenodo and DataCite references in that identifier index. For the current verified archive pointer, see [canonical identifiers](README.md#canonical-identifiers). Neither this index nor its later updates establish a fresh provider-wide census or archive-byte verification. The November 17 unknown remains preserved below as history.
+
+The December 31 row is a subsequent registry-level readback on Shanghai January 1, with an exact GitHub release tag and DataCite version/family relation recorded in [identifiers.yaml](identifiers.yaml). The separate Zenodo record API did not return a usable representation; no archive-byte identity or scientific acceptance is inferred.
 
 The October 10 version DOI was registered at DataCite on `2026-10-10T15:45:48Z`; the October 6 initial-runtime DOI was registered `2026-10-06T02:48:21Z`. Use the **version DOI** when citing the exact archived snapshot actually used. Do not substitute the concept DOI or preregistration DOI for that snapshot.
 
