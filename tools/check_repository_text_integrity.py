@@ -11,11 +11,12 @@ import re
 import subprocess
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
+from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
 TEXT_SUFFIXES = {
     ".md", ".markdown", ".rst", ".txt", ".json", ".jsonl", ".csv",
-    ".yaml", ".yml", ".toml", ".ini", ".cfg", ".py", ".sh", ".xml",
+    ".yaml", ".yml", ".toml", ".ini", ".cfg", ".py", ".sh", ".xml", ".svg",
 }
 TEXT_FILENAMES = {".gitignore", ".gitattributes"}
 INLINE_LINK = re.compile(r"!?\[[^\]]*\]\((<[^>]+>|[^)\s]+)(?:\s+[^)]*)?\)")
@@ -146,7 +147,7 @@ def local_target_exists(root: Path, source: Path, target: str) -> bool:
 
 def audit(root: Path, paths: list[str]) -> dict:
     errors: list[dict] = []
-    text_files = markdown_files = json_files = csv_files = binary_files = 0
+    text_files = markdown_files = json_files = csv_files = svg_files = binary_files = 0
     links_checked = 0
 
     for relative in paths:
@@ -165,6 +166,16 @@ def audit(root: Path, paths: list[str]) -> dict:
         except OSError as exc:
             errors.append({"kind": "read_error", "path": relative, "detail": str(exc)})
             continue
+
+        if path.suffix.lower() == ".svg":
+            svg_files += 1
+            try:
+                svg = ElementTree.fromstring(content)
+            except ElementTree.ParseError as exc:
+                errors.append({"kind": "invalid_svg_xml", "path": relative, "detail": str(exc)})
+            else:
+                if svg.tag != "{http://www.w3.org/2000/svg}svg":
+                    errors.append({"kind": "invalid_svg_root", "path": relative, "detail": "Expected an SVG namespace root"})
 
         if path.suffix.lower() == ".json":
             json_files += 1
@@ -208,6 +219,7 @@ def audit(root: Path, paths: list[str]) -> dict:
         "markdown_files": markdown_files,
         "json_files_parsed": json_files,
         "csv_files_parsed": csv_files,
+        "svg_files_parsed": svg_files,
         "binary_or_nontext_files_skipped": binary_files,
         "relative_markdown_targets_checked": links_checked,
         "error_count": len(errors),
