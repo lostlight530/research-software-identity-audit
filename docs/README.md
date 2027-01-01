@@ -1,5 +1,9 @@
 # Documentation map and maintenance guide
 
+The [repository overview](../README.md) includes a [static research reading map](overview.svg) derived from the existing architecture and evidence routes, not a new research contract or execution record.
+
+[仓库主页](../README.md)的[研究导读图](overview.svg)是既有架构与证据入口的静态投影，不创建科研合同或运行记录
+
 **Formal research observation start / 正式研究观察启动：Pacific Day 0 — 2026-11-23 (America/Los_Angeles).** Both independent studies formally began observation on this reporting day and remain active. Study 1 began diagnostic observations; Study 2 began its first formal prospective Cycle. Report actual research, evidence and supported findings first. Study 1 timing and eligibility belong only to original-dataset inclusion accounting; Study 2 uses its own Cycle rule. Neither is a shared progress or acceptance signal. Actual diagnostic, partial, failed and unresolved observations remain research records within their evidenced classes; do not retrospectively promote them or invent a schedule. See [study chronology](../studies/README.md#independent-study-runtime-and-prospective-eligibility).
 
 For repository-level maintenance independent of study execution, see the [CONTROL asset maintenance index](control-asset-maintenance.md). This is the consolidated root-file and directory role index; the present guide retains scientific ownership, existing maintenance procedures and dated review links.

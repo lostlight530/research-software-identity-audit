@@ -4,6 +4,21 @@
 
 > Shared research-control, evidence, provenance, and reproducibility infrastructure for two independent OSF-registered prospective longitudinal observational studies.
 
+![Two independent OSF study pairs with separately governed corpora and inclusion rules; shared CONTROL custody is not a study sample](docs/overview.svg)
+
+**Read by evidence class / 按证据类型阅读**
+
+| Evidence route / 证据入口 | Direct entry / 直接入口 |
+| --- | --- |
+| Approved authority / 批准权限 | [OSF object pairs](studies/governance/osf-object-pairing-crosswalk-2026-11-26.md) · [Study 1 contract](contract/preregistration.md) · [Study 2 contract](studies/osf-vshwk/contract/README.md) |
+| Source readback / 来源回读 | [Study 1 daily index](studies/osf-wa5v8/README.md) · [Study 2 daily index](studies/osf-vshwk/README.md) · [claim lineage](provenance/README.md) |
+| Diagnostics and retained evidence / 诊断与保留证据 | [Historical diagnostics](history/diagnostics/README.md) · [Evidence archive](history/evidence/README.md) |
+| Prospective inclusion / 前瞻纳入 | [Study 1 raw records](observations/raw/README.md) · [Study 2 Cycle ledger](studies/osf-vshwk/cycles/README.md) |
+
+The figure describes study ownership and navigation, not an observation or shared performance indicator. [Independent study mechanisms and daily calendar](studies/README.md#independent-study-runtime-and-prospective-eligibility) · [Shared CONTROL maintenance](docs/control-asset-maintenance.md)
+
+图示对应各自研究合同与阅读入口，不是观测产物或共享进度指标，CONTROL 只承担共享保管与治理
+
 This repository is the shared operational, evidence, provenance, and reproducibility workspace for two separately governed OSF studies. Each study has one public OSF Project and one separate Study Registration: **two Project records paired with two Study Registration records (2:2)**. Their registrations, research objects, observation contracts, evidence streams, and denominators remain independent. See the [dated OSF Project–Registration pair crosswalk](studies/governance/osf-object-pairing-crosswalk-2026-11-26.md).
 
 **Formal research observation start / 正式研究观察启动：Pacific Day 0 — 2026-11-23 (America/Los_Angeles).** Both independent studies formally began observation on this reporting day and remain active, with equal formal research status. Study 1 began its longitudinal diagnostic and cross-infrastructure observations; Study 2 began its first formal prospective Cycle. These are different evidence-production methods, not different levels of research status. Report actual research, evidence and supported findings first. Study 1 timing and eligibility belong only to original-dataset inclusion accounting; Study 2 uses its own Cycle rule. Neither is a shared progress or acceptance signal. Actual diagnostic, partial, failed and unresolved observations remain research records within their evidenced classes; do not retrospectively promote them or invent a schedule. See the [source-linked start and daily calendar](studies/README.md#independent-study-runtime-and-prospective-eligibility).
