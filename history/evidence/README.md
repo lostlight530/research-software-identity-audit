@@ -112,3 +112,7 @@ The original two evidence packages are now under [Day 0 evidence](../../studies/
 ## Preserved source-era index
 
 The former root [`evidence/README.md`](README.source.md) is retained byte-for-byte as `README.source.md`. Its original relative links and source-era path statements are intentionally unchanged; use this README as the current archive entrypoint. The original naming policy is preserved at [`record-path-conventions.source.md`](../documentation/record-path-conventions.source.md); current path ownership is defined in [`docs/record-path-conventions.md`](../../docs/record-path-conventions.md).
+
+## Folder access and custody
+
+Open the linked date/event package from this index. Date containers, retained prior-index snapshots, selected-history extracts and user-supplied originals are historical custody paths; their file inventories and hashes must remain unchanged. A directory listing is not a new observation or a completeness claim. The event README and artifact manifest describe the archived material; no additional README is inserted into these sealed data paths.
