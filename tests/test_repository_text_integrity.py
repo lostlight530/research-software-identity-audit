@@ -35,6 +35,30 @@ class RepositoryTextIntegrityTests(unittest.TestCase):
         result = audit(self.root, ["docs/source.md"])
         self.assertEqual(result["errors"][0]["kind"], "broken_relative_link")
 
+    def test_svg_image_target_and_xml_are_checked(self):
+        self.write("docs/overview.svg",
+                   '<svg xmlns="http://www.w3.org/2000/svg"><title>Study map</title></svg>')
+        self.write("README.md", "![Study map](docs/overview.svg)\n")
+        result = audit(self.root, ["README.md", "docs/overview.svg"])
+        self.assertEqual(result["error_count"], 0)
+        self.assertEqual(result["svg_files_parsed"], 1)
+        self.assertEqual(result["relative_markdown_targets_checked"], 1)
+        self.assertEqual(result["binary_or_nontext_files_skipped"], 0)
+
+    def test_malformed_svg_and_non_svg_xml_are_rejected(self):
+        self.write("docs/broken.svg", '<svg xmlns="http://www.w3.org/2000/svg">')
+        self.write("docs/wrong-root.svg", "<html/>")
+        result = audit(self.root, ["docs/broken.svg", "docs/wrong-root.svg"])
+        self.assertEqual(result["svg_files_parsed"], 2)
+        self.assertEqual([error["kind"] for error in result["errors"]],
+                         ["invalid_svg_xml", "invalid_svg_root"])
+
+    def test_missing_overview_image_is_a_broken_relative_link(self):
+        self.write("README.md", "![Study map](docs/missing.svg)\n")
+        result = audit(self.root, ["README.md"])
+        self.assertEqual(result["relative_markdown_targets_checked"], 1)
+        self.assertEqual(result["errors"][0]["kind"], "broken_relative_link")
+
     def test_invalid_json_is_reported(self):
         self.write("record.json", '{"unterminated":\n')
         result = audit(self.root, ["record.json"])
