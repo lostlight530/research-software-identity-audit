@@ -1,0 +1,48 @@
+{
+  "record_class": "BOUNDED_ADMINISTRATIVE_INFRASTRUCTURE_PATROL",
+  "study": "OSF_5B329",
+  "task_day": "DAY_39",
+  "reporting_day": "2027-01-01",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2027-01-01T13:31:13.433Z",
+  "precollection_commit": "2b60825236ed996d340459f72f1cb35a68d1afa9",
+  "evidence_checkpoint": "17089687414bf0e09e34db5867fdc3af60d39ba3",
+  "actual_acquisition_window_utc": [
+    "2027-01-01T13:28:27.703388+00:00",
+    "2027-01-01T13:30:31.166096+00:00"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2027-01-01T21:28:27.703+08:00",
+    "2027-01-01T21:30:31.166+08:00"
+  ],
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day39/monitoring/2027-01-01/02-bounded-infrastructure-recheck/precollection-declaration.json",
+      "git_blob_sha": "a7604faaa499bbe817b552b9f9624be649e6cdb3"
+    },
+    {
+      "path": "studies/osf-wa5v8/day39/evidence/2027-01-01/02-bounded-infrastructure-recheck/batch-01.jsonl",
+      "git_blob_sha": "db75958c5cfd90692f95ea0c9f89d2c71cd5119a"
+    }
+  ],
+  "comparison_source_records": [
+    {
+      "path": "studies/osf-wa5v8/day38/monitoring/2026-12-31/02-bounded-infrastructure-recheck/record.json",
+      "git_blob_sha": "0e88668e32931962df991420e54b1dc6758960f3"
+    }
+  ],
+  "results": "45 declared administrative locator rows and 45 attempts: 30 HTTP 200, 3 HTTP 403, 3 HTTP 404, 2 HTTP 405, 3 HTTP 503, 4 transport timeouts. Compared with Day38 (33 HTTP 200 / 12 other), current HTTP 200 count is three lower; this is a bounded access-outcome comparison, not an identity or traffic trend. Repeated locators remain separate declared rows. Neither scientific denominator changes.",
+  "limitations": "GitHub connector origin HTTP status, headers and bytes are not observed; Release lists are selected five-field projections, pagination completeness unknown. Direct HTTP authority selected fields only; administrative patrol captured response status/selected headers, read at most 16 KiB per response and retained no provider body. Unknown/failed outcomes are not absence or evidence of identity links. One declared request per locator, no retries or substitutions. No Zenodo/DataCite post-publication identity recheck was declared beyond administrative patrol locators.",
+  "declared_locators": 45,
+  "attempted_locators": 45,
+  "not_queried": 0,
+  "locator_dispositions": {
+    "HTTP_200": 30,
+    "HTTP_403": 3,
+    "HTTP_404": 3,
+    "HTTP_405": 2,
+    "HTTP_503": 3,
+    "TRANSPORT_TIMEOUT": 4
+  },
+  "prospective_cells_added": 0
+}
