@@ -129,3 +129,7 @@ Repository-owned contributions are submitted under the current `LICENSE`.
 Third-party evidence retains its own attribution and licensing.
 
 See `LICENSING.md` for scope details.
+
+## Repository infrastructure
+
+See the [GitHub contribution and automation index](.github/INDEX.md) for the local template, workflow and maintenance boundaries. The repository-root README remains the public project entry point.
