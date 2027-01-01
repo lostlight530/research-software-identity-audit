@@ -1,0 +1,83 @@
+{
+  "record_class": "BOUNDED_ELIGIBILITY_DIAGNOSTIC",
+  "study": "OSF_5B329",
+  "task_day": "DAY_39",
+  "reporting_day": "2027-01-01",
+  "reporting_timezone": "America/Los_Angeles",
+  "declared_at_utc": "2027-01-01T13:28:03.600Z",
+  "base_main": "e6a932e3f0272957e65bdfafe357da0d45564b5c",
+  "scope": "Pacific Day39 bounded fixed-ten Release comparison to Day38 post-publication capture and Study1 OSF authority check. No prospective admission without eligibility and applicable predeclared schedule.",
+  "locators": [
+    {
+      "id": "release-RS01",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/releases?per_page=100&page=1",
+      "repo": "welcome-to-github"
+    },
+    {
+      "id": "release-RS02",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/releases?per_page=100&page=1",
+      "repo": "zero-entropy-lab"
+    },
+    {
+      "id": "release-RS03",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/Axiom-0/releases?per_page=100&page=1",
+      "repo": "Axiom-0"
+    },
+    {
+      "id": "release-RS04",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/reflective-continuum/releases?per_page=100&page=1",
+      "repo": "reflective-continuum"
+    },
+    {
+      "id": "release-RS05",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/agent-foundations/releases?per_page=100&page=1",
+      "repo": "agent-foundations"
+    },
+    {
+      "id": "release-RS06",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/auto-doc-engine/releases?per_page=100&page=1",
+      "repo": "auto-doc-engine"
+    },
+    {
+      "id": "release-RS07",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/epistemic-pipeline/releases?per_page=100&page=1",
+      "repo": "epistemic-pipeline"
+    },
+    {
+      "id": "release-RS08",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/sci-render-kit/releases?per_page=100&page=1",
+      "repo": "sci-render-kit"
+    },
+    {
+      "id": "release-RS09",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/china-agentic-observatory/releases?per_page=100&page=1",
+      "repo": "china-agentic-observatory"
+    },
+    {
+      "id": "release-RS10",
+      "group": "release",
+      "url": "https://api.github.com/repos/lostlight530/agentic-frontier-observatory/releases?per_page=100&page=1",
+      "repo": "agentic-frontier-observatory"
+    },
+    {
+      "id": "s1-authority-0",
+      "group": "authority",
+      "url": "https://api.osf.io/v2/registrations/5b329/schema_responses/"
+    },
+    {
+      "id": "s1-authority-1",
+      "group": "authority",
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/"
+    }
+  ],
+  "declaration_custody": "Read back branch intent before collection. GitHub official connector selected five fields; origin status/headers/bytes unknown; no pagination assertion. OSF exact list/detail direct public GET. No retries, substitutions, or production/registry writes; checkpoint evidence before deriving presentation."
+}
