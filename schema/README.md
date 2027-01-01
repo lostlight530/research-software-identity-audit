@@ -1,0 +1,3 @@
+# Study 1 counting and validation schema
+
+The [counting rules](counting-rules.md), [six-layer map](infrastructure-layers.yaml), [platform vocabulary](platforms.yaml), [observation schema](observation.schema.json) and [state taxonomy](state-taxonomy.yaml) together define the registered Study 1 units and technical representations. Maintain compatible validation only under the contract; six layers, seven mapped platforms and the fixed 60 object-layer denominator are distinct. State and payload changes do not retrospectively admit records. See the [contract checker](../tools/README.md#contract-checker).

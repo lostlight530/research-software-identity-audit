@@ -1,0 +1,3 @@
+# Eligibility-gated prospective records
+
+Study 1 prospective observation storage: [raw](raw/README.md) retains admitted original records, [derived](derived/README.md) contains only eligible derived material with traceable source references. The registered [contract](../contract/README.md) and [schedule](../schedule/README.md) decide eligibility; daily diagnostics belong in [Study 1 workspaces](../studies/osf-wa5v8/README.md), historical material in [history](../history/README.md). Empty payload space is intentional; do not populate it by date, infer zero events from absence, or backdate eligibility.

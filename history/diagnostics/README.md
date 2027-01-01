@@ -242,7 +242,7 @@ The 01 original report and the 02 earlier `interpretation.md` have distinct auth
 
 - [2026-11-15 / 02-full-institutional-source-recheck](2026-11-15/02-full-institutional-source-recheck/README.md) — complete bounded 458-request public-source attempt recapture: 102 known DOI × 3, 67 Zenodo versions, ten SWH origins, 34 existing surfaces, GitHub, RSD and WorkflowHub; paired Nov 13 identities, actual request clocks, minimized public field/digest ledger, zero prospective units
 
-**Cross-surface scholarly interpretation (not another source-retrieval event):** [2026-11-15 maintainer-supplied UI crosswalk](../../scholarly/maintainer-interface-crosswalk-2026-11-15.md) compares the 102-key pinned DOI cohort with the 103-record DataCite ORCID UI facet, 18 ORCID Works, 12 OpenAIRE link cards, 34 OpenAlex Works, 21 WorkflowHub version DOIs, and two OSF registration/project pairs. Source capture clocks and exact author-filter membership remain unresolved. This interpretive link is not a new monitoring ordinal, a count delta, or a prospective observation.
+**Cross-surface scholarly interpretation (not another source-retrieval event):** [2026-11-15 maintainer-supplied UI crosswalk](../documentation/scholarly-reviews/maintainer-interface-crosswalk-2026-11-15.md) compares the 102-key pinned DOI cohort with the 103-record DataCite ORCID UI facet, 18 ORCID Works, 12 OpenAIRE link cards, 34 OpenAlex Works, 21 WorkflowHub version DOIs, and two OSF registration/project pairs. Source capture clocks and exact author-filter membership remain unresolved. This interpretive link is not a new monitoring ordinal, a count delta, or a prospective observation.
 
 - [2026-11-17 / 01-bounded-identity-infrastructure-recheck](2026-11-17/01-bounded-identity-infrastructure-recheck/README.md) — bounded 11-repository GitHub and 34-surface diagnostic with source-clock limits, upstream RSD #1871 / PR #1897 evidence, unchanged 60-unit contract and zero prospective cells; not a new 458-key complete provider capture
 
@@ -274,3 +274,7 @@ For new daily wa5v8 operational material, use [the project runtime](../../studie
 ## Preserved source-era index
 
 The former root [`monitoring/README.md`](README.source.md) is retained byte-for-byte as `README.source.md`. Its original relative links and source-era path statements are intentionally unchanged; use this README as the current archive entrypoint. The original [`monitoring/NAMING.md`](../documentation/record-path-conventions.source.md) is also preserved byte-for-byte. Current path ownership is defined in [`docs/record-path-conventions.md`](../../docs/record-path-conventions.md).
+
+## Folder access and custody
+
+Date folders group the already indexed event packages above; each event README is the authoritative local entry. The dated containers and original package trees deliberately receive no extra README or other files: historical path sets and receipt bytes are retained. Navigate by date/event link, then use the original record and source ledger; future corrections live in the owning correction route, not rewritten history.

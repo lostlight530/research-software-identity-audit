@@ -1,0 +1,3 @@
+# Study 1 contract
+
+Canonical Study 1 contract and traceability, not a CONTROL-wide scientific contract. Read the [preregistration](preregistration.md), [machine-readable map](contract-map.yaml), [known limitations](known-limitations.md), [OSF overview crosswalk](osf-overview-crosswalk-2026-10-08.md) and [registration version governance](osf-registration-version-governance-2026-11-03.md). The [retained approved revision](../studies/osf-wa5v8/day1/contract/osf-approved-revision-2026-11-18.md) and [amendment ledger](../AMENDMENTS.md) distinguish external authority and local records. Substantive changes require authority and effective time; never alter frozen rules to promote historical diagnostics.
