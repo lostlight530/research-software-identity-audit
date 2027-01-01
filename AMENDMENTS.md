@@ -19,7 +19,7 @@
 
 Append-only ledger for substantive post-registration changes to study procedure.
 
-No amendments are recorded by the bootstrap commit.
+No amendments are recorded by the bootstrap commit. That is a historical statement about this local ledger, not a claim that either OSF record has never been revised. For retained approval history, consult the [Study 1 approved 2026-11-18 revision](studies/osf-wa5v8/day1/contract/osf-approved-revision-2026-11-18.md), [Study 2 contract and approved authority](studies/osf-vshwk/contract/README.md), and [OSF pairing crosswalk](studies/governance/osf-object-pairing-crosswalk-2026-11-26.md). The local ledger records substantive changes to procedures only when their authority and effective scope are established; this navigation clarification is not an additional amendment.
 
 ## Entry template
 
