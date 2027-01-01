@@ -2,10 +2,10 @@
 
 ## Retained records
 
-- [studies/osf-wa5v8/day39/evidence/2027-01-01/01-bounded-release-recheck/batch-01.jsonl](../evidence/2027-01-01/01-bounded-release-recheck/batch-01.jsonl) — `b0766cbeac8748db0e31b1b24a36279790c1e286`
-- [studies/osf-wa5v8/day39/evidence/2027-01-01/01-bounded-release-recheck/README.md](../evidence/2027-01-01/01-bounded-release-recheck/README.md) — `137b4b739f97a15865d1bfc39127c96448addda9`
-- [studies/osf-wa5v8/day39/evidence/2027-01-01/02-bounded-infrastructure-recheck/batch-01.jsonl](../evidence/2027-01-01/02-bounded-infrastructure-recheck/batch-01.jsonl) — `db75958c5cfd90692f95ea0c9f89d2c71cd5119a`
-- [studies/osf-wa5v8/day39/evidence/2027-01-01/02-bounded-infrastructure-recheck/README.md](../evidence/2027-01-01/02-bounded-infrastructure-recheck/README.md) — `1f3a6db1b8b27445ac3d402226beb226fbb4687e`
+- [studies/osf-wa5v8/day39/evidence/2027-01-01/01-bounded-release-recheck/batch-01.jsonl](2027-01-01/01-bounded-release-recheck/batch-01.jsonl) — `b0766cbeac8748db0e31b1b24a36279790c1e286`
+- [studies/osf-wa5v8/day39/evidence/2027-01-01/01-bounded-release-recheck/README.md](2027-01-01/01-bounded-release-recheck/README.md) — `137b4b739f97a15865d1bfc39127c96448addda9`
+- [studies/osf-wa5v8/day39/evidence/2027-01-01/02-bounded-infrastructure-recheck/batch-01.jsonl](2027-01-01/02-bounded-infrastructure-recheck/batch-01.jsonl) — `db75958c5cfd90692f95ea0c9f89d2c71cd5119a`
+- [studies/osf-wa5v8/day39/evidence/2027-01-01/02-bounded-infrastructure-recheck/README.md](2027-01-01/02-bounded-infrastructure-recheck/README.md) — `1f3a6db1b8b27445ac3d402226beb226fbb4687e`
 - [studies/osf-wa5v8/day39/monitoring/2027-01-01/01-bounded-release-recheck/precollection-declaration.json](../monitoring/2027-01-01/01-bounded-release-recheck/precollection-declaration.json) — `a69e1928ad03959d1ac103a99115b09fb78a6789`
 - [studies/osf-wa5v8/day39/monitoring/2027-01-01/01-bounded-release-recheck/README.md](../monitoring/2027-01-01/01-bounded-release-recheck/README.md) — `e39e96329b36cfe0b7b75e492d5d7f3d1a762a37`
 - [studies/osf-wa5v8/day39/monitoring/2027-01-01/01-bounded-release-recheck/record.json](../monitoring/2027-01-01/01-bounded-release-recheck/record.json) — `aa32eafce2ea510f5494dc662f22c2e70d5631a5`
