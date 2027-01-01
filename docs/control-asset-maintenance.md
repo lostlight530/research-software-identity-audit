@@ -55,6 +55,8 @@ A shared directory name is not evidence that every file beneath it is generic. I
 | [`tests/`](../tests/) | Shared engineering location for generic and study-specific regression tests | Test implementation behavior, not external scientific truth |
 | [`tools/`](../tools/README.md) | Shared engineering location for generic helpers, study validators and dated verifiers | Use narrowest existing entrypoint; retain sealed historical verifier identities |
 
+Low-frequency and historical records are intentionally maintained only by relevant evidence or contract events, not by the calendar. In particular, [Study 2 cycle corrections](../studies/osf-vshwk/cycles/corrections/) retain discrete dated reconciliation objects; [retrospective review](../studies/osf-vshwk/reviews/2026-12-03-day0-day9/README.md) retains the bounded replay of already captured evidence. The [archived tools](../tools/archive/) are navigated through the [tool lifecycle map](../tools/README.md#tool-lifecycle-map) and are not active acquisition entrypoints. [Raw](../observations/raw/README.md) and [derived](../observations/derived/README.md) prospective paths remain eligibility-gated, not incomplete directories to be filled. Keep original bytes and historical labels intact; append corrections when supported, without promoting old observations.
+
 ## 3. Maintain by change class
 
 | Class | Typical owning surfaces | Review rule |

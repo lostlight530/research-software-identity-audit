@@ -38,6 +38,8 @@ Reporting timezone: `America/Los_Angeles`. Day 0 = 2026-11-23, the formal observ
 
 The reporting date remains Pacific, not China local midnight. Day 38 (2026-12-31 Pacific) ends at 2027-01-01 08:00 UTC / 16:00 Asia/Shanghai; Day 39 begins at that instant. Keep the original [Study 1 Day 38](osf-wa5v8/day38/README.md) and [Study 2 Day 38](osf-vshwk/day38/README.md) records, without moving them into a year folder or resetting Day and Cycle identities.
 
+**Retained calendar transition baseline (Shanghai 2027-01-01, before 16:00):** each Study has 39 dated workspaces, Day 0–38. Study 1 retains the Day 38 bounded Release diagnostic (100 unchanged IDs plus ten new, ten exact Zenodo matches and the separately recovered [10/10 DataCite recheck](osf-wa5v8/day38/monitoring/2026-12-31/04-bounded-datacite-recheck/README.md)), alongside the independent 45-locator patrol (33 HTTP 200). Neither diagnostic admits prospective units. Study 2 retains 38 canonical Cycles / 836 primary endpoint rows, with unchanged focal workflow identities and no Cycle 39 recorded. These are retained Day 38 results, not a fresh January acquisition or scientific closure. Both studies stay active under their independent contracts; no annual or quarterly scientific cycle is inferred.
+
 The next actual Pacific-day workspaces remain `osf-wa5v8/day39/` and `osf-vshwk/day39/` when their own substantive work is retained; Study 2 opens a new cycle only under its registered initiation rule. The 2027 date changes neither the Study 1 prospective gate nor Study 2's acquisition trigger. The handoff itself creates no observation, evidence package, cycle or schedule.
 
 中文：沿用 Pacific Day 0 的连续日序，2027 年不重置研究身份、周期或归档；日目录随实际记录建立，双方各自依据研究合同执行，不预建空白 Day 39 记录
