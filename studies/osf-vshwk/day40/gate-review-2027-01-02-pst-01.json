@@ -1,0 +1,158 @@
+{
+  "record_class": "BOUNDED_TRIGGER_GATE_REVIEW_NOT_PROSPECTIVE_CYCLE",
+  "study": "OSF_VSHWK",
+  "project": "AUHJF",
+  "task_day": "DAY_40",
+  "reporting_day": "2027-01-02",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2027-01-02T09:21:33.574Z",
+  "precollection_commit": "d3d928d5f59f7001a1e2f9596a1ff7f3927e0583",
+  "source_records": [
+    {
+      "path": "studies/osf-vshwk/day40/gate-review-2027-01-02-pst-01-intent.json",
+      "git_blob_sha": "4dea444747d1ba496d10d339613487577ecf77a4"
+    },
+    {
+      "path": "studies/osf-vshwk/day39/gate-review-2027-01-01-pst-01.json",
+      "git_blob_sha": "c4dbee78eadacde5aa3526c92ce131a48758eaf8"
+    }
+  ],
+  "actual_verification_window_utc": [
+    "2027-01-02T09:19:25.584Z",
+    "2027-01-02T09:21:13.055068+00:00"
+  ],
+  "rows": [
+    {
+      "id": "s2-authority-0",
+      "group": "authority",
+      "url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+      "start_utc": "2027-01-02T09:21:02.865107+00:00",
+      "capture_class": "DIRECT_HTTP_SELECTED_FIELDS",
+      "provider_body_retained_in_repository": false,
+      "http_status": 200,
+      "error": null,
+      "effective_url": "https://api.osf.io/v2/registrations/vshwk/schema_responses/",
+      "content_type": "application/vnd.api+json; charset=utf-8",
+      "rate_remaining": null,
+      "link": null,
+      "bytes_read": 113232,
+      "body_complete": true,
+      "json_read": true,
+      "data": [
+        {
+          "id": "6afdcc7108de91a0f0cefd6c",
+          "type": "schema-responses",
+          "attributes": {
+            "date_created": "2026-11-18T16:04:01.534701",
+            "date_submitted": "2026-11-18T18:58:20.050020",
+            "date_modified": "2026-11-18T18:58:27.281343",
+            "reviews_state": "approved"
+          }
+        },
+        {
+          "id": "6af56f49221ba1b47e9f7490",
+          "type": "schema-responses",
+          "attributes": {
+            "date_created": "2026-11-12T07:48:25.060708",
+            "date_submitted": null,
+            "date_modified": "2026-11-12T07:50:13.564685",
+            "reviews_state": "approved"
+          }
+        }
+      ],
+      "links": {
+        "first": null,
+        "last": null,
+        "prev": null,
+        "next": null,
+        "meta": {
+          "total": 2,
+          "per_page": 10
+        }
+      },
+      "end_utc": "2027-01-02T09:21:12.940527+00:00"
+    },
+    {
+      "id": "s2-authority-1",
+      "group": "authority",
+      "url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+      "start_utc": "2027-01-02T09:21:03.591987+00:00",
+      "capture_class": "DIRECT_HTTP_SELECTED_FIELDS",
+      "provider_body_retained_in_repository": false,
+      "http_status": 200,
+      "error": null,
+      "effective_url": "https://api.osf.io/v2/schema_responses/6afdcc7108de91a0f0cefd6c/",
+      "content_type": "application/vnd.api+json; charset=utf-8",
+      "rate_remaining": null,
+      "link": null,
+      "bytes_read": 69904,
+      "body_complete": true,
+      "json_read": true,
+      "data": {
+        "id": "6afdcc7108de91a0f0cefd6c",
+        "type": "schema-responses",
+        "attributes": {
+          "date_created": "2026-11-18T16:04:01.534701",
+          "date_submitted": "2026-11-18T18:58:20.050020",
+          "date_modified": "2026-11-18T18:58:27.281343",
+          "reviews_state": "approved"
+        }
+      },
+      "links": null,
+      "end_utc": "2027-01-02T09:21:13.055068+00:00"
+    },
+    {
+      "id": "gate-A",
+      "group": "gate",
+      "repo": "lostlight530/welcome-to-github",
+      "url": "https://api.github.com/repos/lostlight530/welcome-to-github/branches/main",
+      "path": ".github/workflows/nexus-life-cycle.yml",
+      "resolution": "returned commit.commit.tree.sha -> GET /git/trees/{sha}?recursive=1; exact path and returned blob, truncation recorded",
+      "start_utc": "2027-01-02T09:19:25.584Z",
+      "capture_class": "GITHUB_API_CONNECTOR_SELECTED_FIELDS",
+      "http_status": null,
+      "origin_http_status_headers_observed": false,
+      "provider_body_retained_in_repository": false,
+      "head": "0eaf2bd6e0c212cb913be5cab072cbb070cd4767",
+      "tree": "13dd854e4548d2fe1b1287797a5ef0d5b00fd9d0",
+      "tree_url": "https://api.github.com/repos/lostlight530/welcome-to-github/git/trees/13dd854e4548d2fe1b1287797a5ef0d5b00fd9d0?recursive=1",
+      "branch_end_utc": "2027-01-02T09:19:26.082Z",
+      "returned_tree": "13dd854e4548d2fe1b1287797a5ef0d5b00fd9d0",
+      "truncated": false,
+      "tree_entries": 2236,
+      "workflow_blob": "210fb966a7666645bb5222bee136b3af773c28c5",
+      "error": null,
+      "end_utc": "2027-01-02T09:19:26.922Z",
+      "previous_workflow_blob": "210fb966a7666645bb5222bee136b3af773c28c5",
+      "workflow_blob_changed": false
+    },
+    {
+      "id": "gate-B",
+      "group": "gate",
+      "repo": "lostlight530/zero-entropy-lab",
+      "url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/branches/main",
+      "path": ".github/workflows/nexus-life-cycle.yml",
+      "resolution": "returned commit.commit.tree.sha -> GET /git/trees/{sha}?recursive=1; exact path and returned blob, truncation recorded",
+      "start_utc": "2027-01-02T09:19:25.584Z",
+      "capture_class": "GITHUB_API_CONNECTOR_SELECTED_FIELDS",
+      "http_status": null,
+      "origin_http_status_headers_observed": false,
+      "provider_body_retained_in_repository": false,
+      "head": "0f6c7f15d624dc33f132a814954e8ae57f474ca6",
+      "tree": "1907e7bcc6d665516797c1d9705db566aff0530e",
+      "tree_url": "https://api.github.com/repos/lostlight530/zero-entropy-lab/git/trees/1907e7bcc6d665516797c1d9705db566aff0530e?recursive=1",
+      "branch_end_utc": "2027-01-02T09:19:26.082Z",
+      "returned_tree": "1907e7bcc6d665516797c1d9705db566aff0530e",
+      "truncated": false,
+      "tree_entries": 3161,
+      "workflow_blob": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
+      "error": null,
+      "end_utc": "2027-01-02T09:19:26.782Z",
+      "previous_workflow_blob": "f6cb3bab9eaeaeee2f19317374931abcee92b22f",
+      "workflow_blob_changed": false
+    }
+  ],
+  "disposition": "NO_CYCLE_INITIATED",
+  "reason": "Both exact fixed trees resolve the unchanged focal workflow definition blobs, and both approved-authority projections match Day39. No qualifying focal definition change or full-scope review was established. No new Cycle or primary endpoint acquisition.",
+  "primary_endpoint_attempts": 0
+}
