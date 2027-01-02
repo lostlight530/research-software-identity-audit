@@ -88,6 +88,8 @@ Later Day38 [bounded DataCite recheck](studies/osf-wa5v8/day38/monitoring/2026-1
 
 Pacific Day 39 (2027-01-01) [Study 1](studies/osf-wa5v8/day39/README.md) and [Study 2](studies/osf-vshwk/day39/README.md) retain new bounded reviews: 110 visible Release IDs and ten ordered five-field projections unchanged; separate 45-locator patrol (30 HTTP 200 / 15 other outcomes). Both approved authorities reverified and focal workflow definitions unchanged. Zero new prospective cells, no Cycle 39; 38 Cycles / 836 known primary rows remain.
 
+Pacific Day 40 (2027-01-02) [Study 1](studies/osf-wa5v8/day40/README.md) and [Study 2](studies/osf-vshwk/day40/README.md) retain independently declared diagnostic and gate reviews: 110 visible Release IDs, ten ordered projections unchanged, approved authorities unchanged; separate 45-locator administrative patrol with 39 actual attempts and six not queried after rate exhaustion. No new prospective cells or Cycle; 38 Cycles / 836 known primary rows remain.
+
 | Study | OSF public Project | OSF Study Registration | Current approved schema response | Current registered frame |
 | --- | --- | --- | --- | --- |
 | **Study 1 — RSIA identity propagation** | [wa5v8](https://osf.io/wa5v8/) · [Project DOI](https://doi.org/10.17605/OSF.IO/WA5V8) | [5b329](https://osf.io/5b329/) · [Registration DOI](https://doi.org/10.17605/OSF.IO/5B329) | [6afdcc3a7fb0a89b0e3dd7e4](https://api.osf.io/v2/schema_responses/6afdcc3a7fb0a89b0e3dd7e4/) · submitted 2026-11-18 · approved | RS01–RS10; six analytical layers; seven operational platforms; 60 object-layer units per scheduled timepoint; RSIA is supporting research-control/history/evidence/provenance infrastructure, not a sample object |

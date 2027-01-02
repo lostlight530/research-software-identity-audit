@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.0",
+  "record_class": "daily_research_package",
+  "study": "OSF_5B329",
+  "project": "wa5v8",
+  "observation_program_start": {
+    "task_day": "DAY_0",
+    "reporting_day": "2026-11-23",
+    "reporting_timezone": "America/Los_Angeles",
+    "first_observation_class": "diagnostic_observation",
+    "prospective_path_role": "intended_best_case_not_prerequisite_for_formal_research_observation"
+  },
+  "reporting_timezone": "America/Los_Angeles",
+  "task_day": "DAY_40",
+  "reporting_day": "2027-01-02",
+  "compiled_at_utc": "2027-01-02T09:22:34.694Z",
+  "daily_package": {
+    "format_version": "1.0",
+    "status": "BOUNDED_RELEASE_DIAGNOSTIC_AND_SEPARATE_ADMINISTRATIVE_PATROL",
+    "work_scope": "Independent Day40 fixed-ten Release and approved-authority review, and separately predeclared administrative CONTROL patrol.",
+    "results": "All ten declared GitHub connector Release lists returned 11 visible IDs each (110 unique IDs); all ten ordered five-field projections match the Day39 comparator. No new visible IDs or field changes; pagination completeness unknown. Study 1 OSF list and exact approved response returned HTTP 200; four approved list entries, no next page, and selected fields of 6afdcc3a7fb0a89b0e3dd7e4 match Day39. No eligible event adjudication or applicable predeclared timepoint established; zero prospective cells added.\n45 declared administrative locator rows; 39 actual requests: 25 HTTP 200, four HTTP 403, three HTTP 404, one HTTP 405, four HTTP 503 and two transport timeouts. Six GitHub locators were NOT_QUERIED after the observed GitHub rate exhaustion (remaining 0). Prior Day39 had 45 attempts and 30 HTTP 200; unequal attempted sets forbid treating counts as a service-health or identity trend. Repeated locators remain separate declared rows; no scientific denominator changes.",
+    "comparison": {
+      "interpretation": "Ten ordered five-field Release projections match Day39; administrative comparison reports outcomes only with a reduced attempted set, not a trend.",
+      "source_records": [
+        {
+          "path": "studies/osf-wa5v8/day39/evidence/2027-01-01/01-bounded-release-recheck/batch-01.jsonl",
+          "git_blob_sha": "b0766cbeac8748db0e31b1b24a36279790c1e286"
+        },
+        {
+          "path": "studies/osf-wa5v8/day39/monitoring/2027-01-01/02-bounded-infrastructure-recheck/record.json",
+          "git_blob_sha": "b825561414fcac0ca461dd95c1459b8a57275b16"
+        }
+      ]
+    },
+    "limitations": "GitHub connector origin HTTP status, headers and bytes are not observed; Release lists use selected five-field projections, pagination completeness unknown. Direct HTTP authority selected fields only. The administrative patrol records response status, selected headers and up to 16 KiB per response, without retained provider bodies. One attempt per queried locator, no retries or substitutions; six declared GitHub requests not queried after observed rate exhaustion. Transport failures and nonqueries do not establish absence or linkage. The first transport execution request was rejected before execution; a single retry produced the retained observations. No Zenodo/DataCite identity recheck beyond declared administrative locators.",
+    "acquisition": {
+      "actual_acquisition_window_utc": [
+        "2027-01-02T09:19:25.584Z",
+        "2027-01-02T09:21:11.809685+00:00"
+      ],
+      "actual_acquisition_window_shanghai": [
+        "2027-01-02T17:19:25.584+08:00",
+        "2027-01-02T17:21:11.809+08:00"
+      ],
+      "new_acquisition_by_alignment": false,
+      "original_review_count": 2,
+      "window_note": "Envelope of two independently declared scopes; 39 actual administrative requests and six explicit nonqueries. Actual clocks and dispositions retained separately."
+    },
+    "source_records": [
+      {
+        "path": "studies/osf-wa5v8/day40/monitoring/2027-01-02/01-bounded-release-recheck/record.json",
+        "git_blob_sha": "89b3435d9329257336b997e2e55107958054802b"
+      },
+      {
+        "path": "studies/osf-wa5v8/day40/monitoring/2027-01-02/02-bounded-infrastructure-recheck/record.json",
+        "git_blob_sha": "96f8a7347d99a1da5a517260b205e3525fbf4bcf"
+      }
+    ],
+    "source_inventory": [
+      {
+        "path": "studies/osf-wa5v8/day40/evidence/2027-01-02/01-bounded-release-recheck/batch-01.jsonl",
+        "git_blob_sha": "334f73b228d2779f85c247ae3319845f5d55cc41"
+      },
+      {
+        "path": "studies/osf-wa5v8/day40/evidence/2027-01-02/01-bounded-release-recheck/README.md",
+        "git_blob_sha": "0b7cf714cf2b74427847beaa8812603d6c9643b3"
+      },
+      {
+        "path": "studies/osf-wa5v8/day40/evidence/2027-01-02/02-bounded-infrastructure-recheck/batch-01.jsonl",
+        "git_blob_sha": "cad9620994a37dc51e0c9e7aa6a065200c90b4a9"
+      },
+      {
+        "path": "studies/osf-wa5v8/day40/evidence/2027-01-02/02-bounded-infrastructure-recheck/README.md",
+        "git_blob_sha": "0f535495d0651168ce4a797ca74a0f5a906bc98c"
+      },
+      {
+        "path": "studies/osf-wa5v8/day40/monitoring/2027-01-02/01-bounded-release-recheck/precollection-declaration.json",
+        "git_blob_sha": "7e26847e0ce7981c333859c4c64d76045d7d1918"
+      },
+      {
+        "path": "studies/osf-wa5v8/day40/monitoring/2027-01-02/01-bounded-release-recheck/README.md",
+        "git_blob_sha": "c56484b3478947916bdacfcb33903826f185d5f0"
+      },
+      {
+        "path": "studies/osf-wa5v8/day40/monitoring/2027-01-02/01-bounded-release-recheck/record.json",
+        "git_blob_sha": "89b3435d9329257336b997e2e55107958054802b"
+      },
+      {
+        "path": "studies/osf-wa5v8/day40/monitoring/2027-01-02/02-bounded-infrastructure-recheck/precollection-declaration.json",
+        "git_blob_sha": "c041c40382d3cba17a6d6c13d4d5b940226c4231"
+      },
+      {
+        "path": "studies/osf-wa5v8/day40/monitoring/2027-01-02/02-bounded-infrastructure-recheck/README.md",
+        "git_blob_sha": "1f6465d6b520272333691da23c9ed0e02cea28fa"
+      },
+      {
+        "path": "studies/osf-wa5v8/day40/monitoring/2027-01-02/02-bounded-infrastructure-recheck/record.json",
+        "git_blob_sha": "96f8a7347d99a1da5a517260b205e3525fbf4bcf"
+      },
+      {
+        "path": "studies/osf-wa5v8/day40/monitoring/README.md",
+        "git_blob_sha": "0ee94e778e97fe34b4818e02e9ae8d08fd0d162b"
+      }
+    ],
+    "original_presentation": [],
+    "aligned_at_utc": null,
+    "source_commit": "f056aa9a9a3df00443abbb23950038e323c4775a"
+  },
+  "prospective_cells_added": 0,
+  "eligible_event": "UNADJUDICATED",
+  "schedule": "NO_APPLICABLE_PREDECLARED_TIMEPOINT_ESTABLISHED",
+  "current_release_ids": [
+    505083387,
+    489754786,
+    476327951,
+    463328424,
+    452284344,
+    440481746,
+    429207433,
+    412628982,
+    403023685,
+    400309244,
+    389746525,
+    505083468,
+    489754740,
+    476327852,
+    463328306,
+    452284304,
+    440481832,
+    429207959,
+    412630124,
+    403023708,
+    400309172,
+    389750794,
+    505087983,
+    489754517,
+    476327897,
+    463328053,
+    452284242,
+    440482032,
+    429207905,
+    412629617,
+    403023727,
+    400314185,
+    389751629,
+    505088603,
+    489754585,
+    476327764,
+    463327955,
+    452284266,
+    440481909,
+    429207799,
+    412630422,
+    403023749,
+    400314078,
+    389752555,
+    505087157,
+    489754687,
+    476327668,
+    463327771,
+    452284386,
+    440482096,
+    429207740,
+    412629718,
+    403023761,
+    400314257,
+    389753815,
+    505097081,
+    489757060,
+    476327435,
+    463327550,
+    452284206,
+    440482316,
+    429207502,
+    412629124,
+    403023837,
+    400322533,
+    389760637,
+    505095423,
+    489757000,
+    476327497,
+    463327376,
+    452284140,
+    440482387,
+    429207557,
+    412629265,
+    403023854,
+    400322647,
+    389761788,
+    505096037,
+    489756962,
+    476327551,
+    463327008,
+    452284169,
+    440482444,
+    429208315,
+    412629447,
+    403023881,
+    400322703,
+    389759739,
+    505092590,
+    489754437,
+    476322291,
+    463327181,
+    452284114,
+    440482230,
+    429207673,
+    412630016,
+    403023788,
+    400317364,
+    389757851,
+    505091440,
+    489754384,
+    476325243,
+    463327089,
+    452284405,
+    440482155,
+    429207619,
+    412629902,
+    403023806,
+    400317396,
+    389758532
+  ]
+}
