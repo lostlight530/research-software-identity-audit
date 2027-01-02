@@ -1,0 +1,49 @@
+{
+  "record_class": "BOUNDED_ADMINISTRATIVE_INFRASTRUCTURE_PATROL",
+  "study": "OSF_5B329",
+  "task_day": "DAY_40",
+  "reporting_day": "2027-01-02",
+  "reporting_timezone": "America/Los_Angeles",
+  "compiled_at_utc": "2027-01-02T09:22:05.189Z",
+  "precollection_commit": "d3d928d5f59f7001a1e2f9596a1ff7f3927e0583",
+  "evidence_checkpoint": "19fe5dd4ed0bb7182f0901271bdefc6dcd1bcd53",
+  "actual_acquisition_window_utc": [
+    "2027-01-02T09:20:13.889601+00:00",
+    "2027-01-02T09:21:11.809685+00:00"
+  ],
+  "actual_acquisition_window_shanghai": [
+    "2027-01-02T17:20:13.889+08:00",
+    "2027-01-02T17:21:11.809+08:00"
+  ],
+  "source_records": [
+    {
+      "path": "studies/osf-wa5v8/day40/monitoring/2027-01-02/02-bounded-infrastructure-recheck/precollection-declaration.json",
+      "git_blob_sha": "c041c40382d3cba17a6d6c13d4d5b940226c4231"
+    },
+    {
+      "path": "studies/osf-wa5v8/day40/evidence/2027-01-02/02-bounded-infrastructure-recheck/batch-01.jsonl",
+      "git_blob_sha": "cad9620994a37dc51e0c9e7aa6a065200c90b4a9"
+    }
+  ],
+  "comparison_source_records": [
+    {
+      "path": "studies/osf-wa5v8/day39/monitoring/2027-01-01/02-bounded-infrastructure-recheck/record.json",
+      "git_blob_sha": "b825561414fcac0ca461dd95c1459b8a57275b16"
+    }
+  ],
+  "results": "45 declared administrative locator rows; 39 actual requests: 25 HTTP 200, four HTTP 403, three HTTP 404, one HTTP 405, four HTTP 503 and two transport timeouts. Six GitHub locators were NOT_QUERIED after the observed GitHub rate exhaustion (remaining 0). Prior Day39 had 45 attempts and 30 HTTP 200; unequal attempted sets forbid treating counts as a service-health or identity trend. Repeated locators remain separate declared rows; no scientific denominator changes.",
+  "limitations": "GitHub connector origin HTTP status, headers and bytes are not observed; Release lists use selected five-field projections, pagination completeness unknown. Direct HTTP authority selected fields only. The administrative patrol records response status, selected headers and up to 16 KiB per response, without retained provider bodies. One attempt per queried locator, no retries or substitutions; six declared GitHub requests not queried after observed rate exhaustion. Transport failures and nonqueries do not establish absence or linkage. The first transport execution request was rejected before execution; a single retry produced the retained observations. No Zenodo/DataCite identity recheck beyond declared administrative locators.",
+  "declared_locators": 45,
+  "attempted_locators": 39,
+  "not_queried": 6,
+  "locator_dispositions": {
+    "HTTP_200": 25,
+    "HTTP_403": 4,
+    "HTTP_404": 3,
+    "HTTP_405": 1,
+    "HTTP_503": 4,
+    "TRANSPORT_TIMEOUT": 2,
+    "NOT_QUERIED_GITHUB_RATE_EXHAUSTION": 6
+  },
+  "prospective_cells_added": 0
+}
